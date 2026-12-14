@@ -94,11 +94,9 @@ export async function loadSymbol(ref: string, cacheDir: string): Promise<KicadSy
     const want = local[2];
     const sym = want ? syms.find((s) => s.name === want) : syms[0];
     if (!sym) throw new Error(`no symbol ${want ?? ''} in ${local[1]}`);
-    if (sym.extends) {
-      const parent = syms.find((s) => s.name === sym.extends);
-      if (parent) return { ...sym, pins: parent.pins };
-    }
-    return sym;
+    let base: KicadSymbol | undefined = sym;
+    for (let hops = 0; base?.extends && hops < 8; hops++) base = syms.find((s) => s.name === base!.extends);
+    return base && base !== sym ? { ...sym, pins: base.pins } : sym;
   }
   const m = ref.match(/^([^:]+):(.+)$/);
   if (!m) throw new Error(`symbol reference must be "Library:Symbol" or "file.kicad_sym[:Symbol]", got "${ref}"`);
@@ -109,9 +107,22 @@ export async function loadSymbol(ref: string, cacheDir: string): Promise<KicadSy
     if (existsSync(file)) src = await readFile(file, 'utf8');
     else {
       const url = `${KICAD_RAW}/${encodeURIComponent(lib)}.kicad_symdir/${encodeURIComponent(sym)}.kicad_sym`;
-      const res = await fetch(url, { signal: AbortSignal.timeout(20_000) });
-      if (!res.ok) throw new Error(`KiCad library has no symbol ${lib}:${sym} (HTTP ${res.status})`);
-      src = await res.text();
+      // GitLab rate-limits anonymous raw downloads (429). Retry briefly on blips, but never
+      // sit out a long Retry-After (it can be most of an hour): fail with a clear message.
+      let res: Response | undefined;
+      for (let i = 0; i < 3; i++) {
+        if (i) await new Promise((r) => setTimeout(r, 1500 * 2 ** i));
+        res = await fetch(url, { signal: AbortSignal.timeout(20_000) });
+        if (res.ok || (res.status !== 429 && res.status < 500)) break;
+        if (Number(res.headers.get('retry-after')) > 30) break;
+      }
+      if (res!.status === 404) throw new Error(`KiCad library has no symbol ${lib}:${sym}`);
+      if (res!.status === 429) {
+        const wait = Math.ceil(Number(res!.headers.get('retry-after')) / 60);
+        throw new Error(`gitlab.com is rate-limiting KiCad symbol downloads${wait ? `; retry in about ${wait} min` : ''}, or pass a local file.kicad_sym:Symbol`);
+      }
+      if (!res!.ok) throw new Error(`could not download KiCad symbol ${lib}:${sym} (HTTP ${res!.status})`);
+      src = await res!.text();
       await mkdir(path.dirname(file), { recursive: true });
       await writeFile(file, src);
     }
@@ -119,9 +130,11 @@ export async function loadSymbol(ref: string, cacheDir: string): Promise<KicadSy
     if (!s) throw new Error(`symbol ${sym} not found in ${lib}`);
     return s;
   };
+  // Derived symbols can chain (MAX485E -> MAX481E -> LTC2850xS8): follow to the one with pins.
   const sym = await fetchOne(name);
-  if (sym.extends) return { ...sym, pins: (await fetchOne(sym.extends)).pins };
-  return sym;
+  let base = sym;
+  for (let hops = 0; base.extends && hops < 8; hops++) base = await fetchOne(base.extends);
+  return base === sym ? sym : { ...sym, pins: base.pins };
 }
 
 /** Pin names compare loosely: case, overbars (~{RST}), separators and alternate-function suffixes. */
@@ -131,8 +144,8 @@ export function normName(n: string): string {
 
 /** Names datasheets and KiCad use interchangeably for supply pins. */
 const SUPPLY_ALIASES: string[][] = [
-  ['GND', 'GROUND', 'V-', 'VSS', 'VEE'],
-  ['VCC', 'V+', 'VDD', 'VS'],
+  ['GND', 'GROUND', 'V-', 'VSS', 'VEE', 'VCC-'],
+  ['VCC', 'V+', 'VDD', 'VS', 'VCC+'],
 ];
 
 /** True if `short` is an in-order abbreviation of `long` (RST of RESET, GND of GROUND). */
@@ -153,6 +166,9 @@ export function namesAgree(datasheet: string, symbol: string): boolean {
   // Op-amp style unit pins: KiCad names them "+"/"-", datasheets "1IN+"/"2IN-".
   if (rawB === '+' || rawB === '-') return rawA.endsWith(rawB);
   if (rawA === '+' || rawA === '-') return rawB.endsWith(rawA);
+  // Active-low spellings: nSLEEP, QSPI_CSn and ~{SLEEP} are the same pin.
+  const activeLow = (raw: string) => raw.trim().replace(/^n(?=[A-Z])/, '').replace(/(?<=[A-Z0-9])_?n$/, '');
+  if (normName(activeLow(datasheet)) && normName(activeLow(datasheet)) === normName(activeLow(symbol))) return true;
   const split = (raw: string) => raw.split(/[/,]/).map((x) => x.trim()).filter(Boolean);
   for (const x of split(rawA)) for (const y of split(rawB)) {
     if (SUPPLY_ALIASES.some((g) => g.includes(x) && g.includes(y))) return true;
@@ -184,7 +200,9 @@ export function lastNumbered(pins: Pin[]): number {
 export function symbolRole(p: KicadPin): PinRole | null {
   const n = normName(p.name);
   if (p.type === 'no_connect') return 'nc';
-  if (/^(G|GND\w*|AGND|DGND|PGND|VSS\w*)$/.test(n)) return 'gnd';
+  // "G" is ground on some symbols but a MOSFET gate on others: trust the pin type.
+  if (n === 'G') return p.type === 'input' || p.type === 'output' || p.type === 'bidirectional' ? 'signal' : 'gnd';
+  if (/^(\w*GND\w*|VSS\w*)$/.test(n)) return 'gnd';
   if (n === 'EP' || n === 'PAD' || /^\d+$/.test(n) || n === '') return null;
   if (p.type === 'power_in' || p.type === 'power_out') return 'power';
   return 'signal';

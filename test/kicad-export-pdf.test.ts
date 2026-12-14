@@ -35,6 +35,9 @@ describe('KiCad symbols', () => {
     expect(namesAgree('1IN+', '+')).toBe(true);
     expect(namesAgree('GND', 'V-')).toBe(true);
     expect(namesAgree('VCC', 'V+')).toBe(true);
+    expect(namesAgree('nSLEEP', '~{SLEEP}')).toBe(true);
+    expect(namesAgree('QSPI_CSn', '~{QSPI_CS}')).toBe(true);
+    expect(namesAgree('VCC+', 'V+')).toBe(true);
   });
   it('still rejects different pins', () => {
     for (const [a, b] of [['SDA', 'SCL'], ['CS', 'CLK'], ['VCC', 'GND'], ['1IN+', '-'], ['MISO', 'MOSI'], ['RES', 'GND'], ['TXD', 'RXD']]) {
@@ -46,6 +49,8 @@ describe('KiCad symbols', () => {
     expect(symbolRole({ name: 'VDD', type: 'passive', number: '1', unit: 1 })).toBe('signal');
     expect(symbolRole({ name: 'VDD', type: 'power_in', number: '1', unit: 1 })).toBe('power');
     expect(symbolRole({ name: '1', type: 'passive', number: '1', unit: 1 })).toBeNull();
+    expect(symbolRole({ name: 'G', type: 'input', number: '1', unit: 1 })).toBe('signal');
+    expect(symbolRole({ name: 'PGND1', type: 'passive', number: '3', unit: 1 })).toBe('gnd');
   });
 });
 

@@ -75,7 +75,13 @@ function providerOf(opts: Options): Provider {
 export async function getPart(input: string, opts: Options = {}): Promise<PartRecord> {
   const prep = await fetchDatasheet(input, opts);
   const cached = await readJson<PartRecord>(prep.paths.record);
-  if (!opts.refresh && cached?.schema === 'chipsnitch/part@1' && cached.source.sha256 === prep.source.sha256) return cached;
+  // 'pinpoint/part@1' is the pre-rename id of the same schema.
+  const known = cached?.schema === 'chipsnitch/part@1' || (cached?.schema as string | undefined) === 'pinpoint/part@1';
+  if (!opts.refresh && cached && known && cached.source.sha256 === prep.source.sha256) {
+    // Verification is deterministic and cheap: re-run it so cached records get newer checks.
+    const { schema: _old, verification: _v, ...facts } = cached;
+    return { schema: 'chipsnitch/part@1', ...facts, verification: verifyExtraction(facts, prep.text.pages, prep.resolved.package) };
+  }
 
   const provider = providerOf(opts);
   const pages = selectPages(prep.text);

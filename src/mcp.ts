@@ -4,6 +4,7 @@ import { z } from 'zod';
 import { ask, checkSymbol, compare, fetchDatasheet, getPart, pickPackage, type Options } from './pipeline.js';
 import { renderPages, selectPages } from './pdf.js';
 import type { PartRecord } from './schema.js';
+import { availability } from './sourcing.js';
 
 const VERSION = '0.1.0';
 
@@ -59,6 +60,14 @@ export function buildServer(opts: Options = {}): McpServer {
     inputSchema: { a: part, b: part, package: z.string().optional() },
   }, async ({ a, b, package: pkg }) => {
     try { return text(await compare(a, b, { ...opts, ...(pkg ? { package: pkg } : {}) })); } catch (e) { return fail(e); }
+  });
+
+  server.registerTool('part_availability', {
+    title: 'Stock, price and lifecycle',
+    description: 'Live LCSC/JLCPCB data for a part: units in stock, price breaks (USD), lifecycle, JLCPCB basic/extended assembly class, parametric attributes and listed alternates. No model is called; nothing is cached, and retrievedAt dates the snapshot. Alternates are not checked: use compare_parts before suggesting one.',
+    inputSchema: { part: z.string().describe('Manufacturer part number or LCSC code (e.g. C9864)') },
+  }, async ({ part: p }) => {
+    try { return text(await availability(p)); } catch (e) { return fail(e); }
   });
 
   server.registerTool('datasheet_text', {

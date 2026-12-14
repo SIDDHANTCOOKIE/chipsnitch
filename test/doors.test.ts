@@ -7,7 +7,7 @@ import { buildServer } from '../src/mcp.js';
 
 describe('library door', () => {
   it('exports the four operations and the schemas', () => {
-    for (const k of ['getPart', 'ask', 'checkSymbol', 'compare', 'fetchDatasheet', 'Extraction', 'toCopperheadPinout'] as const) {
+    for (const k of ['getPart', 'ask', 'checkSymbol', 'compare', 'fetchDatasheet', 'Extraction', 'toCopperheadPinout', 'availability'] as const) {
       expect(lib[k]).toBeDefined();
     }
   });
@@ -26,14 +26,14 @@ describe('CLI door', () => {
 });
 
 describe('MCP door', () => {
-  it('lists the five tools', async () => {
+  it('lists the six tools', async () => {
     const [a, b] = InMemoryTransport.createLinkedPair();
     const server = buildServer();
     await server.connect(a);
     const client = new Client({ name: 'test', version: '0' });
     await client.connect(b);
     const { tools } = await client.listTools();
-    expect(tools.map((t) => t.name).sort()).toEqual(['ask_datasheet', 'check_symbol', 'compare_parts', 'datasheet_text', 'get_part']);
+    expect(tools.map((t) => t.name).sort()).toEqual(['ask_datasheet', 'check_symbol', 'compare_parts', 'datasheet_text', 'get_part', 'part_availability']);
     await client.close();
   });
 });

@@ -10,5 +10,7 @@ export { makeProvider, AnthropicProvider, ClaudeCodeProvider, ProviderError } fr
 export type { Provider, DatasheetInput, ProviderName } from './extract/index.js';
 export { toCopperheadPinout } from './export/copperhead.js';
 export type { CopperheadPinout } from './export/copperhead.js';
-export { partToMarkdown, answerToMarkdown, symbolCheckToMarkdown, comparisonToMarkdown } from './export/markdown.js';
+export { partToMarkdown, answerToMarkdown, symbolCheckToMarkdown, comparisonToMarkdown, availabilityToMarkdown } from './export/markdown.js';
+export { availability } from './sourcing.js';
+export type { Availability } from './sourcing.js';
 export { cacheRoot } from './cache.js';

@@ -17,25 +17,31 @@ import type { PinRole } from '../src/schema.js';
 
 /**
  * KiCad conventions that differ from the copperhead #589 roles without either being wrong:
- * switch nodes (SW, PH, LX) are typed power_out, and single-supply op-amps call ground V-.
+ * - output stages typed power_out (switch nodes, motor outputs) on pins that aren't supplies;
+ * - supply pins typed passive (common on MCU symbols);
+ * - single-supply op-amps calling ground V-.
  */
+const SUPPLY_NAME = /^(\w*V(CC|DD|BAT)\w*|V\+|VS\+?|VIN|AVCC|VBUS)$/;
 function roleAccepted(ours: PinRole, kp: KicadPin): boolean {
   const r = symbolRole(kp);
   if (r === null || r === ours) return true;
-  const name = kp.name.toUpperCase();
-  if (kp.type === 'power_out' && ours === 'signal' && /^(SW\d*|PH|LX\d*|SWITCH)$/.test(name)) return true;
+  const name = kp.name.toUpperCase().replace(/~\{([^}]*)\}/g, '$1');
+  if (kp.type === 'power_out' && ours === 'signal' && !/^V/.test(name)) return true;
+  if (kp.type === 'passive' && ours === 'power' && SUPPLY_NAME.test(name)) return true;
   if (ours === 'gnd' && /^(V-|VEE)$/.test(name)) return true;
   return false;
 }
 
-const { values } = parseArgs({ options: { provider: { type: 'string' }, model: { type: 'string' }, parts: { type: 'string', default: 'bench/parts.json' }, out: { type: 'string', default: 'bench/results' } } });
+const { values } = parseArgs({ options: { provider: { type: 'string' }, model: { type: 'string' }, parts: { type: 'string', default: 'bench/parts.json' }, out: { type: 'string', default: 'bench/results' }, jobs: { type: 'string', default: '3' } } });
 const parts = JSON.parse(await readFile(values.parts!, 'utf8')) as { part: string; symbol: string }[];
 
 interface Row { part: string; symbol: string; pins: number; found: number; nameOk: number; roleOk: number; citations: string; confidence: number; error?: string }
-const rows: Row[] = [];
-const misses: string[] = [];
+const rows: Row[] = new Array(parts.length);
+const missesByPart: string[][] = parts.map(() => []);
 
-for (const { part, symbol } of parts) {
+async function grade(i: number): Promise<void> {
+  const { part, symbol } = parts[i]!;
+  const misses = missesByPart[i]!;
   try {
     const sym = await loadSymbol(symbol, cacheRoot());
     const rec: PartRecord = await getPart(part, { ...(values.provider ? { provider: values.provider } : {}), ...(values.model ? { model: values.model } : {}) });
@@ -62,13 +68,20 @@ for (const { part, symbol } of parts) {
       if (!nOk || !rOk) misses.push(`${part} pin ${n}: chipsnitch ${p.name}/${p.role}, KiCad ${kps.map((k) => `${k.name}/${k.type}`).join(' | ')}`);
     }
     const v = rec.verification;
-    rows.push({ part, symbol, pins: truth.size, found, nameOk, roleOk, citations: `${v.citations.verified}/${v.citations.total}`, confidence: v.confidence });
+    rows[i] = { part, symbol, pins: truth.size, found, nameOk, roleOk, citations: `${v.citations.verified}/${v.citations.total}`, confidence: v.confidence };
     console.error(`${part}: ${nameOk}/${truth.size} names, ${roleOk}/${truth.size} roles, citations ${v.citations.verified}/${v.citations.total}`);
   } catch (e) {
-    rows.push({ part, symbol, pins: 0, found: 0, nameOk: 0, roleOk: 0, citations: '-', confidence: 0, error: (e as Error).message });
+    rows[i] = { part, symbol, pins: 0, found: 0, nameOk: 0, roleOk: 0, citations: '-', confidence: 0, error: (e as Error).message };
     console.error(`${part}: ERROR ${(e as Error).message}`);
   }
 }
+
+// Extractions are independent and slow (a model call each): run a few at once.
+let next = 0;
+await Promise.all(Array.from({ length: Math.max(1, Number(values.jobs) || 1) }, async () => {
+  while (next < parts.length) await grade(next++);
+}));
+const misses = missesByPart.flat();
 
 const ok = rows.filter((r) => !r.error);
 const sum = (k: 'pins' | 'found' | 'nameOk' | 'roleOk') => ok.reduce((a, r) => a + r[k], 0);

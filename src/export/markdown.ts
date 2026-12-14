@@ -1,3 +1,4 @@
+import type { Availability } from '../sourcing.js';
 import type { AnswerRecord, Finding, PartRecord, Rating } from '../schema.js';
 import type { Comparison, SymbolCheck } from '../pipeline.js';
 
@@ -47,4 +48,21 @@ export function symbolCheckToMarkdown(s: SymbolCheck): string {
 
 export function comparisonToMarkdown(c: Comparison): string {
   return `## ${c.b.part} as a replacement for ${c.a.part}: **${c.verdict}**\n\n${c.a.package} vs ${c.b.package}\n\n${findings(c.findings)}`;
+}
+
+export function availabilityToMarkdown(a: Availability): string {
+  const lines = [`## ${a.mpn}${a.manufacturer ? ` (${a.manufacturer})` : ''}: ${a.stock.toLocaleString('en-US')} in stock`, ''];
+  lines.push(`LCSC ${a.lcsc} · ${a.package ?? 'package unknown'} · lifecycle ${a.lifecycle} · JLCPCB ${a.jlcAssembly} part · ${a.url}`);
+  lines.push(`Retrieved ${a.retrievedAt}.`, '');
+  for (const w of a.warnings) lines.push(`- ⚠ ${w}`);
+  if (a.warnings.length) lines.push('');
+  if (a.prices.length) {
+    lines.push('| Qty | USD each |', '|---|---|', ...a.prices.map((p) => `| ${p.qty}+ | ${p.usd} |`), '');
+  }
+  const params = Object.entries(a.parameters);
+  if (params.length) lines.push('**Parameters:** ' + params.map(([k, v]) => `${k} ${v}`).join(' · '), '');
+  if (a.alternates.length) {
+    lines.push('**Alternates listed by LCSC** (not checked; run `chipsnitch compare`): ' + a.alternates.map((x) => `${x.mpn} (${x.lcsc})`).join(', '));
+  }
+  return lines.join('\n');
 }

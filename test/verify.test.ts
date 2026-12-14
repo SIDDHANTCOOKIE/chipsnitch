@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { checkCitation, matchOnPage, normalize } from '../src/verify/citations.js';
 import { checkPinSet, expandNumbers, parsePackage } from '../src/verify/package.js';
-import { verifyExtraction } from '../src/verify/index.js';
+import { tiesNameToNumber, verifyExtraction } from '../src/verify/index.js';
 import { PAGES, extraction } from './fixtures.js';
 
 describe('citations', () => {
@@ -63,5 +63,17 @@ describe('verifyExtraction', () => {
   it('warns when the supplier package size matches no extracted package', () => {
     const v = verifyExtraction(extraction(), PAGES, 'QFN-16');
     expect(v.findings.map((f) => f.code)).toContain('supplier-package');
+  });
+});
+
+describe('pin-number proof', () => {
+  const pin = (number: string, name: string, quote: string) => ({ ...extraction().pins[0]!, number, name, cite: { page: 1, quote } });
+  it('accepts a pin-table row', () => {
+    expect(tiesNameToNumber(pin('4', 'VSENSE', 'VSENSE   4   I   Feedback voltage'))).toBe(true);
+    expect(tiesNameToNumber(pin('3', 'NC', 'NC   2, 3   Not connected internally.'))).toBe(true);
+  });
+  it('flags quotes taken from a pinout drawing', () => {
+    expect(tiesNameToNumber(pin('2', 'Input', 'Input'))).toBe(false);
+    expect(tiesNameToNumber(pin('3', 'Output', 'GND   Output'))).toBe(false);
   });
 });

@@ -30,6 +30,7 @@ The existing fixes are static. KiCad libraries and distributor databases only co
 
 - **Any part, on demand.** Give it an MPN, an LCSC code, a URL or a PDF. It resolves, downloads, extracts and caches, with no database to maintain.
 - **Every fact is proven.** Each pin and rating cites `page + verbatim quote`, and chipsnitch re-finds the quote in the PDF text. It also checks the pin set against the package (8 pins, plus the exposed pad, for an SOIC-8 with a thermal pad) and, if you ask, against a KiCad symbol. You get a confidence score and a list of findings. Verification never calls a model, so anyone can re-run it.
+- **Can you buy it?** `chipsnitch stock` gives live stock, price breaks, lifecycle, JLCPCB basic or extended class, and LCSC's alternates. The alternates come unchecked, so pipe them into `compare` before trusting any of them.
 - **Ask it anything.** For example: *what's the max voltage on ENA, and what happens if it floats?* It answers only from the datasheet and quotes it.
 
 ```
@@ -45,16 +46,23 @@ an internal pull-up current source turns it on once VIN passes UVLO.
 
 ## Benchmark
 
-The answer key is KiCad's official symbol library: thousands of parts whose pin numbers and names were checked by humans. Ten parts, from a 3-pin LDO to a 48-pin STM32, 136 pins in all:
+The answer key is KiCad's official symbol library, which humans maintain and review. The test set is 49 everyday parts: regulators, USB-UART bridges, CAN and RS-485 transceivers, MCUs (ATmega, STM32, RP2040), sensors, flash memory, logic, op-amps, and motor and LED drivers. 45 of them ran, covering 638 pins.
 
 | | |
 |---|---|
-| Pins found | **100%** |
-| Pin names match KiCad | **98.5%** |
-| Pin roles match KiCad | **99.3%** |
-| Quotes re-found in the datasheet | **557 / 557** |
+| Pins found | **99.5%** |
+| Pin roles match KiCad | **99.1%** |
+| Pin names match KiCad | **98.7%** (94.2% strict; the gap is vendor naming like Nexperia's Q0–Q7 vs TI's QA–QH) |
+| Quotes re-found in the datasheet | **2392 / 2397** |
+| Wrong pin numbers, after hand-checking every mismatch | **0** |
 
-Both remaining misses are real disagreements, not extraction errors. CH340C pin 8 is `OUT#` in the current WCH datasheet but NC in the KiCad symbol. LIS3DH pin 10 is "RES, connect to GND" in the datasheet but `GND` in KiCad. See [bench/results](bench/results/) for every mismatch, checked by hand, and the grading rules. Re-run it with `npx tsx bench/run.ts`.
+The interesting results are where KiCad and the datasheet disagree:
+
+- **The XC6206P332MR that LCSC sells (UMW-made, C347376) has input and output swapped** compared with the Torex original that KiCad's symbol follows. Lay out the board with the KiCad symbol, assemble it with LCSC's part, and the regulator goes in backwards. chipsnitch reads the pinout from the datasheet you'll actually buy against. It also flagged those pins `pin-number-unproven`, because the pinout comes from a drawing, not a table.
+- **CH340C pin 8** is a modem output (`OUT#`) in WCH's current pin table; KiCad marks it NC.
+- **L7805** shows its pinout only as a drawing, and no pins came out. Verification reported that as an error with confidence 0, rather than returning something wrong.
+
+Of the 4 parts that didn't run, 3 are datasheets LCSC serves as scans (there's no OCR yet). Every mismatch, the grading rules and the raw output are in [bench/results](bench/results/ANALYSIS.md). Re-run it with `npx tsx bench/run.ts`.
 
 ## Use it
 
@@ -69,6 +77,7 @@ chipsnitch get <part> [--format md|json|copperhead] [--package SOIC-8]
 chipsnitch ask <part> "question"
 chipsnitch check-symbol <part> Library:Symbol     # or path/to/lib.kicad_sym:Symbol
 chipsnitch compare <partA> <partB>                # drop-in | pin-compatible | not-compatible
+chipsnitch stock <part>                           # stock, price breaks, lifecycle, alternates (no model)
 chipsnitch text <part> --pages 3,4                # datasheet text with page markers, no model
 ```
 `<part>` can be an MPN (`TPS5430DDAR`), an LCSC code (`C9864`), a datasheet URL, or a PDF path. Exit codes make it a CI gate: `check-symbol` and `compare` exit 1 on a mismatch, and `get --min-confidence 0.9` exits 2 below that confidence.
@@ -77,7 +86,7 @@ chipsnitch text <part> --pages 3,4                # datasheet text with page mar
 ```
 claude mcp add chipsnitch -- chipsnitch mcp
 ```
-It exposes five tools: `get_part`, `ask_datasheet`, `check_symbol`, `compare_parts`, and `datasheet_text`. `datasheet_text` needs no model; the host's own model reads the pages.
+It exposes six tools: `get_part`, `ask_datasheet`, `check_symbol`, `compare_parts`, `part_availability`, and `datasheet_text`. The last two need no model.
 
 **Library**
 ```ts
@@ -119,8 +128,8 @@ By default chipsnitch uses an API credential if one exists, and the `claude` CLI
 
 - Part lookup goes through LCSC's catalog. Parts LCSC doesn't sell need a URL or a PDF.
 - Scanned datasheets with no text layer are rejected; there is no OCR yet.
-- Extraction is an LLM call. Verification catches bad quotes and wrong pin counts, but not a model that misreads a row and quotes it correctly. That's what `check-symbol` and the confidence score are for.
-- There's no parametric search or stock/price data yet.
+- Extraction is an LLM call. Verification catches bad quotes, wrong pin counts, and pins whose number the quote doesn't prove (pinouts read off drawings). It can't catch a model that misreads a pin-table row and still quotes it correctly; `check-symbol` is the cross-check for that.
+- Stock and prices come from LCSC only, and there's no parametric search across parts yet.
 
 ## Development
 
