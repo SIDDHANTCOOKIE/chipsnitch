@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.pinpoint-cache/
+.chipsnitch-cache/
+*.log

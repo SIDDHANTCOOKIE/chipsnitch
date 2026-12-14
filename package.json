@@ -1,0 +1,60 @@
+{
+  "name": "chipsnitch",
+  "version": "0.1.0",
+  "description": "It snitches on wrong pins: datasheet to verified pinouts and ratings, every fact proven with a page-cited quote. Library, CLI and MCP server for hardware AI agents.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "chipsnitch": "dist/cli.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "dev": "tsx src/cli.ts",
+    "test": "vitest run",
+    "prepare": "tsc -p tsconfig.json"
+  },
+  "keywords": [
+    "kicad",
+    "pcb",
+    "datasheet",
+    "pinout",
+    "mcp",
+    "electronics",
+    "llm",
+    "eda"
+  ],
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.20.0",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "pdfjs-dist": "6.5.438",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SIDDHANTCOOKIE/chipsnitch.git"
+  },
+  "homepage": "https://github.com/SIDDHANTCOOKIE/chipsnitch#readme"
+}

@@ -1,0 +1,236 @@
+import { copyFile, mkdir, readFile } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
+import path from 'node:path';
+import { Answer, Extraction, type AnswerRecord, type Finding, type PartRecord, type Pin, type SourceInfo } from './schema.js';
+import { resolvePart, type Resolved } from './resolve.js';
+import { downloadPdf, sha256 } from './fetch.js';
+import { fromCompanionText, pdfToText, renderPages, selectPages, toCompanionText, type PdfText } from './pdf.js';
+import { cacheRoot, partPaths, readJson, writeAtomic, type PartPaths } from './cache.js';
+import { makeProvider, type Provider, type ProviderName } from './extract/index.js';
+import { ASK_SYSTEM, EXTRACT_SYSTEM, extractUserPrompt } from './extract/prompt.js';
+import { verifyExtraction } from './verify/index.js';
+import { checkCitation } from './verify/citations.js';
+import { compareWithSymbol, loadSymbol, namesAgree, type KicadSymbol } from './verify/kicad.js';
+import { expandNumbers, parsePackage } from './verify/package.js';
+
+export interface Options {
+  /** A Provider instance, or "anthropic" / "claude-code". Default: picked from the environment. */
+  provider?: Provider | ProviderName | (string & {});
+  model?: string;
+  /** Ignore the cached record and extract again. */
+  refresh?: boolean;
+  /** Cache root (default: $CHIPSNITCH_CACHE or the platform cache dir). */
+  cacheDir?: string;
+}
+
+export interface Prepared {
+  resolved: Resolved;
+  paths: PartPaths;
+  text: PdfText;
+  source: SourceInfo;
+}
+
+/** Resolve, download and text-extract a datasheet. No model involved; results are cached. */
+export async function fetchDatasheet(input: string, opts: Pick<Options, 'cacheDir'> = {}): Promise<Prepared> {
+  const resolved = await resolvePart(input);
+  const paths = partPaths(resolved.key, opts.cacheDir ?? cacheRoot());
+  if (!existsSync(paths.pdf)) {
+    if (resolved.pdfPath) {
+      await mkdir(paths.dir, { recursive: true });
+      await copyFile(resolved.pdfPath, paths.pdf);
+    } else if (resolved.url) await downloadPdf(resolved.url, paths.pdf);
+  }
+  const buf = await readFile(paths.pdf);
+  const hash = sha256(buf);
+  let text: PdfText;
+  const cachedHash = await readJson<{ sha256: string }>(`${paths.text}.meta.json`);
+  if (existsSync(paths.text) && cachedHash?.sha256 === hash) text = fromCompanionText(await readFile(paths.text, 'utf8'));
+  else {
+    text = await pdfToText(paths.pdf);
+    await writeAtomic(paths.text, toCompanionText(text));
+    await writeAtomic(`${paths.text}.meta.json`, JSON.stringify({ sha256: hash }));
+  }
+  const source: SourceInfo = {
+    input,
+    pdfPath: paths.pdf,
+    textPath: paths.text,
+    sha256: hash,
+    pages: text.pages.length,
+    ...(resolved.url ? { url: resolved.url } : {}),
+    ...(resolved.lcsc ? { lcsc: resolved.lcsc } : {}),
+    ...(resolved.package ? { supplierPackage: resolved.package } : {}),
+    ...(resolved.manufacturer ? { supplierManufacturer: resolved.manufacturer } : {}),
+  };
+  if (!text.pages.some((p) => p.trim().length > 50)) {
+    throw new Error(`the datasheet PDF has no text layer (scanned?). chipsnitch needs selectable text: ${paths.pdf}`);
+  }
+  return { resolved, paths, text, source };
+}
+
+function providerOf(opts: Options): Provider {
+  return typeof opts.provider === 'object' ? opts.provider : makeProvider(opts.provider, opts.model);
+}
+
+/** The verified part record for `input` (MPN, LCSC code, URL or PDF path). */
+export async function getPart(input: string, opts: Options = {}): Promise<PartRecord> {
+  const prep = await fetchDatasheet(input, opts);
+  const cached = await readJson<PartRecord>(prep.paths.record);
+  if (!opts.refresh && cached?.schema === 'chipsnitch/part@1' && cached.source.sha256 === prep.source.sha256) return cached;
+
+  const provider = providerOf(opts);
+  const pages = selectPages(prep.text);
+  const extraction = await provider.structured({
+    system: EXTRACT_SYSTEM,
+    prompt: extractUserPrompt({ ...(prep.resolved.mpn ? { mpn: prep.resolved.mpn } : {}), ...(prep.resolved.package ? { package: prep.resolved.package } : {}) }),
+    datasheet: { text: renderPages(prep.text, pages), pdfPath: prep.paths.pdf, pageCount: prep.text.pages.length },
+    schema: Extraction,
+  });
+  const verification = verifyExtraction(extraction, prep.text.pages, prep.resolved.package);
+  const record: PartRecord = {
+    schema: 'chipsnitch/part@1',
+    ...extraction,
+    source: prep.source,
+    verification,
+    extractedBy: { provider: provider.name, model: provider.model },
+    extractedAt: new Date().toISOString(),
+  };
+  await writeAtomic(prep.paths.record, JSON.stringify(record, null, 2));
+  return record;
+}
+
+/** Answer a free-form question from the datasheet, with re-checked citations. */
+export async function ask(input: string, question: string, opts: Options = {}): Promise<AnswerRecord> {
+  const prep = await fetchDatasheet(input, opts);
+  const provider = providerOf(opts);
+  const pages = selectPages(prep.text, 40, 400_000);
+  const answer = await provider.structured({
+    system: ASK_SYSTEM,
+    prompt: `Question: ${question}`,
+    datasheet: { text: renderPages(prep.text, pages), pdfPath: prep.paths.pdf, pageCount: prep.text.pages.length },
+    schema: Answer,
+    maxTokens: 8000,
+  });
+  const citationChecks = answer.citations.map((c, i) => checkCitation(c, prep.text.pages, `citations[${i}]`));
+  return { question, ...answer, source: prep.source, citationChecks };
+}
+
+/** Pick the package whose pins should be compared: by name, else by pin count, else the supplier's, else the first. */
+export function pickPackage(rec: PartRecord, want?: string, pinCount?: number): string | undefined {
+  const names = [...new Set(rec.pins.map((p) => p.package))];
+  if (want) return names.find((n) => n.toLowerCase().includes(want.toLowerCase())) ?? names.find((n) => parsePackage(n)?.count === parsePackage(want)?.count);
+  if (pinCount !== undefined) {
+    const byCount = rec.packages.find((p) => p.pin_count === pinCount || p.pin_count + (p.exposed_pad ? 1 : 0) === pinCount);
+    if (byCount && names.includes(byCount.name)) return byCount.name;
+  }
+  const sup = rec.source.supplierPackage ? parsePackage(rec.source.supplierPackage) : null;
+  if (sup) {
+    const p = rec.packages.find((x) => x.pin_count === sup.count);
+    if (p && names.includes(p.name)) return p.name;
+  }
+  return names[0];
+}
+
+export function pinsOf(rec: PartRecord, pkg: string | undefined): Pin[] {
+  return rec.pins.filter((p) => p.package === pkg);
+}
+
+export interface SymbolCheck {
+  ok: boolean;
+  part: string;
+  package: string | undefined;
+  symbol: { name: string; footprint?: string; pins: number };
+  findings: Finding[];
+}
+
+/** Does a KiCad symbol match the real part? `symbolRef` is "Library:Symbol" or "file.kicad_sym[:Symbol]". */
+export async function checkSymbol(input: string, symbolRef: string, opts: Options & { package?: string } = {}): Promise<SymbolCheck> {
+  const rec = await getPart(input, opts);
+  const sym: KicadSymbol = await loadSymbol(symbolRef, opts.cacheDir ?? cacheRoot());
+  const distinct = new Set(sym.pins.map((p) => p.number)).size;
+  const pkg = pickPackage(rec, opts.package, distinct);
+  const pins = pinsOf(rec, pkg);
+  const idx = new Map(rec.pins.map((p, i) => [p, i]));
+  const findings = compareWithSymbol(pins, sym, (p) => `pins[${idx.get(p)}]`);
+  return {
+    ok: !findings.some((f) => f.severity === 'error'),
+    part: rec.mpn,
+    package: pkg,
+    symbol: { name: sym.name, pins: distinct, ...(sym.footprint ? { footprint: sym.footprint } : {}) },
+    findings,
+  };
+}
+
+export type CompareVerdict = 'drop-in' | 'pin-compatible' | 'not-compatible';
+
+export interface Comparison {
+  verdict: CompareVerdict;
+  a: { part: string; package: string | undefined };
+  b: { part: string; package: string | undefined };
+  findings: Finding[];
+}
+
+function ratingKey(parameter: string, pins: string): string {
+  return `${parameter} ${pins}`.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+}
+
+/**
+ * Is B a safe replacement for A? Deterministic over the two records: same package
+ * size, same pin function on every pin number, and B's ratings at least as wide as A's.
+ */
+export async function compare(inputA: string, inputB: string, opts: Options & { package?: string } = {}): Promise<Comparison> {
+  const [a, b] = [await getPart(inputA, opts), await getPart(inputB, opts)];
+  const pa = pickPackage(a, opts.package);
+  const findings: Finding[] = [];
+  const pinsA = pinsOf(a, pa);
+  const countA = new Set(pinsA.flatMap((p) => expandNumbers(p.number))).size;
+  const pb = pickPackage(b, opts.package, countA) ?? pickPackage(b);
+  const pinsB = pinsOf(b, pb);
+  const mapB = new Map<string, Pin>();
+  for (const p of pinsB) for (const n of expandNumbers(p.number)) mapB.set(n.toUpperCase(), p);
+  const countB = mapB.size;
+  if (countA !== countB) findings.push({ severity: 'error', code: 'pin-count', message: `${pa}: ${countA} pins vs ${pb}: ${countB} pins` });
+
+  let pinMismatch = false;
+  for (const p of pinsA) {
+    for (const n of expandNumbers(p.number)) {
+      const q = mapB.get(n.toUpperCase());
+      if (!q) {
+        pinMismatch = true;
+        findings.push({ severity: 'error', code: 'pin-missing', message: `pin ${n} (${p.name}) has no counterpart in ${b.mpn}` });
+      } else if (q.role !== p.role) {
+        pinMismatch = true;
+        findings.push({ severity: 'error', code: 'pin-role', message: `pin ${n}: ${p.name} (${p.role}) vs ${q.name} (${q.role})` });
+      } else if (!namesAgree(p.name, q.name)) {
+        findings.push({ severity: 'warning', code: 'pin-name', message: `pin ${n}: ${p.name} vs ${q.name}: same role, check the function (${p.function} / ${q.function})` });
+      }
+    }
+  }
+
+  let ratingsNarrower = false;
+  const bRatings = new Map(b.abs_max.map((r) => [ratingKey(r.parameter, r.pins), r]));
+  for (const r of a.abs_max) {
+    const s = bRatings.get(ratingKey(r.parameter, r.pins));
+    if (!s || s.unit !== r.unit) continue;
+    if (r.max !== null && s.max !== null && s.max < r.max) {
+      ratingsNarrower = true;
+      findings.push({ severity: 'warning', code: 'abs-max-lower', message: `${r.parameter}${r.pins ? ` (${r.pins})` : ''}: max ${s.max} ${s.unit} vs ${r.max} ${r.unit}` });
+    }
+    if (r.min !== null && s.min !== null && s.min > r.min) {
+      ratingsNarrower = true;
+      findings.push({ severity: 'warning', code: 'abs-min-higher', message: `${r.parameter}${r.pins ? ` (${r.pins})` : ''}: min ${s.min} ${s.unit} vs ${r.min} ${r.unit}` });
+    }
+  }
+  if (!a.abs_max.length || !b.abs_max.length) findings.push({ severity: 'info', code: 'ratings-missing', message: 'one part has no absolute maximum ratings to compare' });
+
+  const verdict: CompareVerdict = countA !== countB || pinMismatch ? 'not-compatible' : ratingsNarrower ? 'pin-compatible' : 'drop-in';
+  return { verdict, a: { part: a.mpn, package: pa }, b: { part: b.mpn, package: pb }, findings };
+}
+
+/** Copy the cached datasheet and its text companion into `dir` (e.g. a repo's docs/datasheets/). */
+export async function exportDatasheet(rec: PartRecord, dir: string): Promise<{ pdf: string; text: string }> {
+  const base = path.join(dir, `${rec.mpn.replace(/[^A-Za-z0-9._-]+/g, '_')}.pdf`);
+  await mkdir(dir, { recursive: true });
+  await copyFile(rec.source.pdfPath, base);
+  await writeAtomic(`${base}.txt`, await readFile(rec.source.textPath, 'utf8'));
+  return { pdf: base, text: `${base}.txt` };
+}

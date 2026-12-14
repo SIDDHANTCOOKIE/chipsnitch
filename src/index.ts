@@ -1,0 +1,14 @@
+export * from './schema.js';
+export { getPart, ask, checkSymbol, compare, fetchDatasheet, exportDatasheet, pickPackage, pinsOf } from './pipeline.js';
+export type { Options, Prepared, SymbolCheck, Comparison, CompareVerdict } from './pipeline.js';
+export { resolvePart, ResolveError } from './resolve.js';
+export { verifyExtraction } from './verify/index.js';
+export { checkCitation, matchOnPage } from './verify/citations.js';
+export { parsePackage, checkPinSet } from './verify/package.js';
+export { readSymbols, loadSymbol, compareWithSymbol } from './verify/kicad.js';
+export { makeProvider, AnthropicProvider, ClaudeCodeProvider, ProviderError } from './extract/index.js';
+export type { Provider, DatasheetInput, ProviderName } from './extract/index.js';
+export { toCopperheadPinout } from './export/copperhead.js';
+export type { CopperheadPinout } from './export/copperhead.js';
+export { partToMarkdown, answerToMarkdown, symbolCheckToMarkdown, comparisonToMarkdown } from './export/markdown.js';
+export { cacheRoot } from './cache.js';
