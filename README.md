@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.svg" alt="chipsnitch: it snitches on wrong pins" width="100%"></p>
+
 # chipsnitch
 
 **It snitches on wrong pins.** Give it a part number. chipsnitch finds the datasheet, extracts the pinout and ratings with an LLM, and then checks every fact. Each pin and limit carries a page number and a verbatim quote, and chipsnitch re-finds that quote in the PDF without a model. Facts it can't prove are flagged.

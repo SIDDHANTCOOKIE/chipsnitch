@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-label="chipsnitch: it snitches on wrong pins">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1a14"/>
+      <stop offset="0.6" stop-color="#0d2219"/>
+      <stop offset="1" stop-color="#14241f"/>
+    </linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="13" cy="13" r="1.2" fill="#1f4234"/>
+    </pattern>
+    <radialGradient id="spot" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3dffa0" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#3dffa0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff5c7a" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#ff5c7a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a3036"/>
+      <stop offset="1" stop-color="#15191c"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#eafff5"/>
+      <stop offset="0.55" stop-color="#8dffc8"/>
+      <stop offset="1" stop-color="#4dffd2"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bff9ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#5ad1ff" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="420" fill="url(#bg)"/>
+  <rect width="1280" height="420" fill="url(#grid)"/>
+  <ellipse cx="330" cy="215" rx="300" ry="200" fill="url(#spot)"/>
+
+  <!-- copper traces -->
+  <g fill="none" stroke="#d39446" stroke-opacity="0.32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 120 H80 L120 160 H150"/>
+    <path d="M0 300 H60 L100 340 H190"/>
+    <path id="t1" d="M560 330 H600 L640 370 H1280"/>
+    <path d="M1280 40 H1120 L1090 70 H700"/>
+  </g>
+  <g fill="#d39446" fill-opacity="0.65">
+    <circle cx="150" cy="160" r="5"/>
+    <circle cx="190" cy="340" r="5"/>
+    <circle cx="700" cy="70" r="5"/>
+  </g>
+  <circle r="4.5" fill="#8dffc8">
+    <animateMotion dur="3.6s" repeatCount="indefinite" path="M560 330 H600 L640 370 H1280"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="3.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="4" fill="#ffd36e">
+    <animateMotion dur="5s" begin="1.2s" repeatCount="indefinite" path="M1280 40 H1120 L1090 70 H700"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="5s" begin="1.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- sparkles -->
+  <g fill="#fff7c2">
+    <path d="M120 60 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="2.2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M590 210 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.9s" repeatCount="indefinite"/>
+    </path>
+    <path d="M1210 300 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2.6s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- mascot: a SOT-23 chip; pin 3 is the antenna, pins 1 and 2 are feet -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -6; 0 0" dur="2.4s" repeatCount="indefinite"/>
+
+    <!-- antenna = pin 3 (swapped) -->
+    <circle cx="300" cy="88" r="36" fill="url(#glow)">
+      <animate attributeName="r" values="26;42;26" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="286" y="78" width="28" height="56" rx="10" fill="#ff5c7a"/>
+    <!-- feet = pins 1 and 2 -->
+    <rect x="216" y="300" width="30" height="48" rx="11" fill="#cfd6dc"/>
+    <circle cx="370" cy="324" r="34" fill="url(#glow)">
+      <animate attributeName="r" values="26;42;26" dur="1.6s" begin="0.8s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="356" y="300" width="30" height="48" rx="11" fill="#ff5c7a"/>
+
+    <!-- body -->
+    <rect x="170" y="122" width="260" height="190" rx="44" fill="url(#body)" stroke="#3a434a" stroke-width="3"/>
+    <rect x="186" y="134" width="228" height="20" rx="10" fill="#ffffff" fill-opacity="0.05"/>
+    <circle cx="200" cy="286" r="7" fill="#0f1214"/>
+
+    <!-- face -->
+    <g>
+      <ellipse cx="258" cy="208" rx="22" ry="25" fill="#ffffff"/>
+      <ellipse cx="342" cy="208" rx="22" ry="25" fill="#ffffff"/>
+      <circle cx="266" cy="214" r="11" fill="#14181b"/>
+      <circle cx="350" cy="214" r="11" fill="#14181b"/>
+      <circle cx="270" cy="209" r="4" fill="#ffffff"/>
+      <circle cx="354" cy="209" r="4" fill="#ffffff"/>
+      <!-- blink -->
+      <rect x="232" y="180" width="136" height="0" fill="#20262b">
+        <animate attributeName="height" values="0;0;56;0;0" keyTimes="0;0.9;0.94;0.98;1" dur="4s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <ellipse cx="226" cy="246" rx="15" ry="8" fill="#ff7fa0" fill-opacity="0.45"/>
+    <ellipse cx="374" cy="246" rx="15" ry="8" fill="#ff7fa0" fill-opacity="0.45"/>
+    <path d="M286 248 q14 14 28 0" fill="none" stroke="#e9fff4" stroke-width="4" stroke-linecap="round"/>
+    <text x="300" y="292" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#7c8890">XC6206</text>
+
+    <!-- magnifying glass -->
+    <g transform="rotate(-18 470 250)">
+      <line x1="430" y1="262" x2="470" y2="262" stroke="#2a3036" stroke-width="12" stroke-linecap="round"/>
+      <rect x="456" y="254" width="52" height="16" rx="8" fill="#d39446" transform="rotate(35 482 262)"/>
+      <circle cx="458" cy="222" r="40" fill="url(#lens)" stroke="#e9fff4" stroke-width="7"/>
+      <path d="M438 204 q10 -12 26 -10" fill="none" stroke="#ffffff" stroke-opacity="0.7" stroke-width="5" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- speech bubble -->
+  <g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect x="380" y="28" width="236" height="70" rx="22" fill="#fffdf5"/>
+    <path d="M404 96 l-8 22 30 -22z" fill="#fffdf5"/>
+    <text x="498" y="58" text-anchor="middle" font-size="18" font-weight="800" fill="#1a2a23">psst… pins 2 &amp; 3</text>
+    <text x="498" y="82" text-anchor="middle" font-size="16" font-weight="600" fill="#e0405f">are swapped! ✗</text>
+  </g>
+
+  <!-- pin tags -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">
+    <rect x="166" y="366" width="96" height="26" rx="13" fill="#123527" stroke="#2c6b4e"/>
+    <text x="214" y="384" text-anchor="middle" fill="#8dffc8">1 GND ✓</text>
+    <rect x="298" y="366" width="166" height="26" rx="13" fill="#3a1520" stroke="#7a2a3d"/>
+    <text x="381" y="384" text-anchor="middle" fill="#ff9db0">2 VOUT? it's VIN</text>
+  </g>
+
+  <!-- text -->
+  <g font-family="ui-rounded, 'SF Pro Rounded', 'Nunito', 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">
+    <text x="690" y="178" font-size="96" font-weight="900" letter-spacing="-3" fill="url(#title)">chipsnitch</text>
+    <text x="694" y="226" font-size="31" font-weight="700" fill="#eafff5">It snitches on wrong pins.</text>
+    <text x="694" y="264" font-size="19" fill="#93bfac">Datasheet → pinout &amp; ratings, every fact proven by a quote.</text>
+  </g>
+
+  <!-- chips (pills) -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700">
+    <rect x="694" y="292" width="104" height="34" rx="17" fill="#123527" stroke="#2c6b4e"/>
+    <text x="746" y="314" text-anchor="middle" fill="#8dffc8">library</text>
+    <rect x="810" y="292" width="72" height="34" rx="17" fill="#13283a" stroke="#2c5a7a"/>
+    <text x="846" y="314" text-anchor="middle" fill="#8fd3ff">CLI</text>
+    <rect x="894" y="292" width="138" height="34" rx="17" fill="#2c2340" stroke="#5a4a8a"/>
+    <text x="963" y="314" text-anchor="middle" fill="#c9b6ff">MCP server</text>
+    <rect x="1044" y="292" width="130" height="34" rx="17" fill="#3a2e14" stroke="#7a6230"/>
+    <text x="1109" y="314" text-anchor="middle" fill="#ffd36e">Apache-2.0</text>
+  </g>
+</svg>
