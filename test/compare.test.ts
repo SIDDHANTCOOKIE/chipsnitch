@@ -40,3 +40,23 @@ describe('soft role differences', async () => {
   it('keeps an input where the original has NC as an error', () => expect(softRoleDifference(pin('NC', 'nc'), pin('RST#', 'signal', 'input'))).toBeUndefined());
   it('keeps VCC vs GND as an error', () => expect(softRoleDifference(pin('GND', 'gnd'), pin('VCC', 'power'))).toBeUndefined());
 });
+
+describe('sameSignal', async () => {
+  const { sameSignal } = await import('../src/pipeline.js');
+  it('matches vendor aliases', () => {
+    expect(sameSignal('DO (IO1)', 'SO(IO1)')).toBe(true);
+    expect(sameSignal('D+', 'UD+')).toBe(true);
+    expect(sameSignal('D–', 'UD-')).toBe(true);
+  });
+  it('keeps different jobs apart', () => {
+    expect(sameSignal('RI', 'GPIO.0_CLK')).toBe(false);
+    expect(sameSignal('GPIO.3', 'SUSPEND')).toBe(false);
+    expect(sameSignal('D+', 'D-')).toBe(false);
+  });
+});
+
+describe('sameSignal: unit order and regulator names', async () => {
+  const { sameSignal } = await import('../src/pipeline.js');
+  it.each([['1OUT', 'Out1'], ['1OUT', 'Output A'], ['2IN-', 'Inputs B -'], ['T2OUT', 'TOUT2'], ['R1IN', 'RIN1'], ['FB', 'VSENSE'], ['PH', 'SW'], ['BOOT', 'VBST']])('%s = %s', (a, b) => expect(sameSignal(a, b)).toBe(true));
+  it.each([['1OUT', '2OUT'], ['1IN+', '1IN-'], ['B2', 'SDA_B'], ['T1OUT', 'R1OUT']])('%s != %s', (a, b) => expect(sameSignal(a, b)).toBe(false));
+});

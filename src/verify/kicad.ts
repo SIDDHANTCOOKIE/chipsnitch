@@ -161,8 +161,11 @@ function partsAgree(a: string, b: string): boolean {
 }
 
 export function namesAgree(datasheet: string, symbol: string): boolean {
-  const rawA = datasheet.trim().toUpperCase();
-  const rawB = symbol.trim().toUpperCase();
+  const rawA = datasheet.trim().toUpperCase().replace(/[–—]/g, '-');
+  const rawB = symbol.trim().toUpperCase().replace(/[–—]/g, '-');
+  // D+ and D-, IN+ and IN- are a pair, never the same pin.
+  const sign = (r: string) => /[+-]$/.test(r) ? r.slice(-1) : '';
+  if (sign(rawA) && sign(rawB) && sign(rawA) !== sign(rawB)) return false;
   // Op-amp style unit pins: KiCad names them "+"/"-", datasheets "1IN+"/"2IN-".
   if (rawB === '+' || rawB === '-') return rawA.endsWith(rawB);
   if (rawA === '+' || rawA === '-') return rawB.endsWith(rawA);

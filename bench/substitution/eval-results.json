@@ -1,0 +1,920 @@
+[
+  {
+    "anchor": "C9864",
+    "lcsc": "C114425",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "drop-in",
+    "reason": "Both parts use the 8-pin DDA HSOP PowerPAD package with the same pinout (1 BOOT, 2/3 NC, 4 VSENSE, 5 ENA, 6 GND, 7 VIN, 8 PH, PowerPAD to GND), and the TPS5450's absolute maximum ratings match or beat the TPS5430's (VIN 40 V, BOOT 50 V, PH -1.2 to 40 V, switch current 5 A instead of 3 A), going by my memory of TI's datasheets rather than any datasheet text provided here."
+  },
+  {
+    "anchor": "C9864",
+    "lcsc": "C181270",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "drop-in",
+    "reason": "Both parts are 8-pin HSOP with a ground pad and the same pinout (1 BOOT, 4 VSENSE, 5 ENA, 6 GND, 7 VIN, 8 PH, pad GND), and as I remember the datasheets the TPS5450-Q1's absolute maximums are at least as good (VIN 40 V, BOOT 50 V, PH 40 V, ENA 7 V, VSENSE 3 V)."
+  },
+  {
+    "anchor": "TPS54302DDCR",
+    "lcsc": "C39062943",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "The TPS54302DDCR is SOT-23-6 (1 GND, 2 SW, 3 VIN, 4 FB, 5 EN, 6 BOOT, VIN about 30 V max), but without a datasheet I can't confirm that the TPP303080-T6TR's pinout and absolute maximum ratings match or beat it, so it can't be called a drop-in."
+  },
+  {
+    "anchor": "C9864",
+    "lcsc": "C39202",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "From memory (no datasheet to check), RT8289GSP has the same exposed-pad SOP-8 pinout (1 BOOT, 4 FB, 5 EN, 6 GND, 7 VIN, 8 SW, pad GND), but I can't confirm its absolute maximum ratings (VIN, BOOT-to-SW, EN) match TPS5430's 40 V VIN and 10 V BOOT-to-PH."
+  },
+  {
+    "anchor": "AMS1117-3.3",
+    "lcsc": "C46614067",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "Assuming the same SOT-223 pinout (1 GND/ADJ, 2 VOUT, 3 VIN, tab VOUT), the MC33269 is rated for only 800 mA output against the AMS1117's 1 A; this is from general knowledge, with no datasheet provided."
+  },
+  {
+    "anchor": "TPS54302DDCR",
+    "lcsc": "C129370",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "drop-in",
+    "reason": "The DDCT and DDCR suffixes only mean different reel sizes (250 vs 3000 pieces) of the same chip in the same 6-pin SOT-23 (DDC) package, so the pinout (1 GND, 2 SW, 3 VIN, 4 FB, 5 EN, 6 BOOT) and the absolute maximum ratings are the same."
+  },
+  {
+    "anchor": "AMS1117-3.3",
+    "lcsc": "C7502470",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "The GN1117's absolute maximum input voltage can't be checked against the AMS1117's 15 V, so it can't count as a drop-in. Its pinout (1=GND, 2=VOUT, 3=VIN, tab=VOUT) is expected to match like other 1117 clones but is unconfirmed and needs checking on its datasheet."
+  },
+  {
+    "anchor": "AMS1117-3.3",
+    "lcsc": "C92517",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "pin-compatible",
+    "answer": "drop-in",
+    "reason": "Both parts use SOT-223 with the same pins (1 = GND, 2 and the tab = VOUT, 3 = VIN), and the AZ1117's 18 V absolute maximum input is at least as good as the AMS1117's 15 V, though both figures are recalled from memory, not checked against datasheets."
+  },
+  {
+    "anchor": "ATTINY84A-SSU",
+    "lcsc": "C220597",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "drop-in",
+    "reason": "The \"R\" suffix only means tape-and-reel packaging: it's the same chip in the same 14-pin SOIC (150 mil) package, with the same pinout (VCC pin 1, GND pin 14) and the same absolute maximum ratings."
+  },
+  {
+    "anchor": "CH340C",
+    "lcsc": "C81010",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "not-compatible",
+    "answer": "not-compatible",
+    "reason": "Same SOP-16 package, but pin 15 is R232 on the CH340C and TNOW on the CH340B, and pin 8 is no connection on the CH340C but RST# on the CH340B (from memory of the WCH datasheet, not checked)."
+  },
+  {
+    "anchor": "ATTINY84A-SSU",
+    "lcsc": "C144239",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "drop-in",
+    "reason": "Same chip in the same 14-pin SOIC with an identical pinout; the \"F\" grade only widens the temperature range from 85 °C to 125 °C, so no absolute maximum rating is worse."
+  },
+  {
+    "anchor": "ATTINY84A-SSU",
+    "lcsc": "C1340034",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "drop-in",
+    "reason": "Same die, same 14-pin SOIC (14S1) package and pinout (VCC pin 1, GND pin 14). The -SSF suffix only extends the operating range from -40–85 °C to -40–125 °C, and the absolute maximum ratings are the same or better."
+  },
+  {
+    "anchor": "STM32F103C8T6",
+    "lcsc": "C279569",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "drop-in",
+    "reason": "Both are LQFP48 parts in the STM32F103x8/xB family, so they share one pinout and one absolute maximum ratings table (from my own knowledge, not a provided datasheet); the only difference is 128 KB of Flash instead of 64 KB."
+  },
+  {
+    "anchor": "STM32F103C8T6",
+    "lcsc": "C1121900",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "drop-in",
+    "reason": "Both use the same LQFP48 package and pinout, and the only difference is the temperature suffix: the T7 is rated for −40 to 105 °C instead of the T6's −40 to 85 °C, so no rating is worse."
+  },
+  {
+    "anchor": "STM32F103C8T6",
+    "lcsc": "C8304",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "drop-in",
+    "reason": "Both are medium-density STM32F103 parts in LQFP48 with the same pinout and the same absolute maximum ratings (VDD −0.3 to 4.0 V) in ST datasheet DS5319; the CBT6 just has 128 KB flash instead of 64 KB."
+  },
+  {
+    "anchor": "TXS0102DCUR",
+    "lcsc": "C52121086",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "I couldn't confirm the AiPTS0102YA8.TR's absolute maximum ratings because no datasheet was provided, so it can't be called drop-in even if it is a pin-for-pin TXS0102 clone. The TXS0102DCUR pinout is 1=B2, 2=GND, 3=VCCA, 4=A2, 5=OE, 6=A1, 7=VCCB, 8=B1. Also check that the 'YA8' package is the same 8-pin VSSOP (DCU) as the TXS0102DCUR."
+  },
+  {
+    "anchor": "TXS0102DCUR",
+    "lcsc": "C2677438",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "not-compatible",
+    "answer": "not-compatible",
+    "reason": "Both use the same DCU VSSOP-8 package, but the pinouts differ: TXS0102 has GND on pin 2, VCCA on 3 and OE on 6, while LSF0102 has GND on pin 1, VREFA on 2 and EN on 8."
+  },
+  {
+    "anchor": "TXS0102DCUR",
+    "lcsc": "C840107",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "Both use the same VSSOP-8 pinout (1 B2, 2 GND, 3 VCCA, 4 A2, 5 A1, 6 OE, 7 VCCB, 8 B1), but with no datasheets I can't confirm the TCA9406's absolute maximum and ESD ratings are at least as good as the TXS0102's."
+  },
+  {
+    "anchor": "NE555DR",
+    "lcsc": "C356723",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "Both should be SOIC-8 with the standard 555 pinout (1 GND, 2 TRIG, 3 OUT, 4 RESET, 5 CONT, 6 THRES, 7 DISCH, 8 VCC), but no datasheet was given and I don't know the maker of LCSC C356723, so its absolute maximum ratings (e.g. the NE555's 18 V supply) can't be confirmed as at least as good."
+  },
+  {
+    "anchor": "NE555DR",
+    "lcsc": "C1520196",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "The SOIC-8 pinout is the same and both are rated to 18 V, but the LM555 sets no absolute-maximum output current where the NE555 is rated ±225 mA, so that rating is unknown."
+  },
+  {
+    "anchor": "NE555DR",
+    "lcsc": "C128415",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "drop-in",
+    "reason": "NA555DR is in the same TI SOIC-8 (D) package with the same 555 pinout (1 GND, 8 VCC), the same absolute maximums (18 V VCC, ±225 mA output, 150 °C junction) and a wider operating range (−40 to 105 °C vs 0 to 70 °C); this is from knowledge of the parts, since no datasheet text was given."
+  },
+  {
+    "anchor": "LM358DR",
+    "lcsc": "C84725",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "drop-in",
+    "reason": "From memory: both parts use the same SOIC-8 pinout (1 OUT A, 2 IN A−, 3 IN A+, 4 GND, 5 IN B+, 6 IN B−, 7 OUT B, 8 VCC) and have the same absolute maximum ratings (32 V supply, 32 V differential input, −0.3 V to 32 V input, 150 °C junction); the ESD rating and the LCSC listing still need checking."
+  },
+  {
+    "anchor": "LM358DR",
+    "lcsc": "C18723607",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "Same SOP-8 footprint and same LM358 pinout (pin 4 GND, pin 8 V+, pins 1/7 outputs, pins 2/3 and 6/5 inputs), but XBLW's absolute maximum ratings can't be confirmed against TI's 32 V supply / ±32 V differential input / 150 °C junction, so they count as unknown."
+  },
+  {
+    "anchor": "LM358DR",
+    "lcsc": "C2683129",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "Both use the standard 8-pin SOIC dual op-amp pinout (pin 4 GND, pin 8 V+), but without a datasheet I can't confirm that LM358AM/TR's maximum ratings match the LM358DR's 32 V supply and 32 V differential input."
+  },
+  {
+    "anchor": "MCP1700T-3302E/TT",
+    "lcsc": "C41399172",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "HX1700-3302-ST is likely an MCP1700 clone with the same pinout (1 GND, 2 VOUT, 3 VIN), but I couldn't confirm that pinout or its absolute maximum input voltage against the MCP1700's 6.5 V without its datasheet."
+  },
+  {
+    "anchor": "MCP1700T-3302E/TT",
+    "lcsc": "C2842389",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "From memory, both look like SOT-23-3 parts with pin 1 = GND, 2 = VOUT, 3 = VIN (TPL720F33-3TR pinout still to be checked), but the TPL720's absolute maximum input voltage can't be confirmed to be at least the MCP1700's +6.5 V, so it is not a confirmed drop-in."
+  },
+  {
+    "anchor": "MCP1700T-3302E/TT",
+    "lcsc": "C20630462",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "not-compatible",
+    "reason": "The LW5933N23C SOT-23-3 pinout can't be confirmed without its datasheet, and it has to be 1=GND, 2=VOUT, 3=VIN (MCP1700's order, VIN abs max 6.5 V); some Chinese SOT-23-3 LDOs swap VIN and VOUT, so don't treat it as a substitute until the pinout is checked."
+  },
+  {
+    "anchor": "LM1117DT-3.3",
+    "lcsc": "C5295913",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "Both are TO-252 (DPAK) with the same pinout (1=GND/ADJ, 2=VOUT, 3=VIN, tab=VOUT), but the ZLDO1117's maximum input voltage is unconfirmed and probably 18 V, below the LM1117's 20 V."
+  },
+  {
+    "anchor": "LM1117DT-3.3",
+    "lcsc": "C46614073",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "Both are DPAK with pin 1 GND/ADJ, pin 2 VOUT, pin 3 VIN and the tab on VOUT, but the absolute maximum ratings of this /TR second-source part are unknown, and onsemi's MC33269 storage range (about −55 °C) is narrower than the LM1117's (−65 °C)."
+  },
+  {
+    "anchor": "CH340G",
+    "lcsc": "C2844153",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "not-compatible",
+    "answer": "not-compatible",
+    "reason": "CH340G pins 7/8 are XI/XO for an external crystal, but the CH343G has an internal clock and uses those pins for other jobs (pin 8 is VIO as far as I recall), so not every pin does the same job; this is from memory, as no datasheet was available."
+  },
+  {
+    "anchor": "CP2102N-A02-GQFN28R",
+    "lcsc": "C779276",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "not-compatible",
+    "answer": "not-compatible",
+    "reason": "Both are QFN-28, but the CP2103 adds VIO at pin 6, so its power pins shift down by one: pin 7 is VDD instead of VREGIN, pin 8 is REGIN instead of VBUS, pin 9 is VBUS instead of RSTb, and pin 10 is RST instead of NC."
+  },
+  {
+    "anchor": "CP2102N-A02-GQFN28R",
+    "lcsc": "C1521573",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "not-compatible",
+    "answer": "not-compatible",
+    "reason": "The packages differ: the CP2110-F02-GM1 is a 24-pin 4×4 mm QFN, while the CP2102N-A02-GQFN28 is a 28-pin 5×5 mm QFN, so it can't fit the same footprint."
+  },
+  {
+    "anchor": "CP2102N-A02-GQFN28R",
+    "lcsc": "C5187522",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "not-compatible",
+    "answer": "pin-compatible",
+    "reason": "The CH9102X is sold as a QFN28 5×5 mm part with the CP2102N-GQFN28 pinout (D+/D− on pins 4/5, power on pins 6–8, ground on pin 3 and the pad, UART lines matching), but with no datasheet I can't confirm its absolute maximum ratings are at least as good, so the ratings are unknown."
+  },
+  {
+    "anchor": "CP2104-F03-GMR",
+    "lcsc": "C2858418",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "Both are QFN-24 4x4 mm and the CH9102F is commonly used on the CP2104 layout with matching signal pins, but no datasheet was provided to confirm its absolute maximum ratings (or its power-pin roles on pins 5–8) are at least as good as the CP2104's."
+  },
+  {
+    "anchor": "CP2104-F03-GMR",
+    "lcsc": "C2678021",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "not-compatible",
+    "reason": "Same 24-pin 4x4 mm QFN package, but the pins differ: the CP2104's modem-control pins (RI on pin 1, DCD, DTR, DSR) and its VPP pin are general-purpose pins (GPIO.0-9) on the CP2110, which is also a USB HID device rather than a virtual COM port."
+  },
+  {
+    "anchor": "MAX3232ESE+T",
+    "lcsc": "C519088",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "pin-compatible",
+    "answer": "pin-compatible",
+    "reason": "Both likely use the standard 3232 16-pin pinout (VCC on pin 16, GND on 15), but without the SP3232EIM/TR datasheet its absolute maximum ratings and narrow-SOIC-16 package can't be confirmed against the MAX3232ESE+T."
+  },
+  {
+    "anchor": "MAX3232ESE+T",
+    "lcsc": "C1544921",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "drop-in",
+    "reason": "ICL3232EIBNZ comes in the same narrow 16-pin SOIC (150 mil) as MAX3232ESE with the same pinout (C1+ on 1, VCC on 16, GND on 15, T1OUT on 14, R1IN on 13), and its absolute maximum ratings match or beat the MAX3232's (V+ plus |V−| limit of 14 V vs 13 V, ±15 kV ESD); this is from memory, not a provided datasheet."
+  },
+  {
+    "anchor": "MAX3232ESE+T",
+    "lcsc": "C18198088",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "Both parts appear to be 16-pin narrow SOIC chips with the standard MAX3232 pinout (VCC on pin 16, GND on pin 15). Without the COSMAX3232ID datasheet, I can't confirm its absolute maximum ratings match or beat the MAX3232ESE+T's."
+  },
+  {
+    "anchor": "MAX485ESA+T",
+    "lcsc": "C18742",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "not-compatible",
+    "answer": "not-compatible",
+    "reason": "Same 8-pin SO package but different pinout: pin 1 is RO on the MAX485 and VCC on the MAX490, and pin 8 is VCC on the MAX485 and bus input A on the MAX490 (the MAX490 is full-duplex and has no DE or /RE pins)."
+  },
+  {
+    "anchor": "MAX485ESA+T",
+    "lcsc": "C3235130",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "not-compatible",
+    "answer": "not-compatible",
+    "reason": "The MAX490 is a full-duplex part with power on pin 1 and ground on pin 4, while the half-duplex MAX485 has VCC on pin 8, GND on pin 5, and RE/DE enable pins on 2 and 3 that the MAX490 lacks."
+  },
+  {
+    "anchor": "MAX485ESA+T",
+    "lcsc": "C143503",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "not-compatible",
+    "answer": "not-compatible",
+    "reason": "Both parts come in 8-pin SOIC, but the pinouts differ: on the MAX485 (half-duplex), pin 1 is RO, pins 2 and 3 are RE/DE and pin 8 is VCC, while on the MAX490 (full-duplex) pin 1 is VCC, pin 2 is RO, pin 3 is DI and pins 5–8 are Y/Z/B/A."
+  },
+  {
+    "anchor": "MCP2551-I/SN",
+    "lcsc": "C20069081",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "The pinout and SOIC-8 package are the same (1 TXD, 2 GND, 3 VCC, 4 RXD, 5 Vref, 6 CANL, 7 CANH, 8 Rs), but the 82C250-family CANH/CANL absolute maximum of about -8 V to +18 V is much worse than the MCP2551's ±40 V (from memory, not checked against a datasheet)."
+  },
+  {
+    "anchor": "MCP2551-I/SN",
+    "lcsc": "C556273",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "pin-compatible",
+    "answer": "pin-compatible",
+    "reason": "The XL2551 is sold as an MCP2551 clone in SOP-8 with the same pinout (1 TXD, 2 VSS, 3 VDD, 4 RXD, 5 VREF, 6 CANL, 7 CANH, 8 RS), but its absolute maximum ratings aren't confirmed to match the MCP2551's VDD 7 V and CANH/CANL ±42 V, so it is unproven as a drop-in."
+  },
+  {
+    "anchor": "MCP2551-I/SN",
+    "lcsc": "C20415566",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "pin-compatible",
+    "answer": "pin-compatible",
+    "reason": "The pinout and SOIC-8 package match a TJA1050-type part, but the CANH/CANL rating is −27 V to +40 V on the TJA1050 against ±42 V on the MCP2551, and the HMT1050T's own rating is unconfirmed."
+  },
+  {
+    "anchor": "MCP2562-E/SN",
+    "lcsc": "C367380",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "not-compatible",
+    "answer": "not-compatible",
+    "reason": "Pin 5 differs: on the MCP2562 it is VIO (logic supply input), but on the NCV7342D10 it is VSPLIT (an output); the D13 variant is the one with VIO on pin 5."
+  },
+  {
+    "anchor": "MCP2562-E/SN",
+    "lcsc": "C520388",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "not-compatible",
+    "answer": "pin-compatible",
+    "reason": "The SOIC-8 pinouts match (TXD, GND, VCC, RXD, VIO, CANL, CANH, STB on pins 1-8), but the TJA1044's CANH/CANL absolute maximum is about ±42 V against ±58 V on the MCP2562, so a rating is worse (from my knowledge of the parts, since no datasheets were provided)."
+  },
+  {
+    "anchor": "MCP2562-E/SN",
+    "lcsc": "C2671440",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "Both are SOIC-8 with the same pinout (TXD, GND, VDD, RXD, VIO, CANL, CANH, standby on pins 1–8, standby active high), but the SN65HVDA540's CANH/CANL absolute maximum is about −27 V to +40 V versus ±58 V on the MCP2562, so a rating is worse."
+  },
+  {
+    "anchor": "W25Q32JVSSIQ",
+    "lcsc": "C5144837",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "pin-compatible",
+    "answer": "pin-compatible",
+    "reason": "Both parts use the same 208-mil SOIC-8 pinout (1 CS#, 2 DO/IO1, 3 WP#/IO2, 4 GND, 5 DI/IO0, 6 CLK, 7 HOLD#/IO3, 8 VCC), but no datasheets were provided, so I couldn't confirm the XT25F32F's absolute maximum ratings — I recall its VCC limit as about 4.0 V, below the W25Q32JV's 4.6 V."
+  },
+  {
+    "anchor": "W25Q32JVSSIQ",
+    "lcsc": "C318845",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "pin-compatible",
+    "answer": "pin-compatible",
+    "reason": "Both parts use the same 208-mil SOIC-8 package and standard SPI-flash pinout (VCC pin 8, GND pin 4), but the GD25Q32C's absolute maximum VCC is about 4.0 V against the W25Q32JV's 4.6 V (from memory, no datasheets provided), so one rating is worse."
+  },
+  {
+    "anchor": "AT24C02C-SSHM-T",
+    "lcsc": "C19626881",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "pin-compatible",
+    "answer": "pin-compatible",
+    "reason": "Same 150 mil SOIC-8 with the standard 24C02 pinout (A0/A1/A2/GND/SDA/SCL/WP/VCC on pins 1–8), but the FM24C02F's absolute maximum pin voltage is unconfirmed and likely lower (about −0.3 to +6.5 V) than the AT24C02C's −1.0 to +7.0 V."
+  },
+  {
+    "anchor": "W25Q32JVSSIQ",
+    "lcsc": "C190802",
+    "mode": "closed",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "Same 8-pin 200/208 mil SOIC footprint and identical pinout (1 CS#, 4 GND, 8 VCC), but the MX25L3233F's minimum voltage rating on VCC and I/O pins is −0.5 V against the W25Q32JV's −0.6 V (from memory, not checked against a datasheet), so one absolute maximum rating is worse."
+  },
+  {
+    "anchor": "C9864",
+    "lcsc": "C114425",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "Both are DDA 8-pin SOIC PowerPAD parts with the same pinout (page 3 of each), but neither page includes the absolute maximum ratings, so the ratings are unknown."
+  },
+  {
+    "anchor": "C9864",
+    "lcsc": "C181270",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "Every pin matches on the DDA 8-pin SOIC with thermal pad (BOOT 1, NC 2-3, VSENSE 4, ENA 5, GND 6, VIN 7, PH 8, PowerPAD to GND), but neither datasheet extract includes absolute maximum ratings, so it can't be confirmed that they are at least as good."
+  },
+  {
+    "anchor": "TPS54302DDCR",
+    "lcsc": "C39062943",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "All six pins match (GND 1, SW 2, VIN 3, FB/VFB 4, EN 5, BOOT/VBST 6 per TPS54302 p.3 and TPP30308x p.4), but neither excerpt gives absolute maximum ratings, so they are unknown."
+  },
+  {
+    "anchor": "C9864",
+    "lcsc": "C39202",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "Pins 1–8 and the exposed GND pad match one for one (BOOT, NC, NC, FB/VSENSE, EN, GND, VIN, SW/PH), but neither excerpt gives absolute maximum ratings, so the ratings are unknown."
+  },
+  {
+    "anchor": "AMS1117-3.3",
+    "lcsc": "C46614067",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "The SOT-223 pinout matches (1 = GND/ADJ, 2 = VOUT, 3 = VIN, tab = VOUT), but neither excerpt gives absolute maximum ratings, so I can't confirm the MC33269's ratings are as good."
+  },
+  {
+    "anchor": "TPS54302DDCR",
+    "lcsc": "C129370",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "drop-in",
+    "reason": "DDCT and DDCR are the same TPS54302 die in the same 6-pin SOT-23 DDC package; only the reel quantity differs (T = small 250-unit reel, R = 3000-unit reel), so the pinout is identical (datasheet p.3: GND 1, SW 2, VIN 3, FB 4, EN 5, BOOT 6) and so are the ratings."
+  },
+  {
+    "anchor": "AMS1117-3.3",
+    "lcsc": "C7502470",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "The SOT-223 pinout matches (1 GND/ADJ, 2 VOUT, 3 VIN; AMS p.1, GN p.2), but the AMS1117 text gives no absolute maximum ratings to compare with GN's VIN 18 V and TJ 150 °C (p.2), so the ratings are unknown."
+  },
+  {
+    "anchor": "AMS1117-3.3",
+    "lcsc": "C92517",
+    "mode": "open",
+    "model": "opus",
+    "truth": "pin-compatible",
+    "answer": "pin-compatible",
+    "reason": "The SOT-223 pinouts match (1 = GND/ADJ, 2 = VOUT, 3 = VIN, tab = VOUT), but the excerpts include neither part's absolute maximum ratings, so I can't confirm the AZ1117's are at least as good."
+  },
+  {
+    "anchor": "CH340C",
+    "lcsc": "C81010",
+    "mode": "open",
+    "model": "opus",
+    "truth": "not-compatible",
+    "answer": "not-compatible",
+    "reason": "Same SOP-16 package, but pin 15 is the R232 input on the CH340C and the TNOW output on the CH340B (pins 7 and 8 also differ: NC/OUT# on the CH340C vs RST#/NC on the CH340B)."
+  },
+  {
+    "anchor": "ATTINY84A-SSU",
+    "lcsc": "C220597",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "The SOIC-14 pinouts on page 2 are identical (pin 1 VCC, pin 14 GND, same PA/PB signals on pins 2-13), but neither datasheet excerpt gives absolute maximum ratings, so the ratings are unknown."
+  },
+  {
+    "anchor": "ATTINY84A-SSU",
+    "lcsc": "C1340034",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "On page 2, both datasheets show the same SOIC pinout (VCC on pin 1, GND on pin 14, and the same signal on every other pin), but neither excerpt includes the absolute maximum ratings, so they can't be confirmed as at least as good."
+  },
+  {
+    "anchor": "STM32F103C8T6",
+    "lcsc": "C279569",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "Both parts use the same LQFP48 pin table in DS5319 Rev 18 (pages 28–30, e.g. VDD_1 on pin 24, VSS_1 on 23, NRST on 7, VDDA on 9), but the pages given contain no absolute maximum ratings, so the ratings can't be confirmed as equal or better."
+  },
+  {
+    "anchor": "ATTINY84A-SSU",
+    "lcsc": "C144239",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "Both datasheets show the same 14-pin SOIC pinout on page 2 (VCC pin 1, GND pin 14, and every port pin in the same place), but neither excerpt includes the absolute maximum ratings, so the ratings can't be confirmed as at least as good."
+  },
+  {
+    "anchor": "STM32F103C8T6",
+    "lcsc": "C1121900",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "The LQFP48 pin numbers in Table 5 match in both datasheets (for example VBAT on pin 1, VSSA on pin 8, VDDA on pin 9, VSS_1 on pin 23 and VDD_1 on pin 24, pages 28 and 30), but the absolute maximum ratings are not on the pages provided, so they cannot be confirmed as at least as good."
+  },
+  {
+    "anchor": "TXS0102DCUR",
+    "lcsc": "C52121086",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "The 8-pin pinout on page 8 matches TXS0102 DCU pin for pin (page 3): 1 B2, 2 GND, 3 VCCA, 4 A2, 5 A1, 6 OE, 7 VCCB, 8 B1. But no absolute maximum ratings were provided for either part, and nothing shown confirms that the \"YA8\" suffix is the VSSOP-8 (DCU) package."
+  },
+  {
+    "anchor": "STM32F103C8T6",
+    "lcsc": "C8304",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "LQFP48 pins 1–28 in Table 5 (pp. 28–30) match exactly in both datasheets (e.g. VBAT=1, NRST=7, VSSA=8, VDDA=9, VSS_1=23, VDD_1=24), but neither excerpt has the absolute maximum ratings, so they are unknown."
+  },
+  {
+    "anchor": "TXS0102DCUR",
+    "lcsc": "C2677438",
+    "mode": "open",
+    "model": "opus",
+    "truth": "not-compatible",
+    "answer": "not-compatible",
+    "reason": "On the same DCU footprint, pin 1 is B2 (I/O) on TXS0102 but GND on LSF0102-Q1, and power, ground and enable are all on different pins (TXS0102 p.3 vs LSF0102-Q1 p.3)."
+  },
+  {
+    "anchor": "TXS0102DCUR",
+    "lcsc": "C840107",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "TCA9406 (p.5) uses the same DCU pinout as TXS0102 (p.3): 1=B2/SDA_B, 2=GND, 3=VCCA, 4=A2/SDA_A, 5=A1/SCL_A, 6=OE, 7=VCCB, 8=B1/SCL_B. The absolute maximum ratings aren't on the pages provided, so they're unknown."
+  },
+  {
+    "anchor": "NE555DR",
+    "lcsc": "C1520196",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "Both are SOIC-8 with the same pins (1 GND, 2 TRIG, 3 OUT, 4 RESET, 5 CONT, 6 THRES, 7 DISCH, 8 VCC; NE555 p.1, LM555 p.3), but neither excerpt gives absolute maximum ratings, so the ratings can't be compared."
+  },
+  {
+    "anchor": "NE555DR",
+    "lcsc": "C356723",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "Both SOIC-8 pinouts match exactly (1 GND, 2 TRIG, 3 OUT, 4 RESET, 5 CONT, 6 THRES, 7 DISCH, 8 VCC, page 1 of each datasheet), but neither excerpt has an absolute maximum ratings table, so the ratings are unknown."
+  },
+  {
+    "anchor": "NE555DR",
+    "lcsc": "C128415",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "Both use the same D-package (SOIC-8) pinout, with GND on pin 1, TRIG 2, OUT 3, RESET 4, CONT 5, THRES 6, DISCH 7 and VCC 8 (NA555 datasheet p.3), but the pages provided don't include either part's absolute maximum ratings, so they can't be compared."
+  },
+  {
+    "anchor": "LM358DR",
+    "lcsc": "C84725",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "Both are SOIC-8 with the same pins (1 OUT A, 2 IN−A, 3 IN+A, 4 GND, 5 IN+B, 6 IN−B, 7 OUT B, 8 VCC), but the pages provided give no absolute maximum ratings for either part, so they can't be compared."
+  },
+  {
+    "anchor": "LM358DR",
+    "lcsc": "C18723607",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "The pinouts match (1 OUT1, 2 IN1−, 3 IN1+, 4 GND, 5 IN2+, 6 IN2−, 7 OUT2, 8 VCC), but XBLW rates input common-mode voltage at \"−0.3 ~ VCC\" against TI's −0.3 V to 32 V, and several XBLW ratings can't be read in the extracted text."
+  },
+  {
+    "anchor": "LM358DR",
+    "lcsc": "C2683129",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "All 8 pins match (HGSEMI p.2 DIP8/SOP8: 1 1OUT, 2 1IN-, 3 1IN+, 4 VEE, 5 2IN+, 6 2IN-, 7 2OUT, 8 VCC; TI p.3 SOIC: same, with GND on pin 4), but the TI absolute maximum ratings aren't in the pages provided, so HGSEMI's 36 V / 400 mW limits can't be shown to be at least as good."
+  },
+  {
+    "anchor": "MCP1700T-3302E/TT",
+    "lcsc": "C41399172",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "On SOT-23 both parts use the same pins (pin 1 GND, pin 2 VOUT, pin 3 VIN: MCP1700 p.10, HX1700 p.9), but neither excerpt gives absolute maximum ratings, so the ratings are unknown."
+  },
+  {
+    "anchor": "MCP1700T-3302E/TT",
+    "lcsc": "C2842389",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "In SOT-23-3 both parts have pin 1 GND, pin 2 VOUT/OUT and pin 3 VIN/IN (MCP1700 p.10 Table 3-1; TPL720 p.5), but the absolute maximum ratings are not in the text given, so they can't be confirmed as at least as good."
+  },
+  {
+    "anchor": "MCP1700T-3302E/TT",
+    "lcsc": "C20630462",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "The SOT-23 pinout matches exactly (1 = GND, 2 = VOUT, 3 = VIN on both, from MCP1700 p.10 and LW59XX p.2), but the LW5933N23C pages provided give no absolute maximum ratings, so it can't be confirmed as at least as good."
+  },
+  {
+    "anchor": "LM1117DT-3.3",
+    "lcsc": "C5295913",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "The TO-252 pins match (pin 1 ADJ/GND, pin 2 and tab VOUT, pin 3 VIN), but the pages provided don't include the LM1117's absolute maximum ratings, only a 15 V maximum input range, so it can't be confirmed that the ZLDO1117Q's ratings (18 V VIN, 150 °C TJ) are at least as good."
+  },
+  {
+    "anchor": "LM1117DT-3.3",
+    "lcsc": "C46614073",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "TO-252 pins match (1=GND, 2/TAB=VOUT, 3=VIN on both), but the MC33269 extract (p.5) gives no absolute maximum ratings to check against the LM1117's 15 V maximum input (p.3)."
+  },
+  {
+    "anchor": "CH340G",
+    "lcsc": "C2844153",
+    "mode": "open",
+    "model": "opus",
+    "truth": "not-compatible",
+    "answer": "not-compatible",
+    "reason": "Pin 15 is the R232 input on CH340G (CH340G datasheet p.3) but the VIO I/O power input on CH343G (CH343G datasheet p.2), and pins 7–14 also differ (the crystal pins XI/XO become VBUS/ACT#, and the modem signals are in a different order)."
+  },
+  {
+    "anchor": "CP2102N-A02-GQFN28R",
+    "lcsc": "C779276",
+    "mode": "open",
+    "model": "opus",
+    "truth": "not-compatible",
+    "answer": "not-compatible",
+    "reason": "Pin 3 is GND on the CP2102N QFN28 (Table 5.1, p. 27) but USB D+ on the CP2103 (Table 7, p. 8), and pins 1–5 and the UART pins are also shifted."
+  },
+  {
+    "anchor": "CP2102N-A02-GQFN28R",
+    "lcsc": "C5187522",
+    "mode": "open",
+    "model": "opus",
+    "truth": "not-compatible",
+    "answer": "not-compatible",
+    "reason": "On QFN28, pin 22 is GPIO.4 on the CP2102N (p.27 pinout) but V3, a power pin, on the CH9102X (p.2 pin table: V3 at pins \"6,22\")."
+  },
+  {
+    "anchor": "CP2102N-A02-GQFN28R",
+    "lcsc": "C1521573",
+    "mode": "open",
+    "model": "opus",
+    "truth": "not-compatible",
+    "answer": "not-compatible",
+    "reason": "Pin 1 is DCD (active-low input) on the CP2102N QFN28 (p.27) but GPIO.3/RS485 (output) on the CP2110-GM1 QFN28 (p.8), so the pinouts differ."
+  },
+  {
+    "anchor": "CP2104-F03-GMR",
+    "lcsc": "C2858418",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "not-compatible",
+    "reason": "Pin 16 is VPP on the CP2104 (4.7 µF capacitor to ground, p. 8) but GPIO4 on the CH9102F (p. 3), and pin 10 is NC on the CP2104 but the ACT# output on the CH9102F."
+  },
+  {
+    "anchor": "CP2104-F03-GMR",
+    "lcsc": "C2678021",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "not-compatible",
+    "reason": "Same QFN-24 package, but pins differ: CP2104 has RTS/CTS on pins 19/18, while CP2110 has them on pins 24/23 (19/18 are GPIO.4_TXT/GPIO.5_RXT), and pin 17 SUSPEND polarity is inverted."
+  },
+  {
+    "anchor": "MAX3232ESE+T",
+    "lcsc": "C1544921",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "The 16-pin pinouts match pin for pin (MAX3232 p.14 and ICL3232E p.9: C1+ on 1, VCC on 16, GND on 15, T1OUT on 14 and the rest), but neither page gives absolute maximum ratings, so the ratings are unknown."
+  },
+  {
+    "anchor": "MAX3232ESE+T",
+    "lcsc": "C519088",
+    "mode": "open",
+    "model": "opus",
+    "truth": "pin-compatible",
+    "answer": "pin-compatible",
+    "reason": "All 16 pins match the MAX3232 (VCC on 16, GND on 15, and the same pumps and signals; MAX3232 p.14, SP3232E p.2), but neither excerpt gives absolute maximum ratings, so I can't show the SP3232E's are at least as good."
+  },
+  {
+    "anchor": "MAX485ESA+T",
+    "lcsc": "C18742",
+    "mode": "open",
+    "model": "opus",
+    "truth": "not-compatible",
+    "answer": "not-compatible",
+    "reason": "On the 8-pin SO package, MAX490E pin 1 is VCC and pin 8 is A, while MAX485 pin 1 is RO and pin 8 is VCC (both datasheets, page 7). The MAX490E is full-duplex with no RE/DE pins, so only pin 7 (B) matches."
+  },
+  {
+    "anchor": "MAX3232ESE+T",
+    "lcsc": "C18198088",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "All 16 pins match (Maxim p.14 vs Cosine pp.2-3), but these pages don't include Maxim's absolute maximum ratings to compare with Cosine's ±16 V receiver input (p.3), and the MAX3232 is recalled as ±25 V, which would make Cosine worse."
+  },
+  {
+    "anchor": "MAX485ESA+T",
+    "lcsc": "C3235130",
+    "mode": "open",
+    "model": "opus",
+    "truth": "not-compatible",
+    "answer": "not-compatible",
+    "reason": "On SO-8, MAX490E pin 1 is VCC and pin 4 is GND, but MAX485 pin 1 is RO and pin 5 is GND with VCC on pin 8 (datasheet page 7), so the power and signal pins don't line up."
+  },
+  {
+    "anchor": "MAX485ESA+T",
+    "lcsc": "C143503",
+    "mode": "open",
+    "model": "opus",
+    "truth": "not-compatible",
+    "answer": "not-compatible",
+    "reason": "Per the page 7 pin table, VCC is pin 8 on the MAX485 SO-8 but pin 1 on the MAX490 SO-8 (\"8 … 1   VCC\"), and GND moves from pin 5 to pin 4, so the power pins and nearly every signal pin differ."
+  },
+  {
+    "anchor": "MCP2551-I/SN",
+    "lcsc": "C20069081",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "All 8 pins match (1 TXD, 2 GND, 3 VCC, 4 RXD, 5 Vref, 6 CANL, 7 CANH, 8 Rs per XL82C250 p.2 vs MCP2551 Table 1-3 p.5), but the XL82C250's absolute maximum ratings aren't in the pages provided, so they're unknown."
+  },
+  {
+    "anchor": "MCP2551-I/SN",
+    "lcsc": "C556273",
+    "mode": "open",
+    "model": "opus",
+    "truth": "pin-compatible",
+    "answer": "pin-compatible",
+    "reason": "All 8 pins match exactly (1 TXD, 2 VSS, 3 VDD, 4 RXD, 5 VREF, 6 CANL, 7 CANH, 8 RS per MCP2551 p.5 Table 1-3 and XL2551 p.2), but neither excerpt gives absolute maximum ratings, so they are unknown."
+  },
+  {
+    "anchor": "MCP2551-I/SN",
+    "lcsc": "C20415566",
+    "mode": "open",
+    "model": "opus",
+    "truth": "pin-compatible",
+    "answer": "not-compatible",
+    "reason": "Pin 8 differs: on the MCP2551 it is RS, which sets high-speed, slope-control or standby mode through a resistor (p.5), but on the HMT1050T it is S, a logic input where LOW gives high-speed mode and HIGH gives listen-only silent mode (p.2)."
+  },
+  {
+    "anchor": "MCP2562-E/SN",
+    "lcsc": "C367380",
+    "mode": "open",
+    "model": "opus",
+    "truth": "not-compatible",
+    "answer": "not-compatible",
+    "reason": "Pin 5 is VIO on the MCP2562 (p.4), but on the NCV7342-0, which D10 likely is going by onsemi's numbering (not confirmed in these pages), pin 5 is the VSPLIT output (p.5, \"On NCV7342−0 only\"); only the NCV7342-3 (D13) has VIO there."
+  },
+  {
+    "anchor": "MCP2562-E/SN",
+    "lcsc": "C520388",
+    "mode": "open",
+    "model": "opus",
+    "truth": "not-compatible",
+    "answer": "not-compatible",
+    "reason": "Pin 5 is VIO (digital I/O supply) on the MCP2562 but n.c. (not connected) on the TJA1044T, so the board's VIO rail has no effect and the logic levels follow VCC instead."
+  },
+  {
+    "anchor": "MCP2562-E/SN",
+    "lcsc": "C2671440",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "Both are SOIC-8 with identical pins (1 TXD, 2 GND, 3 VDD/VCC, 4 RXD, 5 VIO, 6 CANL, 7 CANH, 8 STBY/STB), but the MCP2562 page provided has no absolute maximum ratings, so the TI ratings (e.g. CANH/CANL –27 V to 40 V, p.3) cannot be shown to be at least as good."
+  },
+  {
+    "anchor": "W25Q32JVSSIQ",
+    "lcsc": "C5144837",
+    "mode": "open",
+    "model": "opus",
+    "truth": "pin-compatible",
+    "answer": "pin-compatible",
+    "reason": "The XT25F32F pin functions (page 7) are listed in the same order as the W25Q32JV's pins 1–8 (page 6), but neither excerpt gives absolute maximum ratings, so the ratings are unknown; XTX pin numbers and 208-mil package width are also not stated."
+  },
+  {
+    "anchor": "W25Q32JVSSIQ",
+    "lcsc": "C318845",
+    "mode": "open",
+    "model": "opus",
+    "truth": "pin-compatible",
+    "answer": "pin-compatible",
+    "reason": "The 8-pin SOP pinouts match exactly (1 CS, 2 SO/IO1, 3 WP/IO2, 4 GND/VSS, 5 SI/IO0, 6 CLK, 7 HOLD/IO3, 8 VCC per page 5 of both datasheets), but neither excerpt includes absolute maximum ratings, so they are unknown."
+  },
+  {
+    "anchor": "AT24C02C-SSHM-T",
+    "lcsc": "C19626881",
+    "mode": "open",
+    "model": "opus",
+    "truth": "pin-compatible",
+    "answer": "pin-compatible",
+    "reason": "The pinouts match, but the FM24C02F's \"Voltage on Any Pin with Respect to Ground\" rating is only -0.5V to +7.0V (page 3), against -1.0V to +7.0V for the AT24C02C (page 2), so its negative limit is worse."
+  },
+  {
+    "anchor": "W25Q32JVSSIQ",
+    "lcsc": "C190802",
+    "mode": "open",
+    "model": "opus",
+    "truth": "drop-in",
+    "answer": "pin-compatible",
+    "reason": "All 8 pins match one for one (1 CS, 2 DO/IO1, 3 WP/IO2, 4 GND, 5 DI/IO0, 6 CLK, 7 HOLD/IO3, 8 VCC), but neither excerpt gives absolute maximum ratings, so I can't confirm they're at least as good."
+  }
+]

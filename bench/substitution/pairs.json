@@ -37,10 +37,7 @@
     "sameFamily": false,
     "verdict": "drop-in",
     "errors": [],
-    "warnings": [
-      "pin 4: FB vs VFB: same role, check the function (Converter feedback input from output resistor divider / Voltage feedback; connect to output through resistor divider)",
-      "pin 6: BOOT vs VBST: same role, check the function (High-side gate drive supply; 0.1-uF capacitor to SW / High-side MOSFET gate supply; 0.1 uF bootstrap cap to SW)"
-    ],
+    "warnings": [],
     "packages": [
       "SOT-23 (DDC)",
       "TSOT23-6"
@@ -56,8 +53,6 @@
     "verdict": "drop-in",
     "errors": [],
     "warnings": [
-      "pin 4: VSENSE vs FB: same role, check the function (Feedback voltage for the regulator; connect to output voltage divider / Feedback input from output resistive divider; threshold 1.222V)",
-      "pin 8: PH vs SW: same role, check the function (Source of the high-side power MOSFET; connect to external inductor and diode / Power switching output; connect output LC filter from SW to the load)",
       "pin EP: PowerPAD vs GND: same role, check the function (Exposed thermal pad; GND pin must be connected to it / Exposed pad (pin 9), ground; solder to large PCB copper connected to GND)"
     ],
     "packages": [
@@ -203,10 +198,7 @@
     "sameFamily": true,
     "verdict": "drop-in",
     "errors": [],
-    "warnings": [
-      "pin 5: PD0-OSC_IN vs OSC_IN: same role, check the function (HSE oscillator input (remappable to PD0) / HSE oscillator input; remappable to PD0)",
-      "pin 6: PD1-OSC_OUT vs OSC_OUT: same role, check the function (HSE oscillator output (remappable to PD1) / HSE oscillator output; remappable to PD1)"
-    ],
+    "warnings": [],
     "packages": [
       "LQFP48",
       "LQFP48 7 × 7 mm"
@@ -221,10 +213,7 @@
     "sameFamily": true,
     "verdict": "drop-in",
     "errors": [],
-    "warnings": [
-      "pin 5: PD0-OSC_IN vs OSC_IN: same role, check the function (HSE oscillator input (remappable to PD0) / HSE oscillator input (remappable to PD0))",
-      "pin 6: PD1-OSC_OUT vs OSC_OUT: same role, check the function (HSE oscillator output (remappable to PD1) / HSE oscillator output (remappable to PD1))"
-    ],
+    "warnings": [],
     "packages": [
       "LQFP48",
       "LQFP48"
@@ -267,7 +256,7 @@
     "lcsc": "C840107",
     "mpn": "TCA9406DCUR",
     "sameFamily": false,
-    "verdict": "drop-in",
+    "verdict": "pin-compatible",
     "errors": [],
     "warnings": [
       "pin 1: B2 vs SDA_B: same role, check the function (Input/output B, referenced to VCCB / Input/output B, referenced to VCCB)",
@@ -358,14 +347,7 @@
     "sameFamily": false,
     "verdict": "drop-in",
     "errors": [],
-    "warnings": [
-      "pin 1: 1OUT vs Output A: same role, check the function (Amplifier 1 output / Amplifier A output)",
-      "pin 2: 1IN- vs Inputs A -: same role, check the function (Amplifier 1 negative input / Amplifier A inverting input)",
-      "pin 3: 1IN+ vs Inputs A +: same role, check the function (Amplifier 1 positive input / Amplifier A non-inverting input)",
-      "pin 5: 2IN+ vs Inputs B +: same role, check the function (Amplifier 2 positive input / Amplifier B non-inverting input)",
-      "pin 6: 2IN- vs Inputs B -: same role, check the function (Amplifier 2 negative input / Amplifier B inverting input)",
-      "pin 7: 2OUT vs Output B: same role, check the function (Amplifier 2 output / Amplifier B output)"
-    ],
+    "warnings": [],
     "packages": [
       "SOIC (8) D package",
       "SOIC-8 (D suffix, Case 751)"
@@ -381,13 +363,7 @@
     "verdict": "drop-in",
     "errors": [],
     "warnings": [
-      "pin 1: 1OUT vs Out1: same role, check the function (Amplifier 1 output / Amplifier 1 output)",
-      "pin 2: 1IN- vs In1-: same role, check the function (Amplifier 1 negative input / Amplifier 1 inverting input)",
-      "pin 3: 1IN+ vs In1+: same role, check the function (Amplifier 1 positive input / Amplifier 1 non-inverting input)",
-      "pin 4: GND (gnd) vs Vee (power): ground in one datasheet, negative supply in the other: the same pin in single-supply use",
-      "pin 5: 2IN+ vs In2+: same role, check the function (Amplifier 2 positive input / Amplifier 2 non-inverting input)",
-      "pin 6: 2IN- vs In2-: same role, check the function (Amplifier 2 negative input / Amplifier 2 inverting input)",
-      "pin 7: 2OUT vs Out2: same role, check the function (Amplifier 2 output / Amplifier 2 output)"
+      "pin 4: GND (gnd) vs Vee (power): ground in one datasheet, negative supply in the other: the same pin in single-supply use"
     ],
     "packages": [
       "SOIC (8) D package",
@@ -631,8 +607,6 @@
       "pin 22: GPIO.4 (signal) vs V3 (power)"
     ],
     "warnings": [
-      "pin 4: D+ vs UD+: same role, check the function (USB Data Positive / USB D+, connect directly to bus with no series resistor)",
-      "pin 5: D- vs UD-: same role, check the function (USB Data Negative / USB D-, connect directly to bus with no series resistor)",
       "pin 6: VDD vs V3: same role, check the function (3.3 V supply; regulator output when the internal regulator is used, otherwise 3.0-3.6 V supply input / Internal 3.3V regulator output / core and USB supply input; decouple, or tie to VDD5 when VDD5 < 3.6V)",
       "pin 7: VREGIN vs VDD5: same role, check the function (Voltage regulator input (3.0-5.25 V) / Regulator positive supply input, needs decoupling capacitor)",
       "pin 10: NC (nc) vs ACT# (signal): ACT# is an output on a pin the other part leaves unconnected; fine if that pad is unconnected"
@@ -673,14 +647,8 @@
     ],
     "warnings": [
       "pin 1: DCD vs GPIO.3_RS485: same role, check the function (Data Carrier Detect control input (active low) / GPIO, or RS-485 transceiver transmit-active output)",
-      "pin 2: RI / CLK vs GPIO.0_CLK: same role, check the function (Ring Indicator control input (active low); alternate function: clock output / GPIO, or configurable clock output)",
       "pin 7: VREGIN vs REGIN: same role, check the function (Voltage regulator input (3.0-5.25 V) / 5 V input to the on-chip voltage regulator)",
-      "pin 16: GPIO.3 / WAKEUP vs GPIO.8: same role, check the function (General purpose I/O; alternate function: remote wakeup / User-configurable GPIO)",
-      "pin 17: GPIO.2 / RS485 vs GPIO.7: same role, check the function (General purpose I/O; alternate function: RS485 control / User-configurable GPIO)",
       "pin 18: GPIO.1 / RXT vs VPP: same role, check the function (General purpose I/O; alternate function: receive LED toggle / ROM programming pin; connect 4.7 µF capacitor to ground)",
-      "pin 19: GPIO.0 / TXT vs GPIO.6: same role, check the function (General purpose I/O; alternate function: transmit LED toggle / User-configurable GPIO)",
-      "pin 23: CTS vs GPIO.2_CTS: same role, check the function (UART Clear To Send (hardware handshaking) / GPIO, or UART Clear To Send input (active low))",
-      "pin 24: RTS vs GPIO.1_RTS: same role, check the function (UART Request To Send (hardware handshaking) / GPIO, or UART Ready To Send output (active low))",
       "pin 27: DSR vs GPIO.5_RXT: same role, check the function (Modem control: Data Set Ready / GPIO, or receive toggle (LED) output)",
       "pin 28: DTR vs GPIO.4_TXT: same role, check the function (Modem control: Data Terminal Ready / GPIO, or transmit toggle (LED) output)"
     ],
@@ -696,11 +664,9 @@
     "lcsc": "C2858418",
     "mpn": "CH9102F",
     "sameFamily": false,
-    "verdict": "drop-in",
+    "verdict": "pin-compatible",
     "errors": [],
     "warnings": [
-      "pin 3: D+ vs UD+: same role, check the function (USB D+ / USB D+ data line, connect directly, no series resistor)",
-      "pin 4: D– vs UD-: same role, check the function (USB D– / USB D- data line, connect directly, no series resistor)",
       "pin 6: VDD vs V3: same role, check the function (Power supply voltage input; also voltage regulator output / Internal 3.3V regulator output and core/USB supply input; tie to VDD5 when VDD5 < 3.6V, else decoupling cap)",
       "pin 7: REGIN vs VDD5: same role, check the function (5 V input to the on-chip voltage regulator / Regulator positive supply input, needs decoupling capacitor)",
       "pin 10: NC (nc) vs ACT# (signal): ACT# is an output on a pin the other part leaves unconnected; fine if that pad is unconnected",
@@ -718,14 +684,11 @@
     "lcsc": "C2678021",
     "mpn": "CP2110-F01-GMR",
     "sameFamily": false,
-    "verdict": "drop-in",
+    "verdict": "pin-compatible",
     "errors": [],
     "warnings": [
       "pin 1: RI vs GPIO.0_CLK: same role, check the function (Ring Indicator control input (active low) / GPIO or configurable clock output)",
       "pin 11: GPIO.3 vs SUSPEND: same role, check the function (User-configurable input or output / Logic high in USB Suspend state)",
-      "pin 12: GPIO.2 vs GPIO.9: same role, check the function (User-configurable input or output (RS-485 bus control option) / User-configurable GPIO)",
-      "pin 13: GPIO.1 vs GPIO.8: same role, check the function (User-configurable input or output (RX toggle option) / User-configurable GPIO)",
-      "pin 14: GPIO.0 vs GPIO.7: same role, check the function (User-configurable input or output (TX toggle option) / User-configurable GPIO)",
       "pin 15: SUSPEND vs GPIO.6: same role, check the function (Active-low suspend output (overbar SUSPEND): logic low in USB Suspend state / User-configurable GPIO)",
       "pin 18: CTS vs GPIO.5_RXT: same role, check the function (Clear to Send control input (active low) / GPIO or receive toggle (RX LED) output)",
       "pin 19: RTS vs GPIO.4_TXT: same role, check the function (Ready to Send control output (active low) / GPIO or transmit toggle (TX LED) output)",
@@ -780,16 +743,7 @@
     "sameFamily": false,
     "verdict": "drop-in",
     "errors": [],
-    "warnings": [
-      "pin 7: T2OUT vs TOUT2: same role, check the function (RS-232 transmitter output 2 / RS-232 driver output)",
-      "pin 8: R2IN vs RIN2: same role, check the function (RS-232 receiver input 2 / RS-232 receiver input)",
-      "pin 9: R2OUT vs ROUT2: same role, check the function (TTL/CMOS receiver output 2 / TTL/CMOS receiver output)",
-      "pin 10: T2IN vs TIN2: same role, check the function (TTL/CMOS transmitter input 2 / TTL/CMOS driver input, must be valid high or low)",
-      "pin 11: T1IN vs TIN1: same role, check the function (TTL/CMOS transmitter input 1 / TTL/CMOS driver input, must be valid high or low)",
-      "pin 12: R1OUT vs ROUT1: same role, check the function (TTL/CMOS receiver output 1 / TTL/CMOS receiver output)",
-      "pin 13: R1IN vs RIN1: same role, check the function (RS-232 receiver input 1 / RS-232 receiver input)",
-      "pin 14: T1OUT vs TOUT1: same role, check the function (RS-232 transmitter output 1 / RS-232 driver output)"
-    ],
+    "warnings": [],
     "packages": [
       "16-Pin Narrow SO",
       "SOP16"
@@ -991,9 +945,6 @@
     "verdict": "pin-compatible",
     "errors": [],
     "warnings": [
-      "pin 2: DO (IO1) vs SO(IO1): same role, check the function (Data Output (Data Input Output 1) / Data Output (Data Input Output 1))",
-      "pin 5: DI (IO0) vs SI(IO0): same role, check the function (Data Input (Data Input Output 0) / Data Input (Data Input Output 0))",
-      "pin 6: CLK vs SCLK: same role, check the function (Serial Clock Input / Serial Clock Input)",
       "Supply Voltage (VCC): max 4 V vs 4.6 V",
       "Supply Voltage (VCC): min -0.5 V vs -0.6 V"
     ],
@@ -1012,9 +963,6 @@
     "verdict": "pin-compatible",
     "errors": [],
     "warnings": [
-      "pin 2: DO (IO1) vs SO (IO1): same role, check the function (Data Output (Data Input Output 1) / Data Output (Data Input Output 1))",
-      "pin 5: DI (IO0) vs SI (IO0): same role, check the function (Data Input (Data Input Output 0) / Data Input (Data Input Output 0))",
-      "pin 6: CLK vs SCLK: same role, check the function (Serial Clock Input / Serial Clock Input)",
       "Supply Voltage (VCC): max 4 V vs 4.6 V"
     ],
     "packages": [
@@ -1048,11 +996,7 @@
     "sameFamily": false,
     "verdict": "drop-in",
     "errors": [],
-    "warnings": [
-      "pin 2: DO (IO1) vs SO/SIO1: same role, check the function (Data Output (Data Input Output 1) / Serial data output / SIO1 in 2x/4x I/O mode)",
-      "pin 5: DI (IO0) vs SI/SIO0: same role, check the function (Data Input (Data Input Output 0) / Serial data input / SIO0 in 2x/4x I/O mode)",
-      "pin 6: CLK vs SCLK: same role, check the function (Serial Clock Input / Clock input)"
-    ],
+    "warnings": [],
     "packages": [
       "SOIC-8 150/208-mil & VSOP-8 208-mil (Package Code SN/SS/ST)",
       "8-PIN SOP (150mil)"

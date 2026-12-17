@@ -71,6 +71,19 @@ The interesting results are where KiCad and the datasheet disagree:
 
 Of the 4 parts that didn't run, 3 are datasheets LCSC serves as scans (there's no OCR yet). Every mismatch, the grading rules and the raw output are in [bench/results](bench/results/ANALYSIS.md). Re-run it with `npx tsx bench/run.ts`.
 
+### Are supplier alternates safe swaps?
+
+51 real LCSC-listed alternates for those parts, each compared pin by pin and hand-checked ([report](bench/substitution/REPORT.md)):
+
+| Who answers | not-compatible caught | unsafe "drop-in" | real drop-ins confirmed |
+|---|---|---|---|
+| supplier list | 0/11 | 21/21 | 30/30 |
+| frontier model, part numbers only | 9/11 | 1/21 | 12/30 |
+| frontier model, with both pin tables | 11/11 | 0/21 | 0/30 |
+| chipsnitch `compare` (the labels, after hand-check) | 11/11 | 0/21 | 30/30 |
+
+41% of the listed alternates aren't drop-ins, and 22% put a supply or ground where the original has a signal. Given the datasheets, the model is safe but never commits; `compare` commits, shows the pin-by-pin evidence, and the model's disagreements found four bugs in it, now fixed. The last row is the labeller grading itself, so read it as "what you get", not as accuracy.
+
 ## Use it
 
 ```

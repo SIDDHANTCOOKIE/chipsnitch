@@ -49,27 +49,33 @@ async function pinPages(part: string): Promise<string> {
   return `${rec.mpn} (${rec.manufacturer ?? ''}) datasheet:\n` + pages.map((n) => `=== page ${n} ===\n${prep.text.pages[n - 1] ?? ''}`).join('\n\n');
 }
 
-function score(rows: Row[]): void {
-  const by = new Map<string, Row[]>();
-  for (const r of rows) by.set(`${r.mode} ${r.model}`, [...(by.get(`${r.mode} ${r.model}`) ?? []), r]);
-  const all = [...new Map(rows.map((r) => [`${r.anchor}->${r.lcsc}`, r])).values()];
-  const line = (name: string, rs: { truth: Verdict; answer?: Verdict }[]) => {
-    const ok = rs.filter((r) => r.answer === r.truth).length;
+function score(rows: Row[], pairs: LabelledPair[]): void {
+  // Grade against the current labels (they improve as compare() is fixed and pairs are hand-checked).
+  const truth = new Map(pairs.filter((p) => p.verdict !== 'unreadable').map((p) => [`${p.anchor}->${p.lcsc}`, p.verdict as Verdict]));
+  const graded = rows.filter((r) => r.answer && truth.has(`${r.anchor}->${r.lcsc}`)).map((r) => ({ ...r, truth: truth.get(`${r.anchor}->${r.lcsc}`)! }));
+  const groups = new Map<string, { truth: Verdict; answer: Verdict }[]>();
+  groups.set('supplier list (always drop-in)', [...truth.values()].map((t) => ({ truth: t, answer: 'drop-in' as Verdict })));
+  for (const r of graded) groups.set(`${r.model}, ${r.mode} book`, [...(groups.get(`${r.model}, ${r.mode} book`) ?? []), r as { truth: Verdict; answer: Verdict }]);
+  console.log('| Who answers | n | exact | not-compatible caught | unsafe "drop-in" | drop-ins called not-compatible |');
+  console.log('|---|---|---|---|---|---|');
+  for (const [name, rs] of groups) {
+    const exact = rs.filter((r) => r.answer === r.truth).length;
     const bad = rs.filter((r) => r.truth === 'not-compatible');
-    const caught = bad.filter((r) => r.answer === 'not-compatible').length;
-    const falseAlarm = rs.filter((r) => r.truth === 'drop-in' && r.answer === 'not-compatible').length;
-    console.log(`${name.padEnd(28)} n=${rs.length}  accuracy ${(100 * ok / Math.max(1, rs.length)).toFixed(0)}%  caught ${caught}/${bad.length} incompatible  false alarms ${falseAlarm}`);
-  };
-  line('supplier (always drop-in)', all.map((r) => ({ truth: r.truth, answer: 'drop-in' as Verdict })));
-  for (const [k, rs] of by) line(k, rs.filter((r) => r.answer));
+    const unsafe = rs.filter((r) => r.truth !== 'drop-in' && r.answer === 'drop-in').length;
+    const notSafe = rs.filter((r) => r.truth !== 'drop-in').length;
+    const alarms = rs.filter((r) => r.truth === 'drop-in' && r.answer === 'not-compatible').length;
+    const drop = rs.filter((r) => r.truth === 'drop-in').length;
+    console.log(`| ${name} | ${rs.length} | ${exact} (${Math.round(100 * exact / rs.length)}%) | ${bad.filter((r) => r.answer === 'not-compatible').length}/${bad.length} | ${unsafe}/${notSafe} | ${alarms}/${drop} |`);
+  }
 }
 
 const rows: Row[] = existsSync(OUT) ? JSON.parse(await readFile(OUT, 'utf8')) : [];
-if (values.score) { score(rows); process.exit(0); }
+const allPairs = JSON.parse(await readFile(PAIRS, 'utf8')) as LabelledPair[];
+if (values.score) { score(rows, allPairs); process.exit(0); }
 
 const provider = makeProvider(undefined, values.model);
 const mode = values.mode === 'open' ? 'open' : 'closed';
-const pairs = (JSON.parse(await readFile(PAIRS, 'utf8')) as LabelledPair[]).filter((p) => p.verdict !== 'unreadable' && !p.error);
+const pairs = allPairs.filter((p) => p.verdict !== 'unreadable' && !p.error);
 const done = new Set(rows.filter((r) => r.mode === mode && r.model === provider.model && !r.error).map((r) => `${r.anchor}->${r.lcsc}`));
 let todo = pairs.filter((p) => !done.has(`${p.anchor}->${p.lcsc}`));
 if (values.limit) todo = todo.slice(0, Number(values.limit));
@@ -97,4 +103,4 @@ await Promise.all(Array.from({ length: Number(values.jobs) || 1 }, async () => {
     console.log(`${p.anchorMpn} -> ${p.mpn}: truth ${row.truth}, model ${row.answer ?? 'ERROR ' + row.error}`);
   }
 }));
-score(rows);
+score(rows, allPairs);

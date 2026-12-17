@@ -232,6 +232,37 @@ export interface Comparison {
 
 const PAD_NUMBER = /^(EP|E?PAD\d*|TAB|SLUG|THERMAL\w*)$/i;
 
+const SIGNAL_SYNONYMS = [['DO', 'SO', 'SDO', 'MISO', 'DOUT'], ['DI', 'SI', 'SDI', 'MOSI', 'DIN'], ['SCK', 'CLK', 'SCLK'], ['CS', 'SS', 'CE'],
+  ['FB', 'VFB', 'VSENSE', 'SENSE'], ['BOOT', 'BST', 'VBST', 'BOOTSTRAP', 'CB'], ['PH', 'SW', 'LX', 'PHASE']];
+
+/** "1OUT", "Out1", "Output A" -> "1 OUT"; "T2OUT", "TOUT2" -> "2 OUT T": unit order and spelling removed. */
+export function canonicalPinName(name: string): string {
+  let s = name.toUpperCase().replace(/[–—]/g, '-').replace(/OUTPUTS?/g, 'OUT').replace(/INPUTS?/g, 'IN');
+  const toks = s.match(/[A-Z]+|\d+|[+-]/g) ?? [];
+  const out: string[] = [];
+  for (const t of toks) {
+    const m = /^([TR])(OUT|IN)$/.exec(t);
+    if (m) out.push(m[1]!, m[2]!);
+    else if (/^[A-D]$/.test(t) && toks.length > 1 && toks.some((x) => /^(OUT|IN)$/.test(x))) out.push(String(t.charCodeAt(0) - 64));
+    else out.push(t);
+  }
+  return out.sort().join(' ');
+}
+
+/** Pin names for the same job, across vendors: aliases in parentheses, "D+" vs "UD+", "DO" vs "SO". */
+export function sameSignal(a: string, b: string): boolean {
+  if (namesAgree(a, b)) return true;
+  if (canonicalPinName(a) && canonicalPinName(a) === canonicalPinName(b)) return true;
+  const toks = (s: string) => s.toUpperCase().replace(/[–—]/g, '-').split(/[\s/(),_.]+/).map((t) => t.replace(/^~|#$|^N(?=[A-Z]{2})/g, '')).filter(Boolean);
+  const ta = toks(a), tb = toks(b);
+  for (const x of ta) for (const y of tb) {
+    if (x === y) return true;
+    if (/[+-]$/.test(x) && /[+-]$/.test(y) && (x.endsWith(y) || y.endsWith(x)) && Math.abs(x.length - y.length) <= 1) return true;
+    if (SIGNAL_SYNONYMS.some((g) => g.includes(x) && g.includes(y))) return true;
+  }
+  return false;
+}
+
 const NEG_SUPPLY = /^(V-|VEE|VSS|VNEG|-VS|V_?MINUS|AGND|DGND|GND)$/i;
 
 /**
@@ -299,6 +330,7 @@ export async function compare(inputA: string, inputB: string, opts: Options & { 
   if (countA !== countB) findings.push({ severity: 'error', code: 'pin-count', message: `${pa}: ${countA} pins vs ${pb}: ${countB} pins` });
 
   let pinMismatch = false;
+  let signalDiffers = false;
   for (const p of pinsA) {
     for (const n of expandNumbers(p.number)) {
       const q = mapB.get(n.toUpperCase());
@@ -310,7 +342,9 @@ export async function compare(inputA: string, inputB: string, opts: Options & { 
       } else if (q.role !== p.role) {
         pinMismatch = true;
         findings.push({ severity: 'error', code: 'pin-role', message: `pin ${n}: ${p.name} (${p.role}) vs ${q.name} (${q.role})` });
-      } else if (!namesAgree(p.name, q.name)) {
+      } else if (!sameSignal(p.name, q.name)) {
+        // Two signal pins with different jobs (RTS vs GPIO.4) make it not a drop-in, even with matching roles.
+        if (p.role === 'signal') signalDiffers = true;
         findings.push({ severity: 'warning', code: 'pin-name', message: `pin ${n}: ${p.name} vs ${q.name}: same role, check the function (${p.function} / ${q.function})` });
       }
     }
@@ -332,7 +366,7 @@ export async function compare(inputA: string, inputB: string, opts: Options & { 
   }
   if (!a.abs_max.length || !b.abs_max.length) findings.push({ severity: 'info', code: 'ratings-missing', message: 'one part has no absolute maximum ratings to compare' });
 
-  const verdict: CompareVerdict = countA !== countB || pinMismatch ? 'not-compatible' : ratingsNarrower ? 'pin-compatible' : 'drop-in';
+  const verdict: CompareVerdict = countA !== countB || pinMismatch ? 'not-compatible' : ratingsNarrower || signalDiffers ? 'pin-compatible' : 'drop-in';
   return { verdict, a: { part: a.mpn, package: pa }, b: { part: b.mpn, package: pb }, findings };
 }
 
