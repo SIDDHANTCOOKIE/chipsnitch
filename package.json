@@ -1,6 +1,6 @@
 {
   "name": "chipsnitch",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "It snitches on wrong pins: datasheet to verified pinouts and ratings, every fact proven with a page-cited quote. Library, CLI and MCP server for hardware AI agents.",
   "type": "module",
   "license": "Apache-2.0",
