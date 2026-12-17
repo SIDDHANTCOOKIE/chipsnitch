@@ -10,7 +10,9 @@
  * Tesseract misread. Records built from it carry an `ocr-text` warning.
  */
 import { readFile } from 'node:fs/promises';
+import path from 'node:path';
 import type { PdfText } from './pdf.js';
+import { cacheRoot } from './cache.js';
 
 interface ImageObj { width: number; height: number; kind: number; data?: Uint8Array | Uint8ClampedArray }
 
@@ -37,14 +39,18 @@ export function toPnm(img: ImageObj): Buffer | null {
 }
 
 export async function ocrPdf(pdfPath: string, opts: { maxPages?: number; log?: (s: string) => void } = {}): Promise<PdfText> {
-  const pdfjs = (await import('pdfjs-dist/legacy/build/pdf.mjs')) as unknown as {
+  // pdf.js warns about canvas polyfills on load; we never render, so drop those lines.
+  const warn = console.warn;
+  console.warn = (...a: unknown[]) => { if (!(typeof a[0] === 'string' && a[0].startsWith('Warning:'))) warn(...a); };
+  const pdfjs = (await import('pdfjs-dist/legacy/build/pdf.mjs').finally(() => { console.warn = warn; })) as unknown as {
     OPS: Record<string, number>;
     getDocument(src: object): { promise: Promise<any>; destroy(): Promise<void> };
   };
   const { createWorker } = await import('tesseract.js');
   const task = pdfjs.getDocument({ data: new Uint8Array(await readFile(pdfPath)), isEvalSupported: false, verbosity: 0 });
   const doc = await task.promise;
-  const worker = await createWorker('eng');
+  // Keep tesseract's language data in chipsnitch's cache, not the working directory.
+  const worker = await createWorker('eng', 1, { cachePath: path.join(cacheRoot(), 'tesseract') });
   const pages: string[] = [];
   try {
     const n = Math.min(doc.numPages, opts.maxPages ?? 16);

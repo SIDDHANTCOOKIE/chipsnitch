@@ -3,3 +3,4 @@ dist/
 .pinpoint-cache/
 .chipsnitch-cache/
 *.log
+eng.traineddata
