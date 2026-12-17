@@ -1,0 +1,264 @@
+[
+  {
+    "anchor": "C9864",
+    "anchorMpn": "TPS5430DDAR",
+    "lcsc": "C181270",
+    "mpn": "TPS5450QDDARQ1",
+    "sameFamily": false,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [],
+    "packages": [
+      "DDA 8-Pin SOIC with Thermal Pad",
+      "SOIC-8 (DDA) with PowerPAD"
+    ],
+    "labelledAt": "2026-12-17T19:50:27.816Z"
+  },
+  {
+    "anchor": "C9864",
+    "anchorMpn": "TPS5430DDAR",
+    "lcsc": "C114425",
+    "mpn": "TPS5450DDAR",
+    "sameFamily": false,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [],
+    "packages": [
+      "DDA 8-Pin SOIC with Thermal Pad",
+      "HSOP-8 (DDA) with PowerPAD"
+    ],
+    "labelledAt": "2026-12-17T19:50:29.792Z"
+  },
+  {
+    "anchor": "TPS54302DDCR",
+    "anchorMpn": "TPS54302DDCR",
+    "lcsc": "C39062943",
+    "mpn": "TPP303080-T6TR",
+    "sameFamily": false,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [
+      "pin 4: FB vs VFB: same role, check the function (Converter feedback input from output resistor divider / Voltage feedback; connect to output through resistor divider)",
+      "pin 6: BOOT vs VBST: same role, check the function (High-side gate drive supply; 0.1-uF capacitor to SW / High-side MOSFET gate supply; 0.1 uF bootstrap cap to SW)"
+    ],
+    "packages": [
+      "SOT-23 (DDC)",
+      "TSOT23-6"
+    ],
+    "labelledAt": "2026-12-17T19:51:02.437Z"
+  },
+  {
+    "anchor": "C9864",
+    "anchorMpn": "TPS5430DDAR",
+    "lcsc": "C39202",
+    "mpn": "RT8289GSP",
+    "sameFamily": false,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [
+      "pin 4: VSENSE vs FB: same role, check the function (Feedback voltage for the regulator; connect to output voltage divider / Feedback input from output resistive divider; threshold 1.222V)",
+      "pin 8: PH vs SW: same role, check the function (Source of the high-side power MOSFET; connect to external inductor and diode / Power switching output; connect output LC filter from SW to the load)",
+      "pin EP: PowerPAD vs GND: same role, check the function (Exposed thermal pad; GND pin must be connected to it / Exposed pad (pin 9), ground; solder to large PCB copper connected to GND)"
+    ],
+    "packages": [
+      "DDA 8-Pin SOIC with Thermal Pad",
+      "SOP-8 (Exposed Pad)"
+    ],
+    "labelledAt": "2026-12-17T19:51:09.810Z"
+  },
+  {
+    "anchor": "AMS1117-3.3",
+    "anchorMpn": "AMS1117-3.3",
+    "lcsc": "C46614067",
+    "mpn": "MC33269MP-3.3/TR",
+    "sameFamily": false,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [],
+    "packages": [
+      "SOT-223",
+      "SOT-223"
+    ],
+    "labelledAt": "2026-12-17T19:51:10.534Z"
+  },
+  {
+    "anchor": "TPS54302DDCR",
+    "anchorMpn": "TPS54302DDCR",
+    "lcsc": "C129370",
+    "mpn": "TPS54302DDCT",
+    "sameFamily": true,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [],
+    "packages": [
+      "SOT-23 (DDC)",
+      "SOT-23 (DDC)"
+    ],
+    "labelledAt": "2026-12-17T19:51:32.827Z"
+  },
+  {
+    "anchor": "AMS1117-3.3",
+    "anchorMpn": "AMS1117-3.3",
+    "lcsc": "C7502470",
+    "mpn": "GN1117-3.3V",
+    "sameFamily": false,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [],
+    "packages": [
+      "SOT-223",
+      "SOT223"
+    ],
+    "labelledAt": "2026-12-17T19:52:19.734Z"
+  },
+  {
+    "anchor": "AMS1117-3.3",
+    "anchorMpn": "AMS1117-3.3",
+    "lcsc": "C92517",
+    "mpn": "AZ1117H-3.3TRE1",
+    "sameFamily": false,
+    "verdict": "pin-compatible",
+    "errors": [],
+    "warnings": [
+      "pin 2: VOUT vs OUTPUT: same role, check the function (Regulated output / Regulated output (tab is VOUT))",
+      "pin 3: VIN vs INPUT: same role, check the function (Input supply / Supply input)",
+      "Lead temperature: max 260 °C vs 265 °C"
+    ],
+    "packages": [
+      "SOT-223",
+      "SOT223"
+    ],
+    "labelledAt": "2026-12-17T19:52:43.527Z"
+  },
+  {
+    "anchor": "CH340C",
+    "anchorMpn": "CH340C",
+    "lcsc": "C81010",
+    "mpn": "CH340B",
+    "sameFamily": false,
+    "verdict": "not-compatible",
+    "errors": [
+      "pin 7: NC (nc) vs RST# (signal)",
+      "pin 8: OUT# (signal) vs NC (nc)"
+    ],
+    "warnings": [
+      "pin 15: R232 vs TNOW: same role, check the function (Auxiliary RS232 enable, active high, built-in pull-down / Serial transmit-in-progress indicator, active high (RS485 direction control))"
+    ],
+    "packages": [
+      "SOP-16",
+      "SOP-16"
+    ],
+    "labelledAt": "2026-12-17T19:53:01.948Z"
+  },
+  {
+    "anchor": "ATTINY84A-SSU",
+    "anchorMpn": "ATTINY84A-SSU",
+    "lcsc": "C220597",
+    "mpn": "ATTINY84A-SSUR",
+    "sameFamily": true,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [],
+    "packages": [
+      "SOIC-14 (14S1)",
+      "SOIC-14"
+    ],
+    "labelledAt": "2026-12-17T19:54:16.221Z"
+  },
+  {
+    "anchor": "ATTINY84A-SSU",
+    "anchorMpn": "ATTINY84A-SSU",
+    "lcsc": "C1340034",
+    "mpn": "ATTINY84A-SSF",
+    "sameFamily": true,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [],
+    "packages": [
+      "SOIC-14 (14S1)",
+      "SOIC-14 (14S1)"
+    ],
+    "labelledAt": "2026-12-17T19:54:19.555Z"
+  },
+  {
+    "anchor": "ATTINY84A-SSU",
+    "anchorMpn": "ATTINY84A-SSU",
+    "lcsc": "C144239",
+    "mpn": "ATTINY84A-SSFR",
+    "sameFamily": true,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [],
+    "packages": [
+      "SOIC-14 (14S1)",
+      "14-pin SOIC"
+    ],
+    "labelledAt": "2026-12-17T19:55:58.392Z"
+  },
+  {
+    "anchor": "STM32F103C8T6",
+    "anchorMpn": "STM32F103C8T6",
+    "lcsc": "C279569",
+    "mpn": "STM32F103CBT6TR",
+    "sameFamily": true,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [
+      "pin 5: PD0-OSC_IN vs OSC_IN: same role, check the function (HSE oscillator input (remappable to PD0) / HSE oscillator input; remappable to PD0)",
+      "pin 6: PD1-OSC_OUT vs OSC_OUT: same role, check the function (HSE oscillator output (remappable to PD1) / HSE oscillator output; remappable to PD1)"
+    ],
+    "packages": [
+      "LQFP48",
+      "LQFP48 7 × 7 mm"
+    ],
+    "labelledAt": "2026-12-17T19:56:18.199Z"
+  },
+  {
+    "anchor": "STM32F103C8T6",
+    "anchorMpn": "STM32F103C8T6",
+    "lcsc": "C1121900",
+    "mpn": "STM32F103C8T7",
+    "sameFamily": true,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [
+      "pin 5: PD0-OSC_IN vs OSC_IN: same role, check the function (HSE oscillator input (remappable to PD0) / HSE oscillator input (remappable to PD0))",
+      "pin 6: PD1-OSC_OUT vs OSC_OUT: same role, check the function (HSE oscillator output (remappable to PD1) / HSE oscillator output (remappable to PD1))"
+    ],
+    "packages": [
+      "LQFP48",
+      "LQFP48"
+    ],
+    "labelledAt": "2026-12-17T19:58:02.367Z"
+  },
+  {
+    "anchor": "STM32F103C8T6",
+    "anchorMpn": "STM32F103C8T6",
+    "lcsc": "C8304",
+    "mpn": "STM32F103CBT6",
+    "sameFamily": true,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [],
+    "packages": [
+      "LQFP48",
+      "LQFP48"
+    ],
+    "labelledAt": "2026-12-17T19:58:14.273Z"
+  },
+  {
+    "anchor": "TXS0102DCUR",
+    "anchorMpn": "TXS0102DCUR",
+    "lcsc": "C52121086",
+    "mpn": "AiPTS0102YA8.TR",
+    "sameFamily": false,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [],
+    "packages": [
+      "SSOP-8 (DCT)",
+      "VSSOP8"
+    ],
+    "labelledAt": "2026-12-17T19:59:11.045Z"
+  }
+]

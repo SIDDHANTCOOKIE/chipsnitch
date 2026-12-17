@@ -1,0 +1,27 @@
+name: chipsnitch BOM check
+description: Check every line of a BOM for stock, lifecycle and JLCPCB assembly class (live LCSC data, no model, no API key).
+branding:
+  icon: cpu
+  color: green
+inputs:
+  bom:
+    description: Path to the BOM (CSV or TSV with an LCSC or MPN column)
+    required: true
+  boards:
+    description: Number of boards you plan to build (multiplies quantities)
+    default: '1'
+  fail-on-problems:
+    description: Fail the job when a line is out of stock, short or not normal lifecycle
+    default: 'true'
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: |
+        set +e
+        npx -y chipsnitch@latest bom "${{ inputs.bom }}" --boards "${{ inputs.boards }}" --format md > chipsnitch-bom.md
+        code=$?
+        cat chipsnitch-bom.md >> "$GITHUB_STEP_SUMMARY"
+        cat chipsnitch-bom.md
+        if [ "$code" != "0" ] && [ "${{ inputs.fail-on-problems }}" = "true" ]; then exit 1; fi
+        exit 0

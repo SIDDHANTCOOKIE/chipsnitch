@@ -16,3 +16,5 @@ export type { Availability } from './sourcing.js';
 export { swap, swapToMarkdown, rankCandidates } from './swap.js';
 export type { SwapResult, SwapCandidate } from './swap.js';
 export { cacheRoot } from './cache.js';
+export { checkBom, parseBom, bomToMarkdown } from './bom.js';
+export type { BomReport, BomLine } from './bom.js';

@@ -6,6 +6,8 @@ import { toCopperheadPinout } from './export/copperhead.js';
 import { answerToMarkdown, availabilityToMarkdown, comparisonToMarkdown, partToMarkdown, symbolCheckToMarkdown } from './export/markdown.js';
 import { availability } from './sourcing.js';
 import { swap, swapToMarkdown } from './swap.js';
+import { checkBom, bomToMarkdown } from './bom.js';
+import { readFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 const { version } = createRequire(import.meta.url)('../package.json') as { version: string };
 import { renderPages, selectPages } from './pdf.js';
@@ -21,6 +23,7 @@ Usage:
   chipsnitch compare <partA> <partB>     is B a drop-in replacement for A?
   chipsnitch stock <part>                stock, price breaks, lifecycle, alternates (no model)
   chipsnitch swap <part> [--max 5]       find a replacement: LCSC's alternates, each checked pin by pin
+  chipsnitch bom <file.csv> [--boards N] stock and lifecycle for every BOM line (no model)
   chipsnitch text <part> [--pages 3,4]   datasheet text with page markers (no model)
   chipsnitch mcp                         run as an MCP server over stdio
   chipsnitch cache                       print the cache directory
@@ -37,7 +40,7 @@ Options:
   --min-confidence <0..1>       exit 2 if the record's confidence is below this
   --cache <dir>                 cache directory (default: ${cacheRoot()})
 
-Exit codes: 0 ok, 1 error, failed check, out of stock or no in-stock drop-in (swap), 2 below --min-confidence.`;
+Exit codes: 0 ok, 1 error, failed check, out of stock or no in-stock drop-in (swap), BOM problems (bom), 2 below --min-confidence.`;
 
 async function main(argv: string[]): Promise<number> {
   const { values, positionals } = parseArgs({
@@ -54,6 +57,7 @@ async function main(argv: string[]): Promise<number> {
       'min-confidence': { type: 'string' },
       cache: { type: 'string' },
       max: { type: 'string' },
+      boards: { type: 'string' },
       help: { type: 'boolean', short: 'h' },
       version: { type: 'boolean', short: 'v' },
     },
@@ -118,6 +122,12 @@ async function main(argv: string[]): Promise<number> {
       const r = await swap(args[0]!, { ...opts, max: Number(values.max) || 5 });
       print(swapToMarkdown(r), r);
       return r.candidates.some((c) => c.verdict === 'drop-in' && (c.stock ?? 0) > 0) ? 0 : 1;
+    }
+    case 'bom': {
+      need(1, 'bom <file.csv|tsv> [--boards N]');
+      const r = await checkBom(await readFile(args[0]!, 'utf8'), { file: path.basename(args[0]!), boards: Number(values.boards) || 1 });
+      print(bomToMarkdown(r), r);
+      return r.problems ? 1 : 0;
     }
     case 'text': {
       need(1, 'text <part> [--pages 3,4]');
