@@ -31,3 +31,12 @@ describe('tabs tied to a numbered pin', () => {
     expect(dropTiedPads(qfn, qfn.slice(0, 2), 'A', 'B', [])).toHaveLength(3);
   });
 });
+
+describe('soft role differences', async () => {
+  const { softRoleDifference } = await import('../src/pipeline.js');
+  const pin = (name: string, role: string, type = 'passive') => ({ package: 'SOIC-8', number: '4', name, role, type, function: name, cite: { page: 1, quote: name } }) as never;
+  it('treats GND vs VEE as the same pin', () => expect(softRoleDifference(pin('GND', 'gnd'), pin('VEE', 'power'))).toBeTruthy());
+  it('allows an output where the original has NC', () => expect(softRoleDifference(pin('NC', 'nc'), pin('ACT#', 'signal', 'output'))).toBeTruthy());
+  it('keeps an input where the original has NC as an error', () => expect(softRoleDifference(pin('NC', 'nc'), pin('RST#', 'signal', 'input'))).toBeUndefined());
+  it('keeps VCC vs GND as an error', () => expect(softRoleDifference(pin('GND', 'gnd'), pin('VCC', 'power'))).toBeUndefined());
+});

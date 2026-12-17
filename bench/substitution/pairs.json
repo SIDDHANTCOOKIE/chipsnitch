@@ -138,10 +138,10 @@
     "sameFamily": false,
     "verdict": "not-compatible",
     "errors": [
-      "pin 7: NC (nc) vs RST# (signal)",
-      "pin 8: OUT# (signal) vs NC (nc)"
+      "pin 7: NC (nc) vs RST# (signal)"
     ],
     "warnings": [
+      "pin 8: OUT# (signal) vs NC (nc): OUT# is an output on a pin the other part leaves unconnected; fine if that pad is unconnected",
       "pin 15: R232 vs TNOW: same role, check the function (Auxiliary RS232 enable, active high, built-in pull-down / Serial transmit-in-progress indicator, active high (RS485 direction control))"
     ],
     "packages": [
@@ -260,5 +260,803 @@
       "VSSOP8"
     ],
     "labelledAt": "2026-12-17T19:59:11.045Z"
+  },
+  {
+    "anchor": "TXS0102DCUR",
+    "anchorMpn": "TXS0102DCUR",
+    "lcsc": "C840107",
+    "mpn": "TCA9406DCUR",
+    "sameFamily": false,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [
+      "pin 1: B2 vs SDA_B: same role, check the function (Input/output B, referenced to VCCB / Input/output B, referenced to VCCB)",
+      "pin 4: A2 vs SDA_A: same role, check the function (Input/output A, referenced to VCCA / Input/output A, referenced to VCCA)",
+      "pin 5: A1 vs SCL_A: same role, check the function (Input/output A, referenced to VCCA / Input/output A, referenced to VCCA)",
+      "pin 8: B1 vs SCL_B: same role, check the function (Input/output B, referenced to VCCB / Input/output B, referenced to VCCB)"
+    ],
+    "packages": [
+      "SSOP-8 (DCT)",
+      "US8 (DCU)"
+    ],
+    "labelledAt": "2026-12-17T22:23:16.183Z"
+  },
+  {
+    "anchor": "TXS0102DCUR",
+    "anchorMpn": "TXS0102DCUR",
+    "lcsc": "C2677438",
+    "mpn": "LSF0102QDCURQ1",
+    "sameFamily": false,
+    "verdict": "not-compatible",
+    "errors": [
+      "pin 1: B2 (signal) vs GND (gnd)",
+      "pin 2: GND (gnd) vs Vref_A (power)",
+      "pin 3: VCCA (power) vs A1 (signal)"
+    ],
+    "warnings": [
+      "pin 5: A1 vs B2: same role, check the function (Input/output A, referenced to VCCA / Input/Output B port for Channel 2)",
+      "pin 6: OE vs B1: same role, check the function (Output enable (active high); low places all outputs in 3-state; referenced to VCCA / Input/Output B port for Channel 1)",
+      "pin 7: VCCB vs Vref_B: same role, check the function (B-port supply voltage, 2.3 V to 5.5 V / B side reference supply voltage; connect to supply through 200 kΩ)",
+      "pin 8: B1 vs EN: same role, check the function (Input/output B, referenced to VCCB / I/O enable input; tie directly to Vref_B to enable, pull LOW to disable all I/O)"
+    ],
+    "packages": [
+      "SSOP-8 (DCT)",
+      "VSSOP-8 (DCU)"
+    ],
+    "labelledAt": "2026-12-17T22:23:50.368Z"
+  },
+  {
+    "anchor": "NE555DR",
+    "anchorMpn": "NE555DR",
+    "lcsc": "C356723",
+    "mpn": "LM555M/TR",
+    "sameFamily": false,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [],
+    "packages": [
+      "SOIC-8 (D)",
+      "SO8"
+    ],
+    "labelledAt": "2026-12-17T22:23:57.829Z"
+  },
+  {
+    "anchor": "NE555DR",
+    "anchorMpn": "NE555DR",
+    "lcsc": "C1520196",
+    "mpn": "LM555CM/NOPB",
+    "sameFamily": false,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [],
+    "packages": [
+      "SOIC-8 (D)",
+      "SOIC (8)"
+    ],
+    "labelledAt": "2026-12-17T22:24:37.872Z"
+  },
+  {
+    "anchor": "NE555DR",
+    "anchorMpn": "NE555DR",
+    "lcsc": "C128415",
+    "mpn": "NA555DR",
+    "sameFamily": false,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [],
+    "packages": [
+      "SOIC-8 (D)",
+      "SOIC (8)"
+    ],
+    "labelledAt": "2026-12-17T22:25:00.034Z"
+  },
+  {
+    "anchor": "LM358DR",
+    "anchorMpn": "LM358DR",
+    "lcsc": "C84725",
+    "mpn": "LM358ADR2G",
+    "sameFamily": false,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [
+      "pin 1: 1OUT vs Output A: same role, check the function (Amplifier 1 output / Amplifier A output)",
+      "pin 2: 1IN- vs Inputs A -: same role, check the function (Amplifier 1 negative input / Amplifier A inverting input)",
+      "pin 3: 1IN+ vs Inputs A +: same role, check the function (Amplifier 1 positive input / Amplifier A non-inverting input)",
+      "pin 5: 2IN+ vs Inputs B +: same role, check the function (Amplifier 2 positive input / Amplifier B non-inverting input)",
+      "pin 6: 2IN- vs Inputs B -: same role, check the function (Amplifier 2 negative input / Amplifier B inverting input)",
+      "pin 7: 2OUT vs Output B: same role, check the function (Amplifier 2 output / Amplifier B output)"
+    ],
+    "packages": [
+      "SOIC (8) D package",
+      "SOIC-8 (D suffix, Case 751)"
+    ],
+    "labelledAt": "2026-12-17T22:25:21.059Z"
+  },
+  {
+    "anchor": "LM358DR",
+    "anchorMpn": "LM358DR",
+    "lcsc": "C18723607",
+    "mpn": "LM358BDTR(XBLW)",
+    "sameFamily": false,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [
+      "pin 1: 1OUT vs Out1: same role, check the function (Amplifier 1 output / Amplifier 1 output)",
+      "pin 2: 1IN- vs In1-: same role, check the function (Amplifier 1 negative input / Amplifier 1 inverting input)",
+      "pin 3: 1IN+ vs In1+: same role, check the function (Amplifier 1 positive input / Amplifier 1 non-inverting input)",
+      "pin 4: GND (gnd) vs Vee (power): ground in one datasheet, negative supply in the other: the same pin in single-supply use",
+      "pin 5: 2IN+ vs In2+: same role, check the function (Amplifier 2 positive input / Amplifier 2 non-inverting input)",
+      "pin 6: 2IN- vs In2-: same role, check the function (Amplifier 2 negative input / Amplifier 2 inverting input)",
+      "pin 7: 2OUT vs Out2: same role, check the function (Amplifier 2 output / Amplifier 2 output)"
+    ],
+    "packages": [
+      "SOIC (8) D package",
+      "SOP-8"
+    ],
+    "labelledAt": "2026-12-17T22:26:00.744Z"
+  },
+  {
+    "anchor": "LM358DR",
+    "anchorMpn": "LM358DR",
+    "lcsc": "C2683129",
+    "mpn": "LM358AM/TR",
+    "sameFamily": false,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [
+      "pin 4: GND (gnd) vs VEE (power): ground in one datasheet, negative supply in the other: the same pin in single-supply use"
+    ],
+    "packages": [
+      "SOIC (8) D package",
+      "SOP-8"
+    ],
+    "labelledAt": "2026-12-17T22:26:15.895Z"
+  },
+  {
+    "anchor": "MCP1700T-3302E/TT",
+    "anchorMpn": "MCP1700T-3302E/TT",
+    "lcsc": "C41399172",
+    "mpn": "HX1700-3302-ST",
+    "sameFamily": false,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [],
+    "packages": [
+      "SOT-23",
+      "SOT-23"
+    ],
+    "labelledAt": "2026-12-17T22:26:30.571Z"
+  },
+  {
+    "anchor": "MCP1700T-3302E/TT",
+    "anchorMpn": "MCP1700T-3302E/TT",
+    "lcsc": "C2842389",
+    "mpn": "TPL720F33-3TR",
+    "sameFamily": false,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [
+      "pin 2: VOUT vs OUT: same role, check the function (Regulated voltage output / Regulated output voltage; bypass to GND with 2.2 μF or greater)",
+      "pin 3: VIN vs IN: same role, check the function (Unregulated supply voltage input / Input voltage; bypass to GND with 1 μF or greater)"
+    ],
+    "packages": [
+      "SOT-23",
+      "SOT23-3"
+    ],
+    "labelledAt": "2026-12-17T22:27:04.623Z"
+  },
+  {
+    "anchor": "MCP1700T-3302E/TT",
+    "anchorMpn": "MCP1700T-3302E/TT",
+    "lcsc": "C20630462",
+    "mpn": "LW5933N23C",
+    "sameFamily": false,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [],
+    "packages": [
+      "SOT-23",
+      "SOT23"
+    ],
+    "labelledAt": "2026-12-17T22:27:09.890Z"
+  },
+  {
+    "anchor": "L7805CV",
+    "anchorMpn": "L7805CV",
+    "lcsc": "C25503858",
+    "mpn": "L7805-1.5A",
+    "sameFamily": false,
+    "verdict": "unreadable",
+    "errors": [],
+    "warnings": [],
+    "packages": [
+      null,
+      "TO-220-3L"
+    ],
+    "labelledAt": "2026-12-17T22:27:27.570Z",
+    "error": "cannot compare: L7805CV has no pins for package (none); pass --package"
+  },
+  {
+    "anchor": "L7805CV",
+    "anchorMpn": "L7805CV",
+    "lcsc": "C472632",
+    "mpn": "L7805ACV-DG",
+    "sameFamily": false,
+    "verdict": "unreadable",
+    "errors": [],
+    "warnings": [],
+    "packages": [
+      null,
+      null
+    ],
+    "labelledAt": "2026-12-17T22:27:30.518Z",
+    "error": "cannot compare: L7805CV has no pins for package (none); pass --package"
+  },
+  {
+    "anchor": "L7805CV",
+    "anchorMpn": "L7805CV",
+    "lcsc": "C42421989",
+    "mpn": "LM7805-TD",
+    "sameFamily": false,
+    "verdict": "unreadable",
+    "errors": [],
+    "warnings": [],
+    "packages": [
+      null,
+      "TO-220-3L"
+    ],
+    "labelledAt": "2026-12-17T22:27:59.899Z",
+    "error": "cannot compare: L7805CV has no pins for package (none); pass --package"
+  },
+  {
+    "anchor": "LM1117DT-3.3",
+    "anchorMpn": "LM1117DT-3.3/NOPB",
+    "lcsc": "C132629",
+    "mpn": "LD1117DT33TR",
+    "sameFamily": false,
+    "verdict": "unreadable",
+    "errors": [],
+    "warnings": [],
+    "packages": [
+      "TO-252 (NDP)",
+      null
+    ],
+    "labelledAt": "2026-12-17T22:28:00.943Z",
+    "error": "cannot compare: LD1117DT33TR has no pins for package (none); pass --package"
+  },
+  {
+    "anchor": "LM1117DT-3.3",
+    "anchorMpn": "LM1117DT-3.3/NOPB",
+    "lcsc": "C5295913",
+    "mpn": "ZLDO1117QK33TC",
+    "sameFamily": false,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [],
+    "packages": [
+      "TO-252 (NDP)",
+      "TO252 (DPAK)"
+    ],
+    "labelledAt": "2026-12-17T22:28:32.771Z"
+  },
+  {
+    "anchor": "LM1117DT-3.3",
+    "anchorMpn": "LM1117DT-3.3/NOPB",
+    "lcsc": "C46614073",
+    "mpn": "MC33269DT-3.3/TR",
+    "sameFamily": false,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [],
+    "packages": [
+      "TO-252 (NDP)",
+      "TO-252-2"
+    ],
+    "labelledAt": "2026-12-17T22:28:56.793Z"
+  },
+  {
+    "anchor": "CH340G",
+    "anchorMpn": "CH340G",
+    "lcsc": "C2844153",
+    "mpn": "CH343G",
+    "sameFamily": false,
+    "verdict": "not-compatible",
+    "errors": [
+      "pin 15: R232 (signal) vs VIO (power)"
+    ],
+    "warnings": [
+      "pin 7: XI vs VBUS: same role, check the function (Crystal oscillator input, external 12MHz crystal and load capacitor / USB VBUS status detect input, internal pull-down)",
+      "pin 8: XO vs ACT#: same role, check the function (Crystal oscillator output, external 12MHz crystal and load capacitor / USB configured status output, active low, inactive in suspend)",
+      "pin 9: CTS# vs DCD: same role, check the function (MODEM input, clear to send, active low / MODEM input, data carrier detect, active low)",
+      "pin 10: DSR# vs DTR/TNOW: same role, check the function (MODEM input, data set ready, active low / MODEM output DTR (active low); becomes TNOW (transmit-in-progress, active high) if external pull-down detected at power-up)",
+      "pin 11: RI# vs RTS: same role, check the function (MODEM input, ring indicator, active low / MODEM output, request to send, active low)",
+      "pin 12: DCD# vs DSR: same role, check the function (MODEM input, data carrier detect, active low / MODEM input, data set ready, active low)",
+      "pin 13: DTR# vs CTS: same role, check the function (MODEM output, data terminal ready, active low / MODEM input, clear to send, active low)",
+      "pin 14: RTS# vs RI: same role, check the function (MODEM output, request to send, active low / MODEM input, ring indicator, active low)",
+      "pin 16: VCC vs VDD5: same role, check the function (Positive supply input, requires external 0.1uF decoupling capacitor / Regulator positive supply input, needs decoupling capacitor)"
+    ],
+    "packages": [
+      "SOP-16",
+      "SOP16"
+    ],
+    "labelledAt": "2026-12-17T22:29:17.506Z"
+  },
+  {
+    "anchor": "CP2102N-A02-GQFN28R",
+    "anchorMpn": "CP2102N-A02-GQFN28R",
+    "lcsc": "C779276",
+    "mpn": "CP2103-GMR",
+    "sameFamily": false,
+    "verdict": "not-compatible",
+    "errors": [
+      "pin 2: RI / CLK (signal) vs GND (gnd)",
+      "pin 3: GND (gnd) vs D+ (signal)",
+      "pin 5: D- (signal) vs VIO (power)",
+      "pin 13: CHREN (signal) vs NC (nc)",
+      "pin 14: CHR1 (signal) vs NC (nc)",
+      "pin 15: CHR0 (signal) vs NC (nc)",
+      "pin 20: GPIO.6 (signal) vs NC (nc)",
+      "pin 21: GPIO.5 (signal) vs NC (nc)"
+    ],
+    "warnings": [
+      "pin 1: DCD vs RI: same role, check the function (Data Carrier Detect control input (active low) / Ring Indicator control input (active low))",
+      "pin 4: D+ vs D–: same role, check the function (USB Data Positive / USB D–)",
+      "pin 7: VREGIN vs REGIN: same role, check the function (Voltage regulator input (3.0-5.25 V) / 5 V input to on-chip voltage regulator)",
+      "pin 22: GPIO.4 vs CTS: same role, check the function (General purpose I/O / Clear To Send control input (active low))",
+      "pin 23: CTS vs RTS: same role, check the function (UART Clear To Send (hardware handshaking) / Ready to Send control output (active low))",
+      "pin 24: RTS vs RXD: same role, check the function (UART Request To Send (hardware handshaking) / Asynchronous data input (UART receive))",
+      "pin 25: RXD vs TXD: same role, check the function (UART receive data / Asynchronous data output (UART transmit))",
+      "pin 26: TXD vs DSR: same role, check the function (UART transmit data / Data Set Ready control input (active low))",
+      "pin 27: DSR vs DTR: same role, check the function (Modem control: Data Set Ready / Data Terminal Ready control output (active low))",
+      "pin 28: DTR vs DCD: same role, check the function (Modem control: Data Terminal Ready / Data Carrier Detect control input (active low))",
+      "pin EP: GND vs SGND: same role, check the function (Exposed center pad, labeled GND / Exposed pad ground; must be tied to ground)"
+    ],
+    "packages": [
+      "QFN28",
+      "QFN-28"
+    ],
+    "labelledAt": "2026-12-17T22:30:02.499Z"
+  },
+  {
+    "anchor": "CP2102N-A02-GQFN28R",
+    "anchorMpn": "CP2102N-A02-GQFN28R",
+    "lcsc": "C5187522",
+    "mpn": "CH9102X",
+    "sameFamily": false,
+    "verdict": "not-compatible",
+    "errors": [
+      "pin 13: CHREN (signal) vs NC (nc)",
+      "pin 14: CHR1 (signal) vs NC (nc)",
+      "pin 15: CHR0 (signal) vs NC (nc)",
+      "pin 22: GPIO.4 (signal) vs V3 (power)"
+    ],
+    "warnings": [
+      "pin 4: D+ vs UD+: same role, check the function (USB Data Positive / USB D+, connect directly to bus with no series resistor)",
+      "pin 5: D- vs UD-: same role, check the function (USB Data Negative / USB D-, connect directly to bus with no series resistor)",
+      "pin 6: VDD vs V3: same role, check the function (3.3 V supply; regulator output when the internal regulator is used, otherwise 3.0-3.6 V supply input / Internal 3.3V regulator output / core and USB supply input; decouple, or tie to VDD5 when VDD5 < 3.6V)",
+      "pin 7: VREGIN vs VDD5: same role, check the function (Voltage regulator input (3.0-5.25 V) / Regulator positive supply input, needs decoupling capacitor)",
+      "pin 10: NC (nc) vs ACT# (signal): ACT# is an output on a pin the other part leaves unconnected; fine if that pad is unconnected"
+    ],
+    "packages": [
+      "QFN28",
+      "QFN28X5"
+    ],
+    "labelledAt": "2026-12-17T22:30:07.544Z"
+  },
+  {
+    "anchor": "CP2104-F03-GMR",
+    "anchorMpn": "CP2104-F03-GMR",
+    "lcsc": "C109102",
+    "mpn": "CP2105-F01-GMR",
+    "sameFamily": false,
+    "verdict": "unreadable",
+    "errors": [],
+    "warnings": [],
+    "error": "unknown provider \"none\" (use anthropic or claude-code)",
+    "labelledAt": "2026-12-17T22:31:09.288Z"
+  },
+  {
+    "anchor": "CP2102N-A02-GQFN28R",
+    "anchorMpn": "CP2102N-A02-GQFN28R",
+    "lcsc": "C1521573",
+    "mpn": "CP2110-F02-GM1",
+    "sameFamily": false,
+    "verdict": "not-compatible",
+    "errors": [
+      "pin 10: NC (nc) vs GPIO.9 (signal)",
+      "pin 13: CHREN (signal) vs N/C (nc)",
+      "pin 14: CHR1 (signal) vs N/C (nc)",
+      "pin 15: CHR0 (signal) vs N/C (nc)",
+      "pin 20: GPIO.6 (signal) vs N/C (nc)",
+      "pin 21: GPIO.5 (signal) vs N/C (nc)",
+      "pin 22: GPIO.4 (signal) vs N/C (nc)"
+    ],
+    "warnings": [
+      "pin 1: DCD vs GPIO.3_RS485: same role, check the function (Data Carrier Detect control input (active low) / GPIO, or RS-485 transceiver transmit-active output)",
+      "pin 2: RI / CLK vs GPIO.0_CLK: same role, check the function (Ring Indicator control input (active low); alternate function: clock output / GPIO, or configurable clock output)",
+      "pin 7: VREGIN vs REGIN: same role, check the function (Voltage regulator input (3.0-5.25 V) / 5 V input to the on-chip voltage regulator)",
+      "pin 16: GPIO.3 / WAKEUP vs GPIO.8: same role, check the function (General purpose I/O; alternate function: remote wakeup / User-configurable GPIO)",
+      "pin 17: GPIO.2 / RS485 vs GPIO.7: same role, check the function (General purpose I/O; alternate function: RS485 control / User-configurable GPIO)",
+      "pin 18: GPIO.1 / RXT vs VPP: same role, check the function (General purpose I/O; alternate function: receive LED toggle / ROM programming pin; connect 4.7 µF capacitor to ground)",
+      "pin 19: GPIO.0 / TXT vs GPIO.6: same role, check the function (General purpose I/O; alternate function: transmit LED toggle / User-configurable GPIO)",
+      "pin 23: CTS vs GPIO.2_CTS: same role, check the function (UART Clear To Send (hardware handshaking) / GPIO, or UART Clear To Send input (active low))",
+      "pin 24: RTS vs GPIO.1_RTS: same role, check the function (UART Request To Send (hardware handshaking) / GPIO, or UART Ready To Send output (active low))",
+      "pin 27: DSR vs GPIO.5_RXT: same role, check the function (Modem control: Data Set Ready / GPIO, or receive toggle (LED) output)",
+      "pin 28: DTR vs GPIO.4_TXT: same role, check the function (Modem control: Data Terminal Ready / GPIO, or transmit toggle (LED) output)"
+    ],
+    "packages": [
+      "QFN28",
+      "QFN-28 (CP2110-GM1, 5 x 5 mm)"
+    ],
+    "labelledAt": "2026-12-17T22:31:33.347Z"
+  },
+  {
+    "anchor": "CP2104-F03-GMR",
+    "anchorMpn": "CP2104-F03-GMR",
+    "lcsc": "C2858418",
+    "mpn": "CH9102F",
+    "sameFamily": false,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [
+      "pin 3: D+ vs UD+: same role, check the function (USB D+ / USB D+ data line, connect directly, no series resistor)",
+      "pin 4: D– vs UD-: same role, check the function (USB D– / USB D- data line, connect directly, no series resistor)",
+      "pin 6: VDD vs V3: same role, check the function (Power supply voltage input; also voltage regulator output / Internal 3.3V regulator output and core/USB supply input; tie to VDD5 when VDD5 < 3.6V, else decoupling cap)",
+      "pin 7: REGIN vs VDD5: same role, check the function (5 V input to the on-chip voltage regulator / Regulator positive supply input, needs decoupling capacitor)",
+      "pin 10: NC (nc) vs ACT# (signal): ACT# is an output on a pin the other part leaves unconnected; fine if that pad is unconnected",
+      "pin 16: VPP vs GPIO4: same role, check the function (ROM programming pin; connect 4.7 uF capacitor to ground to support programming via USB / General purpose GPIO4)"
+    ],
+    "packages": [
+      "QFN-24 (4x4 mm)",
+      "QFN24"
+    ],
+    "labelledAt": "2026-12-17T22:32:17.184Z"
+  },
+  {
+    "anchor": "CP2104-F03-GMR",
+    "anchorMpn": "CP2104-F03-GMR",
+    "lcsc": "C2678021",
+    "mpn": "CP2110-F01-GMR",
+    "sameFamily": false,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [
+      "pin 1: RI vs GPIO.0_CLK: same role, check the function (Ring Indicator control input (active low) / GPIO or configurable clock output)",
+      "pin 11: GPIO.3 vs SUSPEND: same role, check the function (User-configurable input or output / Logic high in USB Suspend state)",
+      "pin 12: GPIO.2 vs GPIO.9: same role, check the function (User-configurable input or output (RS-485 bus control option) / User-configurable GPIO)",
+      "pin 13: GPIO.1 vs GPIO.8: same role, check the function (User-configurable input or output (RX toggle option) / User-configurable GPIO)",
+      "pin 14: GPIO.0 vs GPIO.7: same role, check the function (User-configurable input or output (TX toggle option) / User-configurable GPIO)",
+      "pin 15: SUSPEND vs GPIO.6: same role, check the function (Active-low suspend output (overbar SUSPEND): logic low in USB Suspend state / User-configurable GPIO)",
+      "pin 18: CTS vs GPIO.5_RXT: same role, check the function (Clear to Send control input (active low) / GPIO or receive toggle (RX LED) output)",
+      "pin 19: RTS vs GPIO.4_TXT: same role, check the function (Ready to Send control output (active low) / GPIO or transmit toggle (TX LED) output)",
+      "pin 22: DSR vs GPIO.3_RS485: same role, check the function (Data Set Ready control input (active low) / GPIO or RS-485 transceiver transmit-active control)",
+      "pin 23: DTR vs GPIO.2_CTS: same role, check the function (Data Terminal Ready control output (active low) / GPIO or CTS flow-control input (active low))",
+      "pin 24: DCD vs GPIO.1_RTS: same role, check the function (Data Carrier Detect control input (active low) / GPIO or RTS flow-control output (active low))"
+    ],
+    "packages": [
+      "QFN-24 (4x4 mm)",
+      "QFN-24 (4x4 mm, -GM)"
+    ],
+    "labelledAt": "2026-12-17T22:32:53.884Z"
+  },
+  {
+    "anchor": "MAX3232ESE+T",
+    "anchorMpn": "MAX3232ESE+T",
+    "lcsc": "C1544921",
+    "mpn": "ICL3232EIBNZ",
+    "sameFamily": false,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [],
+    "packages": [
+      "16-Pin Narrow SO",
+      "16 Ld SOIC (M16.15)"
+    ],
+    "labelledAt": "2026-12-17T22:32:57.466Z"
+  },
+  {
+    "anchor": "MAX3232ESE+T",
+    "anchorMpn": "MAX3232ESE+T",
+    "lcsc": "C519088",
+    "mpn": "SP3232EIM/TR",
+    "sameFamily": false,
+    "verdict": "pin-compatible",
+    "errors": [],
+    "warnings": [
+      "Storage temperature: min -60 °C vs -65 °C",
+      "Lead temperature: max 260 °C vs 300 °C"
+    ],
+    "packages": [
+      "16-Pin Narrow SO",
+      "SOP-16"
+    ],
+    "labelledAt": "2026-12-17T22:33:53.511Z"
+  },
+  {
+    "anchor": "MAX3232ESE+T",
+    "anchorMpn": "MAX3232ESE+T",
+    "lcsc": "C18198088",
+    "mpn": "COSMAX3232ID",
+    "sameFamily": false,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [
+      "pin 7: T2OUT vs TOUT2: same role, check the function (RS-232 transmitter output 2 / RS-232 driver output)",
+      "pin 8: R2IN vs RIN2: same role, check the function (RS-232 receiver input 2 / RS-232 receiver input)",
+      "pin 9: R2OUT vs ROUT2: same role, check the function (TTL/CMOS receiver output 2 / TTL/CMOS receiver output)",
+      "pin 10: T2IN vs TIN2: same role, check the function (TTL/CMOS transmitter input 2 / TTL/CMOS driver input, must be valid high or low)",
+      "pin 11: T1IN vs TIN1: same role, check the function (TTL/CMOS transmitter input 1 / TTL/CMOS driver input, must be valid high or low)",
+      "pin 12: R1OUT vs ROUT1: same role, check the function (TTL/CMOS receiver output 1 / TTL/CMOS receiver output)",
+      "pin 13: R1IN vs RIN1: same role, check the function (RS-232 receiver input 1 / RS-232 receiver input)",
+      "pin 14: T1OUT vs TOUT1: same role, check the function (RS-232 transmitter output 1 / RS-232 driver output)"
+    ],
+    "packages": [
+      "16-Pin Narrow SO",
+      "SOP16"
+    ],
+    "labelledAt": "2026-12-17T22:34:08.576Z"
+  },
+  {
+    "anchor": "MAX485ESA+T",
+    "anchorMpn": "MAX485ESA+T",
+    "lcsc": "C18742",
+    "mpn": "MAX490EESA+T",
+    "sameFamily": false,
+    "verdict": "not-compatible",
+    "errors": [
+      "pin 1: RO (signal) vs VCC (power)",
+      "pin 4: DI (signal) vs GND (gnd)",
+      "pin 5: GND (gnd) vs Y (signal)",
+      "pin 8: VCC (power) vs A (signal)"
+    ],
+    "warnings": [
+      "pin 2: RE vs RO: same role, check the function (Receiver output enable, active low; RO high impedance when RE high / Receiver output: high if A > B by 200mV, low if A < B by 200mV)",
+      "pin 3: DE vs DI: same role, check the function (Driver output enable, active high / Driver input: low forces Y low and Z high; high forces Y high and Z low)",
+      "pin 6: A vs Z: same role, check the function (Noninverting receiver input and noninverting driver output / Inverting driver output)",
+      "Continuous power dissipation: max 667 mW vs 727 mW",
+      "Continuous power dissipation: max 667 mW vs 800 mW",
+      "Continuous power dissipation: max 667 mW vs 830 mW",
+      "Continuous power dissipation: max 667 mW vs 727 mW"
+    ],
+    "packages": [
+      "8-Pin SO",
+      "8-Pin SO"
+    ],
+    "labelledAt": "2026-12-17T22:34:26.695Z"
+  },
+  {
+    "anchor": "MAX485ESA+T",
+    "anchorMpn": "MAX485ESA+T",
+    "lcsc": "C3235130",
+    "mpn": "MAX490EESA+",
+    "sameFamily": false,
+    "verdict": "not-compatible",
+    "errors": [
+      "pin 1: RO (signal) vs VCC (power)",
+      "pin 4: DI (signal) vs GND (gnd)",
+      "pin 5: GND (gnd) vs Y (signal)",
+      "pin 8: VCC (power) vs A (signal)"
+    ],
+    "warnings": [
+      "pin 2: RE vs RO: same role, check the function (Receiver output enable, active low; RO high impedance when RE high / Receiver output: high if A > B by 200mV, low if A < B by 200mV)",
+      "pin 3: DE vs DI: same role, check the function (Driver output enable, active high / Driver input: low forces Y low and Z high; high forces Y high and Z low)",
+      "pin 6: A vs Z: same role, check the function (Noninverting receiver input and noninverting driver output / Inverting driver output)",
+      "Continuous power dissipation: max 667 mW vs 727 mW",
+      "Continuous power dissipation: max 667 mW vs 800 mW",
+      "Continuous power dissipation: max 667 mW vs 830 mW",
+      "Continuous power dissipation: max 667 mW vs 727 mW"
+    ],
+    "packages": [
+      "8-Pin SO",
+      "8 SO"
+    ],
+    "labelledAt": "2026-12-17T22:34:50.054Z"
+  },
+  {
+    "anchor": "MAX485ESA+T",
+    "anchorMpn": "MAX485ESA+T",
+    "lcsc": "C143503",
+    "mpn": "MAX490ESA+T",
+    "sameFamily": false,
+    "verdict": "not-compatible",
+    "errors": [
+      "pin 1: RO (signal) vs VCC (power)",
+      "pin 4: DI (signal) vs GND (gnd)",
+      "pin 5: GND (gnd) vs Y (signal)",
+      "pin 8: VCC (power) vs A (signal)"
+    ],
+    "warnings": [
+      "pin 2: RE vs RO: same role, check the function (Receiver output enable, active low; RO high impedance when RE high / Receiver output: high if A > B by 200mV, low if A < B by 200mV)",
+      "pin 3: DE vs DI: same role, check the function (Driver output enable, active high / Driver input: low forces Y low and Z high; high forces Y high and Z low)",
+      "pin 6: A vs Z: same role, check the function (Noninverting receiver input and noninverting driver output / Inverting driver output)",
+      "Continuous power dissipation: max 640 mW vs 727 mW",
+      "Continuous power dissipation: max 640 mW vs 800 mW",
+      "Continuous power dissipation: max 640 mW vs 667 mW",
+      "Continuous power dissipation: max 640 mW vs 830 mW",
+      "Continuous power dissipation: max 640 mW vs 727 mW"
+    ],
+    "packages": [
+      "8-Pin SO",
+      "8-Pin DIP/SO"
+    ],
+    "labelledAt": "2026-12-17T22:35:11.154Z"
+  },
+  {
+    "anchor": "MCP2551-I/SN",
+    "anchorMpn": "MCP2551-I/SN",
+    "lcsc": "C20069081",
+    "mpn": "XL82C250",
+    "sameFamily": false,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [],
+    "packages": [
+      "PDIP/SOIC",
+      "SOP8"
+    ],
+    "labelledAt": "2026-12-17T22:35:27.943Z"
+  },
+  {
+    "anchor": "MCP2551-I/SN",
+    "anchorMpn": "MCP2551-I/SN",
+    "lcsc": "C556273",
+    "mpn": "XL2551",
+    "sameFamily": false,
+    "verdict": "pin-compatible",
+    "errors": [],
+    "warnings": [
+      "Operating ambient temperature: max 85 °C vs 125 °C",
+      "Virtual junction temperature: max 125 °C vs 150 °C"
+    ],
+    "packages": [
+      "PDIP/SOIC",
+      "SOP-8"
+    ],
+    "labelledAt": "2026-12-17T22:35:42.957Z"
+  },
+  {
+    "anchor": "MCP2551-I/SN",
+    "anchorMpn": "MCP2551-I/SN",
+    "lcsc": "C20415566",
+    "mpn": "HMT1050T",
+    "sameFamily": false,
+    "verdict": "pin-compatible",
+    "errors": [],
+    "warnings": [
+      "pin 8: RS vs S: same role, check the function (Slope-control input; selects High-Speed, Slope-Control or Standby mode / Mode select: LOW = high-speed (normal) mode, HIGH = listen-only silent mode)",
+      "Storage temperature: max 125 °C vs 150 °C",
+      "Storage temperature: min -40 °C vs -55 °C"
+    ],
+    "packages": [
+      "PDIP/SOIC",
+      "8-Pin SOIC"
+    ],
+    "labelledAt": "2026-12-17T22:36:05.716Z"
+  },
+  {
+    "anchor": "MCP2562-E/SN",
+    "anchorMpn": "MCP2562-E/SN",
+    "lcsc": "C367380",
+    "mpn": "NCV7342D10R2G",
+    "sameFamily": false,
+    "verdict": "not-compatible",
+    "errors": [
+      "pin 5: VIO (power) vs VSPLIT (signal)"
+    ],
+    "warnings": [],
+    "packages": [
+      "SOIC-8",
+      "SOIC-8"
+    ],
+    "labelledAt": "2026-12-17T22:36:28.912Z"
+  },
+  {
+    "anchor": "MCP2562-E/SN",
+    "anchorMpn": "MCP2562-E/SN",
+    "lcsc": "C520388",
+    "mpn": "TJA1044T/1Z",
+    "sameFamily": false,
+    "verdict": "not-compatible",
+    "errors": [
+      "pin 5: VIO (power) vs n.c. (nc)"
+    ],
+    "warnings": [],
+    "packages": [
+      "SOIC-8",
+      "SO8"
+    ],
+    "labelledAt": "2026-12-17T22:36:48.228Z"
+  },
+  {
+    "anchor": "MCP2562-E/SN",
+    "anchorMpn": "MCP2562-E/SN",
+    "lcsc": "C2671440",
+    "mpn": "SN65HVDA540QDR",
+    "sameFamily": false,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [],
+    "packages": [
+      "SOIC-8",
+      "D (SOIC-8)"
+    ],
+    "labelledAt": "2026-12-17T22:37:01.205Z"
+  },
+  {
+    "anchor": "W25Q32JVSSIQ",
+    "anchorMpn": "W25Q32JVSSIQ",
+    "lcsc": "C5144837",
+    "mpn": "XT25F32FSSIGU",
+    "sameFamily": false,
+    "verdict": "pin-compatible",
+    "errors": [],
+    "warnings": [
+      "pin 2: DO (IO1) vs SO(IO1): same role, check the function (Data Output (Data Input Output 1) / Data Output (Data Input Output 1))",
+      "pin 5: DI (IO0) vs SI(IO0): same role, check the function (Data Input (Data Input Output 0) / Data Input (Data Input Output 0))",
+      "pin 6: CLK vs SCLK: same role, check the function (Serial Clock Input / Serial Clock Input)",
+      "Supply Voltage (VCC): max 4 V vs 4.6 V",
+      "Supply Voltage (VCC): min -0.5 V vs -0.6 V"
+    ],
+    "packages": [
+      "SOIC-8 150/208-mil & VSOP-8 208-mil (Package Code SN/SS/ST)",
+      "SOP8 208mil"
+    ],
+    "labelledAt": "2026-12-17T22:37:38.891Z"
+  },
+  {
+    "anchor": "W25Q32JVSSIQ",
+    "anchorMpn": "W25Q32JVSSIQ",
+    "lcsc": "C318845",
+    "mpn": "GD25Q32CSIGR",
+    "sameFamily": false,
+    "verdict": "pin-compatible",
+    "errors": [],
+    "warnings": [
+      "pin 2: DO (IO1) vs SO (IO1): same role, check the function (Data Output (Data Input Output 1) / Data Output (Data Input Output 1))",
+      "pin 5: DI (IO0) vs SI (IO0): same role, check the function (Data Input (Data Input Output 0) / Data Input (Data Input Output 0))",
+      "pin 6: CLK vs SCLK: same role, check the function (Serial Clock Input / Serial Clock Input)",
+      "Supply Voltage (VCC): max 4 V vs 4.6 V"
+    ],
+    "packages": [
+      "SOIC-8 150/208-mil & VSOP-8 208-mil (Package Code SN/SS/ST)",
+      "8-LEAD SOP/VSOP/DIP"
+    ],
+    "labelledAt": "2026-12-17T22:37:48.986Z"
+  },
+  {
+    "anchor": "AT24C02C-SSHM-T",
+    "anchorMpn": "AT24C02C-SSHM-T",
+    "lcsc": "C19626881",
+    "mpn": "FM24C02F-SO-T-G",
+    "sameFamily": false,
+    "verdict": "pin-compatible",
+    "errors": [],
+    "warnings": [
+      "Voltage on any pin with respect to ground: min -0.5 V vs -1 V"
+    ],
+    "packages": [
+      "8-lead PDIP",
+      "SOP8"
+    ],
+    "labelledAt": "2026-12-17T22:38:35.964Z"
+  },
+  {
+    "anchor": "W25Q32JVSSIQ",
+    "anchorMpn": "W25Q32JVSSIQ",
+    "lcsc": "C190802",
+    "mpn": "MX25L3233FM2I-08G",
+    "sameFamily": false,
+    "verdict": "drop-in",
+    "errors": [],
+    "warnings": [
+      "pin 2: DO (IO1) vs SO/SIO1: same role, check the function (Data Output (Data Input Output 1) / Serial data output / SIO1 in 2x/4x I/O mode)",
+      "pin 5: DI (IO0) vs SI/SIO0: same role, check the function (Data Input (Data Input Output 0) / Serial data input / SIO0 in 2x/4x I/O mode)",
+      "pin 6: CLK vs SCLK: same role, check the function (Serial Clock Input / Clock input)"
+    ],
+    "packages": [
+      "SOIC-8 150/208-mil & VSOP-8 208-mil (Package Code SN/SS/ST)",
+      "8-PIN SOP (150mil)"
+    ],
+    "labelledAt": "2026-12-17T22:38:36.688Z"
   }
 ]

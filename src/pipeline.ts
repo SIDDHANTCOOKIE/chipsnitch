@@ -232,6 +232,26 @@ export interface Comparison {
 
 const PAD_NUMBER = /^(EP|E?PAD\d*|TAB|SLUG|THERMAL\w*)$/i;
 
+const NEG_SUPPLY = /^(V-|VEE|VSS|VNEG|-VS|V_?MINUS|AGND|DGND|GND)$/i;
+
+/**
+ * Role differences that are usually harmless, or the reason they are not an error:
+ * - ground vs a negative supply (an op-amp's pin 4 is "GND" in one datasheet, "VEE" in another);
+ * - a pin A leaves unconnected where B has an output: B drives a pad nothing is wired to.
+ * An input on B where A has NC stays an error: it would float.
+ */
+export function softRoleDifference(p: Pin, q: Pin): string | undefined {
+  const roles = new Set([p.role, q.role]);
+  if (roles.has('gnd') && roles.has('power') && NEG_SUPPLY.test(p.name.trim()) && NEG_SUPPLY.test(q.name.trim())) {
+    return 'ground in one datasheet, negative supply in the other: the same pin in single-supply use';
+  }
+  const [nc, other] = p.role === 'nc' ? [p, q] : q.role === 'nc' ? [q, p] : [undefined, undefined];
+  if (nc && other && other.role === 'signal' && (other.type === 'output' || other.type === 'open_drain')) {
+    return `${other.name} is an output on a pin the other part leaves unconnected; fine if that pad is unconnected`;
+  }
+  return undefined;
+}
+
 /** The numbered pin a tab or exposed pad is tied to (same role and name), if any. */
 export function tiedPin(pad: Pin, pins: Pin[]): Pin | undefined {
   if (!PAD_NUMBER.test(pad.number.trim())) return undefined;
@@ -268,6 +288,10 @@ export async function compare(inputA: string, inputB: string, opts: Options & { 
   // net, not an extra pin: ignore it when the other datasheet doesn't list it separately.
   const pinsA = dropTiedPads(allA, allB, a.mpn, b.mpn, findings);
   const pinsB = dropTiedPads(allB, allA, b.mpn, a.mpn, findings);
+  if (!allA.length || !allB.length) {
+    const [who, pkg] = !allA.length ? [a.mpn, pa] : [b.mpn, pb];
+    throw new Error(`cannot compare: ${who} has no pins for package ${pkg ?? '(none)'}; pass --package`);
+  }
   const countA = new Set(pinsA.flatMap((p) => expandNumbers(p.number))).size;
   const mapB = new Map<string, Pin>();
   for (const p of pinsB) for (const n of expandNumbers(p.number)) mapB.set(n.toUpperCase(), p);
@@ -281,6 +305,8 @@ export async function compare(inputA: string, inputB: string, opts: Options & { 
       if (!q) {
         pinMismatch = true;
         findings.push({ severity: 'error', code: 'pin-missing', message: `pin ${n} (${p.name}) has no counterpart in ${b.mpn}` });
+      } else if (q.role !== p.role && softRoleDifference(p, q)) {
+        findings.push({ severity: 'warning', code: 'pin-role-soft', message: `pin ${n}: ${p.name} (${p.role}) vs ${q.name} (${q.role}): ${softRoleDifference(p, q)}` });
       } else if (q.role !== p.role) {
         pinMismatch = true;
         findings.push({ severity: 'error', code: 'pin-role', message: `pin ${n}: ${p.name} (${p.role}) vs ${q.name} (${q.role})` });
