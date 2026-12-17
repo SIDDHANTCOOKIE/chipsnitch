@@ -73,7 +73,7 @@
   <g>
     <animateTransform attributeName="transform" type="translate" values="0 0; 0 -6; 0 0" dur="2.4s" repeatCount="indefinite"/>
 
-    <!-- antenna = pin 3 (swapped) -->
+    <!-- antenna = standard pad 3, which UMW's datasheet calls pin 2 -->
     <circle cx="300" cy="88" r="36" fill="url(#glow)">
       <animate attributeName="r" values="26;42;26" dur="1.6s" repeatCount="indefinite"/>
     </circle>
@@ -121,16 +121,16 @@
   <g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
     <rect x="380" y="28" width="236" height="70" rx="22" fill="#fffdf5"/>
     <path d="M404 96 l-8 22 30 -22z" fill="#fffdf5"/>
-    <text x="498" y="58" text-anchor="middle" font-size="18" font-weight="800" fill="#1a2a23">psst… pins 2 &amp; 3</text>
-    <text x="498" y="82" text-anchor="middle" font-size="16" font-weight="600" fill="#e0405f">are swapped! ✗</text>
+    <text x="498" y="58" text-anchor="middle" font-size="18" font-weight="800" fill="#1a2a23">psst… my datasheet</text>
+    <text x="498" y="82" text-anchor="middle" font-size="16" font-weight="600" fill="#e0405f">numbers my pins funny!</text>
   </g>
 
   <!-- pin tags -->
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">
     <rect x="166" y="366" width="96" height="26" rx="13" fill="#123527" stroke="#2c6b4e"/>
     <text x="214" y="384" text-anchor="middle" fill="#8dffc8">1 GND ✓</text>
-    <rect x="298" y="366" width="166" height="26" rx="13" fill="#3a1520" stroke="#7a2a3d"/>
-    <text x="381" y="384" text-anchor="middle" fill="#ff9db0">2 VOUT? it's VIN</text>
+    <rect x="290" y="366" width="182" height="26" rx="13" fill="#3a1520" stroke="#7a2a3d"/>
+    <text x="381" y="384" text-anchor="middle" fill="#ff9db0">pad 2 · datasheet: "3"</text>
   </g>
 
   <!-- text -->

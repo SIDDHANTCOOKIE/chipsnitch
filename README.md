@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.svg" alt="chipsnitch: it snitches on wrong pins" width="100%"></p>
 
+<p align="center"><a href="https://www.npmjs.com/package/chipsnitch"><img src="https://img.shields.io/npm/v/chipsnitch" alt="npm"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="Apache-2.0"></a> <a href="https://github.com/sponsors/SIDDHANTCOOKIE"><img src="https://img.shields.io/badge/sponsor-%E2%9D%A4-ea4aaa?logo=githubsponsors" alt="Sponsor"></a></p>
+
 # chipsnitch
 
 **It snitches on wrong pins.** Give it a part number. chipsnitch finds the datasheet, extracts the pinout and ratings with an LLM, and then checks every fact. Each pin and limit carries a page number and a verbatim quote, and chipsnitch re-finds that quote in the PDF without a model. Facts it can't prove are flagged.
@@ -60,7 +62,7 @@ The answer key is KiCad's official symbol library, which humans maintain and rev
 
 The interesting results are where KiCad and the datasheet disagree:
 
-- **The XC6206P332MR that LCSC sells (UMW-made, C347376) has input and output swapped** compared with the Torex original that KiCad's symbol follows. Lay out the board with the KiCad symbol, assemble it with LCSC's part, and the regulator goes in backwards. chipsnitch reads the pinout from the datasheet you'll actually buy against. It also flagged those pins `pin-number-unproven`, because the pinout comes from a drawing, not a table.
+- **The XC6206P332MR that LCSC sells (UMW-made, C347376) numbers its pins differently from the standard SOT-23 footprint.** UMW's drawing calls the top lead (Input) pin 2 and the bottom-right lead (Output) pin 3. KiCad's symbol and every standard SOT-23 footprint call them 3 and 2. The leads are physically in the same places, so a board built with KiCad's symbol and footprint works. But a symbol made from UMW's pin numbers, placed on a standard footprint, puts the regulator in backwards. chipsnitch reported the mismatch and flagged those pins `pin-number-unproven`, because they came from a drawing rather than a pin table. It can't yet tell a renumbered drawing from a real swap, so a human should look at the figure.
 - **CH340C pin 8** is a modem output (`OUT#`) in WCH's current pin table; KiCad marks it NC.
 - **L7805** shows its pinout only as a drawing, and no pins came out. Verification reported that as an error with confidence 0, rather than returning something wrong.
 
@@ -140,5 +142,9 @@ npm install
 npm test                          # offline unit tests + smoke tests of the CLI and MCP server
 npx tsx scripts/offline-e2e.ts    # real datasheet and KiCad symbol, hand-written extraction, no model
 ```
+
+## Sponsor
+
+chipsnitch is free and open source, built and maintained by one person. If it saved you a board respin, or you'd like to see OCR for scanned datasheets, footprint checks and KiCad symbol generation sooner, you can [sponsor it on GitHub](https://github.com/sponsors/SIDDHANTCOOKIE).
 
 License: Apache-2.0

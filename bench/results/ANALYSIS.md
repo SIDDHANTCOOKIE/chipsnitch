@@ -28,9 +28,12 @@ The parts are regulators, USB-UART bridges, RS-232/485 and CAN transceivers, MCU
 
 | Part | Pin | Datasheet (chipsnitch) | KiCad | Notes |
 |---|---|---|---|---|
-| **XC6206P332MR** (UMW, LCSC C347376) | 2, 3 | **2 = Input, 3 = Output** | 2 = VO, 3 = VI | LCSC sells a UMW-made XC6206 under this MPN. Its datasheet (page 1 drawing) swaps input and output relative to Torex's original, which the KiCad symbol follows. Build with the KiCad symbol and this part, and the regulator goes in backwards. chipsnitch also flagged these pins `pin-number-unproven`, because they come from a drawing, not a table. |
 | **CH340C** | 8 | OUT# (modem output; TNOW/DTR# on newer lots) | NC | The SOP16 column of WCH's pin table puts OUT# on pin 8, and page 2 describes using pin 8. |
 | LIS3DH | 10 | RES, "connect to GND" | GND | The same instruction under a different name. |
+
+### Datasheet numbering that differs from the standard footprint
+
+- **XC6206P332MR** (UMW, LCSC C347376), pins 2 and 3. chipsnitch read **2 = Input, 3 = Output** from UMW's page 1 drawing; KiCad has 2 = VO, 3 = VI. The positions in the drawing show what is going on: UMW labels the **top** lead "2" (Input) and the bottom-right lead "3" (Output), while every standard SOT-23 footprint numbers the top pad 3 and the bottom-right pad 2. So the leads are physically where KiCad expects them, and a board built from KiCad's symbol and footprint works. The numbering is the trap: a symbol made from UMW's pin numbers, on a standard footprint, would put the regulator in backwards. An earlier version of this analysis called it a real input/output swap; that was wrong. chipsnitch flagged these pins `pin-number-unproven` because they came from a drawing, and it can't yet tell a renumbered drawing from a real swap.
 
 ### Vendor naming schemes: same pins, different names (counted as misses in the strict score)
 
