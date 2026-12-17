@@ -36,7 +36,8 @@ The existing fixes are static. KiCad libraries and distributor databases only co
 
 - **Any part, on demand.** Give it an MPN, an LCSC code, a URL or a PDF. It resolves, downloads, extracts and caches, with no database to maintain.
 - **Every fact is proven.** Each pin and rating cites `page + verbatim quote`, and chipsnitch re-finds the quote in the PDF text. It also checks the pin set against the package (8 pins, plus the exposed pad, for an SOIC-8 with a thermal pad) and, if you ask, against a KiCad symbol. You get a confidence score and a list of findings. Verification never calls a model, so anyone can re-run it.
-- **Can you buy it?** `chipsnitch stock` gives live stock, price breaks, lifecycle, JLCPCB basic or extended class, and LCSC's alternates. The alternates come unchecked, so pipe them into `compare` before trusting any of them.
+- **Can you buy it, and what if you can't?** `chipsnitch stock` gives live stock, price breaks, lifecycle and JLCPCB basic or extended class. `chipsnitch swap` takes LCSC's listed alternates and runs `compare` on each one, so you get the drop-ins first and the look-alikes marked. `chipsnitch bom` checks a whole BOM for stock and lifecycle, with no model call, so it can run on every pull request.
+- **Does the footprint fit?** `chipsnitch check-footprint` compares a KiCad footprint's pads with the datasheet's pins: a missing pin, an extra pad or a missing exposed pad routes cleanly and passes DRC, and this catches it.
 - **Ask it anything.** For example: *what's the max voltage on ENA, and what happens if it floats?* It answers only from the datasheet and quotes it.
 
 ```
@@ -84,9 +85,21 @@ chipsnitch ask <part> "question"
 chipsnitch check-symbol <part> Library:Symbol     # or path/to/lib.kicad_sym:Symbol
 chipsnitch compare <partA> <partB>                # drop-in | pin-compatible | not-compatible
 chipsnitch stock <part>                           # stock, price breaks, lifecycle, alternates (no model)
+chipsnitch swap <part>                            # LCSC's alternates, each checked with compare, drop-ins first
+chipsnitch bom bom.csv --boards 50                # stock + lifecycle for every BOM line (no model)
+chipsnitch check-footprint <part> Library:Footprint   # or path/to/fp.kicad_mod
 chipsnitch text <part> --pages 3,4                # datasheet text with page markers, no model
 ```
-`<part>` can be an MPN (`TPS5430DDAR`), an LCSC code (`C9864`), a datasheet URL, or a PDF path. Exit codes make it a CI gate: `check-symbol` and `compare` exit 1 on a mismatch, and `get --min-confidence 0.9` exits 2 below that confidence.
+`<part>` can be an MPN (`TPS5430DDAR`), an LCSC code (`C9864`), a datasheet URL, or a PDF path. Exit codes make it a CI gate: `check-symbol`, `check-footprint` and `compare` exit 1 on a mismatch, `bom` exits 1 when a line is short or not in normal production, and `get --min-confidence 0.9` exits 2 below that confidence.
+
+**GitHub Action** (BOM check on every pull request)
+```yaml
+- uses: SIDDHANTCOOKIE/chipsnitch@main
+  with:
+    bom: hardware/bom.csv
+    boards: 50
+```
+It writes the table to the job summary and fails the job when a line is short or not in normal production.
 
 **MCP server** (Claude Code, Cursor, Claude Desktop, any MCP host)
 ```
@@ -133,7 +146,8 @@ By default chipsnitch uses an API credential if one exists, and the `claude` CLI
 ## Limits
 
 - Part lookup goes through LCSC's catalog. Parts LCSC doesn't sell need a URL or a PDF.
-- Scanned datasheets with no text layer are rejected; there is no OCR yet.
+- Scanned datasheets are read with OCR (tesseract.js, one page at a time). OCR can misread, so those records carry an `ocr-text` warning: check pin numbers against the PDF.
+- `check-footprint` compares pad numbers, not pad size, pitch or position.
 - Extraction is an LLM call. Verification catches bad quotes, wrong pin counts, and pins whose number the quote doesn't prove (pinouts read off drawings). It can't catch a model that misreads a pin-table row and still quotes it correctly; `check-symbol` is the cross-check for that.
 - Stock and prices come from LCSC only, and there's no parametric search across parts yet.
 
