@@ -33,7 +33,7 @@ describe('MCP door', () => {
     const client = new Client({ name: 'test', version: '0' });
     await client.connect(b);
     const { tools } = await client.listTools();
-    expect(tools.map((t) => t.name).sort()).toEqual(['ask_datasheet', 'check_symbol', 'compare_parts', 'datasheet_text', 'get_part', 'part_availability']);
+    expect(tools.map((t) => t.name).sort()).toEqual(['ask_datasheet', 'check_symbol', 'compare_parts', 'datasheet_text', 'find_replacements', 'get_part', 'part_availability']);
     await client.close();
   });
 });

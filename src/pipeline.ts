@@ -4,6 +4,7 @@ import path from 'node:path';
 import { Answer, Extraction, type AnswerRecord, type Finding, type PartRecord, type Pin, type SourceInfo } from './schema.js';
 import { resolvePart, type Resolved } from './resolve.js';
 import { downloadPdf, sha256 } from './fetch.js';
+import { ocrPdf } from './ocr.js';
 import { fromCompanionText, pdfToText, renderPages, selectPages, toCompanionText, type PdfText } from './pdf.js';
 import { cacheRoot, partPaths, readJson, writeAtomic, type PartPaths } from './cache.js';
 import { makeProvider, type Provider, type ProviderName } from './extract/index.js';
@@ -21,6 +22,8 @@ export interface Options {
   refresh?: boolean;
   /** Cache root (default: $CHIPSNITCH_CACHE or the platform cache dir). */
   cacheDir?: string;
+  /** OCR scanned datasheets (default true). */
+  ocr?: boolean;
 }
 
 export interface Prepared {
@@ -31,7 +34,7 @@ export interface Prepared {
 }
 
 /** Resolve, download and text-extract a datasheet. No model involved; results are cached. */
-export async function fetchDatasheet(input: string, opts: Pick<Options, 'cacheDir'> = {}): Promise<Prepared> {
+export async function fetchDatasheet(input: string, opts: Pick<Options, 'cacheDir' | 'ocr'> = {}): Promise<Prepared> {
   const resolved = await resolvePart(input);
   const paths = partPaths(resolved.key, opts.cacheDir ?? cacheRoot());
   if (!existsSync(paths.pdf)) {
@@ -43,12 +46,23 @@ export async function fetchDatasheet(input: string, opts: Pick<Options, 'cacheDi
   const buf = await readFile(paths.pdf);
   const hash = sha256(buf);
   let text: PdfText;
-  const cachedHash = await readJson<{ sha256: string }>(`${paths.text}.meta.json`);
-  if (existsSync(paths.text) && cachedHash?.sha256 === hash) text = fromCompanionText(await readFile(paths.text, 'utf8'));
-  else {
+  const cachedHash = await readJson<{ sha256: string; ocr?: boolean }>(`${paths.text}.meta.json`);
+  let ocr = false;
+  const hasText = (t: PdfText) => t.pages.some((p) => p.trim().length > 50);
+  const cached = existsSync(paths.text) && cachedHash?.sha256 === hash ? fromCompanionText(await readFile(paths.text, 'utf8')) : null;
+  // A cached empty text (a scan seen before OCR existed) is read again, with OCR this time.
+  if (cached && (hasText(cached) || cachedHash?.ocr || opts.ocr === false)) {
+    text = cached;
+    ocr = cachedHash?.ocr === true;
+  } else {
     text = await pdfToText(paths.pdf);
+    // No text layer: a scan. Read the page images instead (slower, weaker evidence).
+    if (!hasText(text) && opts.ocr !== false) {
+      text = await ocrPdf(paths.pdf);
+      ocr = true;
+    }
     await writeAtomic(paths.text, toCompanionText(text));
-    await writeAtomic(`${paths.text}.meta.json`, JSON.stringify({ sha256: hash }));
+    await writeAtomic(`${paths.text}.meta.json`, JSON.stringify({ sha256: hash, ...(ocr ? { ocr: true } : {}) }));
   }
   const source: SourceInfo = {
     input,
@@ -56,15 +70,22 @@ export async function fetchDatasheet(input: string, opts: Pick<Options, 'cacheDi
     textPath: paths.text,
     sha256: hash,
     pages: text.pages.length,
+    ...(ocr ? { textSource: 'ocr' as const } : {}),
     ...(resolved.url ? { url: resolved.url } : {}),
     ...(resolved.lcsc ? { lcsc: resolved.lcsc } : {}),
     ...(resolved.package ? { supplierPackage: resolved.package } : {}),
     ...(resolved.manufacturer ? { supplierManufacturer: resolved.manufacturer } : {}),
   };
   if (!text.pages.some((p) => p.trim().length > 50)) {
-    throw new Error(`the datasheet PDF has no text layer (scanned?). chipsnitch needs selectable text: ${paths.pdf}`);
+    throw new Error(`the datasheet PDF has no readable text${ocr ? ', even with OCR' : ' (scanned?)'}: ${paths.pdf}`);
   }
   return { resolved, paths, text, source };
+}
+
+/** Quotes matched against OCR text are weaker evidence: say so on the record. */
+function withOcrNote<V extends { findings: Finding[] }>(v: V, source: SourceInfo): V {
+  if (source.textSource !== 'ocr') return v;
+  return { ...v, findings: [{ severity: 'warning', code: 'ocr-text', message: 'the datasheet is a scan: its text was read with OCR, so a quote can match a misread. Check pin numbers against the PDF.' }, ...v.findings] };
 }
 
 function providerOf(opts: Options): Provider {
@@ -80,7 +101,7 @@ export async function getPart(input: string, opts: Options = {}): Promise<PartRe
   if (!opts.refresh && cached && known && cached.source.sha256 === prep.source.sha256) {
     // Verification is deterministic and cheap: re-run it so cached records get newer checks.
     const { schema: _old, verification: _v, ...facts } = cached;
-    return { schema: 'chipsnitch/part@1', ...facts, verification: verifyExtraction(facts, prep.text.pages, prep.resolved.package) };
+    return { schema: 'chipsnitch/part@1', ...facts, verification: withOcrNote(verifyExtraction(facts, prep.text.pages, prep.resolved.package), prep.source) };
   }
 
   const provider = providerOf(opts);
@@ -91,7 +112,7 @@ export async function getPart(input: string, opts: Options = {}): Promise<PartRe
     datasheet: { text: renderPages(prep.text, pages), pdfPath: prep.paths.pdf, pageCount: prep.text.pages.length },
     schema: Extraction,
   });
-  const verification = verifyExtraction(extraction, prep.text.pages, prep.resolved.package);
+  const verification = withOcrNote(verifyExtraction(extraction, prep.text.pages, prep.resolved.package), prep.source);
   const record: PartRecord = {
     schema: 'chipsnitch/part@1',
     ...extraction,

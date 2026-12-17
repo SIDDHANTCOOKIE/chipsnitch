@@ -5,6 +5,7 @@ import { ask, checkSymbol, compare, fetchDatasheet, getPart, pickPackage, type O
 import { renderPages, selectPages } from './pdf.js';
 import type { PartRecord } from './schema.js';
 import { availability } from './sourcing.js';
+import { swap } from './swap.js';
 
 const VERSION = '0.1.0';
 
@@ -60,6 +61,14 @@ export function buildServer(opts: Options = {}): McpServer {
     inputSchema: { a: part, b: part, package: z.string().optional() },
   }, async ({ a, b, package: pkg }) => {
     try { return text(await compare(a, b, { ...opts, ...(pkg ? { package: pkg } : {}) })); } catch (e) { return fail(e); }
+  });
+
+  server.registerTool('find_replacements', {
+    title: 'Find a safe replacement part',
+    description: 'For an out-of-stock or unwanted part: LCSC\'s listed alternates, each compared pin by pin and by absolute maximum ratings against the original\'s datasheet, ranked drop-in first and in stock first, with stock and price. Reads each new datasheet once (slow the first time). A verdict covers pins, package size and ratings, not every electrical difference.',
+    inputSchema: { part: z.string().describe('Manufacturer part number or LCSC code (e.g. C9864)'), max: z.number().int().min(1).max(10).optional() },
+  }, async ({ part: p, max }) => {
+    try { return text(await swap(p, { ...opts, ...(max ? { max } : {}) })); } catch (e) { return fail(e); }
   });
 
   server.registerTool('part_availability', {

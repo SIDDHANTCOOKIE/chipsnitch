@@ -1,0 +1,695 @@
+[
+  {
+    "anchor": "C9864",
+    "anchorMpn": "TPS5430DDAR",
+    "lcsc": "C181270",
+    "mpn": "TPS5450QDDARQ1",
+    "sameFamily": false
+  },
+  {
+    "anchor": "C9864",
+    "anchorMpn": "TPS5430DDAR",
+    "lcsc": "C114425",
+    "mpn": "TPS5450DDAR",
+    "sameFamily": false
+  },
+  {
+    "anchor": "C9864",
+    "anchorMpn": "TPS5430DDAR",
+    "lcsc": "C39202",
+    "mpn": "RT8289GSP",
+    "sameFamily": false
+  },
+  {
+    "anchor": "TPS54302DDCR",
+    "anchorMpn": "TPS54302DDCR",
+    "lcsc": "C39062943",
+    "mpn": "TPP303080-T6TR",
+    "sameFamily": false
+  },
+  {
+    "anchor": "TPS54302DDCR",
+    "anchorMpn": "TPS54302DDCR",
+    "lcsc": "C129370",
+    "mpn": "TPS54302DDCT",
+    "sameFamily": true
+  },
+  {
+    "anchor": "AMS1117-3.3",
+    "anchorMpn": "AMS1117-3.3",
+    "lcsc": "C46614067",
+    "mpn": "MC33269MP-3.3/TR",
+    "sameFamily": false
+  },
+  {
+    "anchor": "AMS1117-3.3",
+    "anchorMpn": "AMS1117-3.3",
+    "lcsc": "C92517",
+    "mpn": "AZ1117H-3.3TRE1",
+    "sameFamily": false
+  },
+  {
+    "anchor": "AMS1117-3.3",
+    "anchorMpn": "AMS1117-3.3",
+    "lcsc": "C7502470",
+    "mpn": "GN1117-3.3V",
+    "sameFamily": false
+  },
+  {
+    "anchor": "CH340C",
+    "anchorMpn": "CH340C",
+    "lcsc": "C81010",
+    "mpn": "CH340B",
+    "sameFamily": false
+  },
+  {
+    "anchor": "ATTINY84A-SSU",
+    "anchorMpn": "ATTINY84A-SSU",
+    "lcsc": "C220597",
+    "mpn": "ATTINY84A-SSUR",
+    "sameFamily": true
+  },
+  {
+    "anchor": "ATTINY84A-SSU",
+    "anchorMpn": "ATTINY84A-SSU",
+    "lcsc": "C1340034",
+    "mpn": "ATTINY84A-SSF",
+    "sameFamily": true
+  },
+  {
+    "anchor": "ATTINY84A-SSU",
+    "anchorMpn": "ATTINY84A-SSU",
+    "lcsc": "C144239",
+    "mpn": "ATTINY84A-SSFR",
+    "sameFamily": true
+  },
+  {
+    "anchor": "STM32F103C8T6",
+    "anchorMpn": "STM32F103C8T6",
+    "lcsc": "C279569",
+    "mpn": "STM32F103CBT6TR",
+    "sameFamily": true
+  },
+  {
+    "anchor": "STM32F103C8T6",
+    "anchorMpn": "STM32F103C8T6",
+    "lcsc": "C8304",
+    "mpn": "STM32F103CBT6",
+    "sameFamily": true
+  },
+  {
+    "anchor": "STM32F103C8T6",
+    "anchorMpn": "STM32F103C8T6",
+    "lcsc": "C1121900",
+    "mpn": "STM32F103C8T7",
+    "sameFamily": true
+  },
+  {
+    "anchor": "TXS0102DCUR",
+    "anchorMpn": "TXS0102DCUR",
+    "lcsc": "C52121086",
+    "mpn": "AiPTS0102YA8.TR",
+    "sameFamily": false
+  },
+  {
+    "anchor": "TXS0102DCUR",
+    "anchorMpn": "TXS0102DCUR",
+    "lcsc": "C840107",
+    "mpn": "TCA9406DCUR",
+    "sameFamily": false
+  },
+  {
+    "anchor": "TXS0102DCUR",
+    "anchorMpn": "TXS0102DCUR",
+    "lcsc": "C2677438",
+    "mpn": "LSF0102QDCURQ1",
+    "sameFamily": false
+  },
+  {
+    "anchor": "NE555DR",
+    "anchorMpn": "NE555DR",
+    "lcsc": "C356723",
+    "mpn": "LM555M/TR",
+    "sameFamily": false
+  },
+  {
+    "anchor": "NE555DR",
+    "anchorMpn": "NE555DR",
+    "lcsc": "C128415",
+    "mpn": "NA555DR",
+    "sameFamily": false
+  },
+  {
+    "anchor": "NE555DR",
+    "anchorMpn": "NE555DR",
+    "lcsc": "C1520196",
+    "mpn": "LM555CM/NOPB",
+    "sameFamily": false
+  },
+  {
+    "anchor": "LM358DR",
+    "anchorMpn": "LM358DR",
+    "lcsc": "C84725",
+    "mpn": "LM358ADR2G",
+    "sameFamily": false
+  },
+  {
+    "anchor": "LM358DR",
+    "anchorMpn": "LM358DR",
+    "lcsc": "C18723607",
+    "mpn": "LM358BDTR(XBLW)",
+    "sameFamily": false
+  },
+  {
+    "anchor": "LM358DR",
+    "anchorMpn": "LM358DR",
+    "lcsc": "C2683129",
+    "mpn": "LM358AM/TR",
+    "sameFamily": false
+  },
+  {
+    "anchor": "MCP1700T-3302E/TT",
+    "anchorMpn": "MCP1700T-3302E/TT",
+    "lcsc": "C41399172",
+    "mpn": "HX1700-3302-ST",
+    "sameFamily": false
+  },
+  {
+    "anchor": "MCP1700T-3302E/TT",
+    "anchorMpn": "MCP1700T-3302E/TT",
+    "lcsc": "C20630462",
+    "mpn": "LW5933N23C",
+    "sameFamily": false
+  },
+  {
+    "anchor": "MCP1700T-3302E/TT",
+    "anchorMpn": "MCP1700T-3302E/TT",
+    "lcsc": "C2842389",
+    "mpn": "TPL720F33-3TR",
+    "sameFamily": false
+  },
+  {
+    "anchor": "LM2596S-5.0",
+    "anchorMpn": "LM2596S-5.0",
+    "lcsc": "C46641091",
+    "mpn": "LM2596-5.0FW05ARHQ",
+    "sameFamily": true
+  },
+  {
+    "anchor": "L7805CV",
+    "anchorMpn": "L7805CV",
+    "lcsc": "C472632",
+    "mpn": "L7805ACV-DG",
+    "sameFamily": false
+  },
+  {
+    "anchor": "L7805CV",
+    "anchorMpn": "L7805CV",
+    "lcsc": "C25503858",
+    "mpn": "L7805-1.5A",
+    "sameFamily": false
+  },
+  {
+    "anchor": "L7805CV",
+    "anchorMpn": "L7805CV",
+    "lcsc": "C42421989",
+    "mpn": "LM7805-TD",
+    "sameFamily": false
+  },
+  {
+    "anchor": "LM1117DT-3.3",
+    "anchorMpn": "LM1117DT-3.3/NOPB",
+    "lcsc": "C132629",
+    "mpn": "LD1117DT33TR",
+    "sameFamily": false
+  },
+  {
+    "anchor": "LM1117DT-3.3",
+    "anchorMpn": "LM1117DT-3.3/NOPB",
+    "lcsc": "C46614073",
+    "mpn": "MC33269DT-3.3/TR",
+    "sameFamily": false
+  },
+  {
+    "anchor": "LM1117DT-3.3",
+    "anchorMpn": "LM1117DT-3.3/NOPB",
+    "lcsc": "C5295913",
+    "mpn": "ZLDO1117QK33TC",
+    "sameFamily": false
+  },
+  {
+    "anchor": "CH340G",
+    "anchorMpn": "CH340G",
+    "lcsc": "C2844153",
+    "mpn": "CH343G",
+    "sameFamily": false
+  },
+  {
+    "anchor": "CP2102N-A02-GQFN28R",
+    "anchorMpn": "CP2102N-A02-GQFN28R",
+    "lcsc": "C5187522",
+    "mpn": "CH9102X",
+    "sameFamily": false
+  },
+  {
+    "anchor": "CP2102N-A02-GQFN28R",
+    "anchorMpn": "CP2102N-A02-GQFN28R",
+    "lcsc": "C779276",
+    "mpn": "CP2103-GMR",
+    "sameFamily": false
+  },
+  {
+    "anchor": "CP2102N-A02-GQFN28R",
+    "anchorMpn": "CP2102N-A02-GQFN28R",
+    "lcsc": "C1521573",
+    "mpn": "CP2110-F02-GM1",
+    "sameFamily": false
+  },
+  {
+    "anchor": "CP2104-F03-GMR",
+    "anchorMpn": "CP2104-F03-GMR",
+    "lcsc": "C109102",
+    "mpn": "CP2105-F01-GMR",
+    "sameFamily": false
+  },
+  {
+    "anchor": "CP2104-F03-GMR",
+    "anchorMpn": "CP2104-F03-GMR",
+    "lcsc": "C2858418",
+    "mpn": "CH9102F",
+    "sameFamily": false
+  },
+  {
+    "anchor": "CP2104-F03-GMR",
+    "anchorMpn": "CP2104-F03-GMR",
+    "lcsc": "C2678021",
+    "mpn": "CP2110-F01-GMR",
+    "sameFamily": false
+  },
+  {
+    "anchor": "MAX3232ESE+T",
+    "anchorMpn": "MAX3232ESE+T",
+    "lcsc": "C1544921",
+    "mpn": "ICL3232EIBNZ",
+    "sameFamily": false
+  },
+  {
+    "anchor": "MAX3232ESE+T",
+    "anchorMpn": "MAX3232ESE+T",
+    "lcsc": "C18198088",
+    "mpn": "COSMAX3232ID",
+    "sameFamily": false
+  },
+  {
+    "anchor": "MAX3232ESE+T",
+    "anchorMpn": "MAX3232ESE+T",
+    "lcsc": "C519088",
+    "mpn": "SP3232EIM/TR",
+    "sameFamily": false
+  },
+  {
+    "anchor": "MAX485ESA+T",
+    "anchorMpn": "MAX485ESA+T",
+    "lcsc": "C18742",
+    "mpn": "MAX490EESA+T",
+    "sameFamily": false
+  },
+  {
+    "anchor": "MAX485ESA+T",
+    "anchorMpn": "MAX485ESA+T",
+    "lcsc": "C3235130",
+    "mpn": "MAX490EESA+",
+    "sameFamily": false
+  },
+  {
+    "anchor": "MAX485ESA+T",
+    "anchorMpn": "MAX485ESA+T",
+    "lcsc": "C143503",
+    "mpn": "MAX490ESA+T",
+    "sameFamily": false
+  },
+  {
+    "anchor": "MCP2551-I/SN",
+    "anchorMpn": "MCP2551-I/SN",
+    "lcsc": "C20069081",
+    "mpn": "XL82C250",
+    "sameFamily": false
+  },
+  {
+    "anchor": "MCP2551-I/SN",
+    "anchorMpn": "MCP2551-I/SN",
+    "lcsc": "C556273",
+    "mpn": "XL2551",
+    "sameFamily": false
+  },
+  {
+    "anchor": "MCP2551-I/SN",
+    "anchorMpn": "MCP2551-I/SN",
+    "lcsc": "C20415566",
+    "mpn": "HMT1050T",
+    "sameFamily": false
+  },
+  {
+    "anchor": "MCP2562-E/SN",
+    "anchorMpn": "MCP2562-E/SN",
+    "lcsc": "C367380",
+    "mpn": "NCV7342D10R2G",
+    "sameFamily": false
+  },
+  {
+    "anchor": "MCP2562-E/SN",
+    "anchorMpn": "MCP2562-E/SN",
+    "lcsc": "C520388",
+    "mpn": "TJA1044T/1Z",
+    "sameFamily": false
+  },
+  {
+    "anchor": "MCP2562-E/SN",
+    "anchorMpn": "MCP2562-E/SN",
+    "lcsc": "C2671440",
+    "mpn": "SN65HVDA540QDR",
+    "sameFamily": false
+  },
+  {
+    "anchor": "ATMEGA328P-AU",
+    "anchorMpn": "ATMEGA328P-AU",
+    "lcsc": "C618816",
+    "mpn": "ATMEGA328P-AUR",
+    "sameFamily": true
+  },
+  {
+    "anchor": "ATMEGA328P-AU",
+    "anchorMpn": "ATMEGA328P-AU",
+    "lcsc": "C2052879",
+    "mpn": "ATMEGA328-AUR",
+    "sameFamily": true
+  },
+  {
+    "anchor": "ATMEGA328P-AU",
+    "anchorMpn": "ATMEGA328P-AU",
+    "lcsc": "C618731",
+    "mpn": "ATMEGA328-AU",
+    "sameFamily": true
+  },
+  {
+    "anchor": "ATMEGA32U4-AU",
+    "anchorMpn": "ATMEGA32U4-AU",
+    "lcsc": "C2052746",
+    "mpn": "ATMEGA32U4-AUR",
+    "sameFamily": true
+  },
+  {
+    "anchor": "ATMEGA32U4-AU",
+    "anchorMpn": "ATMEGA32U4-AU",
+    "lcsc": "C1337120",
+    "mpn": "ATMEGA32U4RC-AU",
+    "sameFamily": true
+  },
+  {
+    "anchor": "STM32F030F4P6",
+    "anchorMpn": "STM32F030F4P6",
+    "lcsc": "C89040",
+    "mpn": "STM32F030F4P6TR",
+    "sameFamily": true
+  },
+  {
+    "anchor": "STM32F030F4P6",
+    "anchorMpn": "STM32F030F4P6",
+    "lcsc": "C1340491",
+    "mpn": "STM32F031F4P6",
+    "sameFamily": true
+  },
+  {
+    "anchor": "STM32F030F4P6",
+    "anchorMpn": "STM32F030F4P6",
+    "lcsc": "C465971",
+    "mpn": "STM32F031F6P6",
+    "sameFamily": true
+  },
+  {
+    "anchor": "ATTINY85-20SU",
+    "anchorMpn": "ATTINY85-20SU",
+    "lcsc": "C2693737",
+    "mpn": "ATTINY85-20SUR",
+    "sameFamily": true
+  },
+  {
+    "anchor": "ATTINY85-20SU",
+    "anchorMpn": "ATTINY85-20SU",
+    "lcsc": "C615549",
+    "mpn": "ATTINY85-20SF",
+    "sameFamily": true
+  },
+  {
+    "anchor": "ATTINY85-20SU",
+    "anchorMpn": "ATTINY85-20SU",
+    "lcsc": "C1339831",
+    "mpn": "ATTINY85-20SH",
+    "sameFamily": true
+  },
+  {
+    "anchor": "W25Q32JVSSIQ",
+    "anchorMpn": "W25Q32JVSSIQ",
+    "lcsc": "C318845",
+    "mpn": "GD25Q32CSIGR",
+    "sameFamily": false
+  },
+  {
+    "anchor": "W25Q32JVSSIQ",
+    "anchorMpn": "W25Q32JVSSIQ",
+    "lcsc": "C5144837",
+    "mpn": "XT25F32FSSIGU",
+    "sameFamily": false
+  },
+  {
+    "anchor": "W25Q32JVSSIQ",
+    "anchorMpn": "W25Q32JVSSIQ",
+    "lcsc": "C190802",
+    "mpn": "MX25L3233FM2I-08G",
+    "sameFamily": false
+  },
+  {
+    "anchor": "AT24C02C-SSHM-T",
+    "anchorMpn": "AT24C02C-SSHM-T",
+    "lcsc": "C19626881",
+    "mpn": "FM24C02F-SO-T-G",
+    "sameFamily": false
+  },
+  {
+    "anchor": "AT24C02C-SSHM-T",
+    "anchorMpn": "AT24C02C-SSHM-T",
+    "lcsc": "C5445110",
+    "mpn": "HX24C02P",
+    "sameFamily": false
+  },
+  {
+    "anchor": "AT24C02C-SSHM-T",
+    "anchorMpn": "AT24C02C-SSHM-T",
+    "lcsc": "C2061032",
+    "mpn": "AT24MAC602-SSHM-T",
+    "sameFamily": false
+  },
+  {
+    "anchor": "LM324DR",
+    "anchorMpn": "LM324DR",
+    "lcsc": "C194286",
+    "mpn": "LM324M/TR",
+    "sameFamily": false
+  },
+  {
+    "anchor": "LM324DR",
+    "anchorMpn": "LM324DR",
+    "lcsc": "C20612520",
+    "mpn": "LM324BDTR(XBLW)",
+    "sameFamily": false
+  },
+  {
+    "anchor": "LM324DR",
+    "anchorMpn": "LM324DR",
+    "lcsc": "C22447444",
+    "mpn": "LM324SR",
+    "sameFamily": false
+  },
+  {
+    "anchor": "MCP6002T-I/SN",
+    "anchorMpn": "MCP6002T-I/SN",
+    "lcsc": "C116706",
+    "mpn": "MCP6002-I/SN",
+    "sameFamily": true
+  },
+  {
+    "anchor": "MCP6002T-I/SN",
+    "anchorMpn": "MCP6002T-I/SN",
+    "lcsc": "C32713107",
+    "mpn": "MCP6002T-E/SN(UMW)",
+    "sameFamily": true
+  },
+  {
+    "anchor": "MCP6002T-I/SN",
+    "anchorMpn": "MCP6002T-I/SN",
+    "lcsc": "C5224674",
+    "mpn": "MCP6002T-I/SNVAO",
+    "sameFamily": true
+  },
+  {
+    "anchor": "TL072CDR",
+    "anchorMpn": "TL072CDR",
+    "lcsc": "C1346149",
+    "mpn": "TL072CD",
+    "sameFamily": true
+  },
+  {
+    "anchor": "MCP4725A0T-E/CH",
+    "anchorMpn": "MCP4725A0T-E/CH",
+    "lcsc": "C623440",
+    "mpn": "MCP4725A3T-E/CH",
+    "sameFamily": true
+  },
+  {
+    "anchor": "MCP4725A0T-E/CH",
+    "anchorMpn": "MCP4725A0T-E/CH",
+    "lcsc": "C61423",
+    "mpn": "MCP4725A1T-E/CH",
+    "sameFamily": true
+  },
+  {
+    "anchor": "MCP4725A0T-E/CH",
+    "anchorMpn": "MCP4725A0T-E/CH",
+    "lcsc": "C623442",
+    "mpn": "MCP4726A1T-E/CH",
+    "sameFamily": true
+  },
+  {
+    "anchor": "MMBT3904",
+    "anchorMpn": "MMBT3904-1AM(RANGE:100-300)",
+    "lcsc": "C41371418",
+    "mpn": "MMBT5551-E",
+    "sameFamily": false
+  },
+  {
+    "anchor": "MMBT3904",
+    "anchorMpn": "MMBT3904-1AM(RANGE:100-300)",
+    "lcsc": "C364315",
+    "mpn": "MMBT2222A",
+    "sameFamily": false
+  },
+  {
+    "anchor": "MMBT3904",
+    "anchorMpn": "MMBT3904-1AM(RANGE:100-300)",
+    "lcsc": "C408396",
+    "mpn": "MMBT5551",
+    "sameFamily": false
+  },
+  {
+    "anchor": "DRV8833PWPR",
+    "anchorMpn": "DRV8833PWPR",
+    "lcsc": "C22391191",
+    "mpn": "HTD9801TSH",
+    "sameFamily": false
+  },
+  {
+    "anchor": "DRV8833PWPR",
+    "anchorMpn": "DRV8833PWPR",
+    "lcsc": "C22391192",
+    "mpn": "HTD9810TPH",
+    "sameFamily": false
+  },
+  {
+    "anchor": "DRV8833PWPR",
+    "anchorMpn": "DRV8833PWPR",
+    "lcsc": "C2848981",
+    "mpn": "HT8835ARDZ",
+    "sameFamily": false
+  },
+  {
+    "anchor": "ULN2003ADR",
+    "anchorMpn": "ULN2003ADR",
+    "lcsc": "C155642",
+    "mpn": "ULQ2003D1013TR",
+    "sameFamily": false
+  },
+  {
+    "anchor": "ULN2003ADR",
+    "anchorMpn": "ULN2003ADR",
+    "lcsc": "C194177",
+    "mpn": "ULQ2003D1013TRY",
+    "sameFamily": false
+  },
+  {
+    "anchor": "ULN2003ADR",
+    "anchorMpn": "ULN2003ADR",
+    "lcsc": "C164882",
+    "mpn": "ULN2004D1013TR",
+    "sameFamily": true
+  },
+  {
+    "anchor": "TB6612FNG",
+    "anchorMpn": "TB6612FNG(O,C,8,EL",
+    "lcsc": "C141517",
+    "mpn": "TB6612FNG(O,C,8,EL",
+    "sameFamily": true
+  },
+  {
+    "anchor": "PCF8563T",
+    "anchorMpn": "PCF8563T/5,518",
+    "lcsc": "C7525369",
+    "mpn": "BM85163ESA",
+    "sameFamily": false
+  },
+  {
+    "anchor": "PCF8563T",
+    "anchorMpn": "PCF8563T/5,518",
+    "lcsc": "C55213774",
+    "mpn": "PCF8563T/5,518-TUDI",
+    "sameFamily": true
+  },
+  {
+    "anchor": "PCF8563T",
+    "anchorMpn": "PCF8563T/5,518",
+    "lcsc": "C47355706",
+    "mpn": "PCF8563-DW",
+    "sameFamily": true
+  },
+  {
+    "anchor": "LM393DR",
+    "anchorMpn": "LM393DR",
+    "lcsc": "C111034",
+    "mpn": "EG393",
+    "sameFamily": false
+  },
+  {
+    "anchor": "LM393DR",
+    "anchorMpn": "LM393DR",
+    "lcsc": "C25503982",
+    "mpn": "LM393SR",
+    "sameFamily": false
+  },
+  {
+    "anchor": "LM393DR",
+    "anchorMpn": "LM393DR",
+    "lcsc": "C2688472",
+    "mpn": "LM393AM/TR",
+    "sameFamily": false
+  },
+  {
+    "anchor": "MAX7219CWG",
+    "anchorMpn": "MAX7219CWG+T",
+    "lcsc": "C2834487",
+    "mpn": "HT7219ARWZ",
+    "sameFamily": false
+  },
+  {
+    "anchor": "MAX7219CWG",
+    "anchorMpn": "MAX7219CWG+T",
+    "lcsc": "C5145464",
+    "mpn": "HX7219CDWRG",
+    "sameFamily": false
+  },
+  {
+    "anchor": "MAX7219CWG",
+    "anchorMpn": "MAX7219CWG+T",
+    "lcsc": "C1524040",
+    "mpn": "MAX7219CWG+",
+    "sameFamily": true
+  }
+]

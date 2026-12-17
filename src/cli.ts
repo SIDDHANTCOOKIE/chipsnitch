@@ -5,6 +5,9 @@ import { ask, checkSymbol, compare, exportDatasheet, fetchDatasheet, getPart, pi
 import { toCopperheadPinout } from './export/copperhead.js';
 import { answerToMarkdown, availabilityToMarkdown, comparisonToMarkdown, partToMarkdown, symbolCheckToMarkdown } from './export/markdown.js';
 import { availability } from './sourcing.js';
+import { swap, swapToMarkdown } from './swap.js';
+import { createRequire } from 'node:module';
+const { version } = createRequire(import.meta.url)('../package.json') as { version: string };
 import { renderPages, selectPages } from './pdf.js';
 import { cacheRoot } from './cache.js';
 
@@ -17,6 +20,7 @@ Usage:
                                        <sym> = Library:Symbol | file.kicad_sym[:Symbol]
   chipsnitch compare <partA> <partB>     is B a drop-in replacement for A?
   chipsnitch stock <part>                stock, price breaks, lifecycle, alternates (no model)
+  chipsnitch swap <part> [--max 5]       find a replacement: LCSC's alternates, each checked pin by pin
   chipsnitch text <part> [--pages 3,4]   datasheet text with page markers (no model)
   chipsnitch mcp                         run as an MCP server over stdio
   chipsnitch cache                       print the cache directory
@@ -33,7 +37,7 @@ Options:
   --min-confidence <0..1>       exit 2 if the record's confidence is below this
   --cache <dir>                 cache directory (default: ${cacheRoot()})
 
-Exit codes: 0 ok, 1 error, failed check or out of stock, 2 below --min-confidence.`;
+Exit codes: 0 ok, 1 error, failed check, out of stock or no in-stock drop-in (swap), 2 below --min-confidence.`;
 
 async function main(argv: string[]): Promise<number> {
   const { values, positionals } = parseArgs({
@@ -49,12 +53,13 @@ async function main(argv: string[]): Promise<number> {
       pages: { type: 'string' },
       'min-confidence': { type: 'string' },
       cache: { type: 'string' },
+      max: { type: 'string' },
       help: { type: 'boolean', short: 'h' },
       version: { type: 'boolean', short: 'v' },
     },
   });
   const [cmd, ...args] = positionals;
-  if (values.version) { console.log('0.1.0'); return 0; }
+  if (values.version) { console.log(version); return 0; }
   if (values.help || !cmd) { console.log(HELP); return cmd || values.help ? 0 : 1; }
 
   const opts: Options = {
@@ -107,6 +112,12 @@ async function main(argv: string[]): Promise<number> {
       const a = await availability(args[0]!);
       print(availabilityToMarkdown(a), a);
       return a.stock > 0 ? 0 : 1;
+    }
+    case 'swap': {
+      need(1, 'swap <MPN | LCSC code> [--max 5]');
+      const r = await swap(args[0]!, { ...opts, max: Number(values.max) || 5 });
+      print(swapToMarkdown(r), r);
+      return r.candidates.some((c) => c.verdict === 'drop-in' && (c.stock ?? 0) > 0) ? 0 : 1;
     }
     case 'text': {
       need(1, 'text <part> [--pages 3,4]');

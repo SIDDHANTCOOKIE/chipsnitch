@@ -13,4 +13,6 @@ export type { CopperheadPinout } from './export/copperhead.js';
 export { partToMarkdown, answerToMarkdown, symbolCheckToMarkdown, comparisonToMarkdown, availabilityToMarkdown } from './export/markdown.js';
 export { availability } from './sourcing.js';
 export type { Availability } from './sourcing.js';
+export { swap, swapToMarkdown, rankCandidates } from './swap.js';
+export type { SwapResult, SwapCandidate } from './swap.js';
 export { cacheRoot } from './cache.js';

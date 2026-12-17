@@ -104,6 +104,8 @@ export interface SourceInfo {
   textPath: string;
   sha256: string;
   pages: number;
+  /** 'ocr' when the PDF had no text layer and the text was read from page images. */
+  textSource?: 'ocr';
 }
 
 /** A verified part record: what every door (library, CLI, MCP) returns. */
