@@ -26,6 +26,8 @@ US8 (DCU) vs VSSOP-8 (DCU)
 
 Same package, same footprint, and a completely different pinout. Swapping one for the other powers a signal line. This exact substitution [showed up in a real open-hardware BOM](https://github.com/open-ephys/acquisition-board/issues/16).
 
+Supplier suggestions need the same check. For the TCA9406, LCSC's listed alternatives include the TXS0102 and the PCA9306. chipsnitch says the TXS0102 is a drop-in, and the PCA9306 is not: its ground, reference-voltage and clock pins sit where the TCA9406 has data, ground and supply.
+
 ## Why
 
 LLMs are good at circuits and bad at pinouts. A part's real pin map and limits live in a PDF datasheet, so a model either guesses or copies a symbol someone drew years ago. A wrong pin means a dead board.

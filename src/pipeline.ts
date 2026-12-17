@@ -175,6 +175,25 @@ export interface Comparison {
   findings: Finding[];
 }
 
+const PAD_NUMBER = /^(EP|E?PAD\d*|TAB|SLUG|THERMAL\w*)$/i;
+
+/** The numbered pin a tab or exposed pad is tied to (same role and name), if any. */
+export function tiedPin(pad: Pin, pins: Pin[]): Pin | undefined {
+  if (!PAD_NUMBER.test(pad.number.trim())) return undefined;
+  return pins.find((q) => q !== pad && /^\d/.test(q.number.trim()) && q.role === pad.role && namesAgree(q.name, pad.name));
+}
+
+/** `pins` without tied tabs that `other` has no pin number for; each one dropped is noted as info. */
+export function dropTiedPads(pins: Pin[], other: Pin[], part: string, otherPart: string, findings: Finding[]): Pin[] {
+  const otherNumbers = new Set(other.flatMap((p) => expandNumbers(p.number).map((n) => n.toUpperCase())));
+  return pins.filter((p) => {
+    const tied = tiedPin(p, pins);
+    if (!tied || expandNumbers(p.number).some((n) => otherNumbers.has(n.toUpperCase()))) return true;
+    findings.push({ severity: 'info', code: 'tied-pad', message: `${part} lists its ${p.number} (${p.name}) separately; it is tied to pin ${tied.number}, and ${otherPart} doesn't list it` });
+    return false;
+  });
+}
+
 function ratingKey(parameter: string, pins: string): string {
   return `${parameter} ${pins}`.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 }
@@ -187,10 +206,14 @@ export async function compare(inputA: string, inputB: string, opts: Options & { 
   const [a, b] = [await getPart(inputA, opts), await getPart(inputB, opts)];
   const pa = pickPackage(a, opts.package);
   const findings: Finding[] = [];
-  const pinsA = pinsOf(a, pa);
+  const allA = pinsOf(a, pa);
+  const pb = pickPackage(b, opts.package, new Set(allA.flatMap((p) => expandNumbers(p.number))).size) ?? pickPackage(b);
+  const allB = pinsOf(b, pb);
+  // A tab the datasheet ties to a numbered pin (SOT-223/DPAK tab = VOUT) is the same
+  // net, not an extra pin: ignore it when the other datasheet doesn't list it separately.
+  const pinsA = dropTiedPads(allA, allB, a.mpn, b.mpn, findings);
+  const pinsB = dropTiedPads(allB, allA, b.mpn, a.mpn, findings);
   const countA = new Set(pinsA.flatMap((p) => expandNumbers(p.number))).size;
-  const pb = pickPackage(b, opts.package, countA) ?? pickPackage(b);
-  const pinsB = pinsOf(b, pb);
   const mapB = new Map<string, Pin>();
   for (const p of pinsB) for (const n of expandNumbers(p.number)) mapB.set(n.toUpperCase(), p);
   const countB = mapB.size;
