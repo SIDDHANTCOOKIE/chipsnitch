@@ -1,0 +1,1776 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Atmel",
+  "mpn": "ATmega32U4-AU",
+  "description": "Low-power AVR 8-bit microcontroller with 32K bytes of in-system programmable flash and a USB 2.0 full-speed/low-speed device controller, in a 44-lead package.",
+  "packages": [
+    {
+      "name": "44-lead TQFP",
+      "pin_count": 44,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "44-lead TQFP Package, 10x10mm"
+      }
+    },
+    {
+      "name": "44-lead QFN",
+      "pin_count": 44,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "44-lead QFN Package, 7x7mm"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "44-lead TQFP",
+      "number": "1",
+      "name": "PE6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port E bit 6 / INT6 / AIN0",
+      "cite": {
+        "page": 3,
+        "quote": "(INT.6/AIN0) PE6"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "2",
+      "name": "UVCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "USB pads internal regulator input supply",
+      "cite": {
+        "page": 3,
+        "quote": "UVcc 2"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "3",
+      "name": "D-",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "USB negative data line",
+      "cite": {
+        "page": 3,
+        "quote": "D- 3"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "4",
+      "name": "D+",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "USB positive data line",
+      "cite": {
+        "page": 3,
+        "quote": "D+ 4"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "5",
+      "name": "UGND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "USB pads ground",
+      "cite": {
+        "page": 3,
+        "quote": "UGnd 5"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "6",
+      "name": "UCAP",
+      "role": "power",
+      "type": "power_out",
+      "function": "USB pads internal regulator output, connect 1uF capacitor",
+      "cite": {
+        "page": 3,
+        "quote": "UCap 6"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "7",
+      "name": "VBUS",
+      "role": "signal",
+      "type": "input",
+      "function": "USB VBUS monitor input",
+      "cite": {
+        "page": 3,
+        "quote": "VBus 7"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "8",
+      "name": "PB0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 0 / SS / PCINT0",
+      "cite": {
+        "page": 3,
+        "quote": "(SS/PCINT0) PB0 8"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "9",
+      "name": "PB1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 1 / SCLK / PCINT1",
+      "cite": {
+        "page": 3,
+        "quote": "(PCINT1/SCLK) PB1 9"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "10",
+      "name": "PB2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 2 / MOSI / PDI / PCINT2",
+      "cite": {
+        "page": 3,
+        "quote": "(PDI/PCINT2/MOSI) PB2 10"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "11",
+      "name": "PB3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 3 / MISO / PDO / PCINT3",
+      "cite": {
+        "page": 3,
+        "quote": "(PDO/PCINT3/MISO) PB3 11"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "12",
+      "name": "PB7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 7 / OC0A / OC1C / RTS / PCINT7",
+      "cite": {
+        "page": 3,
+        "quote": "(PCINT7/OC0A/OC1C/RTS) PB7"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "13",
+      "name": "RESET",
+      "role": "signal",
+      "type": "input",
+      "function": "Active-low reset input",
+      "cite": {
+        "page": 3,
+        "quote": "RESET"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "14",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Digital supply voltage",
+      "cite": {
+        "page": 3,
+        "quote": "VCCGND"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "15",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "VCCGND"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "16",
+      "name": "XTAL2",
+      "role": "signal",
+      "type": "output",
+      "function": "Oscillator amplifier output",
+      "cite": {
+        "page": 3,
+        "quote": "XTAL2XTAL1"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "17",
+      "name": "XTAL1",
+      "role": "signal",
+      "type": "input",
+      "function": "Oscillator amplifier / clock input",
+      "cite": {
+        "page": 3,
+        "quote": "XTAL2XTAL1"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "18",
+      "name": "PD0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 0 / SCL / INT0 / OC0B",
+      "cite": {
+        "page": 3,
+        "quote": "(OC0B/SCL/INT0) PD0"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "19",
+      "name": "PD1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 1 / SDA / INT1",
+      "cite": {
+        "page": 3,
+        "quote": "(SDA/INT1) PD1"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "20",
+      "name": "PD2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 2 / RXD1 / INT2",
+      "cite": {
+        "page": 3,
+        "quote": "(RXD1/INT2) PD2"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "21",
+      "name": "PD3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 3 / TXD1 / INT3",
+      "cite": {
+        "page": 3,
+        "quote": "(TXD1/INT3) PD3"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "22",
+      "name": "PD5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 5 / XCK1 / CTS",
+      "cite": {
+        "page": 3,
+        "quote": "(XCK1/CTS) PD5"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "23",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "23 GND"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "24",
+      "name": "AVCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Analog/ADC supply voltage",
+      "cite": {
+        "page": 3,
+        "quote": "24 AVCC"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "25",
+      "name": "PD4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 4 / ICP1 / ADC8",
+      "cite": {
+        "page": 3,
+        "quote": "25 PD4 (ICP1/ADC8)"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "26",
+      "name": "PD6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 6 / T1 / OC4D / ADC9",
+      "cite": {
+        "page": 3,
+        "quote": "26 PD6 (T1/OC4D/ADC9)"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "27",
+      "name": "PD7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 7 / T0 / OC4D / ADC10",
+      "cite": {
+        "page": 3,
+        "quote": "27 PD7 (T0/OC4D/ADC10)"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "28",
+      "name": "PB4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 4 / PCINT4 / ADC11",
+      "cite": {
+        "page": 3,
+        "quote": "28 PB4 (PCINT4/ADC11)"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "29",
+      "name": "PB5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 5 / OC1A / OC4B / ADC12 / PCINT5",
+      "cite": {
+        "page": 3,
+        "quote": "29 PB5 (PCINT5/OC1A/OC4B/ADC12)"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "30",
+      "name": "PB6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 6 / OC1B / OC4B / ADC13 / PCINT6",
+      "cite": {
+        "page": 3,
+        "quote": "30 PB6 (PCINT6/OC1B/OC4B/ADC13)"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "31",
+      "name": "PC6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port C bit 6 / OC3A / OC4A",
+      "cite": {
+        "page": 3,
+        "quote": "31 PC6 (OC3A/OC4A)"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "32",
+      "name": "PC7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port C bit 7 / ICP3 / CLKO / OC4A",
+      "cite": {
+        "page": 3,
+        "quote": "32 PC7 (ICP3/CLK0/OC4A)"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "33",
+      "name": "PE2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port E bit 2 / HWB",
+      "cite": {
+        "page": 3,
+        "quote": "PE2 (HWB)"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "34",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Digital supply voltage",
+      "cite": {
+        "page": 3,
+        "quote": "(ADC7/TDI)GNDVCC"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "35",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "(ADC7/TDI)GNDVCC"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "36",
+      "name": "PF7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port F bit 7 / ADC7 / TDI",
+      "cite": {
+        "page": 3,
+        "quote": "PF7 (ADC7/TDI)"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "37",
+      "name": "PF6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port F bit 6 / ADC6 / TDO",
+      "cite": {
+        "page": 3,
+        "quote": "PF6 (ADC6/TDO)"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "38",
+      "name": "PF5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port F bit 5 / ADC5 / TMS",
+      "cite": {
+        "page": 3,
+        "quote": "PF5 (ADC5/TMS)"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "39",
+      "name": "PF4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port F bit 4 / ADC4 / TCK",
+      "cite": {
+        "page": 3,
+        "quote": "PF4 (ADC4/TCK)"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "40",
+      "name": "PF1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port F bit 1 / ADC1",
+      "cite": {
+        "page": 3,
+        "quote": "PF1 (ADC1)"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "41",
+      "name": "PF0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port F bit 0 / ADC0",
+      "cite": {
+        "page": 3,
+        "quote": "PF0 (ADC0)"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "42",
+      "name": "AREF",
+      "role": "signal",
+      "type": "analog",
+      "function": "ADC analog reference input",
+      "cite": {
+        "page": 3,
+        "quote": "AVCCGNDAREF"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "43",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "AVCCGNDAREF"
+      }
+    },
+    {
+      "package": "44-lead TQFP",
+      "number": "44",
+      "name": "AVCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Analog/ADC supply voltage",
+      "cite": {
+        "page": 3,
+        "quote": "AVCCGNDAREF"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "1",
+      "name": "PE6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port E bit 6 / INT6 / AIN0",
+      "cite": {
+        "page": 3,
+        "quote": "(INT.6/AIN0) PE6"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "2",
+      "name": "UVCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "USB pads internal regulator input supply",
+      "cite": {
+        "page": 3,
+        "quote": "UVcc 2"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "3",
+      "name": "D-",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "USB negative data line",
+      "cite": {
+        "page": 3,
+        "quote": "D- 3"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "4",
+      "name": "D+",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "USB positive data line",
+      "cite": {
+        "page": 3,
+        "quote": "D+ 4"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "5",
+      "name": "UGND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "USB pads ground",
+      "cite": {
+        "page": 3,
+        "quote": "UGnd 5"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "6",
+      "name": "UCAP",
+      "role": "power",
+      "type": "power_out",
+      "function": "USB pads internal regulator output, connect 1uF capacitor",
+      "cite": {
+        "page": 3,
+        "quote": "UCap 6"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "7",
+      "name": "VBUS",
+      "role": "signal",
+      "type": "input",
+      "function": "USB VBUS monitor input",
+      "cite": {
+        "page": 3,
+        "quote": "VBus 7"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "8",
+      "name": "PB0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 0 / SS / PCINT0",
+      "cite": {
+        "page": 3,
+        "quote": "(SS/PCINT0) PB0 8"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "9",
+      "name": "PB1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 1 / SCLK / PCINT1",
+      "cite": {
+        "page": 3,
+        "quote": "(PCINT1/SCLK) PB1 9"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "10",
+      "name": "PB2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 2 / MOSI / PDI / PCINT2",
+      "cite": {
+        "page": 3,
+        "quote": "(PDI/PCINT2/MOSI) PB2 10"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "11",
+      "name": "PB3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 3 / MISO / PDO / PCINT3",
+      "cite": {
+        "page": 3,
+        "quote": "(PDO/PCINT3/MISO) PB3 11"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "12",
+      "name": "PB7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 7 / OC0A / OC1C / RTS / PCINT7",
+      "cite": {
+        "page": 3,
+        "quote": "(PCINT7/OC0A/OC1C/RTS) PB7"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "13",
+      "name": "RESET",
+      "role": "signal",
+      "type": "input",
+      "function": "Active-low reset input",
+      "cite": {
+        "page": 3,
+        "quote": "RESET"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "14",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Digital supply voltage",
+      "cite": {
+        "page": 3,
+        "quote": "VCCGND"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "15",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "VCCGND"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "16",
+      "name": "XTAL2",
+      "role": "signal",
+      "type": "output",
+      "function": "Oscillator amplifier output",
+      "cite": {
+        "page": 3,
+        "quote": "XTAL2XTAL1"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "17",
+      "name": "XTAL1",
+      "role": "signal",
+      "type": "input",
+      "function": "Oscillator amplifier / clock input",
+      "cite": {
+        "page": 3,
+        "quote": "XTAL2XTAL1"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "18",
+      "name": "PD0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 0 / SCL / INT0 / OC0B",
+      "cite": {
+        "page": 3,
+        "quote": "(OC0B/SCL/INT0) PD0"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "19",
+      "name": "PD1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 1 / SDA / INT1",
+      "cite": {
+        "page": 3,
+        "quote": "(SDA/INT1) PD1"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "20",
+      "name": "PD2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 2 / RXD1 / INT2",
+      "cite": {
+        "page": 3,
+        "quote": "(RXD1/INT2) PD2"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "21",
+      "name": "PD3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 3 / TXD1 / INT3",
+      "cite": {
+        "page": 3,
+        "quote": "(TXD1/INT3) PD3"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "22",
+      "name": "PD5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 5 / XCK1 / CTS",
+      "cite": {
+        "page": 3,
+        "quote": "(XCK1/CTS) PD5"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "23",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "23 GND"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "24",
+      "name": "AVCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Analog/ADC supply voltage",
+      "cite": {
+        "page": 3,
+        "quote": "24 AVCC"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "25",
+      "name": "PD4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 4 / ICP1 / ADC8",
+      "cite": {
+        "page": 3,
+        "quote": "25 PD4 (ICP1/ADC8)"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "26",
+      "name": "PD6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 6 / T1 / OC4D / ADC9",
+      "cite": {
+        "page": 3,
+        "quote": "26 PD6 (T1/OC4D/ADC9)"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "27",
+      "name": "PD7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 7 / T0 / OC4D / ADC10",
+      "cite": {
+        "page": 3,
+        "quote": "27 PD7 (T0/OC4D/ADC10)"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "28",
+      "name": "PB4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 4 / PCINT4 / ADC11",
+      "cite": {
+        "page": 3,
+        "quote": "28 PB4 (PCINT4/ADC11)"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "29",
+      "name": "PB5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 5 / OC1A / OC4B / ADC12 / PCINT5",
+      "cite": {
+        "page": 3,
+        "quote": "29 PB5 (PCINT5/OC1A/OC4B/ADC12)"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "30",
+      "name": "PB6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 6 / OC1B / OC4B / ADC13 / PCINT6",
+      "cite": {
+        "page": 3,
+        "quote": "30 PB6 (PCINT6/OC1B/OC4B/ADC13)"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "31",
+      "name": "PC6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port C bit 6 / OC3A / OC4A",
+      "cite": {
+        "page": 3,
+        "quote": "31 PC6 (OC3A/OC4A)"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "32",
+      "name": "PC7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port C bit 7 / ICP3 / CLKO / OC4A",
+      "cite": {
+        "page": 3,
+        "quote": "32 PC7 (ICP3/CLK0/OC4A)"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "33",
+      "name": "PE2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port E bit 2 / HWB",
+      "cite": {
+        "page": 3,
+        "quote": "PE2 (HWB)"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "34",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Digital supply voltage",
+      "cite": {
+        "page": 3,
+        "quote": "(ADC7/TDI)GNDVCC"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "35",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "(ADC7/TDI)GNDVCC"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "36",
+      "name": "PF7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port F bit 7 / ADC7 / TDI",
+      "cite": {
+        "page": 3,
+        "quote": "PF7 (ADC7/TDI)"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "37",
+      "name": "PF6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port F bit 6 / ADC6 / TDO",
+      "cite": {
+        "page": 3,
+        "quote": "PF6 (ADC6/TDO)"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "38",
+      "name": "PF5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port F bit 5 / ADC5 / TMS",
+      "cite": {
+        "page": 3,
+        "quote": "PF5 (ADC5/TMS)"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "39",
+      "name": "PF4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port F bit 4 / ADC4 / TCK",
+      "cite": {
+        "page": 3,
+        "quote": "PF4 (ADC4/TCK)"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "40",
+      "name": "PF1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port F bit 1 / ADC1",
+      "cite": {
+        "page": 3,
+        "quote": "PF1 (ADC1)"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "41",
+      "name": "PF0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port F bit 0 / ADC0",
+      "cite": {
+        "page": 3,
+        "quote": "PF0 (ADC0)"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "42",
+      "name": "AREF",
+      "role": "signal",
+      "type": "analog",
+      "function": "ADC analog reference input",
+      "cite": {
+        "page": 3,
+        "quote": "AVCCGNDAREF"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "43",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "AVCCGNDAREF"
+      }
+    },
+    {
+      "package": "44-lead QFN",
+      "number": "44",
+      "name": "AVCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Analog/ADC supply voltage",
+      "cite": {
+        "page": 3,
+        "quote": "AVCCGNDAREF"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Operating temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 378,
+        "quote": "-40°C to +85°C"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 378,
+        "quote": "-65°C to +150°C"
+      }
+    },
+    {
+      "parameter": "Voltage on any pin except RESET and VBUS",
+      "pins": "all except RESET, VBUS",
+      "min": -0.5,
+      "max": null,
+      "unit": "V",
+      "conditions": "with respect to Ground; max is VCC+0.5V",
+      "cite": {
+        "page": 378,
+        "quote": "-0.5V to VCC+0.5V"
+      }
+    },
+    {
+      "parameter": "Voltage on RESET",
+      "pins": "RESET",
+      "min": -0.5,
+      "max": 13,
+      "unit": "V",
+      "conditions": "with respect to Ground",
+      "cite": {
+        "page": 378,
+        "quote": "-0.5V to +13.0V"
+      }
+    },
+    {
+      "parameter": "Voltage on VBUS",
+      "pins": "VBUS",
+      "min": -0.5,
+      "max": 6,
+      "unit": "V",
+      "conditions": "with respect to Ground",
+      "cite": {
+        "page": 378,
+        "quote": "-0.5V to +6.0V"
+      }
+    },
+    {
+      "parameter": "Maximum operating voltage",
+      "pins": "VCC",
+      "min": null,
+      "max": 6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 378,
+        "quote": "Maximum Operating Voltage"
+      }
+    },
+    {
+      "parameter": "DC current per I/O pin",
+      "pins": "I/O pins",
+      "min": null,
+      "max": 40,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 378,
+        "quote": "DC Current per I/O Pin"
+      }
+    },
+    {
+      "parameter": "DC current VCC and GND pins",
+      "pins": "VCC, GND",
+      "min": null,
+      "max": 200,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 378,
+        "quote": "DC Current VCC and GND Pins"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Operating voltage",
+      "pins": "VCC",
+      "min": 2.7,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "2.7 - 5.5V"
+      }
+    },
+    {
+      "parameter": "Operating temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "Industrial",
+      "cite": {
+        "page": 2,
+        "quote": "Industrial (-40°C to +85°C)"
+      }
+    },
+    {
+      "parameter": "Maximum clock frequency",
+      "pins": "",
+      "min": null,
+      "max": 8000000,
+      "unit": "Hz",
+      "conditions": "VCC = 2.7V, industrial range",
+      "cite": {
+        "page": 2,
+        "quote": "8 MHz at 2.7V - Industrial range"
+      }
+    },
+    {
+      "parameter": "Maximum clock frequency",
+      "pins": "",
+      "min": null,
+      "max": 16000000,
+      "unit": "Hz",
+      "conditions": "VCC = 4.5V, industrial range",
+      "cite": {
+        "page": 2,
+        "quote": "16 MHz at 4.5V - Industrial range"
+      }
+    }
+  ],
+  "notes": [
+    "UCAP (USB pads internal regulator output) must be connected to an external 1uF capacitor.",
+    "D+ and D- should each be connected to the USB connector pins through a 22 Ohm series resistor.",
+    "AVCC must be connected to VCC even if the ADC is unused; if the ADC is used, connect it to VCC through a low-pass filter.",
+    "If JTAG is enabled, pull-ups on PF7(TDI), PF5(TMS) and PF4(TCK) are active even during reset.",
+    "RESET: a low level longer than the minimum pulse length generates a reset; shorter pulses are not guaranteed to.",
+    "All I/O pins are tri-stated while reset is active.",
+    "Only PC6/PC7, PE2/PE6 and PF0/PF1/PF4-PF7 are on the pinout; PE2 also serves as HWB.",
+    "Parts ship preprogrammed with a default USB bootloader.",
+    "Datasheet is Preliminary: typical values are based on simulation/characterization of other AVR parts."
+  ],
+  "source": {
+    "sha256": "f597eb86aaa7df122bbbbc325b966acc27d550c43249d5e6a46d3f4e4422fbb5",
+    "pages": 433,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/798d7d31e5fe413f92036fb0a4128e41.pdf?productCode=C44854",
+    "lcsc": "C44854",
+    "supplierPackage": "QFP-44(10x10)",
+    "supplierManufacturer": "MICROCHIP"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 102,
+      "verified": 102,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[27]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[28]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[29]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[30]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[31]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[32]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[33]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[34]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[35]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[36]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[37]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[38]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[39]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[40]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[41]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[42]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[43]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[44]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[45]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[46]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[47]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[48]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[49]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[50]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[51]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[52]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[53]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[54]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[55]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[56]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[57]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[58]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[59]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[60]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[61]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[62]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[63]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[64]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[65]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[66]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[67]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[68]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[69]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[70]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[71]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[72]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[73]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[74]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[75]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[76]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[77]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[78]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[79]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[80]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[81]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[82]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[83]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[84]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[85]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[86]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[87]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 378,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 378,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 378,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 378,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 378,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 378,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 378,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 378,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 2,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:07:20.173Z"
+}

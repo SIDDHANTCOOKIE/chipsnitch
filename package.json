@@ -20,6 +20,8 @@
   },
   "files": [
     "dist",
+    "data",
+    "action.yml",
     "README.md",
     "LICENSE"
   ],

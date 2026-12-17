@@ -1,0 +1,405 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Texas Instruments",
+  "mpn": "TPS54302",
+  "description": "4.5-V to 28-V input, 3-A synchronous step-down converter with integrated MOSFETs, 400-kHz fixed frequency, spread spectrum and Eco-mode, in a 6-pin SOT-23 package.",
+  "packages": [
+    {
+      "name": "SOT-23 (DDC)",
+      "pin_count": 6,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "6-Pin SOT-23"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOT-23 (DDC)",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground; source of low-side NFET and controller ground",
+      "cite": {
+        "page": 3,
+        "quote": "GND   1   –"
+      }
+    },
+    {
+      "package": "SOT-23 (DDC)",
+      "number": "2",
+      "name": "SW",
+      "role": "signal",
+      "type": "output",
+      "function": "Switch node between high-side and low-side NFETs",
+      "cite": {
+        "page": 3,
+        "quote": "SW   2   O   Switch node connection between high-side NFET and low-side NFET."
+      }
+    },
+    {
+      "package": "SOT-23 (DDC)",
+      "number": "3",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input voltage supply; drain of high-side power NFET",
+      "cite": {
+        "page": 3,
+        "quote": "VIN   3   –   Input voltage supply pin. The drain terminal of high-side power NFET."
+      }
+    },
+    {
+      "package": "SOT-23 (DDC)",
+      "number": "4",
+      "name": "FB",
+      "role": "signal",
+      "type": "input",
+      "function": "Converter feedback input from output resistor divider",
+      "cite": {
+        "page": 3,
+        "quote": "FB   4   I   Converter feedback input. Connect to output voltage with feedback resistor divider."
+      }
+    },
+    {
+      "package": "SOT-23 (DDC)",
+      "number": "5",
+      "name": "EN",
+      "role": "signal",
+      "type": "input",
+      "function": "Enable pin; float to enable",
+      "cite": {
+        "page": 3,
+        "quote": "EN   5   I   This pin is the enable pin. Float the EN pin to enable."
+      }
+    },
+    {
+      "package": "SOT-23 (DDC)",
+      "number": "6",
+      "name": "BOOT",
+      "role": "signal",
+      "type": "output",
+      "function": "High-side gate drive supply; 0.1-uF capacitor to SW",
+      "cite": {
+        "page": 3,
+        "quote": "BOOT   6   O"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Input voltage",
+      "pins": "VIN",
+      "min": -0.3,
+      "max": 30,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "VIN   –0.3   30   V"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "EN",
+      "min": -0.3,
+      "max": 7,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Input voltage range, VI   EN   –0.3   7   V"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "FB",
+      "min": -0.3,
+      "max": 7,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "FB   –0.3   7   V"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "BOOT-SW",
+      "min": -0.3,
+      "max": 7,
+      "unit": "V",
+      "conditions": "BOOT relative to SW",
+      "cite": {
+        "page": 4,
+        "quote": "BOOT-SW   –0.3   7   V"
+      }
+    },
+    {
+      "parameter": "Output voltage",
+      "pins": "SW",
+      "min": -0.3,
+      "max": 30,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Output voltage range, VO   SW   –0.3   30   V"
+      }
+    },
+    {
+      "parameter": "Output voltage",
+      "pins": "SW",
+      "min": -5,
+      "max": 30,
+      "unit": "V",
+      "conditions": "20 ns transient",
+      "cite": {
+        "page": 4,
+        "quote": "SW (20 ns transient)   –5   30   V"
+      }
+    },
+    {
+      "parameter": "Operating junction temperature",
+      "pins": "",
+      "min": -40,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Operating junction temperature, TJ   –40   150   °C"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Storage temperature range, Tstg   –65   150   °C"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Input voltage",
+      "pins": "VIN",
+      "min": 4.5,
+      "max": 28,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "VIN   4.5   28   V"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "EN",
+      "min": -0.1,
+      "max": 7,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "VI   Input voltage range   EN   –0.1   7   V"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "FB",
+      "min": -0.1,
+      "max": 7,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "FB   –0.1   7   V"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "BOOT-SW",
+      "min": -0.1,
+      "max": 7,
+      "unit": "V",
+      "conditions": "BOOT relative to SW",
+      "cite": {
+        "page": 4,
+        "quote": "BOOT-SW   –0.1   7   V"
+      }
+    },
+    {
+      "parameter": "Output voltage",
+      "pins": "SW",
+      "min": -0.1,
+      "max": 28,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "SW   –0.1   28   V"
+      }
+    },
+    {
+      "parameter": "Operating junction temperature",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "TJ   Operating junction temperature   –40   125   °C"
+      }
+    }
+  ],
+  "notes": [
+    "Connect a 0.1-uF ceramic capacitor (X7R or X5R) between BOOT and SW.",
+    "EN has an internal pull-up current; leaving it floating enables the device. If EN must be controlled, drive it from open-drain or open-collector logic.",
+    "Connect the feedback divider ground (sensitive VFB) to GND at a single point.",
+    "Output voltage: Vout = 0.596 V × (R2/R3 + 1). Use 1% or better divider resistors; 100 kΩ is a suggested starting value for the upper resistor.",
+    "If you set an external UVLO with a resistor divider on EN, a hysteresis above 500 mV is recommended.",
+    "Package has no exposed pad."
+  ],
+  "source": {
+    "sha256": "c8e461a191e7bf208ac53976a19843e1d2c09812495cebb3ccefd4d7e9b5b897",
+    "pages": 28,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/a6fafa189d9a43c6bd503812415ec15e.pdf?productCode=C129370",
+    "lcsc": "C129370",
+    "supplierPackage": "TSOT-23-6",
+    "supplierManufacturer": "TI"
+  },
+  "verification": {
+    "confidence": 0.97,
+    "citations": {
+      "total": 21,
+      "verified": 21,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[4]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[5]",
+          "page": 4,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "package-count",
+        "message": "package \"SOT-23 (DDC)\" reads as 3 pins but is declared with 6"
+      }
+    ]
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T19:51:32.824Z"
+}

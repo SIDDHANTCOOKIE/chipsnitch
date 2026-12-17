@@ -1,0 +1,727 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Silicon Laboratories",
+  "mpn": "CP2104-F03-GM",
+  "description": "Single-chip USB 2.0 full-speed to UART bridge with integrated transceiver, oscillator, 1024-byte OTP ROM, 3.45 V regulator and four GPIOs in a 4x4 mm QFN-24 package.",
+  "packages": [
+    {
+      "name": "QFN-24 (4x4 mm)",
+      "pin_count": 24,
+      "exposed_pad": true,
+      "cite": {
+        "page": 9,
+        "quote": "Figure 2. QFN-24 Pinout Diagram (Top View)"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "QFN-24 (4x4 mm)",
+      "number": "1",
+      "name": "RI",
+      "role": "signal",
+      "type": "input",
+      "function": "Ring Indicator control input (active low)",
+      "cite": {
+        "page": 8,
+        "quote": "RI   1*   D In   Ring Indicator control input (active low)"
+      }
+    },
+    {
+      "package": "QFN-24 (4x4 mm)",
+      "number": "2",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground; must be tied to ground",
+      "cite": {
+        "page": 8,
+        "quote": "GND   2   Ground. Must be tied to ground."
+      }
+    },
+    {
+      "package": "QFN-24 (4x4 mm)",
+      "number": "3",
+      "name": "D+",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "USB D+",
+      "cite": {
+        "page": 8,
+        "quote": "D+   3   D I/O   USB D+"
+      }
+    },
+    {
+      "package": "QFN-24 (4x4 mm)",
+      "number": "4",
+      "name": "D–",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "USB D–",
+      "cite": {
+        "page": 8,
+        "quote": "D–   4   D I/O   USB D–"
+      }
+    },
+    {
+      "package": "QFN-24 (4x4 mm)",
+      "number": "5",
+      "name": "VIO",
+      "role": "power",
+      "type": "power_in",
+      "function": "I/O supply voltage input (1.8 V to VDD)",
+      "cite": {
+        "page": 8,
+        "quote": "VIO   5   Power In I/O Supply Voltage Input."
+      }
+    },
+    {
+      "package": "QFN-24 (4x4 mm)",
+      "number": "6",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power supply voltage input; also voltage regulator output",
+      "cite": {
+        "page": 8,
+        "quote": "VDD   6   Power In Power Supply Voltage Input."
+      }
+    },
+    {
+      "package": "QFN-24 (4x4 mm)",
+      "number": "7",
+      "name": "REGIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "5 V input to the on-chip voltage regulator",
+      "cite": {
+        "page": 8,
+        "quote": "REGIN   7   Power In 5 V Regulator Input."
+      }
+    },
+    {
+      "package": "QFN-24 (4x4 mm)",
+      "number": "8",
+      "name": "VBUS",
+      "role": "signal",
+      "type": "input",
+      "function": "VBUS sense input; connect to USB VBUS",
+      "cite": {
+        "page": 8,
+        "quote": "VBUS   8   D In   VBUS Sense Input."
+      }
+    },
+    {
+      "package": "QFN-24 (4x4 mm)",
+      "number": "9",
+      "name": "RST",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Device reset; open-drain output of internal POR/VDD monitor, drive low to reset",
+      "cite": {
+        "page": 8,
+        "quote": "RST   9   D I/O   Device Reset. Open-drain output of internal POR or VDD monitor. An"
+      }
+    },
+    {
+      "package": "QFN-24 (4x4 mm)",
+      "number": "10",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Leave unconnected or tie to VIO",
+      "cite": {
+        "page": 8,
+        "quote": "NC   10*   This pin should be left unconnected or tied to VIO."
+      }
+    },
+    {
+      "package": "QFN-24 (4x4 mm)",
+      "number": "11",
+      "name": "GPIO.3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User-configurable input or output",
+      "cite": {
+        "page": 8,
+        "quote": "GPIO.3   11*   D I/O   User-configurable input or output."
+      }
+    },
+    {
+      "package": "QFN-24 (4x4 mm)",
+      "number": "12",
+      "name": "GPIO.2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User-configurable input or output (RS-485 bus control option)",
+      "cite": {
+        "page": 8,
+        "quote": "GPIO.2   12*   D I/O   User-configurable input or output."
+      }
+    },
+    {
+      "package": "QFN-24 (4x4 mm)",
+      "number": "13",
+      "name": "GPIO.1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User-configurable input or output (RX toggle option)",
+      "cite": {
+        "page": 8,
+        "quote": "GPIO.1   13*   D I/O   User-configurable input or output."
+      }
+    },
+    {
+      "package": "QFN-24 (4x4 mm)",
+      "number": "14",
+      "name": "GPIO.0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User-configurable input or output (TX toggle option)",
+      "cite": {
+        "page": 8,
+        "quote": "GPIO.0   14*   D I/O   User-configurable input or output."
+      }
+    },
+    {
+      "package": "QFN-24 (4x4 mm)",
+      "number": "15",
+      "name": "SUSPEND",
+      "role": "signal",
+      "type": "output",
+      "function": "Active-low suspend output (overbar SUSPEND): logic low in USB Suspend state",
+      "cite": {
+        "page": 8,
+        "quote": "SUSPEND   15*   D Out This pin is logic low when the CP2104 is in the USB Suspend state."
+      }
+    },
+    {
+      "package": "QFN-24 (4x4 mm)",
+      "number": "16",
+      "name": "VPP",
+      "role": "signal",
+      "type": "passive",
+      "function": "ROM programming pin; connect 4.7 uF capacitor to ground to support programming via USB",
+      "cite": {
+        "page": 8,
+        "quote": "VPP   16*   Special Connect a 4.7 μF capacitor between this pin and ground to support"
+      }
+    },
+    {
+      "package": "QFN-24 (4x4 mm)",
+      "number": "17",
+      "name": "SUSPEND",
+      "role": "signal",
+      "type": "output",
+      "function": "Suspend output: logic high in USB Suspend state",
+      "cite": {
+        "page": 8,
+        "quote": "SUSPEND   17*   D Out This pin is logic high when the CP2104 is in the USB Suspend state."
+      }
+    },
+    {
+      "package": "QFN-24 (4x4 mm)",
+      "number": "18",
+      "name": "CTS",
+      "role": "signal",
+      "type": "input",
+      "function": "Clear to Send control input (active low)",
+      "cite": {
+        "page": 8,
+        "quote": "CTS   18*   D In   Clear to Send control input (active low)"
+      }
+    },
+    {
+      "package": "QFN-24 (4x4 mm)",
+      "number": "19",
+      "name": "RTS",
+      "role": "signal",
+      "type": "output",
+      "function": "Ready to Send control output (active low)",
+      "cite": {
+        "page": 8,
+        "quote": "RTS   19*   D Out Ready to Send control output (active low)"
+      }
+    },
+    {
+      "package": "QFN-24 (4x4 mm)",
+      "number": "20",
+      "name": "RXD",
+      "role": "signal",
+      "type": "input",
+      "function": "Asynchronous data input (UART Receive)",
+      "cite": {
+        "page": 8,
+        "quote": "RXD   20   D In   Asynchronous data input (UART Receive)"
+      }
+    },
+    {
+      "package": "QFN-24 (4x4 mm)",
+      "number": "21",
+      "name": "TXD",
+      "role": "signal",
+      "type": "output",
+      "function": "Asynchronous data output (UART Transmit)",
+      "cite": {
+        "page": 8,
+        "quote": "TXD   21   D Out Asynchronous data output (UART Transmit)"
+      }
+    },
+    {
+      "package": "QFN-24 (4x4 mm)",
+      "number": "22",
+      "name": "DSR",
+      "role": "signal",
+      "type": "input",
+      "function": "Data Set Ready control input (active low)",
+      "cite": {
+        "page": 8,
+        "quote": "DSR   22*   D In   Data Set Ready control input (active low)"
+      }
+    },
+    {
+      "package": "QFN-24 (4x4 mm)",
+      "number": "23",
+      "name": "DTR",
+      "role": "signal",
+      "type": "output",
+      "function": "Data Terminal Ready control output (active low)",
+      "cite": {
+        "page": 8,
+        "quote": "DTR   23*   D Out Data Terminal Ready control output (active low)"
+      }
+    },
+    {
+      "package": "QFN-24 (4x4 mm)",
+      "number": "24",
+      "name": "DCD",
+      "role": "signal",
+      "type": "input",
+      "function": "Data Carrier Detect control input (active low)",
+      "cite": {
+        "page": 8,
+        "quote": "DCD   24*   D In   Data Carrier Detect control input (active low)"
+      }
+    },
+    {
+      "package": "QFN-24 (4x4 mm)",
+      "number": "EP",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Exposed center pad, optional ground connection",
+      "cite": {
+        "page": 9,
+        "quote": "GND (Optional)"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Ambient temperature under bias",
+      "pins": "",
+      "min": -55,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "Ambient Temperature Under Bias   –55   —   125   °C"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "Storage Temperature   –65   —   150   °C"
+      }
+    },
+    {
+      "parameter": "Voltage on RST, GPIO or UART pin with respect to GND",
+      "pins": "RST, GPIO, UART pins",
+      "min": -0.3,
+      "max": 5.8,
+      "unit": "V",
+      "conditions": "VIO > 2.2 V",
+      "cite": {
+        "page": 5,
+        "quote": "Voltage on RST, GPIO or UART Pin with respect to   VIO > 2.2 V   –0.3   —   5.8   V"
+      }
+    },
+    {
+      "parameter": "Voltage on RST, GPIO or UART pin with respect to GND",
+      "pins": "RST, GPIO, UART pins",
+      "min": -0.3,
+      "max": null,
+      "unit": "V",
+      "conditions": "VIO < 2.2 V; max = VIO + 3.6 V",
+      "cite": {
+        "page": 5,
+        "quote": "GND   VIO < 2.2 V   –0.3   —   VIO +"
+      }
+    },
+    {
+      "parameter": "Voltage on VBUS with respect to GND",
+      "pins": "VBUS",
+      "min": -0.3,
+      "max": 5.8,
+      "unit": "V",
+      "conditions": "VDD > 3.0 V",
+      "cite": {
+        "page": 5,
+        "quote": "Voltage on VBUS with respect to GND   VDD > 3.0 V   –0.3   —   5.8   V"
+      }
+    },
+    {
+      "parameter": "Voltage on VBUS with respect to GND",
+      "pins": "VBUS",
+      "min": -0.3,
+      "max": null,
+      "unit": "V",
+      "conditions": "VDD not powered; max = VDD + 3.6 V",
+      "cite": {
+        "page": 5,
+        "quote": "VDD not powered –0.3   —   VDD +"
+      }
+    },
+    {
+      "parameter": "Voltage on VDD or VIO with respect to GND",
+      "pins": "VDD, VIO",
+      "min": -0.3,
+      "max": 4.2,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "Voltage on VDD or VIO with respect to GND   –0.3   —   4.2   V"
+      }
+    },
+    {
+      "parameter": "Maximum total current through VDD, VIO and GND",
+      "pins": "VDD, VIO, GND",
+      "min": null,
+      "max": 500,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "Maximum Total Current through VDD, VIO, and GND   —   —   500   mA"
+      }
+    },
+    {
+      "parameter": "Maximum output current sunk by RST or any I/O pin",
+      "pins": "RST, I/O",
+      "min": null,
+      "max": 100,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "Maximum Output Current Sunk by RST or any I/O   —   —   100   mA"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Digital supply voltage (VDD)",
+      "pins": "VDD",
+      "min": 3,
+      "max": 3.6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "Digital Supply Voltage (VDD)   3.0   —   3.6   V"
+      }
+    },
+    {
+      "parameter": "Digital port I/O supply voltage (VIO)",
+      "pins": "VIO",
+      "min": 1.8,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VDD",
+      "cite": {
+        "page": 5,
+        "quote": "Digital Port I/O Supply Voltage (VIO)   1.8   —   VDD   V"
+      }
+    },
+    {
+      "parameter": "Voltage on VPP during ROM programming",
+      "pins": "VPP",
+      "min": 5.75,
+      "max": null,
+      "unit": "V",
+      "conditions": "VIO > 3.3 V; max = VIO + 3.6 V",
+      "cite": {
+        "page": 5,
+        "quote": "Voltage on VPP with respect to GND during a   VIO > 3.3 V   5.75   —   VIO +   V"
+      }
+    },
+    {
+      "parameter": "Specified operating temperature range",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "Specified Operating Temperature Range   –40   —   +85   °C"
+      }
+    },
+    {
+      "parameter": "Voltage regulator input voltage range",
+      "pins": "REGIN",
+      "min": 3,
+      "max": 5.25,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 6,
+        "quote": "Input Voltage Range   3.0   —   5.25   V"
+      }
+    }
+  ],
+  "notes": [
+    "Center exposed pad is marked 'GND (Optional)' on the pinout; pin 2 GND must be tied to ground.",
+    "If ROM is programmed via USB, a 4.7 uF capacitor must be added between VPP and ground; during programming VPP must not be connected to other circuitry and VDD must be at least 3.3 V.",
+    "Regulator output (3.45 V typ) appears on VDD; maximum regulator supply current is 100 mA including the CP2104's own current.",
+    "Self-powered with regulator bypassed: supply 3.0-3.6 V to VDD and tie REGIN to VDD.",
+    "For self-powered systems where VDD/VIO may be unpowered while VBUS is 5 V, a resistor divider (24k/47k) on VBUS is required to meet VBUS abs max.",
+    "Add full-speed-compatible USB TVS diodes (e.g., SP0503BAHT) at the connector for ESD protection.",
+    "NC pin 10 should be left unconnected or tied to VIO; unused UART/GPIO/SUSPEND/VPP pins (marked *) may be left unconnected.",
+    "Both SUSPEND outputs float high briefly during reset; a 10 k pulldown keeps SUSPEND low during reset if needed.",
+    "Pin 15 is the active-low (overbar) SUSPEND; pin 17 is active-high SUSPEND.",
+    "VDD ramp time for power-on must be 1 ms maximum.",
+    "VIO can be tied to VDD or to a supply as low as 1.8 V to set the I/O voltage."
+  ],
+  "source": {
+    "sha256": "3373ea163f3dbcecc4709a0a9a1d348913141814b3a565db35f58815f7680ff3",
+    "pages": 22,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/3d818d747b844935adfc0c94d362950a.pdf?productCode=C47742",
+    "lcsc": "C47742",
+    "supplierPackage": "QFN-24-EP(4x4)",
+    "supplierManufacturer": "SILICON LABS"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 40,
+      "verified": 40,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[4]",
+          "page": 6,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:04:48.748Z"
+}

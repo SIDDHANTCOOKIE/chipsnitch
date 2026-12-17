@@ -1,0 +1,756 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Toshiba",
+  "mpn": "TB6612FNG",
+  "description": "Dual H-bridge DC motor driver IC with LDMOS outputs (VM up to 15 V, 1.2 A average / 3.2 A peak per channel), standby mode and thermal shutdown, in SSOP24.",
+  "packages": [
+    {
+      "name": "SSOP24",
+      "pin_count": 24,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "Small faced package(SSOP24: 0.65 mm Lead pitch)"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SSOP24",
+      "number": "1",
+      "name": "AO1",
+      "role": "signal",
+      "type": "output",
+      "function": "ch A output 1",
+      "cite": {
+        "page": 2,
+        "quote": "O   ch A output 1"
+      }
+    },
+    {
+      "package": "SSOP24",
+      "number": "2",
+      "name": "AO1",
+      "role": "signal",
+      "type": "output",
+      "function": "ch A output 1",
+      "cite": {
+        "page": 2,
+        "quote": "2   AO1"
+      }
+    },
+    {
+      "package": "SSOP24",
+      "number": "3",
+      "name": "PGND1",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Power GND 1",
+      "cite": {
+        "page": 2,
+        "quote": "―   Power GND 1"
+      }
+    },
+    {
+      "package": "SSOP24",
+      "number": "4",
+      "name": "PGND1",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Power GND 1",
+      "cite": {
+        "page": 2,
+        "quote": "4   PGND1"
+      }
+    },
+    {
+      "package": "SSOP24",
+      "number": "5",
+      "name": "AO2",
+      "role": "signal",
+      "type": "output",
+      "function": "ch A output 2",
+      "cite": {
+        "page": 2,
+        "quote": "O   ch A output 2"
+      }
+    },
+    {
+      "package": "SSOP24",
+      "number": "6",
+      "name": "AO2",
+      "role": "signal",
+      "type": "output",
+      "function": "ch A output 2",
+      "cite": {
+        "page": 2,
+        "quote": "6   AO2"
+      }
+    },
+    {
+      "package": "SSOP24",
+      "number": "7",
+      "name": "BO2",
+      "role": "signal",
+      "type": "output",
+      "function": "ch B output 2",
+      "cite": {
+        "page": 2,
+        "quote": "O   ch B output 2"
+      }
+    },
+    {
+      "package": "SSOP24",
+      "number": "8",
+      "name": "BO2",
+      "role": "signal",
+      "type": "output",
+      "function": "ch B output 2",
+      "cite": {
+        "page": 2,
+        "quote": "8   BO2"
+      }
+    },
+    {
+      "package": "SSOP24",
+      "number": "9",
+      "name": "PGND2",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Power GND 2",
+      "cite": {
+        "page": 2,
+        "quote": "―   Power GND 2"
+      }
+    },
+    {
+      "package": "SSOP24",
+      "number": "10",
+      "name": "PGND2",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Power GND 2",
+      "cite": {
+        "page": 2,
+        "quote": "10   PGND2"
+      }
+    },
+    {
+      "package": "SSOP24",
+      "number": "11",
+      "name": "BO1",
+      "role": "signal",
+      "type": "output",
+      "function": "ch B output 1",
+      "cite": {
+        "page": 2,
+        "quote": "O   ch B output 1"
+      }
+    },
+    {
+      "package": "SSOP24",
+      "number": "12",
+      "name": "BO1",
+      "role": "signal",
+      "type": "output",
+      "function": "ch B output 1",
+      "cite": {
+        "page": 2,
+        "quote": "12   BO1"
+      }
+    },
+    {
+      "package": "SSOP24",
+      "number": "13",
+      "name": "VM2",
+      "role": "power",
+      "type": "power_in",
+      "function": "Motor supply",
+      "cite": {
+        "page": 2,
+        "quote": "13   VM2"
+      }
+    },
+    {
+      "package": "SSOP24",
+      "number": "14",
+      "name": "VM3",
+      "role": "power",
+      "type": "power_in",
+      "function": "Motor supply",
+      "cite": {
+        "page": 2,
+        "quote": "14   VM3"
+      }
+    },
+    {
+      "package": "SSOP24",
+      "number": "15",
+      "name": "PWMB",
+      "role": "signal",
+      "type": "input",
+      "function": "ch B PWM input, 200 kΩ internal pull-down",
+      "cite": {
+        "page": 2,
+        "quote": "15   PWMB   I   ch B PWM input/200 kΩ pull-down at internal"
+      }
+    },
+    {
+      "package": "SSOP24",
+      "number": "16",
+      "name": "BIN2",
+      "role": "signal",
+      "type": "input",
+      "function": "ch B input 2, 200 kΩ internal pull-down",
+      "cite": {
+        "page": 2,
+        "quote": "16   BIN2   I   ch B input 2/200 kΩ pull-down at internal"
+      }
+    },
+    {
+      "package": "SSOP24",
+      "number": "17",
+      "name": "BIN1",
+      "role": "signal",
+      "type": "input",
+      "function": "ch B input 1, 200 kΩ internal pull-down",
+      "cite": {
+        "page": 2,
+        "quote": "17   BIN1   I   ch B input 1/200 kΩ pull-down at internal"
+      }
+    },
+    {
+      "package": "SSOP24",
+      "number": "18",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Small signal GND",
+      "cite": {
+        "page": 2,
+        "quote": "18   GND   ―   Small signal GND"
+      }
+    },
+    {
+      "package": "SSOP24",
+      "number": "19",
+      "name": "STBY",
+      "role": "signal",
+      "type": "input",
+      "function": "Standby when low, 200 kΩ internal pull-down",
+      "cite": {
+        "page": 2,
+        "quote": "19   STBY   I   “L” = standby/200 kΩ pull-down at internal"
+      }
+    },
+    {
+      "package": "SSOP24",
+      "number": "20",
+      "name": "Vcc",
+      "role": "power",
+      "type": "power_in",
+      "function": "Small signal supply",
+      "cite": {
+        "page": 2,
+        "quote": "20   Vcc   ―   Small signal supply"
+      }
+    },
+    {
+      "package": "SSOP24",
+      "number": "21",
+      "name": "AIN1",
+      "role": "signal",
+      "type": "input",
+      "function": "ch A input 1, 200 kΩ internal pull-down",
+      "cite": {
+        "page": 2,
+        "quote": "21   AIN1   I   ch A input 1/200 kΩ pull-down at internal"
+      }
+    },
+    {
+      "package": "SSOP24",
+      "number": "22",
+      "name": "AIN2",
+      "role": "signal",
+      "type": "input",
+      "function": "ch A input 2, 200 kΩ internal pull-down",
+      "cite": {
+        "page": 2,
+        "quote": "22   AIN2   I   ch A input 2/200 kΩ pull-down at internal"
+      }
+    },
+    {
+      "package": "SSOP24",
+      "number": "23",
+      "name": "PWMA",
+      "role": "signal",
+      "type": "input",
+      "function": "ch A PWM input, 200 kΩ internal pull-down",
+      "cite": {
+        "page": 2,
+        "quote": "23   PWMA   I   ch A PWM input/200 kΩ pull-down at internal"
+      }
+    },
+    {
+      "package": "SSOP24",
+      "number": "24",
+      "name": "VM1",
+      "role": "power",
+      "type": "power_in",
+      "function": "Motor supply",
+      "cite": {
+        "page": 2,
+        "quote": "24   VM1   ―   Motor supply"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage VM",
+      "pins": "VM1, VM2, VM3",
+      "min": null,
+      "max": 15,
+      "unit": "V",
+      "conditions": "Ta = 25°C",
+      "cite": {
+        "page": 3,
+        "quote": "VM   15"
+      }
+    },
+    {
+      "parameter": "Supply voltage VCC",
+      "pins": "Vcc",
+      "min": null,
+      "max": 6,
+      "unit": "V",
+      "conditions": "Ta = 25°C",
+      "cite": {
+        "page": 3,
+        "quote": "VCC   6"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "AIN1, AIN2, BIN1, BIN2, STBY, PWMA, PWMB",
+      "min": -0.2,
+      "max": 6,
+      "unit": "V",
+      "conditions": "IN1, IN2, STBY, PWM pins",
+      "cite": {
+        "page": 3,
+        "quote": "Input voltage   VIN   -0.2 to 6   V   IN1,IN2,STBY,PWM pins"
+      }
+    },
+    {
+      "parameter": "Output voltage",
+      "pins": "AO1, AO2, BO1, BO2",
+      "min": null,
+      "max": 15,
+      "unit": "V",
+      "conditions": "O1, O2 pins",
+      "cite": {
+        "page": 3,
+        "quote": "Output voltage   VOUT   15   V   O1,O2 pins"
+      }
+    },
+    {
+      "parameter": "Output current (average)",
+      "pins": "AO1, AO2, BO1, BO2",
+      "min": null,
+      "max": 1.2,
+      "unit": "A",
+      "conditions": "Per 1 ch",
+      "cite": {
+        "page": 3,
+        "quote": "IOUT   1.2   Per 1 ch"
+      }
+    },
+    {
+      "parameter": "Output current (peak)",
+      "pins": "AO1, AO2, BO1, BO2",
+      "min": null,
+      "max": 2,
+      "unit": "A",
+      "conditions": "tw = 20 ms continuous pulse, Duty ≤ 20%",
+      "cite": {
+        "page": 3,
+        "quote": "Output current   2   A   tw = 20 ms Continuous pulse, Duty ≤ 20%"
+      }
+    },
+    {
+      "parameter": "Output current (peak)",
+      "pins": "AO1, AO2, BO1, BO2",
+      "min": null,
+      "max": 3.2,
+      "unit": "A",
+      "conditions": "tw = 10 ms single pulse",
+      "cite": {
+        "page": 3,
+        "quote": "3.2   tw = 10 ms Single pulse"
+      }
+    },
+    {
+      "parameter": "Power dissipation",
+      "pins": "",
+      "min": null,
+      "max": 0.78,
+      "unit": "W",
+      "conditions": "IC only",
+      "cite": {
+        "page": 3,
+        "quote": "0.78   IC only"
+      }
+    },
+    {
+      "parameter": "Power dissipation",
+      "pins": "",
+      "min": null,
+      "max": 0.89,
+      "unit": "W",
+      "conditions": "50 mm × 50 mm t = 1.6 mm Cu ≥ 40% PCB mounting",
+      "cite": {
+        "page": 3,
+        "quote": "0.89   50 mm × 50 mm t = 1.6 mm Cu ≥ 40% in PCB mounting"
+      }
+    },
+    {
+      "parameter": "Power dissipation",
+      "pins": "",
+      "min": null,
+      "max": 1.36,
+      "unit": "W",
+      "conditions": "76.2 mm × 114.3 mm t = 1.6 mm Cu ≥ 30% PCB mounting",
+      "cite": {
+        "page": 3,
+        "quote": "76.2 mm × 114.3 mm t = 1.6 mm Cu ≥ 30% in PCB"
+      }
+    },
+    {
+      "parameter": "Operating temperature",
+      "pins": "",
+      "min": -20,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Operating temperature   Topr   -20 to 85   °C"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -55,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Storage temperature   Tstg   -55 to 150   °C"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage VCC",
+      "pins": "Vcc",
+      "min": 2.7,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "Ta = -20 to 85°C, typ 3 V",
+      "cite": {
+        "page": 3,
+        "quote": "VCC   2.7   3   5.5   V"
+      }
+    },
+    {
+      "parameter": "Supply voltage VM",
+      "pins": "VM1, VM2, VM3",
+      "min": 2.5,
+      "max": 13.5,
+      "unit": "V",
+      "conditions": "Ta = -20 to 85°C, typ 5 V",
+      "cite": {
+        "page": 3,
+        "quote": "VM   2.5   5   13.5   V"
+      }
+    },
+    {
+      "parameter": "Output current (H-SW)",
+      "pins": "AO1, AO2, BO1, BO2",
+      "min": null,
+      "max": 1,
+      "unit": "A",
+      "conditions": "VM ≥ 4.5 V",
+      "cite": {
+        "page": 3,
+        "quote": "―   ―   1.0   VM ≥ 4.5 V"
+      }
+    },
+    {
+      "parameter": "Output current (H-SW)",
+      "pins": "AO1, AO2, BO1, BO2",
+      "min": null,
+      "max": 0.4,
+      "unit": "A",
+      "conditions": "4.5 V > VM ≥ 2.5 V, without PWM operation",
+      "cite": {
+        "page": 3,
+        "quote": "Output current (H-SW)   IOUT   A   4.5 V > VM ≥ 2.5 V"
+      }
+    },
+    {
+      "parameter": "Switching frequency",
+      "pins": "PWMA, PWMB",
+      "min": null,
+      "max": 100,
+      "unit": "kHz",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Switching frequency   fPWM   ―   ―   100   kHz"
+      }
+    }
+  ],
+  "notes": [
+    "Noise-absorption capacitors C1–C4 (10 µF + 0.1 µF on VM and on Vcc in the application diagram) should be connected as close as possible to the IC.",
+    "All control inputs (AIN1/2, BIN1/2, PWMA/B, STBY) have internal 200 kΩ pull-downs; STBY low puts outputs in standby (high impedance).",
+    "Built-in thermal shutdown (175°C typ, 20°C hysteresis) and low-voltage detection (UVLD 1.9 V, recovery 2.2 V typ, design targets).",
+    "Output current is 1.0 A max for VM ≥ 4.5 V, and only 0.4 A for 2.5 V ≤ VM < 4.5 V (without PWM operation).",
+    "Back-EMF can push VM and output pins beyond absolute max ratings if the supply cannot sink current; account for it in system design.",
+    "MOS device sensitive to ESD."
+  ],
+  "source": {
+    "sha256": "a2f153a1bb4c1780a2fd82764be13d47805aabcf1396329d43ccca7c6ade2312",
+    "pages": 11,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/d5f8c8d155cb459c9d5e9bebb9234fe4.pdf?productCode=C141517",
+    "lcsc": "C141517",
+    "supplierPackage": "SSOP-24",
+    "supplierManufacturer": "TOSHIBA"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 42,
+      "verified": 42,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[10]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[11]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[4]",
+          "page": 3,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:13:04.911Z"
+}

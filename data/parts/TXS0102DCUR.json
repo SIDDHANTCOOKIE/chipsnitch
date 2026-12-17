@@ -1,0 +1,1305 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Texas Instruments",
+  "mpn": "TXS0102",
+  "description": "2-bit bidirectional voltage-level translator for open-drain and push-pull applications, A port 1.65 V to 3.6 V, B port 2.3 V to 5.5 V, no direction control.",
+  "packages": [
+    {
+      "name": "SSOP-8 (DCT)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "DCT OR DCU PACKAGE"
+      }
+    },
+    {
+      "name": "VSSOP-8 (DCU)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "DCT OR DCU PACKAGE"
+      }
+    },
+    {
+      "name": "X2SON-8 (DQE)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "DQE OR DQM PACKAGE"
+      }
+    },
+    {
+      "name": "X2SON-8 (DQM)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "DQE OR DQM PACKAGE"
+      }
+    },
+    {
+      "name": "DSBGA-8 (YZP)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "YZP PACKAGE"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SSOP-8 (DCT)",
+      "number": "1",
+      "name": "B2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Input/output B, referenced to VCCB",
+      "cite": {
+        "page": 3,
+        "quote": "1   6   A1   B2   I/O   Input/output B. Referenced to VCCB."
+      }
+    },
+    {
+      "package": "SSOP-8 (DCT)",
+      "number": "2",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "2   4   B1   GND   GND   Ground"
+      }
+    },
+    {
+      "package": "SSOP-8 (DCT)",
+      "number": "3",
+      "name": "VCCA",
+      "role": "power",
+      "type": "power_in",
+      "function": "A-port supply voltage, 1.65 V to 3.6 V, VCCA ≤ VCCB",
+      "cite": {
+        "page": 3,
+        "quote": "3   1   C1   VCCA   Power A-port supply voltage. 1.65 V ≤ VCCA ≤ 3.6 V and VCCA ≤ VCCB"
+      }
+    },
+    {
+      "package": "SSOP-8 (DCT)",
+      "number": "4",
+      "name": "A2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Input/output A, referenced to VCCA",
+      "cite": {
+        "page": 3,
+        "quote": "4   3   D1   A2   I/O   Input/output A. Referenced to VCCA."
+      }
+    },
+    {
+      "package": "SSOP-8 (DCT)",
+      "number": "5",
+      "name": "A1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Input/output A, referenced to VCCA",
+      "cite": {
+        "page": 3,
+        "quote": "5   2   D2   A1   I/O   Input/output A. Referenced to VCCA."
+      }
+    },
+    {
+      "package": "SSOP-8 (DCT)",
+      "number": "6",
+      "name": "OE",
+      "role": "signal",
+      "type": "input",
+      "function": "Output enable (active high); low places all outputs in 3-state; referenced to VCCA",
+      "cite": {
+        "page": 3,
+        "quote": "6   5   C2   OE   Input"
+      }
+    },
+    {
+      "package": "SSOP-8 (DCT)",
+      "number": "7",
+      "name": "VCCB",
+      "role": "power",
+      "type": "power_in",
+      "function": "B-port supply voltage, 2.3 V to 5.5 V",
+      "cite": {
+        "page": 3,
+        "quote": "7   8   B2   VCCB   Power B-port supply voltage. 2.3 V ≤ VCCB ≤ 5.5 V"
+      }
+    },
+    {
+      "package": "SSOP-8 (DCT)",
+      "number": "8",
+      "name": "B1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Input/output B, referenced to VCCB",
+      "cite": {
+        "page": 3,
+        "quote": "8   7   A2   B1   I/O   Input/output B. Referenced to VCCB."
+      }
+    },
+    {
+      "package": "VSSOP-8 (DCU)",
+      "number": "1",
+      "name": "B2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Input/output B, referenced to VCCB",
+      "cite": {
+        "page": 3,
+        "quote": "1   6   A1   B2   I/O   Input/output B. Referenced to VCCB."
+      }
+    },
+    {
+      "package": "VSSOP-8 (DCU)",
+      "number": "2",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "2   4   B1   GND   GND   Ground"
+      }
+    },
+    {
+      "package": "VSSOP-8 (DCU)",
+      "number": "3",
+      "name": "VCCA",
+      "role": "power",
+      "type": "power_in",
+      "function": "A-port supply voltage, 1.65 V to 3.6 V, VCCA ≤ VCCB",
+      "cite": {
+        "page": 3,
+        "quote": "3   1   C1   VCCA   Power A-port supply voltage. 1.65 V ≤ VCCA ≤ 3.6 V and VCCA ≤ VCCB"
+      }
+    },
+    {
+      "package": "VSSOP-8 (DCU)",
+      "number": "4",
+      "name": "A2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Input/output A, referenced to VCCA",
+      "cite": {
+        "page": 3,
+        "quote": "4   3   D1   A2   I/O   Input/output A. Referenced to VCCA."
+      }
+    },
+    {
+      "package": "VSSOP-8 (DCU)",
+      "number": "5",
+      "name": "A1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Input/output A, referenced to VCCA",
+      "cite": {
+        "page": 3,
+        "quote": "5   2   D2   A1   I/O   Input/output A. Referenced to VCCA."
+      }
+    },
+    {
+      "package": "VSSOP-8 (DCU)",
+      "number": "6",
+      "name": "OE",
+      "role": "signal",
+      "type": "input",
+      "function": "Output enable (active high); low places all outputs in 3-state; referenced to VCCA",
+      "cite": {
+        "page": 3,
+        "quote": "6   5   C2   OE   Input"
+      }
+    },
+    {
+      "package": "VSSOP-8 (DCU)",
+      "number": "7",
+      "name": "VCCB",
+      "role": "power",
+      "type": "power_in",
+      "function": "B-port supply voltage, 2.3 V to 5.5 V",
+      "cite": {
+        "page": 3,
+        "quote": "7   8   B2   VCCB   Power B-port supply voltage. 2.3 V ≤ VCCB ≤ 5.5 V"
+      }
+    },
+    {
+      "package": "VSSOP-8 (DCU)",
+      "number": "8",
+      "name": "B1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Input/output B, referenced to VCCB",
+      "cite": {
+        "page": 3,
+        "quote": "8   7   A2   B1   I/O   Input/output B. Referenced to VCCB."
+      }
+    },
+    {
+      "package": "X2SON-8 (DQE)",
+      "number": "1",
+      "name": "VCCA",
+      "role": "power",
+      "type": "power_in",
+      "function": "A-port supply voltage, 1.65 V to 3.6 V, VCCA ≤ VCCB",
+      "cite": {
+        "page": 3,
+        "quote": "3   1   C1   VCCA   Power A-port supply voltage. 1.65 V ≤ VCCA ≤ 3.6 V and VCCA ≤ VCCB"
+      }
+    },
+    {
+      "package": "X2SON-8 (DQE)",
+      "number": "2",
+      "name": "A1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Input/output A, referenced to VCCA",
+      "cite": {
+        "page": 3,
+        "quote": "5   2   D2   A1   I/O   Input/output A. Referenced to VCCA."
+      }
+    },
+    {
+      "package": "X2SON-8 (DQE)",
+      "number": "3",
+      "name": "A2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Input/output A, referenced to VCCA",
+      "cite": {
+        "page": 3,
+        "quote": "4   3   D1   A2   I/O   Input/output A. Referenced to VCCA."
+      }
+    },
+    {
+      "package": "X2SON-8 (DQE)",
+      "number": "4",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "2   4   B1   GND   GND   Ground"
+      }
+    },
+    {
+      "package": "X2SON-8 (DQE)",
+      "number": "5",
+      "name": "OE",
+      "role": "signal",
+      "type": "input",
+      "function": "Output enable (active high); low places all outputs in 3-state; referenced to VCCA",
+      "cite": {
+        "page": 3,
+        "quote": "6   5   C2   OE   Input"
+      }
+    },
+    {
+      "package": "X2SON-8 (DQE)",
+      "number": "6",
+      "name": "B2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Input/output B, referenced to VCCB",
+      "cite": {
+        "page": 3,
+        "quote": "1   6   A1   B2   I/O   Input/output B. Referenced to VCCB."
+      }
+    },
+    {
+      "package": "X2SON-8 (DQE)",
+      "number": "7",
+      "name": "B1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Input/output B, referenced to VCCB",
+      "cite": {
+        "page": 3,
+        "quote": "8   7   A2   B1   I/O   Input/output B. Referenced to VCCB."
+      }
+    },
+    {
+      "package": "X2SON-8 (DQE)",
+      "number": "8",
+      "name": "VCCB",
+      "role": "power",
+      "type": "power_in",
+      "function": "B-port supply voltage, 2.3 V to 5.5 V",
+      "cite": {
+        "page": 3,
+        "quote": "7   8   B2   VCCB   Power B-port supply voltage. 2.3 V ≤ VCCB ≤ 5.5 V"
+      }
+    },
+    {
+      "package": "X2SON-8 (DQM)",
+      "number": "1",
+      "name": "VCCA",
+      "role": "power",
+      "type": "power_in",
+      "function": "A-port supply voltage, 1.65 V to 3.6 V, VCCA ≤ VCCB",
+      "cite": {
+        "page": 3,
+        "quote": "3   1   C1   VCCA   Power A-port supply voltage. 1.65 V ≤ VCCA ≤ 3.6 V and VCCA ≤ VCCB"
+      }
+    },
+    {
+      "package": "X2SON-8 (DQM)",
+      "number": "2",
+      "name": "A1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Input/output A, referenced to VCCA",
+      "cite": {
+        "page": 3,
+        "quote": "5   2   D2   A1   I/O   Input/output A. Referenced to VCCA."
+      }
+    },
+    {
+      "package": "X2SON-8 (DQM)",
+      "number": "3",
+      "name": "A2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Input/output A, referenced to VCCA",
+      "cite": {
+        "page": 3,
+        "quote": "4   3   D1   A2   I/O   Input/output A. Referenced to VCCA."
+      }
+    },
+    {
+      "package": "X2SON-8 (DQM)",
+      "number": "4",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "2   4   B1   GND   GND   Ground"
+      }
+    },
+    {
+      "package": "X2SON-8 (DQM)",
+      "number": "5",
+      "name": "OE",
+      "role": "signal",
+      "type": "input",
+      "function": "Output enable (active high); low places all outputs in 3-state; referenced to VCCA",
+      "cite": {
+        "page": 3,
+        "quote": "6   5   C2   OE   Input"
+      }
+    },
+    {
+      "package": "X2SON-8 (DQM)",
+      "number": "6",
+      "name": "B2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Input/output B, referenced to VCCB",
+      "cite": {
+        "page": 3,
+        "quote": "1   6   A1   B2   I/O   Input/output B. Referenced to VCCB."
+      }
+    },
+    {
+      "package": "X2SON-8 (DQM)",
+      "number": "7",
+      "name": "B1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Input/output B, referenced to VCCB",
+      "cite": {
+        "page": 3,
+        "quote": "8   7   A2   B1   I/O   Input/output B. Referenced to VCCB."
+      }
+    },
+    {
+      "package": "X2SON-8 (DQM)",
+      "number": "8",
+      "name": "VCCB",
+      "role": "power",
+      "type": "power_in",
+      "function": "B-port supply voltage, 2.3 V to 5.5 V",
+      "cite": {
+        "page": 3,
+        "quote": "7   8   B2   VCCB   Power B-port supply voltage. 2.3 V ≤ VCCB ≤ 5.5 V"
+      }
+    },
+    {
+      "package": "DSBGA-8 (YZP)",
+      "number": "A1",
+      "name": "B2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Input/output B, referenced to VCCB",
+      "cite": {
+        "page": 3,
+        "quote": "1   6   A1   B2   I/O   Input/output B. Referenced to VCCB."
+      }
+    },
+    {
+      "package": "DSBGA-8 (YZP)",
+      "number": "B1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "2   4   B1   GND   GND   Ground"
+      }
+    },
+    {
+      "package": "DSBGA-8 (YZP)",
+      "number": "C1",
+      "name": "VCCA",
+      "role": "power",
+      "type": "power_in",
+      "function": "A-port supply voltage, 1.65 V to 3.6 V, VCCA ≤ VCCB",
+      "cite": {
+        "page": 3,
+        "quote": "3   1   C1   VCCA   Power A-port supply voltage. 1.65 V ≤ VCCA ≤ 3.6 V and VCCA ≤ VCCB"
+      }
+    },
+    {
+      "package": "DSBGA-8 (YZP)",
+      "number": "D1",
+      "name": "A2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Input/output A, referenced to VCCA",
+      "cite": {
+        "page": 3,
+        "quote": "4   3   D1   A2   I/O   Input/output A. Referenced to VCCA."
+      }
+    },
+    {
+      "package": "DSBGA-8 (YZP)",
+      "number": "D2",
+      "name": "A1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Input/output A, referenced to VCCA",
+      "cite": {
+        "page": 3,
+        "quote": "5   2   D2   A1   I/O   Input/output A. Referenced to VCCA."
+      }
+    },
+    {
+      "package": "DSBGA-8 (YZP)",
+      "number": "C2",
+      "name": "OE",
+      "role": "signal",
+      "type": "input",
+      "function": "Output enable (active high); low places all outputs in 3-state; referenced to VCCA",
+      "cite": {
+        "page": 3,
+        "quote": "6   5   C2   OE   Input"
+      }
+    },
+    {
+      "package": "DSBGA-8 (YZP)",
+      "number": "B2",
+      "name": "VCCB",
+      "role": "power",
+      "type": "power_in",
+      "function": "B-port supply voltage, 2.3 V to 5.5 V",
+      "cite": {
+        "page": 3,
+        "quote": "7   8   B2   VCCB   Power B-port supply voltage. 2.3 V ≤ VCCB ≤ 5.5 V"
+      }
+    },
+    {
+      "package": "DSBGA-8 (YZP)",
+      "number": "A2",
+      "name": "B1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Input/output B, referenced to VCCB",
+      "cite": {
+        "page": 3,
+        "quote": "8   7   A2   B1   I/O   Input/output B. Referenced to VCCB."
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCCA",
+      "min": -0.5,
+      "max": 4.6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "VCCA   Supply voltage range   –0.5   4.6   V"
+      }
+    },
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCCB",
+      "min": -0.5,
+      "max": 6.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "VCCB   Supply voltage range   –0.5   6.5   V"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "A port",
+      "min": -0.5,
+      "max": 4.6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "(2)   A port   –0.5   4.6"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "B port",
+      "min": -0.5,
+      "max": 6.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "B port   –0.5   6.5"
+      }
+    },
+    {
+      "parameter": "Voltage applied to any output in high-impedance or power-off state",
+      "pins": "A port",
+      "min": -0.5,
+      "max": 4.6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Voltage range applied to any output   A port   –0.5   4.6"
+      }
+    },
+    {
+      "parameter": "Voltage applied to any output in high-impedance or power-off state",
+      "pins": "B port",
+      "min": -0.5,
+      "max": 6.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "in the high-impedance or power-off state   B port   –0.5   6.5"
+      }
+    },
+    {
+      "parameter": "Voltage applied to any output in high or low state",
+      "pins": "A port",
+      "min": -0.5,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VCCA + 0.5 V",
+      "cite": {
+        "page": 4,
+        "quote": "(2) (3)   A port   –0.5 VCCA + 0.5"
+      }
+    },
+    {
+      "parameter": "Voltage applied to any output in high or low state",
+      "pins": "B port",
+      "min": -0.5,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VCCB + 0.5 V",
+      "cite": {
+        "page": 4,
+        "quote": "B port   –0.5 VCCB + 0.5"
+      }
+    },
+    {
+      "parameter": "Input clamp current",
+      "pins": "",
+      "min": -50,
+      "max": null,
+      "unit": "mA",
+      "conditions": "VI < 0",
+      "cite": {
+        "page": 4,
+        "quote": "IIK   Input clamp current   VI < 0   –50   mA"
+      }
+    },
+    {
+      "parameter": "Output clamp current",
+      "pins": "",
+      "min": -50,
+      "max": null,
+      "unit": "mA",
+      "conditions": "VO < 0",
+      "cite": {
+        "page": 4,
+        "quote": "IOK   Output clamp current   VO < 0   –50   mA"
+      }
+    },
+    {
+      "parameter": "Continuous output current",
+      "pins": "",
+      "min": -50,
+      "max": 50,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "IO   Continuous output current   ±50   mA"
+      }
+    },
+    {
+      "parameter": "Continuous current through VCCA, VCCB, or GND",
+      "pins": "VCCA, VCCB, GND",
+      "min": -100,
+      "max": 100,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Continuous current through VCCA, VCCB, or GND   ±100   mA"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Tstg   Storage temperature range   –65   150   °C"
+      }
+    },
+    {
+      "parameter": "ESD human-body model",
+      "pins": "A port",
+      "min": null,
+      "max": 2500,
+      "unit": "V",
+      "conditions": "A114-B; page 4 table prints unit as kV",
+      "cite": {
+        "page": 1,
+        "quote": "– 2500-V Human-Body Model (A114-B)"
+      }
+    },
+    {
+      "parameter": "ESD human-body model",
+      "pins": "B port",
+      "min": null,
+      "max": 8,
+      "unit": "kV",
+      "conditions": "A114-B",
+      "cite": {
+        "page": 1,
+        "quote": "– 8-kV Human-Body Model (A114-B)"
+      }
+    },
+    {
+      "parameter": "ESD charged-device model",
+      "pins": "all pins",
+      "min": -1500,
+      "max": 1500,
+      "unit": "V",
+      "conditions": "JESD22-C101",
+      "cite": {
+        "page": 4,
+        "quote": "Charged device model (CDM), per JEDEC specification   -1500   1500   V"
+      }
+    },
+    {
+      "parameter": "ESD machine model",
+      "pins": "all pins",
+      "min": -250,
+      "max": 250,
+      "unit": "V",
+      "conditions": "A115-A",
+      "cite": {
+        "page": 4,
+        "quote": "250-V Machine Model (A115-A), all pins   –250   250"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCCA",
+      "min": 1.65,
+      "max": 3.6,
+      "unit": "V",
+      "conditions": "VCCA ≤ VCCB",
+      "cite": {
+        "page": 5,
+        "quote": "V   Supply voltage(1)   1.65   3.6   V"
+      }
+    },
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCCB",
+      "min": 2.3,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "VCCB Supply voltage   2.3   5.5   V"
+      }
+    },
+    {
+      "parameter": "High-level input voltage",
+      "pins": "A-port I/Os",
+      "min": null,
+      "max": null,
+      "unit": "V",
+      "conditions": "VCCA 1.65 V to 1.95 V: min VCCI – 0.2, max VCCI",
+      "cite": {
+        "page": 5,
+        "quote": "1.65 V to 1.95 V   VCCI – 0.2   VCCI"
+      }
+    },
+    {
+      "parameter": "High-level input voltage",
+      "pins": "A-port I/Os",
+      "min": null,
+      "max": null,
+      "unit": "V",
+      "conditions": "VCCA 2.3 V to 3.6 V: min VCCI – 0.4, max VCCI",
+      "cite": {
+        "page": 5,
+        "quote": "2.3 V to 3.6 V   VCCI – 0.4   VCCI"
+      }
+    },
+    {
+      "parameter": "High-level input voltage",
+      "pins": "B-port I/Os",
+      "min": null,
+      "max": null,
+      "unit": "V",
+      "conditions": "min VCCI – 0.4, max VCCI",
+      "cite": {
+        "page": 5,
+        "quote": "B-port I/Os   VCCI – 0.4   VCCI"
+      }
+    },
+    {
+      "parameter": "High-level input voltage",
+      "pins": "OE",
+      "min": null,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "min VCCA × 0.65",
+      "cite": {
+        "page": 5,
+        "quote": "OE input   VCCA × 0.65   5.5"
+      }
+    },
+    {
+      "parameter": "Low-level input voltage",
+      "pins": "A-port I/Os",
+      "min": 0,
+      "max": 0.15,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "A-port I/Os   0   0.15"
+      }
+    },
+    {
+      "parameter": "Low-level input voltage",
+      "pins": "B-port I/Os",
+      "min": 0,
+      "max": 0.15,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "B-port I/Os   1.65 V to 3.6 V   2.3 V to 5.5 V   0   0.15   V"
+      }
+    },
+    {
+      "parameter": "Low-level input voltage",
+      "pins": "OE",
+      "min": 0,
+      "max": null,
+      "unit": "V",
+      "conditions": "max VCCA × 0.35",
+      "cite": {
+        "page": 5,
+        "quote": "OE input   0 VCCA × 0.35"
+      }
+    },
+    {
+      "parameter": "Input transition rise or fall rate",
+      "pins": "A-port I/Os",
+      "min": null,
+      "max": 10,
+      "unit": "ns/V",
+      "conditions": "push-pull driving",
+      "cite": {
+        "page": 5,
+        "quote": "A-port I/Os, push-pull driving   10"
+      }
+    },
+    {
+      "parameter": "Input transition rise or fall rate",
+      "pins": "B-port I/Os",
+      "min": null,
+      "max": 10,
+      "unit": "ns/V",
+      "conditions": "push-pull driving",
+      "cite": {
+        "page": 5,
+        "quote": "B-port I/Os, push-pull driving   1.65 V to 3.6 V   2.3 V to 5.5 V   10   ns/V"
+      }
+    },
+    {
+      "parameter": "Input transition rise or fall rate",
+      "pins": "OE",
+      "min": null,
+      "max": 10,
+      "unit": "ns/V",
+      "conditions": "control input",
+      "cite": {
+        "page": 5,
+        "quote": "Control input   10"
+      }
+    },
+    {
+      "parameter": "Operating free-air temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "TA   Operating free-air temperature   –40   85   °C"
+      }
+    }
+  ],
+  "notes": [
+    "VCCA must be less than or equal to VCCB, and VCCA must not exceed 3.6 V.",
+    "To ensure the high-impedance state during power up/down, tie OE to GND through a pulldown resistor; the minimum resistor value is set by the driver's current-sourcing capability.",
+    "OE is active high and referenced to VCCA; OE low places all I/Os in high-impedance.",
+    "No power-supply sequencing required; if either VCC is at GND, both ports are high-impedance.",
+    "Ordered part TXS0102DCUR is the DCU (VSSOP-8) package.",
+    "ESD HBM unit for A port printed as kV in the page 4 table but 2500 V in the feature list; treat as 2500 V."
+  ],
+  "source": {
+    "sha256": "b5e2e9ffb3afbc01269ab53a8dd821a0f340fb7e1c39edee61d54ab209104f13",
+    "pages": 33,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/11d811015863424293e17cd0c8018288.pdf?productCode=C53434",
+    "lcsc": "C53434",
+    "supplierPackage": "VSSOP-8",
+    "supplierManufacturer": "TI"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 75,
+      "verified": 75,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "packages[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "packages[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[27]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[28]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[29]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[30]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[31]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[32]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[33]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[34]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[35]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[36]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[37]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[38]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[39]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[10]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[11]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[12]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[13]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[14]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[15]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[16]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[4]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[5]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[6]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[7]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[8]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[9]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[10]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[11]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[12]",
+          "page": 5,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T18:07:55.965Z"
+}

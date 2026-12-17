@@ -1,0 +1,1094 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Atmel",
+  "mpn": "AT24C02C-SSHM-T",
+  "description": "2-Kbit (256 x 8) I2C-compatible (2-wire) serial EEPROM, 1.7V to 5.5V, with 8-byte page write and a hardware Write Protect pin.",
+  "packages": [
+    {
+      "name": "8-lead PDIP",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "Pin Name Function   8-lead PDIP   8-lead SOIC   8-lead TSSOP"
+      }
+    },
+    {
+      "name": "8-lead SOIC",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "Pin Name Function   8-lead PDIP   8-lead SOIC   8-lead TSSOP"
+      }
+    },
+    {
+      "name": "8-lead TSSOP",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "Pin Name Function   8-lead PDIP   8-lead SOIC   8-lead TSSOP"
+      }
+    },
+    {
+      "name": "8-lead UDFN",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "8-lead UDFN   5-lead SOT23   8-ball VFBGA"
+      }
+    },
+    {
+      "name": "5-lead SOT23",
+      "pin_count": 5,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "8-lead UDFN   5-lead SOT23   8-ball VFBGA"
+      }
+    },
+    {
+      "name": "8-ball VFBGA",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "8-lead UDFN   5-lead SOT23   8-ball VFBGA"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "8-lead SOIC",
+      "number": "1",
+      "name": "A0",
+      "role": "signal",
+      "type": "input",
+      "function": "Device address input",
+      "cite": {
+        "page": 2,
+        "quote": "A0   1   8   VCC"
+      }
+    },
+    {
+      "package": "8-lead SOIC",
+      "number": "2",
+      "name": "A1",
+      "role": "signal",
+      "type": "input",
+      "function": "Device address input",
+      "cite": {
+        "page": 2,
+        "quote": "A1   2   7   WP"
+      }
+    },
+    {
+      "package": "8-lead SOIC",
+      "number": "3",
+      "name": "A2",
+      "role": "signal",
+      "type": "input",
+      "function": "Device address input",
+      "cite": {
+        "page": 2,
+        "quote": "A2   3   6   SCL"
+      }
+    },
+    {
+      "package": "8-lead SOIC",
+      "number": "4",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "GND   4   5   SDA"
+      }
+    },
+    {
+      "package": "8-lead SOIC",
+      "number": "5",
+      "name": "SDA",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Serial data, bidirectional open drain",
+      "cite": {
+        "page": 2,
+        "quote": "GND   4   5   SDA"
+      }
+    },
+    {
+      "package": "8-lead SOIC",
+      "number": "6",
+      "name": "SCL",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial clock input",
+      "cite": {
+        "page": 2,
+        "quote": "A2   3   6   SCL"
+      }
+    },
+    {
+      "package": "8-lead SOIC",
+      "number": "7",
+      "name": "WP",
+      "role": "signal",
+      "type": "input",
+      "function": "Write protect",
+      "cite": {
+        "page": 2,
+        "quote": "A1   2   7   WP"
+      }
+    },
+    {
+      "package": "8-lead SOIC",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power supply",
+      "cite": {
+        "page": 2,
+        "quote": "A0   1   8   VCC"
+      }
+    },
+    {
+      "package": "8-lead PDIP",
+      "number": "1",
+      "name": "A0",
+      "role": "signal",
+      "type": "input",
+      "function": "Device address input",
+      "cite": {
+        "page": 2,
+        "quote": "A0 1   8 VCC"
+      }
+    },
+    {
+      "package": "8-lead PDIP",
+      "number": "2",
+      "name": "A1",
+      "role": "signal",
+      "type": "input",
+      "function": "Device address input",
+      "cite": {
+        "page": 2,
+        "quote": "A1 2   7 WP"
+      }
+    },
+    {
+      "package": "8-lead PDIP",
+      "number": "3",
+      "name": "A2",
+      "role": "signal",
+      "type": "input",
+      "function": "Device address input",
+      "cite": {
+        "page": 2,
+        "quote": "A2 3   6 SCL"
+      }
+    },
+    {
+      "package": "8-lead PDIP",
+      "number": "4",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "GND 4   5 SDA"
+      }
+    },
+    {
+      "package": "8-lead PDIP",
+      "number": "5",
+      "name": "SDA",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Serial data, bidirectional open drain",
+      "cite": {
+        "page": 2,
+        "quote": "GND 4   5 SDA"
+      }
+    },
+    {
+      "package": "8-lead PDIP",
+      "number": "6",
+      "name": "SCL",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial clock input",
+      "cite": {
+        "page": 2,
+        "quote": "A2 3   6 SCL"
+      }
+    },
+    {
+      "package": "8-lead PDIP",
+      "number": "7",
+      "name": "WP",
+      "role": "signal",
+      "type": "input",
+      "function": "Write protect",
+      "cite": {
+        "page": 2,
+        "quote": "A1 2   7 WP"
+      }
+    },
+    {
+      "package": "8-lead PDIP",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power supply",
+      "cite": {
+        "page": 2,
+        "quote": "A0 1   8 VCC"
+      }
+    },
+    {
+      "package": "8-lead TSSOP",
+      "number": "1",
+      "name": "A0",
+      "role": "signal",
+      "type": "input",
+      "function": "Device address input",
+      "cite": {
+        "page": 2,
+        "quote": "A0 1   8 VCC"
+      }
+    },
+    {
+      "package": "8-lead TSSOP",
+      "number": "2",
+      "name": "A1",
+      "role": "signal",
+      "type": "input",
+      "function": "Device address input",
+      "cite": {
+        "page": 2,
+        "quote": "A1 2   7 WP"
+      }
+    },
+    {
+      "package": "8-lead TSSOP",
+      "number": "3",
+      "name": "A2",
+      "role": "signal",
+      "type": "input",
+      "function": "Device address input",
+      "cite": {
+        "page": 2,
+        "quote": "A2 3   6 SCL"
+      }
+    },
+    {
+      "package": "8-lead TSSOP",
+      "number": "4",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "GND 4   5 SDA"
+      }
+    },
+    {
+      "package": "8-lead TSSOP",
+      "number": "5",
+      "name": "SDA",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Serial data, bidirectional open drain",
+      "cite": {
+        "page": 2,
+        "quote": "GND 4   5 SDA"
+      }
+    },
+    {
+      "package": "8-lead TSSOP",
+      "number": "6",
+      "name": "SCL",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial clock input",
+      "cite": {
+        "page": 2,
+        "quote": "A2 3   6 SCL"
+      }
+    },
+    {
+      "package": "8-lead TSSOP",
+      "number": "7",
+      "name": "WP",
+      "role": "signal",
+      "type": "input",
+      "function": "Write protect",
+      "cite": {
+        "page": 2,
+        "quote": "A1 2   7 WP"
+      }
+    },
+    {
+      "package": "8-lead TSSOP",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power supply",
+      "cite": {
+        "page": 2,
+        "quote": "A0 1   8 VCC"
+      }
+    },
+    {
+      "package": "8-lead UDFN",
+      "number": "1",
+      "name": "A0",
+      "role": "signal",
+      "type": "input",
+      "function": "Device address input",
+      "cite": {
+        "page": 2,
+        "quote": "VCC 8   1 A0"
+      }
+    },
+    {
+      "package": "8-lead UDFN",
+      "number": "2",
+      "name": "A1",
+      "role": "signal",
+      "type": "input",
+      "function": "Device address input",
+      "cite": {
+        "page": 2,
+        "quote": "WP 7   2 A1"
+      }
+    },
+    {
+      "package": "8-lead UDFN",
+      "number": "3",
+      "name": "A2",
+      "role": "signal",
+      "type": "input",
+      "function": "Device address input",
+      "cite": {
+        "page": 2,
+        "quote": "SCL 6   3 A2"
+      }
+    },
+    {
+      "package": "8-lead UDFN",
+      "number": "4",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "SDA 5   4 GND"
+      }
+    },
+    {
+      "package": "8-lead UDFN",
+      "number": "5",
+      "name": "SDA",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Serial data, bidirectional open drain",
+      "cite": {
+        "page": 2,
+        "quote": "SDA 5   4 GND"
+      }
+    },
+    {
+      "package": "8-lead UDFN",
+      "number": "6",
+      "name": "SCL",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial clock input",
+      "cite": {
+        "page": 2,
+        "quote": "SCL 6   3 A2"
+      }
+    },
+    {
+      "package": "8-lead UDFN",
+      "number": "7",
+      "name": "WP",
+      "role": "signal",
+      "type": "input",
+      "function": "Write protect",
+      "cite": {
+        "page": 2,
+        "quote": "WP 7   2 A1"
+      }
+    },
+    {
+      "package": "8-lead UDFN",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power supply",
+      "cite": {
+        "page": 2,
+        "quote": "VCC 8   1 A0"
+      }
+    },
+    {
+      "package": "8-ball VFBGA",
+      "number": "1",
+      "name": "A0",
+      "role": "signal",
+      "type": "input",
+      "function": "Device address input",
+      "cite": {
+        "page": 2,
+        "quote": "VCC 8   1 A0"
+      }
+    },
+    {
+      "package": "8-ball VFBGA",
+      "number": "2",
+      "name": "A1",
+      "role": "signal",
+      "type": "input",
+      "function": "Device address input",
+      "cite": {
+        "page": 2,
+        "quote": "WP 7   2 A1"
+      }
+    },
+    {
+      "package": "8-ball VFBGA",
+      "number": "3",
+      "name": "A2",
+      "role": "signal",
+      "type": "input",
+      "function": "Device address input",
+      "cite": {
+        "page": 2,
+        "quote": "SCL 6   3 A2"
+      }
+    },
+    {
+      "package": "8-ball VFBGA",
+      "number": "4",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "SDA 5   4 GND"
+      }
+    },
+    {
+      "package": "8-ball VFBGA",
+      "number": "5",
+      "name": "SDA",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Serial data, bidirectional open drain",
+      "cite": {
+        "page": 2,
+        "quote": "SDA 5   4 GND"
+      }
+    },
+    {
+      "package": "8-ball VFBGA",
+      "number": "6",
+      "name": "SCL",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial clock input",
+      "cite": {
+        "page": 2,
+        "quote": "SCL 6   3 A2"
+      }
+    },
+    {
+      "package": "8-ball VFBGA",
+      "number": "7",
+      "name": "WP",
+      "role": "signal",
+      "type": "input",
+      "function": "Write protect",
+      "cite": {
+        "page": 2,
+        "quote": "WP 7   2 A1"
+      }
+    },
+    {
+      "package": "8-ball VFBGA",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power supply",
+      "cite": {
+        "page": 2,
+        "quote": "VCC 8   1 A0"
+      }
+    },
+    {
+      "package": "5-lead SOT23",
+      "number": "1",
+      "name": "SCL",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial clock input",
+      "cite": {
+        "page": 2,
+        "quote": "SCL   1   5   WP"
+      }
+    },
+    {
+      "package": "5-lead SOT23",
+      "number": "2",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "GND   2"
+      }
+    },
+    {
+      "package": "5-lead SOT23",
+      "number": "3",
+      "name": "SDA",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Serial data, bidirectional open drain",
+      "cite": {
+        "page": 2,
+        "quote": "SDA   3   4   VCC"
+      }
+    },
+    {
+      "package": "5-lead SOT23",
+      "number": "4",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power supply",
+      "cite": {
+        "page": 2,
+        "quote": "SDA   3   4   VCC"
+      }
+    },
+    {
+      "package": "5-lead SOT23",
+      "number": "5",
+      "name": "WP",
+      "role": "signal",
+      "type": "input",
+      "function": "Write protect",
+      "cite": {
+        "page": 2,
+        "quote": "SCL   1   5   WP"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Operating temperature",
+      "pins": "",
+      "min": -55,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "–55C to +125C"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "–65C to +150C"
+      }
+    },
+    {
+      "parameter": "Voltage on any pin with respect to ground",
+      "pins": "",
+      "min": -1,
+      "max": 7,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "with respect to ground .............................–1.0V to +7.0V"
+      }
+    },
+    {
+      "parameter": "Maximum operating voltage",
+      "pins": "VCC",
+      "min": null,
+      "max": 6.25,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "Maximum Operating Voltage ................................. 6.25V"
+      }
+    },
+    {
+      "parameter": "DC output current",
+      "pins": "",
+      "min": null,
+      "max": 5,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "DC Output Current................................................ 5.0mA"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage (VCC1)",
+      "pins": "VCC",
+      "min": 1.7,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "VCC1   Supply Voltage   1.7   5.5   V"
+      }
+    },
+    {
+      "parameter": "Supply voltage (VCC2)",
+      "pins": "VCC",
+      "min": 2.5,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "VCC2   Supply Voltage   2.5   5.5   V"
+      }
+    },
+    {
+      "parameter": "Supply voltage (VCC3)",
+      "pins": "VCC",
+      "min": 4.5,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "VCC3   Supply Voltage   4.5   5.5   V"
+      }
+    },
+    {
+      "parameter": "Ambient temperature (industrial)",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "TAI = –40°C to +85°C, VCC = 1.7V to 5.5V"
+      }
+    },
+    {
+      "parameter": "SCL clock frequency",
+      "pins": "SCL",
+      "min": null,
+      "max": 400,
+      "unit": "kHz",
+      "conditions": "VCC = 1.7V",
+      "cite": {
+        "page": 5,
+        "quote": "fSCL   Clock Frequency, SCL   400   1000   kHz"
+      }
+    },
+    {
+      "parameter": "SCL clock frequency",
+      "pins": "SCL",
+      "min": null,
+      "max": 1000,
+      "unit": "kHz",
+      "conditions": "VCC = 2.5V, 5.0V",
+      "cite": {
+        "page": 5,
+        "quote": "fSCL   Clock Frequency, SCL   400   1000   kHz"
+      }
+    }
+  ],
+  "notes": [
+    "SDA is open drain; it needs an external pull-up to VCC (the AC test load uses 1.3k at 2.5V/5V and 10k at 1.7V).",
+    "WP connected to GND allows normal read/write. WP connected to VCC write-protects the whole array.",
+    "A2/A1/A0 are hard-wired device address inputs. The address bits in the device address word must match them, so up to eight devices can share one bus.",
+    "5-lead SOT23 has no address pins. The A2, A1 and A0 bits in the device address word must be set to zero.",
+    "Self-timed write cycle tWR is 5ms max. Inputs are disabled during the write, and acknowledge polling can be used.",
+    "Device address word starts with 1010 (0xA)."
+  ],
+  "source": {
+    "sha256": "354e804e869397e1832c9eeed8cb14dcdc65848433beb96f83b96a39f89964e5",
+    "pages": 23,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/0a5db7566a5b4ae288a1744ef850220c.pdf?productCode=C6203",
+    "lcsc": "C6203",
+    "supplierPackage": "SOIC-8",
+    "supplierManufacturer": "MICROCHIP"
+  },
+  "verification": {
+    "confidence": 0.968,
+    "citations": {
+      "total": 62,
+      "verified": 60,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "packages[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "packages[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "packages[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[27]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[28]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[29]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[30]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[31]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[32]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[33]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[34]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[35]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[36]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[37]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[38]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[39]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[40]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[41]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[42]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[43]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[44]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 2,
+          "status": "not_found"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 2,
+          "status": "not_found"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[4]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[5]",
+          "page": 5,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "citation-not-found",
+        "message": "abs_max[0]: quote \"–55C to +125C\" is not in the datasheet text",
+        "at": "abs_max[0]"
+      },
+      {
+        "severity": "warning",
+        "code": "citation-not-found",
+        "message": "abs_max[1]: quote \"–65C to +150C\" is not in the datasheet text",
+        "at": "abs_max[1]"
+      }
+    ]
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:10:22.459Z"
+}

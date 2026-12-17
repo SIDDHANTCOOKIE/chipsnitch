@@ -1,0 +1,417 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "STMicroelectronics",
+  "mpn": "LSM6DS3TR",
+  "description": "iNEMO inertial module: always-on 3D accelerometer and 3D gyroscope with SPI/I2C interface, in LGA-14L (2.5 x 3 x 0.83 mm).",
+  "packages": [
+    {
+      "name": "LGA-14L (2.5 x 3 x 0.83 mm)",
+      "pin_count": 14,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "(2.5 x 3 x 0.83 mm) typ."
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "LGA-14L (2.5 x 3 x 0.83 mm)",
+      "number": "1",
+      "name": "SDO/SA0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "SPI 4-wire serial data output (SDO) / I2C device address LSB (SA0)",
+      "cite": {
+        "page": 19,
+        "quote": "1   SDO/SA0   2   2"
+      }
+    },
+    {
+      "package": "LGA-14L (2.5 x 3 x 0.83 mm)",
+      "number": "2",
+      "name": "SDx",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Mode 1: connect to VDDIO or GND; Mode 2: I2C serial data master (MSDA)",
+      "cite": {
+        "page": 19,
+        "quote": "2   SDx   Connect to VDDIO or GND   I2C serial data master (MSDA)"
+      }
+    },
+    {
+      "package": "LGA-14L (2.5 x 3 x 0.83 mm)",
+      "number": "3",
+      "name": "SCx",
+      "role": "signal",
+      "type": "output",
+      "function": "Mode 1: connect to VDDIO or GND; Mode 2: I2C serial clock master (MSCL)",
+      "cite": {
+        "page": 19,
+        "quote": "3   SCx   Connect to VDDIO or GND   I2C serial clock master (MSCL)"
+      }
+    },
+    {
+      "package": "LGA-14L (2.5 x 3 x 0.83 mm)",
+      "number": "4",
+      "name": "INT1",
+      "role": "signal",
+      "type": "output",
+      "function": "Programmable interrupt 1",
+      "cite": {
+        "page": 19,
+        "quote": "4   INT1   Programmable interrupt 1"
+      }
+    },
+    {
+      "package": "LGA-14L (2.5 x 3 x 0.83 mm)",
+      "number": "5",
+      "name": "VDDIO",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power supply for I/O pins (100 nF filter capacitor recommended)",
+      "cite": {
+        "page": 19,
+        "quote": "5   VDDIO(1)   Power supply for I/O pins"
+      }
+    },
+    {
+      "package": "LGA-14L (2.5 x 3 x 0.83 mm)",
+      "number": "6",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "0 V supply",
+      "cite": {
+        "page": 19,
+        "quote": "6   GND   0 V supply"
+      }
+    },
+    {
+      "package": "LGA-14L (2.5 x 3 x 0.83 mm)",
+      "number": "7",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "0 V supply",
+      "cite": {
+        "page": 19,
+        "quote": "7   GND   0 V supply"
+      }
+    },
+    {
+      "package": "LGA-14L (2.5 x 3 x 0.83 mm)",
+      "number": "8",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power supply (100 nF capacitor recommended)",
+      "cite": {
+        "page": 19,
+        "quote": "8   VDD(2)   Power supply"
+      }
+    },
+    {
+      "package": "LGA-14L (2.5 x 3 x 0.83 mm)",
+      "number": "9",
+      "name": "INT2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Programmable interrupt 2 / Data enable (DEN) / I2C master external sync (MDRDY)",
+      "cite": {
+        "page": 19,
+        "quote": "9   INT2   2"
+      }
+    },
+    {
+      "package": "LGA-14L (2.5 x 3 x 0.83 mm)",
+      "number": "10",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Leave unconnected (soldered to PCB)",
+      "cite": {
+        "page": 19,
+        "quote": "10   NC(3)   Leave unconnected"
+      }
+    },
+    {
+      "package": "LGA-14L (2.5 x 3 x 0.83 mm)",
+      "number": "11",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Leave unconnected (soldered to PCB)",
+      "cite": {
+        "page": 19,
+        "quote": "11   NC(3)   Leave unconnected"
+      }
+    },
+    {
+      "package": "LGA-14L (2.5 x 3 x 0.83 mm)",
+      "number": "12",
+      "name": "CS",
+      "role": "signal",
+      "type": "input",
+      "function": "I2C/SPI mode selection (1: SPI idle / I2C enabled; 0: SPI mode / I2C disabled)",
+      "cite": {
+        "page": 19,
+        "quote": "12   CS   communication enabled; 0: SPI   enabled;"
+      }
+    },
+    {
+      "package": "LGA-14L (2.5 x 3 x 0.83 mm)",
+      "number": "13",
+      "name": "SCL",
+      "role": "signal",
+      "type": "input",
+      "function": "I2C serial clock (SCL) / SPI serial port clock (SPC)",
+      "cite": {
+        "page": 19,
+        "quote": "13   SCL"
+      }
+    },
+    {
+      "package": "LGA-14L (2.5 x 3 x 0.83 mm)",
+      "number": "14",
+      "name": "SDA",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "I2C serial data (SDA) / SPI serial data input (SDI) / 3-wire serial data output",
+      "cite": {
+        "page": 19,
+        "quote": "14   SDA"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VDD",
+      "min": -0.3,
+      "max": 4.8,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 27,
+        "quote": "Vdd Supply voltage   -0.3 to 4.8   V"
+      }
+    },
+    {
+      "parameter": "Storage temperature range",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 27,
+        "quote": "TSTG Storage temperature range   -40 to +125   °C"
+      }
+    },
+    {
+      "parameter": "Acceleration",
+      "pins": "",
+      "min": null,
+      "max": 10000,
+      "unit": "g",
+      "conditions": "for 0.2 ms",
+      "cite": {
+        "page": 27,
+        "quote": "Sg   Acceleration g for 0.2 ms   10,000   g"
+      }
+    },
+    {
+      "parameter": "Electrostatic discharge protection (HBM)",
+      "pins": "",
+      "min": null,
+      "max": 2,
+      "unit": "kV",
+      "conditions": "HBM",
+      "cite": {
+        "page": 27,
+        "quote": "ESD Electrostatic discharge protection (HBM)   2   kV"
+      }
+    },
+    {
+      "parameter": "Input voltage on any control pin",
+      "pins": "CS, SCL/SPC, SDA/SDI/SDO, SDO/SA0",
+      "min": -0.3,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = Vdd_IO + 0.3 V",
+      "cite": {
+        "page": 27,
+        "quote": "Vin   -0.3 to Vdd_IO +0.3   V"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Analog supply voltage",
+      "pins": "VDD",
+      "min": 1.71,
+      "max": 3.6,
+      "unit": "V",
+      "conditions": "from features list",
+      "cite": {
+        "page": 1,
+        "quote": "Analog supply voltage: 1.71 V to 3.6 V"
+      }
+    },
+    {
+      "parameter": "Temperature range",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "LSM6DS3TR (tape & reel)",
+      "cite": {
+        "page": 1,
+        "quote": "LSM6DS3TR -40 to +85"
+      }
+    }
+  ],
+  "notes": [
+    "To use I2C, CS must be tied high (connected to Vdd_IO).",
+    "I2C SCL and SDA must be connected to Vdd_IO through external pull-up resistors.",
+    "NC pins 10 and 11: leave electrically unconnected but soldered to the PCB.",
+    "In Mode 1, SDx (pin 2) and SCx (pin 3) must be connected to VDDIO or GND.",
+    "Recommended 100 nF filter capacitor on VDDIO and 100 nF capacitor on VDD.",
+    "Supply voltage on any pin should never exceed 4.8 V.",
+    "Device is sensitive to mechanical shock and ESD; handle accordingly."
+  ],
+  "source": {
+    "sha256": "362f7b6cc1abbd0fd1bb79f463a6648b45ec7779bbff236e1484cc917fba0f95",
+    "pages": 102,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/a90e2ae4163644d04028ecf48e639519.pdf?productCode=C95230",
+    "lcsc": "C95230",
+    "supplierPackage": "LGA-14(2.5x3)",
+    "supplierManufacturer": "ST"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 22,
+      "verified": 22,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 19,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 19,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 19,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 19,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 19,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 19,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 19,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 19,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 19,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 19,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 19,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 19,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 19,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 19,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 1,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:09:29.190Z"
+}

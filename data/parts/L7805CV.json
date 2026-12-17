@@ -1,0 +1,181 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "STMicroelectronics",
+  "mpn": "L7805CV",
+  "description": "L78 series three-terminal fixed positive voltage regulator. The L7805CV is the 5 V part in TO-220, with output current up to 1.5 A and built-in current limiting, thermal shutdown and safe-area protection.",
+  "packages": [
+    {
+      "name": "TO-220",
+      "pin_count": 3,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "The L78 series of three-terminal positive"
+      }
+    }
+  ],
+  "pins": [],
+  "abs_max": [
+    {
+      "parameter": "DC input voltage",
+      "pins": "VI",
+      "min": null,
+      "max": 35,
+      "unit": "V",
+      "conditions": "for VO = 5 to 18 V (applies to L7805)",
+      "cite": {
+        "page": 5,
+        "quote": "for VO= 5 to 18 V   35"
+      }
+    },
+    {
+      "parameter": "DC input voltage",
+      "pins": "VI",
+      "min": null,
+      "max": 40,
+      "unit": "V",
+      "conditions": "for VO = 20, 24 V",
+      "cite": {
+        "page": 5,
+        "quote": "for VO= 20, 24 V   40"
+      }
+    },
+    {
+      "parameter": "Output current",
+      "pins": "",
+      "min": null,
+      "max": null,
+      "unit": "",
+      "conditions": "Internally limited",
+      "cite": {
+        "page": 5,
+        "quote": "IO   Output current   Internally limited"
+      }
+    },
+    {
+      "parameter": "Power dissipation",
+      "pins": "",
+      "min": null,
+      "max": null,
+      "unit": "",
+      "conditions": "Internally limited",
+      "cite": {
+        "page": 5,
+        "quote": "PD   Power dissipation   Internally limited"
+      }
+    },
+    {
+      "parameter": "Storage temperature range",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "Storage temperature range   -65 to 150"
+      }
+    },
+    {
+      "parameter": "Operating junction temperature range",
+      "pins": "",
+      "min": 0,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "for L78xxC, L78xxAC (applies to L7805CV)",
+      "cite": {
+        "page": 5,
+        "quote": "for L78xxC, L78xxAC   0 to 125"
+      }
+    },
+    {
+      "parameter": "Operating junction temperature range",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "for L78xxAB",
+      "cite": {
+        "page": 5,
+        "quote": "for L78xxAB   -40 to 125"
+      }
+    }
+  ],
+  "operating": [],
+  "notes": [
+    "The pinout (Figure 2) is only a drawing, so the extracted text has no pin names or numbers. Pins are left empty here. Check the TO-220 pinout against the figure.",
+    "Minimum load current for regulation is 5 mA (stated for the L7805A table; the L7805C table is not in the pages provided).",
+    "The electrical characteristics provided are for L7805A (2% tolerance) only. The L7805C characteristics table was not in the extracted pages.",
+    "TO-220 thermal data: RthJC = 5 °C/W, RthJA = 50 °C/W. The part can deliver over 1 A only with enough heat sinking.",
+    "The datasheet has no recommended operating conditions table. The operating junction temperature range for L78xxC is 0 to 125 °C (from the absolute maximum ratings table)."
+  ],
+  "source": {
+    "sha256": "643f4a1ce21faa44349180d5fead7399e044913353a45fe4d0ee578cbc64cdc8",
+    "pages": 54,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/8a0b9fe01667d69c9232cfb11aaec867.pdf?productCode=C111887",
+    "lcsc": "C111887",
+    "supplierPackage": "TO-220",
+    "supplierManufacturer": "ST"
+  },
+  "verification": {
+    "confidence": 0.85,
+    "citations": {
+      "total": 8,
+      "verified": 8,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 5,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": [
+      {
+        "severity": "error",
+        "code": "no-pins",
+        "message": "no pins were extracted"
+      }
+    ]
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:03:27.656Z"
+}

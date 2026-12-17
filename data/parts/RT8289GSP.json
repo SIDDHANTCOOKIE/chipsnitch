@@ -1,0 +1,494 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Richtek Technology Corporation",
+  "mpn": "RT8289GSP",
+  "description": "5A, 32V, 500kHz asynchronous current-mode step-down converter with an internal 100mΩ high-side power MOSFET, internal compensation and soft-start, in an SOP-8 (Exposed Pad) package.",
+  "packages": [
+    {
+      "name": "SOP-8 (Exposed Pad)",
+      "pin_count": 8,
+      "exposed_pad": true,
+      "cite": {
+        "page": 1,
+        "quote": "SP : SOP-8 (Exposed Pad-Option 1)"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOP-8 (Exposed Pad)",
+      "number": "1",
+      "name": "BOOT",
+      "role": "signal",
+      "type": "input",
+      "function": "High side gate drive bootstrap input; connect a 10nF or greater capacitor from SW to BOOT",
+      "cite": {
+        "page": 2,
+        "quote": "1   BOOT   N-MOSFET switch. Connect a 10nF or greater capacitor from SW to BOOT to"
+      }
+    },
+    {
+      "package": "SOP-8 (Exposed Pad)",
+      "number": "2",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 2,
+        "quote": "2, 3   NC   No Internal Connection."
+      }
+    },
+    {
+      "package": "SOP-8 (Exposed Pad)",
+      "number": "3",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 2,
+        "quote": "2, 3   NC   No Internal Connection."
+      }
+    },
+    {
+      "package": "SOP-8 (Exposed Pad)",
+      "number": "4",
+      "name": "FB",
+      "role": "signal",
+      "type": "analog",
+      "function": "Feedback input from output resistive divider; threshold 1.222V",
+      "cite": {
+        "page": 2,
+        "quote": "4   FB   with a resistive voltage divider from the output voltage. The value of the divider"
+      }
+    },
+    {
+      "package": "SOP-8 (Exposed Pad)",
+      "number": "5",
+      "name": "EN",
+      "role": "signal",
+      "type": "input",
+      "function": "Chip enable (active high); >1.4V on, <0.4V off; leave unconnected for automatic startup",
+      "cite": {
+        "page": 2,
+        "quote": "5   EN   Drive EN higher than 1.4V to turn on the regulator, lower than 0.4V to turn it off."
+      }
+    },
+    {
+      "package": "SOP-8 (Exposed Pad)",
+      "number": "6",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "6,   Ground. The exposed pad must be soldered to a large PCB and connected to"
+      }
+    },
+    {
+      "package": "SOP-8 (Exposed Pad)",
+      "number": "7",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power input, 5.5V to 32V; bypass to GND with a suitably large capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "7   VIN   converter switches. Drive VIN with a 5.5V to 32V power source. Bypass VIN to"
+      }
+    },
+    {
+      "package": "SOP-8 (Exposed Pad)",
+      "number": "8",
+      "name": "SW",
+      "role": "signal",
+      "type": "output",
+      "function": "Power switching output; connect output LC filter from SW to the load",
+      "cite": {
+        "page": 2,
+        "quote": "8   SW   output. Connect the output LC filter from SW to the output load. Note that a"
+      }
+    },
+    {
+      "package": "SOP-8 (Exposed Pad)",
+      "number": "EP",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Exposed pad (pin 9), ground; solder to large PCB copper connected to GND",
+      "cite": {
+        "page": 2,
+        "quote": "9 (Exposed Pad)   GND for maximum power dissipation."
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VIN",
+      "min": 0.3,
+      "max": 34,
+      "unit": "V",
+      "conditions": "Lower bound printed as '0.3V' (no minus sign in the extracted text)",
+      "cite": {
+        "page": 3,
+        "quote": "-- 0.3V to 34V"
+      }
+    },
+    {
+      "parameter": "Switching voltage",
+      "pins": "SW",
+      "min": -0.6,
+      "max": null,
+      "unit": "V",
+      "conditions": "Max is VIN + 0.3V (Note 2)",
+      "cite": {
+        "page": 3,
+        "quote": "Switching Voltage, SW (Note 2)"
+      }
+    },
+    {
+      "parameter": "BOOT voltage",
+      "pins": "BOOT",
+      "min": -0.3,
+      "max": 6,
+      "unit": "V",
+      "conditions": "Relative to VSW: (VSW − 0.3V) to (VSW + 6V)",
+      "cite": {
+        "page": 3,
+        "quote": "(VSW − 0.3V) to (VSW + 6V)"
+      }
+    },
+    {
+      "parameter": "Other pins voltage",
+      "pins": "FB, EN",
+      "min": -0.3,
+      "max": 6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Other Pins Voltage"
+      }
+    },
+    {
+      "parameter": "Power dissipation",
+      "pins": "",
+      "min": null,
+      "max": 1.333,
+      "unit": "W",
+      "conditions": "TA = 25°C, SOP-8 (Exposed Pad)",
+      "cite": {
+        "page": 3,
+        "quote": "Power Dissipation, PD @ TA = 25°C"
+      }
+    },
+    {
+      "parameter": "Thermal resistance junction-to-ambient θJA",
+      "pins": "",
+      "min": null,
+      "max": 75,
+      "unit": "°C/W",
+      "conditions": "SOP-8 (Exposed Pad), JEDEC 51-7 four-layer board (Note 3)",
+      "cite": {
+        "page": 3,
+        "quote": "SOP-8 (Exposed Pad), θJA"
+      }
+    },
+    {
+      "parameter": "Thermal resistance junction-to-case θJC",
+      "pins": "",
+      "min": null,
+      "max": 15,
+      "unit": "°C/W",
+      "conditions": "SOP-8 (Exposed Pad), measured at exposed pad",
+      "cite": {
+        "page": 3,
+        "quote": "SOP-8 (Exposed Pad), θJC"
+      }
+    },
+    {
+      "parameter": "Junction temperature",
+      "pins": "",
+      "min": null,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Junction Temperature ---"
+      }
+    },
+    {
+      "parameter": "Lead temperature",
+      "pins": "",
+      "min": null,
+      "max": 260,
+      "unit": "°C",
+      "conditions": "Soldering, 10 sec.",
+      "cite": {
+        "page": 3,
+        "quote": "Lead Temperature (Soldering, 10 sec.)"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "−65°C to 150°C"
+      }
+    },
+    {
+      "parameter": "ESD susceptibility HBM",
+      "pins": "",
+      "min": null,
+      "max": 2,
+      "unit": "kV",
+      "conditions": "Human Body Model",
+      "cite": {
+        "page": 3,
+        "quote": "HBM (Human Body Model)"
+      }
+    },
+    {
+      "parameter": "ESD susceptibility MM",
+      "pins": "",
+      "min": null,
+      "max": 200,
+      "unit": "V",
+      "conditions": "Machine Model",
+      "cite": {
+        "page": 3,
+        "quote": "MM (Machine Model)"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VIN",
+      "min": 5.5,
+      "max": 32,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "-- 5.5V to 32V"
+      }
+    },
+    {
+      "parameter": "Enable voltage",
+      "pins": "EN",
+      "min": 0,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Enable Voltage, VEN"
+      }
+    },
+    {
+      "parameter": "Junction temperature",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Junction Temperature Range"
+      }
+    },
+    {
+      "parameter": "Ambient temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Ambient Temperature Range"
+      }
+    }
+  ],
+  "notes": [
+    "The exposed pad (pin 9) is GND. Solder it to a large PCB copper area and connect it to GND for heat dissipation.",
+    "EN has an internal pull-up. Leave it open for automatic startup. Pull it below 0.4V to shut down and drive it above 1.4V (but below 5.5V) to enable. For external RC timing, EN can be pulled up from VIN through a resistor of 100kΩ or more.",
+    "A capacitor of 10nF or more (low-ESR ceramic) is required between BOOT and SW.",
+    "An external bootstrap diode from a 5V rail to BOOT is recommended when the input is below 5.5V or the duty cycle is above 65%.",
+    "This is an asynchronous converter. An external Schottky catch diode from SW to GND is required, rated above the maximum input voltage and the maximum load current.",
+    "Note 2: the low-side MOSFET body diode forward current must be lower than 1mA.",
+    "Output voltage: VOUT = VFB × (1 + R1/R2), with VFB = 1.222V typ and R1 = 10kΩ recommended. Adjustable from 1.222V to 26V.",
+    "The datasheet text prints the VIN absolute maximum as '0.3V to 34V'. The minus sign on the lower bound may be missing.",
+    "Two 4.7μF low-ESR ceramic input capacitors are recommended. Place them as close as possible to the VIN and GND pins.",
+    "Pins 2 and 3 have no internal connection."
+  ],
+  "source": {
+    "sha256": "a08c6019321dbdd5389aa1ffa59dadce13dcf8ce8add65e844d3e527edda9792",
+    "pages": 13,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/c3455a27dfb24f219663e32814420378.pdf?productCode=C39202",
+    "lcsc": "C39202",
+    "supplierPackage": "SOIC-8-EP",
+    "supplierManufacturer": "RICHTEK"
+  },
+  "verification": {
+    "confidence": 0.97,
+    "citations": {
+      "total": 26,
+      "verified": 26,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[10]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[11]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 3,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "pin-number-unproven",
+        "message": "SOP-8 (Exposed Pad): the quotes for pin 6 don't tie the name to the pin number (likely read from a pinout drawing); check the datasheet figure"
+      }
+    ]
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T19:51:09.805Z"
+}

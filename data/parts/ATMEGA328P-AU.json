@@ -1,0 +1,2267 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Atmel",
+  "mpn": "ATmega328P",
+  "description": "Low-power 8-bit AVR RISC microcontroller with 32KB in-system programmable flash, 1KB EEPROM, 2KB SRAM, 23 I/O lines, 1.8-5.5V operation (ATmega48A/PA/88A/PA/168A/PA/328/P family).",
+  "packages": [
+    {
+      "name": "32 TQFP",
+      "pin_count": 32,
+      "exposed_pad": false,
+      "cite": {
+        "page": 12,
+        "quote": "32A   32-lead, Thin (1.0 mm) Plastic Quad Flat Package (TQFP)"
+      }
+    },
+    {
+      "name": "28 PDIP",
+      "pin_count": 28,
+      "exposed_pad": false,
+      "cite": {
+        "page": 12,
+        "quote": "28P3   28-lead, 0.300” Wide, Plastic Dual Inline Package (PDIP)"
+      }
+    },
+    {
+      "name": "28 MLF",
+      "pin_count": 28,
+      "exposed_pad": true,
+      "cite": {
+        "page": 12,
+        "quote": "28M1   28-pad, 4 x 4 x 1.0 body, Lead Pitch 0.45 mm Quad Flat No-Lead/Micro Lead Frame Package (QFN/MLF)"
+      }
+    },
+    {
+      "name": "32 MLF",
+      "pin_count": 32,
+      "exposed_pad": true,
+      "cite": {
+        "page": 12,
+        "quote": "32M1-A   32-pad, 5 x 5 x 1.0 body, Lead Pitch 0.50 mm Quad Flat No-Lead/Micro Lead Frame Package (QFN/MLF)"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "32 TQFP",
+      "number": "1",
+      "name": "PD3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 3 / PCINT19/OC2B/INT1",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT19/OC2B/INT1) PD3 1   24 PC1 (ADC1/PCINT9)"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "2",
+      "name": "PD4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 4 / PCINT20/XCK/T0",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT20/XCK/T0) PD4 2   23 PC0 (ADC0/PCINT8)"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "3",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "GND 3   22 ADC7"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "4",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Digital supply voltage",
+      "cite": {
+        "page": 2,
+        "quote": "VCC 4   21 GND"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "5",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "GND 5   20 AREF"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "6",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Digital supply voltage",
+      "cite": {
+        "page": 2,
+        "quote": "VCC 6   19 ADC6"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "7",
+      "name": "PB6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 6 / PCINT6/XTAL1/TOSC1 (oscillator input)",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT6/XTAL1/TOSC1) PB6 7   18 AVCC"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "8",
+      "name": "PB7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 7 / PCINT7/XTAL2/TOSC2 (oscillator output)",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT7/XTAL2/TOSC2) PB7 8   17 PB5 (SCK/PCINT5)"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "9",
+      "name": "PD5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 5 / PCINT21/OC0B/T1",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT21/OC0B/T1) PD5(PCINT2/SS/OC1B) PB2"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "10",
+      "name": "PD6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 6 / PCINT22/OC0A/AIN0",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT22/OC0A/AIN0) PD6"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "11",
+      "name": "PD7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 7 / PCINT23/AIN1",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT23/AIN1) PD7(PCINT1/OC1A) PB1(PCINT4/MISO) PB4"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "12",
+      "name": "PB0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 0 / PCINT0/CLKO/ICP1",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT0/CLKO/ICP1) PB0(PCINT3/OC2A/MOSI) PB3"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "13",
+      "name": "PB1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 1 / PCINT1/OC1A",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT23/AIN1) PD7(PCINT1/OC1A) PB1(PCINT4/MISO) PB4"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "14",
+      "name": "PB2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 2 / PCINT2/SS/OC1B",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT21/OC0B/T1) PD5(PCINT2/SS/OC1B) PB2"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "15",
+      "name": "PB3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 3 / PCINT3/OC2A/MOSI",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT0/CLKO/ICP1) PB0(PCINT3/OC2A/MOSI) PB3"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "16",
+      "name": "PB4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 4 / PCINT4/MISO",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT23/AIN1) PD7(PCINT1/OC1A) PB1(PCINT4/MISO) PB4"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "17",
+      "name": "PB5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 5 / SCK/PCINT5",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT7/XTAL2/TOSC2) PB7 8   17 PB5 (SCK/PCINT5)"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "18",
+      "name": "AVCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply for A/D converter, PC3:0 and ADC7:6",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT6/XTAL1/TOSC1) PB6 7   18 AVCC"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "19",
+      "name": "ADC6",
+      "role": "signal",
+      "type": "analog",
+      "function": "ADC input channel 6",
+      "cite": {
+        "page": 2,
+        "quote": "VCC 6   19 ADC6"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "20",
+      "name": "AREF",
+      "role": "signal",
+      "type": "analog",
+      "function": "Analog reference for A/D converter",
+      "cite": {
+        "page": 2,
+        "quote": "GND 5   20 AREF"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "21",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "VCC 4   21 GND"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "22",
+      "name": "ADC7",
+      "role": "signal",
+      "type": "analog",
+      "function": "ADC input channel 7",
+      "cite": {
+        "page": 2,
+        "quote": "GND 3   22 ADC7"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "23",
+      "name": "PC0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port C bit 0 / ADC0/PCINT8",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT20/XCK/T0) PD4 2   23 PC0 (ADC0/PCINT8)"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "24",
+      "name": "PC1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port C bit 1 / ADC1/PCINT9",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT19/OC2B/INT1) PD3 1   24 PC1 (ADC1/PCINT9)"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "25",
+      "name": "PC2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port C bit 2 / ADC2/PCINT10",
+      "cite": {
+        "page": 2,
+        "quote": "PC2 (ADC2/PCINT10)"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "26",
+      "name": "PC3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port C bit 3 / ADC3/PCINT11",
+      "cite": {
+        "page": 2,
+        "quote": "PC3 (ADC3/PCINT11)"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "27",
+      "name": "PC4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port C bit 4 / ADC4/SDA/PCINT12",
+      "cite": {
+        "page": 2,
+        "quote": "PC4 (ADC4/SDA/PCINT12)"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "28",
+      "name": "PC5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port C bit 5 / ADC5/SCL/PCINT13",
+      "cite": {
+        "page": 2,
+        "quote": "PC5 (ADC5/SCL/PCINT13)"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "29",
+      "name": "PC6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "RESET (active low) or Port C bit 6 if RSTDISBL programmed / PCINT14",
+      "cite": {
+        "page": 2,
+        "quote": "PC6 (RESET/PCINT14)"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "30",
+      "name": "PD0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 0 / RXD/PCINT16",
+      "cite": {
+        "page": 2,
+        "quote": "PD0 (RXD/PCINT16)"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "31",
+      "name": "PD1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 1 / TXD/PCINT17",
+      "cite": {
+        "page": 2,
+        "quote": "PD1 (TXD/PCINT17)"
+      }
+    },
+    {
+      "package": "32 TQFP",
+      "number": "32",
+      "name": "PD2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 2 / INT0/PCINT18",
+      "cite": {
+        "page": 2,
+        "quote": "PD2 (INT0/PCINT18)"
+      }
+    },
+    {
+      "package": "28 PDIP",
+      "number": "1",
+      "name": "PC6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "RESET (active low) or Port C bit 6 if RSTDISBL programmed / PCINT14",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT14/RESET) PC6 1   28 PC5 (ADC5/SCL/PCINT13)"
+      }
+    },
+    {
+      "package": "28 PDIP",
+      "number": "2",
+      "name": "PD0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 0 / RXD/PCINT16",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT16/RXD) PD0 2   27 PC4 (ADC4/SDA/PCINT12)"
+      }
+    },
+    {
+      "package": "28 PDIP",
+      "number": "3",
+      "name": "PD1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 1 / TXD/PCINT17",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT17/TXD) PD1 3   26 PC3 (ADC3/PCINT11)"
+      }
+    },
+    {
+      "package": "28 PDIP",
+      "number": "4",
+      "name": "PD2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 2 / INT0/PCINT18",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT18/INT0) PD2 4   25 PC2 (ADC2/PCINT10)"
+      }
+    },
+    {
+      "package": "28 PDIP",
+      "number": "5",
+      "name": "PD3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 3 / PCINT19/OC2B/INT1",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT19/OC2B/INT1) PD3 5   24 PC1 (ADC1/PCINT9)"
+      }
+    },
+    {
+      "package": "28 PDIP",
+      "number": "6",
+      "name": "PD4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 4 / PCINT20/XCK/T0",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT20/XCK/T0) PD4 6   23 PC0 (ADC0/PCINT8)"
+      }
+    },
+    {
+      "package": "28 PDIP",
+      "number": "7",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Digital supply voltage",
+      "cite": {
+        "page": 2,
+        "quote": "VCC 7   22 GND"
+      }
+    },
+    {
+      "package": "28 PDIP",
+      "number": "8",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "GND 8   21 AREF"
+      }
+    },
+    {
+      "package": "28 PDIP",
+      "number": "9",
+      "name": "PB6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 6 / PCINT6/XTAL1/TOSC1 (oscillator input)",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT6/XTAL1/TOSC1) PB6 9   20 AVCC"
+      }
+    },
+    {
+      "package": "28 PDIP",
+      "number": "10",
+      "name": "PB7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 7 / PCINT7/XTAL2/TOSC2 (oscillator output)",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT7/XTAL2/TOSC2) PB7 10   19 PB5 (SCK/PCINT5)"
+      }
+    },
+    {
+      "package": "28 PDIP",
+      "number": "11",
+      "name": "PD5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 5 / PCINT21/OC0B/T1",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT21/OC0B/T1) PD5 11   18 PB4 (MISO/PCINT4)"
+      }
+    },
+    {
+      "package": "28 PDIP",
+      "number": "12",
+      "name": "PD6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 6 / PCINT22/OC0A/AIN0",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT22/OC0A/AIN0) PD6 12   17 PB3 (MOSI/OC2A/PCINT3)"
+      }
+    },
+    {
+      "package": "28 PDIP",
+      "number": "13",
+      "name": "PD7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 7 / PCINT23/AIN1",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT23/AIN1) PD7 13   16 PB2 (SS/OC1B/PCINT2)"
+      }
+    },
+    {
+      "package": "28 PDIP",
+      "number": "14",
+      "name": "PB0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 0 / PCINT0/CLKO/ICP1",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT0/CLKO/ICP1) PB0 14   15 PB1 (OC1A/PCINT1)"
+      }
+    },
+    {
+      "package": "28 PDIP",
+      "number": "15",
+      "name": "PB1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 1 / OC1A/PCINT1",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT0/CLKO/ICP1) PB0 14   15 PB1 (OC1A/PCINT1)"
+      }
+    },
+    {
+      "package": "28 PDIP",
+      "number": "16",
+      "name": "PB2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 2 / SS/OC1B/PCINT2",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT23/AIN1) PD7 13   16 PB2 (SS/OC1B/PCINT2)"
+      }
+    },
+    {
+      "package": "28 PDIP",
+      "number": "17",
+      "name": "PB3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 3 / MOSI/OC2A/PCINT3",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT22/OC0A/AIN0) PD6 12   17 PB3 (MOSI/OC2A/PCINT3)"
+      }
+    },
+    {
+      "package": "28 PDIP",
+      "number": "18",
+      "name": "PB4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 4 / MISO/PCINT4",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT21/OC0B/T1) PD5 11   18 PB4 (MISO/PCINT4)"
+      }
+    },
+    {
+      "package": "28 PDIP",
+      "number": "19",
+      "name": "PB5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 5 / SCK/PCINT5",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT7/XTAL2/TOSC2) PB7 10   19 PB5 (SCK/PCINT5)"
+      }
+    },
+    {
+      "package": "28 PDIP",
+      "number": "20",
+      "name": "AVCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply for A/D converter and PC3:0",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT6/XTAL1/TOSC1) PB6 9   20 AVCC"
+      }
+    },
+    {
+      "package": "28 PDIP",
+      "number": "21",
+      "name": "AREF",
+      "role": "signal",
+      "type": "analog",
+      "function": "Analog reference for A/D converter",
+      "cite": {
+        "page": 2,
+        "quote": "GND 8   21 AREF"
+      }
+    },
+    {
+      "package": "28 PDIP",
+      "number": "22",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "VCC 7   22 GND"
+      }
+    },
+    {
+      "package": "28 PDIP",
+      "number": "23",
+      "name": "PC0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port C bit 0 / ADC0/PCINT8",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT20/XCK/T0) PD4 6   23 PC0 (ADC0/PCINT8)"
+      }
+    },
+    {
+      "package": "28 PDIP",
+      "number": "24",
+      "name": "PC1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port C bit 1 / ADC1/PCINT9",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT19/OC2B/INT1) PD3 5   24 PC1 (ADC1/PCINT9)"
+      }
+    },
+    {
+      "package": "28 PDIP",
+      "number": "25",
+      "name": "PC2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port C bit 2 / ADC2/PCINT10",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT18/INT0) PD2 4   25 PC2 (ADC2/PCINT10)"
+      }
+    },
+    {
+      "package": "28 PDIP",
+      "number": "26",
+      "name": "PC3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port C bit 3 / ADC3/PCINT11",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT17/TXD) PD1 3   26 PC3 (ADC3/PCINT11)"
+      }
+    },
+    {
+      "package": "28 PDIP",
+      "number": "27",
+      "name": "PC4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port C bit 4 / ADC4/SDA/PCINT12",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT16/RXD) PD0 2   27 PC4 (ADC4/SDA/PCINT12)"
+      }
+    },
+    {
+      "package": "28 PDIP",
+      "number": "28",
+      "name": "PC5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port C bit 5 / ADC5/SCL/PCINT13",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT14/RESET) PC6 1   28 PC5 (ADC5/SCL/PCINT13)"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "1",
+      "name": "PD3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 3 / PCINT19/OC2B/INT1",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT19/OC2B/INT1) PD3 1   21 PC2 (ADC2/PCINT10)"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "2",
+      "name": "PD4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 4 / PCINT20/XCK/T0",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT20/XCK/T0) PD4 2   20 PC1 (ADC1/PCINT9)"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "3",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Digital supply voltage",
+      "cite": {
+        "page": 2,
+        "quote": "VCC 3   19 PC0 (ADC0/PCINT8)"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "4",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "GND 4   18 GND"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "5",
+      "name": "PB6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 6 / PCINT6/XTAL1/TOSC1 (oscillator input)",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT6/XTAL1/TOSC1) PB6 5   17 AREF"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "6",
+      "name": "PB7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 7 / PCINT7/XTAL2/TOSC2 (oscillator output)",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT7/XTAL2/TOSC2) PB7 6   16 AVCC"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "7",
+      "name": "PD5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 5 / PCINT21/OC0B/T1",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT21/OC0B/T1) PD5 7   15 PB5 (SCK/PCINT5)"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "8",
+      "name": "PD6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 6 / PCINT22/OC0A/AIN0",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT22/OC0A/AIN0) PD6"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "9",
+      "name": "PD7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 7 / PCINT23/AIN1",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT23/AIN1) PD7(PCINT1/OC1A) PB1(PCINT4/MISO) PB4"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "10",
+      "name": "PB0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 0 / PCINT0/CLKO/ICP1",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT0/CLKO/ICP1) PB0(PCINT3/OC2A/MOSI) PB3"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "11",
+      "name": "PB1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 1 / PCINT1/OC1A",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT23/AIN1) PD7(PCINT1/OC1A) PB1(PCINT4/MISO) PB4"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "12",
+      "name": "PB2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 2 / PCINT2/SS/OC1B",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT2/SS/OC1B) PB2"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "13",
+      "name": "PB3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 3 / PCINT3/OC2A/MOSI",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT0/CLKO/ICP1) PB0(PCINT3/OC2A/MOSI) PB3"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "14",
+      "name": "PB4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 4 / PCINT4/MISO",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT23/AIN1) PD7(PCINT1/OC1A) PB1(PCINT4/MISO) PB4"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "15",
+      "name": "PB5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 5 / SCK/PCINT5",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT21/OC0B/T1) PD5 7   15 PB5 (SCK/PCINT5)"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "16",
+      "name": "AVCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply for A/D converter and PC3:0",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT7/XTAL2/TOSC2) PB7 6   16 AVCC"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "17",
+      "name": "AREF",
+      "role": "signal",
+      "type": "analog",
+      "function": "Analog reference for A/D converter",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT6/XTAL1/TOSC1) PB6 5   17 AREF"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "18",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "GND 4   18 GND"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "19",
+      "name": "PC0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port C bit 0 / ADC0/PCINT8",
+      "cite": {
+        "page": 2,
+        "quote": "VCC 3   19 PC0 (ADC0/PCINT8)"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "20",
+      "name": "PC1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port C bit 1 / ADC1/PCINT9",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT20/XCK/T0) PD4 2   20 PC1 (ADC1/PCINT9)"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "21",
+      "name": "PC2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port C bit 2 / ADC2/PCINT10",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT19/OC2B/INT1) PD3 1   21 PC2 (ADC2/PCINT10)"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "22",
+      "name": "PC3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port C bit 3 / ADC3/PCINT11",
+      "cite": {
+        "page": 2,
+        "quote": "PC3 (ADC3/PCINT11)"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "23",
+      "name": "PC4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port C bit 4 / ADC4/SDA/PCINT12",
+      "cite": {
+        "page": 2,
+        "quote": "PC4 (ADC4/SDA/PCINT12)"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "24",
+      "name": "PC5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port C bit 5 / ADC5/SCL/PCINT13",
+      "cite": {
+        "page": 2,
+        "quote": "PC5 (ADC5/SCL/PCINT13)"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "25",
+      "name": "PC6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "RESET (active low) or Port C bit 6 if RSTDISBL programmed / PCINT14",
+      "cite": {
+        "page": 2,
+        "quote": "PC6 (RESET/PCINT14)"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "26",
+      "name": "PD0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 0 / RXD/PCINT16",
+      "cite": {
+        "page": 2,
+        "quote": "PD0 (RXD/PCINT16)"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "27",
+      "name": "PD1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 1 / TXD/PCINT17",
+      "cite": {
+        "page": 2,
+        "quote": "PD1 (TXD/PCINT17)"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "28",
+      "name": "PD2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 2 / INT0/PCINT18",
+      "cite": {
+        "page": 2,
+        "quote": "PD2 (INT0/PCINT18)"
+      }
+    },
+    {
+      "package": "28 MLF",
+      "number": "EP",
+      "name": "GND",
+      "role": "gnd",
+      "type": "passive",
+      "function": "Bottom pad, solder to ground",
+      "cite": {
+        "page": 2,
+        "quote": "NOTE: Bottom pad should be soldered to ground."
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "1",
+      "name": "PD3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 3 / PCINT19/OC2B/INT1",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT19/OC2B/INT1) PD3 1   24 PC1 (ADC1/PCINT9)"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "2",
+      "name": "PD4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 4 / PCINT20/XCK/T0",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT20/XCK/T0) PD4 2   23 PC0 (ADC0/PCINT8)"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "3",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "GND 3   22 ADC7"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "4",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Digital supply voltage",
+      "cite": {
+        "page": 2,
+        "quote": "VCC 4   21 GND"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "5",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "GND 5   20 AREF"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "6",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Digital supply voltage",
+      "cite": {
+        "page": 2,
+        "quote": "VCC 6   19 ADC6"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "7",
+      "name": "PB6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 6 / PCINT6/XTAL1/TOSC1 (oscillator input)",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT6/XTAL1/TOSC1) PB6 7   18 AVCC"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "8",
+      "name": "PB7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 7 / PCINT7/XTAL2/TOSC2 (oscillator output)",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT7/XTAL2/TOSC2) PB7 8   17 PB5 (SCK/PCINT5)"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "9",
+      "name": "PD5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 5 / PCINT21/OC0B/T1",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT21/OC0B/T1) PD5(PCINT0/CLKO/ICP1) PB0"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "10",
+      "name": "PD6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 6 / PCINT22/OC0A/AIN0",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT22/OC0A/AIN0) PD6(PCINT3/OC2A/MOSI) PB3"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "11",
+      "name": "PD7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 7 / PCINT23/AIN1",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT23/AIN1) PD7(PCINT1/OC1A) PB1(PCINT4/MISO) PB4"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "12",
+      "name": "PB0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 0 / PCINT0/CLKO/ICP1",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT21/OC0B/T1) PD5(PCINT0/CLKO/ICP1) PB0"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "13",
+      "name": "PB1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 1 / PCINT1/OC1A",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT23/AIN1) PD7(PCINT1/OC1A) PB1(PCINT4/MISO) PB4"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "14",
+      "name": "PB2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 2 / PCINT2/SS/OC1B",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT2/SS/OC1B) PB2"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "15",
+      "name": "PB3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 3 / PCINT3/OC2A/MOSI",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT22/OC0A/AIN0) PD6(PCINT3/OC2A/MOSI) PB3"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "16",
+      "name": "PB4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 4 / PCINT4/MISO",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT23/AIN1) PD7(PCINT1/OC1A) PB1(PCINT4/MISO) PB4"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "17",
+      "name": "PB5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B bit 5 / SCK/PCINT5",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT7/XTAL2/TOSC2) PB7 8   17 PB5 (SCK/PCINT5)"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "18",
+      "name": "AVCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply for A/D converter, PC3:0 and ADC7:6",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT6/XTAL1/TOSC1) PB6 7   18 AVCC"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "19",
+      "name": "ADC6",
+      "role": "signal",
+      "type": "analog",
+      "function": "ADC input channel 6",
+      "cite": {
+        "page": 2,
+        "quote": "VCC 6   19 ADC6"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "20",
+      "name": "AREF",
+      "role": "signal",
+      "type": "analog",
+      "function": "Analog reference for A/D converter",
+      "cite": {
+        "page": 2,
+        "quote": "GND 5   20 AREF"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "21",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "VCC 4   21 GND"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "22",
+      "name": "ADC7",
+      "role": "signal",
+      "type": "analog",
+      "function": "ADC input channel 7",
+      "cite": {
+        "page": 2,
+        "quote": "GND 3   22 ADC7"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "23",
+      "name": "PC0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port C bit 0 / ADC0/PCINT8",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT20/XCK/T0) PD4 2   23 PC0 (ADC0/PCINT8)"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "24",
+      "name": "PC1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port C bit 1 / ADC1/PCINT9",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT19/OC2B/INT1) PD3 1   24 PC1 (ADC1/PCINT9)"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "25",
+      "name": "PC2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port C bit 2 / ADC2/PCINT10",
+      "cite": {
+        "page": 2,
+        "quote": "PC2 (ADC2/PCINT10)"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "26",
+      "name": "PC3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port C bit 3 / ADC3/PCINT11",
+      "cite": {
+        "page": 2,
+        "quote": "PC3 (ADC3/PCINT11)"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "27",
+      "name": "PC4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port C bit 4 / ADC4/SDA/PCINT12",
+      "cite": {
+        "page": 2,
+        "quote": "PC4 (ADC4/SDA/PCINT12)"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "28",
+      "name": "PC5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port C bit 5 / ADC5/SCL/PCINT13",
+      "cite": {
+        "page": 2,
+        "quote": "PC5 (ADC5/SCL/PCINT13)"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "29",
+      "name": "PC6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "RESET (active low) or Port C bit 6 if RSTDISBL programmed / PCINT14",
+      "cite": {
+        "page": 2,
+        "quote": "PC6 (RESET/PCINT14)"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "30",
+      "name": "PD0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 0 / RXD/PCINT16",
+      "cite": {
+        "page": 2,
+        "quote": "PD0 (RXD/PCINT16)"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "31",
+      "name": "PD1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 1 / TXD/PCINT17",
+      "cite": {
+        "page": 2,
+        "quote": "PD1 (TXD/PCINT17)"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "32",
+      "name": "PD2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port D bit 2 / INT0/PCINT18",
+      "cite": {
+        "page": 2,
+        "quote": "PD2 (INT0/PCINT18)"
+      }
+    },
+    {
+      "package": "32 MLF",
+      "number": "EP",
+      "name": "GND",
+      "role": "gnd",
+      "type": "passive",
+      "function": "Bottom pad, solder to ground",
+      "cite": {
+        "page": 2,
+        "quote": "NOTE: Bottom pad should be soldered to ground."
+      }
+    }
+  ],
+  "abs_max": [],
+  "operating": [
+    {
+      "parameter": "Operating voltage",
+      "pins": "VCC",
+      "min": 1.8,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 1,
+        "quote": "– 1.8 - 5.5V"
+      }
+    },
+    {
+      "parameter": "Operating temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 1,
+        "quote": "– -40C to 85C"
+      }
+    },
+    {
+      "parameter": "Clock frequency",
+      "pins": "",
+      "min": 0,
+      "max": 4000000,
+      "unit": "Hz",
+      "conditions": "VCC 1.8 - 5.5V",
+      "cite": {
+        "page": 1,
+        "quote": "0 - 4MHz@1.8 - 5.5V, 0 - 10MHz@2.7 - 5.5.V, 0 - 20MHz @ 4.5 - 5.5V"
+      }
+    },
+    {
+      "parameter": "Clock frequency",
+      "pins": "",
+      "min": 0,
+      "max": 10000000,
+      "unit": "Hz",
+      "conditions": "VCC 2.7 - 5.5V",
+      "cite": {
+        "page": 1,
+        "quote": "0 - 4MHz@1.8 - 5.5V, 0 - 10MHz@2.7 - 5.5.V, 0 - 20MHz @ 4.5 - 5.5V"
+      }
+    },
+    {
+      "parameter": "Clock frequency",
+      "pins": "",
+      "min": 0,
+      "max": 20000000,
+      "unit": "Hz",
+      "conditions": "VCC 4.5 - 5.5V",
+      "cite": {
+        "page": 1,
+        "quote": "0 - 4MHz@1.8 - 5.5V, 0 - 10MHz@2.7 - 5.5.V, 0 - 20MHz @ 4.5 - 5.5V"
+      }
+    }
+  ],
+  "notes": [
+    "This is a datasheet summary: it has no absolute maximum ratings or recommended operating conditions tables. The operating values come from the feature list on page 1.",
+    "AVCC should be externally connected to VCC even if the ADC is not used; if the ADC is used, connect it through a low-pass filter.",
+    "QFN/MLF bottom pad should be soldered to ground.",
+    "PC6 is the active-low RESET input unless the RSTDISBL fuse is programmed. A low level longer than the minimum pulse length generates a reset.",
+    "ADC6/ADC7 exist only in the TQFP and QFN/MLF packages; PDIP has a 6-channel ADC.",
+    "PB6/PB7 act as XTAL1/XTAL2 (or TOSC1/TOSC2) depending on the clock fuse settings.",
+    "The 32UFBGA pinout (Table 1-1) applies only to ATmega48A/48PA/88A/88PA/168A/168PA, not ATmega328P, so it is not listed."
+  ],
+  "source": {
+    "sha256": "194fdd0f35c63d3bb51a7645e4ec1f8e7d8e464c0ae855772e45bf8a3a6a6d04",
+    "pages": 31,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/6a24f954cb8d4091a71a5b765a32cb3b.pdf?productCode=C14877",
+    "lcsc": "C14877",
+    "supplierPackage": "TQFP-32(7x7)",
+    "supplierManufacturer": "MICROCHIP"
+  },
+  "verification": {
+    "confidence": 0.992,
+    "citations": {
+      "total": 131,
+      "verified": 130,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 12,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 12,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 12,
+          "status": "exact"
+        },
+        {
+          "at": "packages[3]",
+          "page": 12,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[27]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[28]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[29]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[30]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[31]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[32]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[33]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[34]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[35]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[36]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[37]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[38]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[39]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[40]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[41]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[42]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[43]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[44]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[45]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[46]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[47]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[48]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[49]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[50]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[51]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[52]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[53]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[54]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[55]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[56]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[57]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[58]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[59]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[60]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[61]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[62]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[63]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[64]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[65]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[66]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[67]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[68]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[69]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[70]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[71]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[72]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[73]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[74]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[75]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[76]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[77]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[78]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[79]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[80]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[81]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[82]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[83]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[84]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[85]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[86]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[87]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[88]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[89]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[90]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[91]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[92]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[93]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[94]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[95]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[96]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[97]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[98]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[99]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[100]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[101]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[102]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[103]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[104]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[105]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[106]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[107]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[108]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[109]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[110]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[111]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[112]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[113]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[114]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[115]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[116]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[117]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[118]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[119]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[120]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[121]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 1,
+          "status": "not_found"
+        },
+        {
+          "at": "operating[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "operating[4]",
+          "page": 1,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "citation-not-found",
+        "message": "operating[1]: quote \"– -40C to 85C\" is not in the datasheet text",
+        "at": "operating[1]"
+      }
+    ]
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:07:33.666Z"
+}

@@ -1,0 +1,637 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "JSMICRO Semiconductor",
+  "mpn": "74HC595D",
+  "description": "8-bit serial-in, serial/parallel-out shift register with output storage register and 3-state outputs, SOP-16.",
+  "packages": [
+    {
+      "name": "SOP-16",
+      "pin_count": 16,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "● 封装形式：SOP-16"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOP-16",
+      "number": "1",
+      "name": "Q1",
+      "role": "signal",
+      "type": "output",
+      "function": "Parallel data output",
+      "cite": {
+        "page": 3,
+        "quote": "1   Q1   并行数据输出"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "2",
+      "name": "Q2",
+      "role": "signal",
+      "type": "output",
+      "function": "Parallel data output",
+      "cite": {
+        "page": 3,
+        "quote": "2   Q2   并行数据输出"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "3",
+      "name": "Q3",
+      "role": "signal",
+      "type": "output",
+      "function": "Parallel data output",
+      "cite": {
+        "page": 3,
+        "quote": "3   Q3   并行数据输出"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "4",
+      "name": "Q4",
+      "role": "signal",
+      "type": "output",
+      "function": "Parallel data output",
+      "cite": {
+        "page": 3,
+        "quote": "4   Q4   并行数据输出"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "5",
+      "name": "Q5",
+      "role": "signal",
+      "type": "output",
+      "function": "Parallel data output",
+      "cite": {
+        "page": 3,
+        "quote": "5   Q5   并行数据输出"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "6",
+      "name": "Q6",
+      "role": "signal",
+      "type": "output",
+      "function": "Parallel data output",
+      "cite": {
+        "page": 3,
+        "quote": "6   Q6   并行数据输出"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "7",
+      "name": "Q7",
+      "role": "signal",
+      "type": "output",
+      "function": "Parallel data output",
+      "cite": {
+        "page": 3,
+        "quote": "7   Q7   并行数据输出"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "8",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground (0V)",
+      "cite": {
+        "page": 3,
+        "quote": "8   GND   地（0V）"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "9",
+      "name": "Q7S",
+      "role": "signal",
+      "type": "output",
+      "function": "Serial data output (for cascading)",
+      "cite": {
+        "page": 3,
+        "quote": "9   Q7S   串行数据输出"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "10",
+      "name": "MR",
+      "role": "signal",
+      "type": "input",
+      "function": "Master reset, active low",
+      "cite": {
+        "page": 3,
+        "quote": "10   MR   主复位（低电平有效）"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "11",
+      "name": "SHCP",
+      "role": "signal",
+      "type": "input",
+      "function": "Shift register clock input",
+      "cite": {
+        "page": 3,
+        "quote": "11   SHCP   移位寄存器时钟输入"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "12",
+      "name": "STCP",
+      "role": "signal",
+      "type": "input",
+      "function": "Storage register clock input",
+      "cite": {
+        "page": 3,
+        "quote": "12   STCP   存储寄存器时钟输入"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "13",
+      "name": "OE",
+      "role": "signal",
+      "type": "input",
+      "function": "Output enable, active low",
+      "cite": {
+        "page": 3,
+        "quote": "13   OE   使能输入（低电平有效）"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "14",
+      "name": "DS",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial data input",
+      "cite": {
+        "page": 3,
+        "quote": "DS   串行数据输入"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "15",
+      "name": "Q0",
+      "role": "signal",
+      "type": "output",
+      "function": "Parallel data output",
+      "cite": {
+        "page": 3,
+        "quote": "15   Q0   并行数据输出"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "16",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 3,
+        "quote": "16   VCC   电源电压"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": -0.5,
+      "max": 7,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "电源电压   VCC   —   -0.5   +7.0   V"
+      }
+    },
+    {
+      "parameter": "Input clamp current",
+      "pins": "",
+      "min": -20,
+      "max": 20,
+      "unit": "mA",
+      "conditions": "VI<-0.5V or VI>VCC+0.5V",
+      "cite": {
+        "page": 5,
+        "quote": "输入钳位电流   IIK   VI<-0.5V 或 VI>VCC+0.5V   —   ±20   mA"
+      }
+    },
+    {
+      "parameter": "Output clamp current",
+      "pins": "",
+      "min": -20,
+      "max": 20,
+      "unit": "mA",
+      "conditions": "VO<-0.5V or VO>VCC+0.5V",
+      "cite": {
+        "page": 5,
+        "quote": "输出钳位电流   IOK   VO<-0.5V 或 VO>VCC+0.5V   —   ±20   mA"
+      }
+    },
+    {
+      "parameter": "Output current",
+      "pins": "Q7S",
+      "min": -25,
+      "max": 25,
+      "unit": "mA",
+      "conditions": "VO=-0.5V to (VCC+0.5V)",
+      "cite": {
+        "page": 5,
+        "quote": "引 脚 Q7S   —   ±25   mA"
+      }
+    },
+    {
+      "parameter": "Output current",
+      "pins": "Qn",
+      "min": -35,
+      "max": 35,
+      "unit": "mA",
+      "conditions": "VO=-0.5V to (VCC+0.5V)",
+      "cite": {
+        "page": 5,
+        "quote": "引脚 Qn   —   ±35   mA"
+      }
+    },
+    {
+      "parameter": "Supply current",
+      "pins": "VCC",
+      "min": null,
+      "max": 70,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "电源电流   ICC   —   —   70   mA"
+      }
+    },
+    {
+      "parameter": "Ground current",
+      "pins": "GND",
+      "min": -70,
+      "max": null,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "地电流   IGND   —   -70   —   mA"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "℃",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "贮存温度   Tstg   —   -65   +150   ℃"
+      }
+    },
+    {
+      "parameter": "Total power dissipation",
+      "pins": "",
+      "min": null,
+      "max": 500,
+      "unit": "mW",
+      "conditions": "SOP16: above 70℃ derate linearly 8mW/K",
+      "cite": {
+        "page": 5,
+        "quote": "总功耗   Ptot   —   —   500   mW"
+      }
+    },
+    {
+      "parameter": "Soldering temperature",
+      "pins": "",
+      "min": null,
+      "max": 250,
+      "unit": "℃",
+      "conditions": "SOP, 10 s",
+      "cite": {
+        "page": 5,
+        "quote": "SOP   250   ℃"
+      }
+    },
+    {
+      "parameter": "Soldering temperature",
+      "pins": "",
+      "min": null,
+      "max": 245,
+      "unit": "℃",
+      "conditions": "DIP, 10 s",
+      "cite": {
+        "page": 5,
+        "quote": "DIP   245   ℃"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": 2,
+      "max": 6,
+      "unit": "V",
+      "conditions": "typ 5.0V",
+      "cite": {
+        "page": 5,
+        "quote": "电源电压   VCC   —   2.0   5.0   6.0   V"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "",
+      "min": 0,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VCC",
+      "cite": {
+        "page": 5,
+        "quote": "输入电压   VI   —   0   —   VCC   V"
+      }
+    },
+    {
+      "parameter": "Output voltage",
+      "pins": "",
+      "min": 0,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VCC",
+      "cite": {
+        "page": 5,
+        "quote": "输出电压   VO   —   0   —   VCC   V"
+      }
+    },
+    {
+      "parameter": "Input rise and fall rate",
+      "pins": "",
+      "min": null,
+      "max": 625,
+      "unit": "ns/V",
+      "conditions": "VCC=2.0V",
+      "cite": {
+        "page": 5,
+        "quote": "VCC=2.0V   —   —   625 ns/V"
+      }
+    },
+    {
+      "parameter": "Input rise and fall rate",
+      "pins": "",
+      "min": null,
+      "max": 139,
+      "unit": "ns/V",
+      "conditions": "VCC=4.5V, typ 1.67",
+      "cite": {
+        "page": 5,
+        "quote": "Δt/ΔV   VCC=4.5V   —   1.67 139 ns/V"
+      }
+    },
+    {
+      "parameter": "Input rise and fall rate",
+      "pins": "",
+      "min": null,
+      "max": 83,
+      "unit": "ns/V",
+      "conditions": "VCC=6.0V",
+      "cite": {
+        "page": 5,
+        "quote": "VCC=6.0V   —   —   83   ns/V"
+      }
+    },
+    {
+      "parameter": "Ambient operating temperature",
+      "pins": "",
+      "min": -40,
+      "max": 105,
+      "unit": "℃",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "工作环境温度   Tamb   —   -40   —   +105   ℃"
+      }
+    }
+  ],
+  "notes": [
+    "MR (pin 10) is active low: a low level resets the shift register; tie high for normal operation.",
+    "OE (pin 13) is active low: a high level puts the parallel outputs Q0-Q7 in high-impedance; tie low to enable outputs.",
+    "Inputs have built-in clamp diodes; inputs may connect to voltages above VCC only through current-limiting resistors.",
+    "SOP16 package: above 70℃ derate Ptot linearly by 8mW/K.",
+    "If SHCP and STCP are tied together, the shift register is always one clock pulse ahead of the storage register.",
+    "Q7S serial output allows cascading of multiple devices."
+  ],
+  "source": {
+    "sha256": "5e5cc2a46ec1b6849ac009c9ea16f7cd1f88948d76a16ec7a7322d7f39d26fc3",
+    "pages": 15,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/c2bf92c3144c8b5e0212c4a7c762e4f2.pdf?productCode=C5144558",
+    "lcsc": "C5144558",
+    "supplierPackage": "SOP-16",
+    "supplierManufacturer": "JSMSEMI"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 35,
+      "verified": 35,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[10]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[4]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[5]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[6]",
+          "page": 5,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:10:13.898Z"
+}

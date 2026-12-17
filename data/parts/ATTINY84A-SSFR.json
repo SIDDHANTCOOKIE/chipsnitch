@@ -1,0 +1,1357 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Atmel",
+  "mpn": "ATtiny84A (ATtiny24A/44A/84A family)",
+  "description": "Low-power AVR 8-bit microcontroller with 2K/4K/8K bytes ISP flash, 12 I/O lines, 10-bit ADC, USI, two timers; 1.8–5.5 V.",
+  "packages": [
+    {
+      "name": "14-pin SOIC",
+      "pin_count": 14,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "Available in 20-pin QFN/MLF/VQFN, 14-pin SOIC, 14-pin PDIP and 15-ball UFBGA"
+      }
+    },
+    {
+      "name": "14-pin PDIP",
+      "pin_count": 14,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "Available in 20-pin QFN/MLF/VQFN, 14-pin SOIC, 14-pin PDIP and 15-ball UFBGA"
+      }
+    },
+    {
+      "name": "20-pin QFN/MLF/VQFN",
+      "pin_count": 20,
+      "exposed_pad": true,
+      "cite": {
+        "page": 2,
+        "quote": "Bottom pad should be"
+      }
+    },
+    {
+      "name": "15-ball UFBGA",
+      "pin_count": 15,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "Table 1-1. UFBGA - Pinout ATtiny24A/44A/84A (top view)"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "14-pin SOIC",
+      "number": "1",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 2,
+        "quote": "VCC 1"
+      }
+    },
+    {
+      "package": "14-pin SOIC",
+      "number": "2",
+      "name": "PB0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B0 / PCINT8 / XTAL1 / CLKI",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT8/XTAL1/CLKI) PB0 2"
+      }
+    },
+    {
+      "package": "14-pin SOIC",
+      "number": "3",
+      "name": "PB1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B1 / PCINT9 / XTAL2",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT9/XTAL2) PB1 3"
+      }
+    },
+    {
+      "package": "14-pin SOIC",
+      "number": "4",
+      "name": "PB3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B3 / PCINT11 / RESET / debugWIRE",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT11/RESET/dW) PB3 4"
+      }
+    },
+    {
+      "package": "14-pin SOIC",
+      "number": "5",
+      "name": "PB2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B2 / PCINT10 / INT0 / OC0A / CKOUT",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT10/INT0/OC0A/CKOUT) PB2 5"
+      }
+    },
+    {
+      "package": "14-pin SOIC",
+      "number": "6",
+      "name": "PA7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A7 / PCINT7 / ICP / OC0B / ADC7",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT7/ICP/OC0B/ADC7) PA7 6"
+      }
+    },
+    {
+      "package": "14-pin SOIC",
+      "number": "7",
+      "name": "PA6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A6 / PCINT6 / OC1A / SDA / MOSI / DI / ADC6",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT6/OC1A/SDA/MOSI/DI/ADC6) PA6 7"
+      }
+    },
+    {
+      "package": "14-pin SOIC",
+      "number": "8",
+      "name": "PA5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A5 / ADC5 / DO / MISO / OC1B / PCINT5",
+      "cite": {
+        "page": 2,
+        "quote": "8 PA5 (ADC5/DO/MISO/OC1B/PCINT5)"
+      }
+    },
+    {
+      "package": "14-pin SOIC",
+      "number": "9",
+      "name": "PA4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A4 / ADC4 / USCK / SCL / T1 / PCINT4",
+      "cite": {
+        "page": 2,
+        "quote": "9 PA4 (ADC4/USCK/SCL/T1/PCINT4)"
+      }
+    },
+    {
+      "package": "14-pin SOIC",
+      "number": "10",
+      "name": "PA3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A3 / ADC3 / T0 / PCINT3",
+      "cite": {
+        "page": 2,
+        "quote": "10 PA3 (ADC3/T0/PCINT3)"
+      }
+    },
+    {
+      "package": "14-pin SOIC",
+      "number": "11",
+      "name": "PA2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A2 / ADC2 / AIN1 / PCINT2",
+      "cite": {
+        "page": 2,
+        "quote": "11 PA2 (ADC2/AIN1/PCINT2)"
+      }
+    },
+    {
+      "package": "14-pin SOIC",
+      "number": "12",
+      "name": "PA1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A1 / ADC1 / AIN0 / PCINT1",
+      "cite": {
+        "page": 2,
+        "quote": "12 PA1 (ADC1/AIN0/PCINT1)"
+      }
+    },
+    {
+      "package": "14-pin SOIC",
+      "number": "13",
+      "name": "PA0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A0 / ADC0 / AREF / PCINT0",
+      "cite": {
+        "page": 2,
+        "quote": "13 PA0 (ADC0/AREF/PCINT0)"
+      }
+    },
+    {
+      "package": "14-pin SOIC",
+      "number": "14",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "14 GND"
+      }
+    },
+    {
+      "package": "14-pin PDIP",
+      "number": "1",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 2,
+        "quote": "VCC 1"
+      }
+    },
+    {
+      "package": "14-pin PDIP",
+      "number": "2",
+      "name": "PB0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B0 / PCINT8 / XTAL1 / CLKI",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT8/XTAL1/CLKI) PB0 2"
+      }
+    },
+    {
+      "package": "14-pin PDIP",
+      "number": "3",
+      "name": "PB1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B1 / PCINT9 / XTAL2",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT9/XTAL2) PB1 3"
+      }
+    },
+    {
+      "package": "14-pin PDIP",
+      "number": "4",
+      "name": "PB3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B3 / PCINT11 / RESET / debugWIRE",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT11/RESET/dW) PB3 4"
+      }
+    },
+    {
+      "package": "14-pin PDIP",
+      "number": "5",
+      "name": "PB2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B2 / PCINT10 / INT0 / OC0A / CKOUT",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT10/INT0/OC0A/CKOUT) PB2 5"
+      }
+    },
+    {
+      "package": "14-pin PDIP",
+      "number": "6",
+      "name": "PA7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A7 / PCINT7 / ICP / OC0B / ADC7",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT7/ICP/OC0B/ADC7) PA7 6"
+      }
+    },
+    {
+      "package": "14-pin PDIP",
+      "number": "7",
+      "name": "PA6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A6 / PCINT6 / OC1A / SDA / MOSI / DI / ADC6",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT6/OC1A/SDA/MOSI/DI/ADC6) PA6 7"
+      }
+    },
+    {
+      "package": "14-pin PDIP",
+      "number": "8",
+      "name": "PA5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A5 / ADC5 / DO / MISO / OC1B / PCINT5",
+      "cite": {
+        "page": 2,
+        "quote": "8 PA5 (ADC5/DO/MISO/OC1B/PCINT5)"
+      }
+    },
+    {
+      "package": "14-pin PDIP",
+      "number": "9",
+      "name": "PA4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A4 / ADC4 / USCK / SCL / T1 / PCINT4",
+      "cite": {
+        "page": 2,
+        "quote": "9 PA4 (ADC4/USCK/SCL/T1/PCINT4)"
+      }
+    },
+    {
+      "package": "14-pin PDIP",
+      "number": "10",
+      "name": "PA3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A3 / ADC3 / T0 / PCINT3",
+      "cite": {
+        "page": 2,
+        "quote": "10 PA3 (ADC3/T0/PCINT3)"
+      }
+    },
+    {
+      "package": "14-pin PDIP",
+      "number": "11",
+      "name": "PA2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A2 / ADC2 / AIN1 / PCINT2",
+      "cite": {
+        "page": 2,
+        "quote": "11 PA2 (ADC2/AIN1/PCINT2)"
+      }
+    },
+    {
+      "package": "14-pin PDIP",
+      "number": "12",
+      "name": "PA1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A1 / ADC1 / AIN0 / PCINT1",
+      "cite": {
+        "page": 2,
+        "quote": "12 PA1 (ADC1/AIN0/PCINT1)"
+      }
+    },
+    {
+      "package": "14-pin PDIP",
+      "number": "13",
+      "name": "PA0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A0 / ADC0 / AREF / PCINT0",
+      "cite": {
+        "page": 2,
+        "quote": "13 PA0 (ADC0/AREF/PCINT0)"
+      }
+    },
+    {
+      "package": "14-pin PDIP",
+      "number": "14",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "14 GND"
+      }
+    },
+    {
+      "package": "20-pin QFN/MLF/VQFN",
+      "number": "1",
+      "name": "PA4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A4 / ADC4 / USCK / SCL / T1 / PCINT4",
+      "cite": {
+        "page": 2,
+        "quote": "(ADC4/USCK/SCL/T1/PCINT4) PA4 1"
+      }
+    },
+    {
+      "package": "20-pin QFN/MLF/VQFN",
+      "number": "2",
+      "name": "PA3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A3 / ADC3 / T0 / PCINT3",
+      "cite": {
+        "page": 2,
+        "quote": "(ADC3/T0/PCINT3) PA3 2"
+      }
+    },
+    {
+      "package": "20-pin QFN/MLF/VQFN",
+      "number": "3",
+      "name": "PA2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A2 / ADC2 / AIN1 / PCINT2",
+      "cite": {
+        "page": 2,
+        "quote": "(ADC2/AIN1/PCINT2) PA2 3"
+      }
+    },
+    {
+      "package": "20-pin QFN/MLF/VQFN",
+      "number": "4",
+      "name": "PA1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A1 / ADC1 / AIN0 / PCINT1",
+      "cite": {
+        "page": 2,
+        "quote": "(ADC1/AIN0/PCINT1) PA1 4"
+      }
+    },
+    {
+      "package": "20-pin QFN/MLF/VQFN",
+      "number": "5",
+      "name": "PA0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A0 / ADC0 / AREF / PCINT0",
+      "cite": {
+        "page": 2,
+        "quote": "(ADC0/AREF/PCINT0) PA0 5"
+      }
+    },
+    {
+      "package": "20-pin QFN/MLF/VQFN",
+      "number": "6",
+      "name": "DNC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Do Not Connect",
+      "cite": {
+        "page": 2,
+        "quote": "DNCDNCGNDVCCDNC"
+      }
+    },
+    {
+      "package": "20-pin QFN/MLF/VQFN",
+      "number": "7",
+      "name": "DNC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Do Not Connect",
+      "cite": {
+        "page": 2,
+        "quote": "DNCDNCGNDVCCDNC"
+      }
+    },
+    {
+      "package": "20-pin QFN/MLF/VQFN",
+      "number": "8",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "DNCDNCGNDVCCDNC"
+      }
+    },
+    {
+      "package": "20-pin QFN/MLF/VQFN",
+      "number": "9",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 2,
+        "quote": "DNCDNCGNDVCCDNC"
+      }
+    },
+    {
+      "package": "20-pin QFN/MLF/VQFN",
+      "number": "10",
+      "name": "DNC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Do Not Connect",
+      "cite": {
+        "page": 2,
+        "quote": "DNCDNCGNDVCCDNC"
+      }
+    },
+    {
+      "package": "20-pin QFN/MLF/VQFN",
+      "number": "11",
+      "name": "PB0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B0 / PCINT8 / XTAL1 / CLKI",
+      "cite": {
+        "page": 2,
+        "quote": "11 PB0 (PCINT8/XTAL1/CLKI)"
+      }
+    },
+    {
+      "package": "20-pin QFN/MLF/VQFN",
+      "number": "12",
+      "name": "PB1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B1 / PCINT9 / XTAL2",
+      "cite": {
+        "page": 2,
+        "quote": "12 PB1 (PCINT9/XTAL2)"
+      }
+    },
+    {
+      "package": "20-pin QFN/MLF/VQFN",
+      "number": "13",
+      "name": "PB3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B3 / PCINT11 / RESET / debugWIRE",
+      "cite": {
+        "page": 2,
+        "quote": "13 PB3 (PCINT11/RESET/dW)"
+      }
+    },
+    {
+      "package": "20-pin QFN/MLF/VQFN",
+      "number": "14",
+      "name": "PB2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B2 / PCINT10 / INT0 / OC0A / CKOUT",
+      "cite": {
+        "page": 2,
+        "quote": "14 PB2 (PCINT10/INT0/OC0A/CKOUT)"
+      }
+    },
+    {
+      "package": "20-pin QFN/MLF/VQFN",
+      "number": "15",
+      "name": "PA7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A7 / PCINT7 / ICP / OC0B / ADC7",
+      "cite": {
+        "page": 2,
+        "quote": "15 PA7 (PCINT7/ICP/OC0B/ADC7)"
+      }
+    },
+    {
+      "package": "20-pin QFN/MLF/VQFN",
+      "number": "16",
+      "name": "PA6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A6 / PCINT6 / OC1A / SDA / MOSI / DI / ADC6",
+      "cite": {
+        "page": 2,
+        "quote": "Pin 16: PA6 (PCINT6/OC1A/SDA/MOSI/DI/ADC6)"
+      }
+    },
+    {
+      "package": "20-pin QFN/MLF/VQFN",
+      "number": "17",
+      "name": "DNC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Do Not Connect",
+      "cite": {
+        "page": 2,
+        "quote": "PA5DNCDNCDNCPA6"
+      }
+    },
+    {
+      "package": "20-pin QFN/MLF/VQFN",
+      "number": "18",
+      "name": "DNC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Do Not Connect",
+      "cite": {
+        "page": 2,
+        "quote": "PA5DNCDNCDNCPA6"
+      }
+    },
+    {
+      "package": "20-pin QFN/MLF/VQFN",
+      "number": "19",
+      "name": "DNC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Do Not Connect",
+      "cite": {
+        "page": 2,
+        "quote": "PA5DNCDNCDNCPA6"
+      }
+    },
+    {
+      "package": "20-pin QFN/MLF/VQFN",
+      "number": "20",
+      "name": "PA5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A5 / ADC5 / DO / MISO / OC1B / PCINT5",
+      "cite": {
+        "page": 2,
+        "quote": "Pin 20: PA5 (ADC5/DO/MISO/OC1B/PCINT5)"
+      }
+    },
+    {
+      "package": "20-pin QFN/MLF/VQFN",
+      "number": "EP",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Bottom pad, solder to ground",
+      "cite": {
+        "page": 2,
+        "quote": "soldered to ground."
+      }
+    },
+    {
+      "package": "15-ball UFBGA",
+      "number": "B1",
+      "name": "PA4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A4",
+      "cite": {
+        "page": 2,
+        "quote": "B   PA4   PA7   PB1   PB3"
+      }
+    },
+    {
+      "package": "15-ball UFBGA",
+      "number": "B2",
+      "name": "PA7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A7",
+      "cite": {
+        "page": 2,
+        "quote": "B   PA4   PA7   PB1   PB3"
+      }
+    },
+    {
+      "package": "15-ball UFBGA",
+      "number": "B3",
+      "name": "PB1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B1",
+      "cite": {
+        "page": 2,
+        "quote": "B   PA4   PA7   PB1   PB3"
+      }
+    },
+    {
+      "package": "15-ball UFBGA",
+      "number": "B4",
+      "name": "PB3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B3 / RESET",
+      "cite": {
+        "page": 2,
+        "quote": "B   PA4   PA7   PB1   PB3"
+      }
+    },
+    {
+      "package": "15-ball UFBGA",
+      "number": "C1",
+      "name": "PA3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A3",
+      "cite": {
+        "page": 2,
+        "quote": "C   PA3   PA2   PA1   PB0"
+      }
+    },
+    {
+      "package": "15-ball UFBGA",
+      "number": "C2",
+      "name": "PA2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A2",
+      "cite": {
+        "page": 2,
+        "quote": "C   PA3   PA2   PA1   PB0"
+      }
+    },
+    {
+      "package": "15-ball UFBGA",
+      "number": "C3",
+      "name": "PA1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A1",
+      "cite": {
+        "page": 2,
+        "quote": "C   PA3   PA2   PA1   PB0"
+      }
+    },
+    {
+      "package": "15-ball UFBGA",
+      "number": "C4",
+      "name": "PB0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B0",
+      "cite": {
+        "page": 2,
+        "quote": "C   PA3   PA2   PA1   PB0"
+      }
+    },
+    {
+      "package": "15-ball UFBGA",
+      "number": "D1",
+      "name": "PA0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port A0",
+      "cite": {
+        "page": 2,
+        "quote": "D   PA0   GND   GND   VCC"
+      }
+    },
+    {
+      "package": "15-ball UFBGA",
+      "number": "D2",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "D   PA0   GND   GND   VCC"
+      }
+    },
+    {
+      "package": "15-ball UFBGA",
+      "number": "D3",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "D   PA0   GND   GND   VCC"
+      }
+    },
+    {
+      "package": "15-ball UFBGA",
+      "number": "D4",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 2,
+        "quote": "D   PA0   GND   GND   VCC"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Operating temperature",
+      "pins": "",
+      "min": -55,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 173,
+        "quote": "-55°C to +125°C"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 173,
+        "quote": "-65°C to +150°C"
+      }
+    },
+    {
+      "parameter": "Voltage on any pin except RESET",
+      "pins": "all except RESET",
+      "min": -0.5,
+      "max": null,
+      "unit": "V",
+      "conditions": "with respect to Ground; max VCC+0.5V",
+      "cite": {
+        "page": 173,
+        "quote": "-0.5V to VCC+0.5V"
+      }
+    },
+    {
+      "parameter": "Voltage on RESET",
+      "pins": "RESET (PB3)",
+      "min": -0.5,
+      "max": 13,
+      "unit": "V",
+      "conditions": "with respect to Ground",
+      "cite": {
+        "page": 173,
+        "quote": "-0.5V to +13.0V"
+      }
+    },
+    {
+      "parameter": "Maximum operating voltage",
+      "pins": "VCC",
+      "min": null,
+      "max": 6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 173,
+        "quote": "Maximum Operating Voltage"
+      }
+    },
+    {
+      "parameter": "DC current per I/O pin",
+      "pins": "I/O",
+      "min": null,
+      "max": 40,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 173,
+        "quote": "DC Current per I/O Pin"
+      }
+    },
+    {
+      "parameter": "DC current VCC and GND pins",
+      "pins": "VCC, GND",
+      "min": null,
+      "max": 200,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 173,
+        "quote": "DC Current VCC and GND Pins"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Operating voltage",
+      "pins": "VCC",
+      "min": 1.8,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 1,
+        "quote": "– 1.8 – 5.5V"
+      }
+    },
+    {
+      "parameter": "Clock frequency",
+      "pins": "",
+      "min": 0,
+      "max": 4,
+      "unit": "MHz",
+      "conditions": "VCC 1.8–5.5V",
+      "cite": {
+        "page": 1,
+        "quote": "0 – 4 MHz @ 1.8 – 5.5V"
+      }
+    },
+    {
+      "parameter": "Clock frequency",
+      "pins": "",
+      "min": 0,
+      "max": 10,
+      "unit": "MHz",
+      "conditions": "VCC 2.7–5.5V",
+      "cite": {
+        "page": 1,
+        "quote": "0 – 10 MHz @ 2.7 – 5.5V"
+      }
+    },
+    {
+      "parameter": "Clock frequency",
+      "pins": "",
+      "min": 0,
+      "max": 20,
+      "unit": "MHz",
+      "conditions": "VCC 4.5–5.5V",
+      "cite": {
+        "page": 1,
+        "quote": "0 – 20 MHz @ 4.5 – 5.5V"
+      }
+    },
+    {
+      "parameter": "Ambient temperature (industrial)",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 1,
+        "quote": "Industrial Temperature Range: -40°C to +85°C"
+      }
+    }
+  ],
+  "notes": [
+    "QFN/MLF/VQFN: bottom pad should be soldered to ground; DNC pins must not be connected.",
+    "PB3 is the RESET pin by default; to use it as an I/O pin, program the RSTDISBL fuse. RESET tolerates up to +13.0V (abs max).",
+    "Port pins are tri-stated while reset is active, even with no clock running.",
+    "The SOIC and PDIP packages have the same 14-pin pinout.",
+    "UFBGA row A has only three balls listed (PA5, PA6, PB2), and the extracted table does not show which columns they occupy, so balls A1–A4 are left out. Check against the package drawing."
+  ],
+  "source": {
+    "sha256": "8a18a6b9f81ccee8845f879a4d06273665075c9d105df565b25c652c65da14fd",
+    "pages": 286,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/632b92321ba4773732b4c364a31a8465.pdf?productCode=C144239",
+    "lcsc": "C144239",
+    "supplierPackage": "SOIC-14",
+    "supplierManufacturer": "MICROCHIP"
+  },
+  "verification": {
+    "confidence": 0.91,
+    "citations": {
+      "total": 77,
+      "verified": 77,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "packages[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[27]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[28]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[29]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[30]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[31]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[32]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[33]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[34]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[35]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[36]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[37]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[38]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[39]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[40]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[41]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[42]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[43]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[44]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[45]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[46]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[47]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[48]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[49]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[50]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[51]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[52]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[53]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[54]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[55]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[56]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[57]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[58]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[59]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[60]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 173,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 173,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 173,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 173,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 173,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 173,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 173,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "operating[4]",
+          "page": 1,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "pin-number-unproven",
+        "message": "20-pin QFN/MLF/VQFN: the quotes for pins 6, 7, 8, 9, 10, 17, 18, 19 don't tie the name to the pin number (likely read from a pinout drawing); check the datasheet figure"
+      },
+      {
+        "severity": "warning",
+        "code": "pin-count",
+        "message": "15-ball UFBGA: 12 pins listed, package has 15"
+      },
+      {
+        "severity": "warning",
+        "code": "pin-number-unproven",
+        "message": "15-ball UFBGA: the quotes for pins B1, B2, B3, B4, C1, C2, C3, C4, D1, D2, D3, D4 don't tie the name to the pin number (likely read from a pinout drawing); check the datasheet figure"
+      }
+    ]
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T19:55:58.383Z"
+}

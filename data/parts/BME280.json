@@ -1,0 +1,418 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Bosch Sensortec",
+  "mpn": "BME280",
+  "description": "Combined digital humidity, pressure and temperature sensor with I²C and SPI interfaces in a 2.5 x 2.5 mm metal-lid LGA package.",
+  "packages": [
+    {
+      "name": "LGA-8 (2.5 x 2.5 x 0.93 mm metal lid)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "Package   2.5 mm x 2.5 mm x 0.93 mm metal lid LGA"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "LGA-8 (2.5 x 2.5 x 0.93 mm metal lid)",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 38,
+        "quote": "1   GND   Supply   Ground   GND"
+      }
+    },
+    {
+      "package": "LGA-8 (2.5 x 2.5 x 0.93 mm metal lid)",
+      "number": "2",
+      "name": "CSB",
+      "role": "signal",
+      "type": "input",
+      "function": "Chip select (tie to VDDIO for I²C)",
+      "cite": {
+        "page": 38,
+        "quote": "2   CSB   In   Chip select   CSB   CSB   VDDIO"
+      }
+    },
+    {
+      "package": "LGA-8 (2.5 x 2.5 x 0.93 mm metal lid)",
+      "number": "3",
+      "name": "SDI",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data input (SPI SDI, SPI 3W SDI/SDO, I²C SDA)",
+      "cite": {
+        "page": 38,
+        "quote": "3   SDI   In/Out   Serial data input   SDI   SDI/SDO   SDA"
+      }
+    },
+    {
+      "package": "LGA-8 (2.5 x 2.5 x 0.93 mm metal lid)",
+      "number": "4",
+      "name": "SCK",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial clock input (SPI SCK / I²C SCL)",
+      "cite": {
+        "page": 38,
+        "quote": "4   SCK   In   Serial clock input   SCK   SCK   SCL"
+      }
+    },
+    {
+      "package": "LGA-8 (2.5 x 2.5 x 0.93 mm metal lid)",
+      "number": "5",
+      "name": "SDO",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data output (SPI 4W); DNC in SPI 3W; I²C address select (GND for default address)",
+      "cite": {
+        "page": 38,
+        "quote": "5   SDO   In/Out   Serial data output   SDO   DNC   GND for"
+      }
+    },
+    {
+      "package": "LGA-8 (2.5 x 2.5 x 0.93 mm metal lid)",
+      "number": "6",
+      "name": "VDDIO",
+      "role": "power",
+      "type": "power_in",
+      "function": "Digital / interface supply",
+      "cite": {
+        "page": 38,
+        "quote": "6   VDDIO   Supply   Digital / Interface   VDDIO"
+      }
+    },
+    {
+      "package": "LGA-8 (2.5 x 2.5 x 0.93 mm metal lid)",
+      "number": "7",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 38,
+        "quote": "7   GND   Supply   Ground   GND"
+      }
+    },
+    {
+      "package": "LGA-8 (2.5 x 2.5 x 0.93 mm metal lid)",
+      "number": "8",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Analog supply",
+      "cite": {
+        "page": 38,
+        "quote": "8   VDD   Supply   Analog supply   VDD"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Voltage at any supply pin",
+      "pins": "VDD, VDDIO",
+      "min": -0.3,
+      "max": 4.25,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 13,
+        "quote": "Voltage at any supply pin   VDD and VDDIO pin   -0.3   4.25   V"
+      }
+    },
+    {
+      "parameter": "Voltage at any interface pin",
+      "pins": "CSB, SDI, SCK, SDO",
+      "min": -0.3,
+      "max": null,
+      "unit": "V",
+      "conditions": "Max = VDDIO + 0.3 V",
+      "cite": {
+        "page": 13,
+        "quote": "Voltage at any interface pin   -0.3   VDDIO + 0.3   V"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -45,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "≤ 65% RH",
+      "cite": {
+        "page": 13,
+        "quote": "Storage temperature   ≤ 65% RH   -45   +85   °C"
+      }
+    },
+    {
+      "parameter": "Pressure",
+      "pins": "",
+      "min": 0,
+      "max": 20000,
+      "unit": "hPa",
+      "conditions": "",
+      "cite": {
+        "page": 13,
+        "quote": "Pressure   0   20 000   hPa"
+      }
+    },
+    {
+      "parameter": "ESD",
+      "pins": "any pin",
+      "min": -2,
+      "max": 2,
+      "unit": "kV",
+      "conditions": "HBM",
+      "cite": {
+        "page": 13,
+        "quote": "ESD   HBM, at any pin   ±2   kV"
+      }
+    },
+    {
+      "parameter": "ESD",
+      "pins": "",
+      "min": -500,
+      "max": 500,
+      "unit": "V",
+      "conditions": "CDM",
+      "cite": {
+        "page": 13,
+        "quote": "CDM   ±500   V"
+      }
+    },
+    {
+      "parameter": "ESD",
+      "pins": "",
+      "min": -200,
+      "max": 200,
+      "unit": "V",
+      "conditions": "Machine model",
+      "cite": {
+        "page": 13,
+        "quote": "Machine model   ±200   V"
+      }
+    },
+    {
+      "parameter": "Condensation",
+      "pins": "",
+      "min": null,
+      "max": null,
+      "unit": "",
+      "conditions": "No power supplied: allowed",
+      "cite": {
+        "page": 13,
+        "quote": "Condensation   No power supplied   Allowed"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage (internal domains)",
+      "pins": "VDD",
+      "min": 1.71,
+      "max": 3.6,
+      "unit": "V",
+      "conditions": "ripple max. 50 mVpp; typ 1.8 V",
+      "cite": {
+        "page": 8,
+        "quote": "Supply Voltage   VDD   ripple max. 50 mVpp   1.71   1.8   3.6   V"
+      }
+    },
+    {
+      "parameter": "Supply voltage (I/O domain)",
+      "pins": "VDDIO",
+      "min": 1.2,
+      "max": 3.6,
+      "unit": "V",
+      "conditions": "typ 1.8 V",
+      "cite": {
+        "page": 8,
+        "quote": "VDDIO   1.2   1.8   3.6   V"
+      }
+    },
+    {
+      "parameter": "Operating temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "operational; full accuracy 0 to +65 °C",
+      "cite": {
+        "page": 10,
+        "quote": "Operating temperature   TA   operational   -40   25   +85   °C"
+      }
+    },
+    {
+      "parameter": "Operating pressure",
+      "pins": "",
+      "min": 300,
+      "max": 1100,
+      "unit": "hPa",
+      "conditions": "full accuracy",
+      "cite": {
+        "page": 10,
+        "quote": "Operating pressure   P   full accuracy   300   1100   hPa"
+      }
+    },
+    {
+      "parameter": "Operating humidity",
+      "pins": "",
+      "min": 0,
+      "max": 100,
+      "unit": "%RH",
+      "conditions": "non-condensing; see Figure 1",
+      "cite": {
+        "page": 9,
+        "quote": "0   100   %RH"
+      }
+    }
+  ],
+  "notes": [
+    "Pin numbering runs clockwise in top view and counter-clockwise in bottom view (untypical).",
+    "I²C mode: tie CSB to VDDIO; SDO to GND gives the default I²C address.",
+    "In 3-wire SPI mode SDO is DNC (do not connect).",
+    "Start-up time 2 ms to first communication after VDD > 1.58 V and VDDIO > 0.65 V.",
+    "VDD ripple max. 50 mVpp.",
+    "Interface pin voltage must not exceed VDDIO + 0.3 V.",
+    "Exceeding the humidity operating range (e.g. soldering) temporarily degrades humidity performance; reconditioning is recommended (section 7.8).",
+    "Vent hole on top of package: allow sufficient air exchange to the vent hole for humidity response time."
+  ],
+  "source": {
+    "sha256": "5be31e7713077646b11a4a35b3930cb6629f15402ae672bf4e1be9e2f8b6c7d9",
+    "pages": 60,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/ad76ddf396e919f95af704854cf6feea.pdf?productCode=C92489",
+    "lcsc": "C92489",
+    "supplierPackage": "LGA-8(2.5x2.5)",
+    "supplierManufacturer": "Bosch"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 22,
+      "verified": 22,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 38,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 38,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 38,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 38,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 38,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 38,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 38,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 38,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 13,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 13,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 13,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 13,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 13,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 13,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 13,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 13,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 10,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 10,
+          "status": "exact"
+        },
+        {
+          "at": "operating[4]",
+          "page": 9,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:09:01.461Z"
+}

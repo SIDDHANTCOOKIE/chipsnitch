@@ -1,0 +1,416 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Microchip Technology",
+  "mpn": "MCP2551-I/SN",
+  "description": "High-speed CAN transceiver (ISO-11898 physical layer, up to 1 Mb/s) in 8-pin PDIP/SOIC package.",
+  "packages": [
+    {
+      "name": "PDIP/SOIC",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "PDIP/SOIC"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "PDIP/SOIC",
+      "number": "1",
+      "name": "TXD",
+      "role": "signal",
+      "type": "input",
+      "function": "Transmit data input (TTL-compatible, internal pull-up to VDD)",
+      "cite": {
+        "page": 5,
+        "quote": "1   TXD Transmit Data Input"
+      }
+    },
+    {
+      "package": "PDIP/SOIC",
+      "number": "2",
+      "name": "VSS",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 5,
+        "quote": "2   VSS Ground"
+      }
+    },
+    {
+      "package": "PDIP/SOIC",
+      "number": "3",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 5,
+        "quote": "3   VDD Supply Voltage"
+      }
+    },
+    {
+      "package": "PDIP/SOIC",
+      "number": "4",
+      "name": "RXD",
+      "role": "signal",
+      "type": "output",
+      "function": "Receive data output (CMOS-compatible)",
+      "cite": {
+        "page": 5,
+        "quote": "4   RXD Receive Data Output"
+      }
+    },
+    {
+      "package": "PDIP/SOIC",
+      "number": "5",
+      "name": "VREF",
+      "role": "signal",
+      "type": "analog",
+      "function": "Reference output voltage (VDD/2)",
+      "cite": {
+        "page": 5,
+        "quote": "5   VREF Reference Output Voltage"
+      }
+    },
+    {
+      "package": "PDIP/SOIC",
+      "number": "6",
+      "name": "CANL",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "CAN low-level voltage I/O",
+      "cite": {
+        "page": 5,
+        "quote": "6   CANL CAN Low-Level Voltage I/O"
+      }
+    },
+    {
+      "package": "PDIP/SOIC",
+      "number": "7",
+      "name": "CANH",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "CAN high-level voltage I/O",
+      "cite": {
+        "page": 5,
+        "quote": "7   CANH CAN High-Level Voltage I/O"
+      }
+    },
+    {
+      "package": "PDIP/SOIC",
+      "number": "8",
+      "name": "RS",
+      "role": "signal",
+      "type": "input",
+      "function": "Slope-control input; selects High-Speed, Slope-Control or Standby mode",
+      "cite": {
+        "page": 5,
+        "quote": "8   RS   Slope-Control Input"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VDD",
+      "min": null,
+      "max": 7,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 8,
+        "quote": "VDD.........."
+      }
+    },
+    {
+      "parameter": "DC voltage",
+      "pins": "TXD, RXD, VREF, RS",
+      "min": -0.3,
+      "max": null,
+      "unit": "V",
+      "conditions": "max VDD + 0.3V",
+      "cite": {
+        "page": 8,
+        "quote": "DC Voltage at TXD, RXD, VREF and VS"
+      }
+    },
+    {
+      "parameter": "DC voltage",
+      "pins": "CANH, CANL",
+      "min": -42,
+      "max": 42,
+      "unit": "V",
+      "conditions": "Short-circuit applied when TXD is High and Low",
+      "cite": {
+        "page": 8,
+        "quote": "DC Voltage at CANH, CANL (Note 1)"
+      }
+    },
+    {
+      "parameter": "Transient voltage",
+      "pins": "CANL, CANH (pins 6, 7)",
+      "min": -250,
+      "max": 250,
+      "unit": "V",
+      "conditions": "In accordance with ISO-7637",
+      "cite": {
+        "page": 8,
+        "quote": "Transient Voltage on Pins 6 and 7 (Note 2)"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -55,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 8,
+        "quote": "Storage temperature"
+      }
+    },
+    {
+      "parameter": "Operating ambient temperature",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 8,
+        "quote": "Operating ambient temperature"
+      }
+    },
+    {
+      "parameter": "Virtual junction temperature",
+      "pins": "",
+      "min": -40,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "In accordance with IEC 60747-1",
+      "cite": {
+        "page": 8,
+        "quote": "Virtual Junction Temperature, TVJ (Note 3)"
+      }
+    },
+    {
+      "parameter": "Soldering temperature of leads",
+      "pins": "",
+      "min": null,
+      "max": 300,
+      "unit": "°C",
+      "conditions": "10 seconds",
+      "cite": {
+        "page": 8,
+        "quote": "Soldering temperature of leads (10 seconds)"
+      }
+    },
+    {
+      "parameter": "ESD protection",
+      "pins": "CANH, CANL",
+      "min": null,
+      "max": 6,
+      "unit": "kV",
+      "conditions": "Human Body Model",
+      "cite": {
+        "page": 8,
+        "quote": "ESD protection on CANH and CANL pins (Note 4)"
+      }
+    },
+    {
+      "parameter": "ESD protection",
+      "pins": "all other pins",
+      "min": null,
+      "max": 4,
+      "unit": "kV",
+      "conditions": "Human Body Model",
+      "cite": {
+        "page": 8,
+        "quote": "ESD protection on all other pins (Note 4)"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VDD",
+      "min": 4.5,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "Industrial (I) variant, TAMB = -40°C to +85°C",
+      "cite": {
+        "page": 9,
+        "quote": "Industrial (I): TAMB = -40°C to +85°C VDD = 4.5V to 5.5V"
+      }
+    },
+    {
+      "parameter": "Ambient temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "Industrial (I) variant",
+      "cite": {
+        "page": 1,
+        "quote": "Industrial (I): -40°C to +85°C"
+      }
+    },
+    {
+      "parameter": "Bit frequency",
+      "pins": "",
+      "min": 16,
+      "max": 1000,
+      "unit": "kHz",
+      "conditions": "VRS = 0V",
+      "cite": {
+        "page": 12,
+        "quote": "2   fBIT   Bit frequency   16   1000   kHz VRS = 0V"
+      }
+    }
+  ],
+  "notes": [
+    "RS pin selects mode: tie to VSS for High-Speed, resistor REXT to ground for Slope-Control, high level (VRS > 0.75 VDD) for Standby.",
+    "TXD has an internal pull-up (nominal 25 kΩ to VDD); TXD high or floating = Recessive.",
+    "CANH/CANL drivers are disabled if TXD is Low for more than 1.25 ms (permanent dominant detection), limiting minimum bit rate to 16 kb/s.",
+    "At power-on, CANH/CANL stay high-impedance until VDD reaches VPORH and TXD is asserted High.",
+    "Below 4.5V VDD (above VPOR) the drivers function but are not ensured to meet ISO-11898.",
+    "Thermal shutdown disables output drivers at a nominal junction temperature of 165°C."
+  ],
+  "source": {
+    "sha256": "992a90244d3fd3f0ae7c8053f97c8a366ccced6670c771f14d7ec2fcbabccb88",
+    "pages": 24,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/f9338d897e8d4e9bb1ca84be9c795572.pdf?productCode=C7376",
+    "lcsc": "C7376",
+    "supplierPackage": "SOIC-8",
+    "supplierManufacturer": "MICROCHIP"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 22,
+      "verified": 22,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 12,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:05:32.049Z"
+}

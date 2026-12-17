@@ -1,0 +1,326 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "UMW (UTD Semiconductor Co.,Limited)",
+  "mpn": "XC6206P332MR",
+  "description": "XC6206 series 250mA low-dropout CMOS linear voltage regulator, low 6µA quiescent current, fixed 1.5–5.0V output (3.3V, ±2% for P332), SOT-23 / SOT-89-3.",
+  "packages": [
+    {
+      "name": "SOT-23",
+      "pin_count": 3,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "SOT-23   SOT-89"
+      }
+    },
+    {
+      "name": "SOT-89",
+      "pin_count": 3,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "SOT-23   SOT-89"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOT-23",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 1,
+        "quote": "GND   Output"
+      }
+    },
+    {
+      "package": "SOT-23",
+      "number": "2",
+      "name": "Input",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage input",
+      "cite": {
+        "page": 1,
+        "quote": "Input"
+      }
+    },
+    {
+      "package": "SOT-23",
+      "number": "3",
+      "name": "Output",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulated output voltage",
+      "cite": {
+        "page": 1,
+        "quote": "GND   Output"
+      }
+    },
+    {
+      "package": "SOT-89",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 1,
+        "quote": "GND Input Output"
+      }
+    },
+    {
+      "package": "SOT-89",
+      "number": "2",
+      "name": "Input",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage input",
+      "cite": {
+        "page": 1,
+        "quote": "GND Input Output"
+      }
+    },
+    {
+      "package": "SOT-89",
+      "number": "3",
+      "name": "Output",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulated output voltage",
+      "cite": {
+        "page": 1,
+        "quote": "GND Input Output"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Input voltage",
+      "pins": "Input",
+      "min": null,
+      "max": 9,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "VIN   Input voltage   9   V"
+      }
+    },
+    {
+      "parameter": "Output voltage",
+      "pins": "Output",
+      "min": -0.3,
+      "max": null,
+      "unit": "V",
+      "conditions": "Vss-0.3 to Vout+0.3 (upper bound printed ambiguously as 'Vout 0.3')",
+      "cite": {
+        "page": 3,
+        "quote": "VOUT   Output voltage   Vss-0.3 ~Vout 0.3   V"
+      }
+    },
+    {
+      "parameter": "Output current",
+      "pins": "Output",
+      "min": null,
+      "max": 500,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "electric current   IOUT   output current   500   mA"
+      }
+    },
+    {
+      "parameter": "Power dissipation",
+      "pins": "",
+      "min": null,
+      "max": 300,
+      "unit": "mW",
+      "conditions": "SOT-23",
+      "cite": {
+        "page": 3,
+        "quote": "SOT23   Maximum allowable   300   mW"
+      }
+    },
+    {
+      "parameter": "Power dissipation",
+      "pins": "",
+      "min": null,
+      "max": 500,
+      "unit": "mW",
+      "conditions": "SOT-89-3",
+      "cite": {
+        "page": 3,
+        "quote": "SOT89 - 3 power consumption   500   mW"
+      }
+    },
+    {
+      "parameter": "Operating temperature",
+      "pins": "",
+      "min": -25,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Tw   Working temperature   -25 to 85   °C"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "temperature   Tc   Storage temperature   -40 to 125   °C"
+      }
+    },
+    {
+      "parameter": "Soldering temperature",
+      "pins": "",
+      "min": null,
+      "max": 260,
+      "unit": "°C",
+      "conditions": "10s",
+      "cite": {
+        "page": 3,
+        "quote": "Th   welding temperature   260   °C,10s"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Input voltage",
+      "pins": "Input",
+      "min": 1.8,
+      "max": 8,
+      "unit": "V",
+      "conditions": "From electrical characteristics table",
+      "cite": {
+        "page": 4,
+        "quote": "input voltage   VIN   1.8   8   V"
+      }
+    }
+  ],
+  "notes": [
+    "Electrical characteristics are specified with Cin=Cout=1µF; the application circuits use 1µF input and output capacitors.",
+    "The absolute maximum output voltage is printed as 'Vss-0.3 ~Vout 0.3', so the upper bound is unclear (it is probably meant to be +0.3V).",
+    "Abs max input voltage is 9V, but the maximum operating input voltage is 8V.",
+    "The application circuits show a single-point GND connection."
+  ],
+  "source": {
+    "sha256": "3598a97f8dd34e36fe395da9064490837b0d70471c2cbff97f277bccb6f10149",
+    "pages": 13,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/8ec152f6a55cfad03e18463bcd9821c4.pdf?productCode=C347376",
+    "lcsc": "C347376",
+    "supplierPackage": "SOT-23",
+    "supplierManufacturer": "UMW"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 17,
+      "verified": 17,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 4,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:02:59.405Z"
+}

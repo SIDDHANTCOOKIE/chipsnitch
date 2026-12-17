@@ -1,0 +1,954 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Wuxi I-CORE Electronics Co., Ltd.",
+  "mpn": "AiPTS0102YA8.TR",
+  "description": "2-bit dual-supply bidirectional voltage-level translator with auto direction sensing (VCC(A) 1.65-3.6V, VCC(B) 2.3-5.5V), output enable and IOFF partial power-down, AiPTS010X family.",
+  "packages": [
+    {
+      "name": "VSSOP8",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 6,
+        "quote": "AiPTS0102YA8.TR   VSSOP8   DAXX"
+      }
+    },
+    {
+      "name": "TSSOP8",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 6,
+        "quote": "AiPTS0102TA8.TR   TSSOP8   DAXX"
+      }
+    },
+    {
+      "name": "XSON8",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 6,
+        "quote": "AiPTS0102EB8.TR   XSON8   DAXX"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "VSSOP8",
+      "number": "1",
+      "name": "B2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Data input or output (referenced to VCC(B))",
+      "cite": {
+        "page": 8,
+        "quote": "1   B2   data input or output (referenced to VCC(B))"
+      }
+    },
+    {
+      "package": "VSSOP8",
+      "number": "2",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground (0V)",
+      "cite": {
+        "page": 8,
+        "quote": "2   GND   ground (0V)"
+      }
+    },
+    {
+      "package": "VSSOP8",
+      "number": "3",
+      "name": "VCC(A)",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage A",
+      "cite": {
+        "page": 8,
+        "quote": "3   VCC(A)   supply voltage A"
+      }
+    },
+    {
+      "package": "VSSOP8",
+      "number": "4",
+      "name": "A2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Data input or output (referenced to VCC(A))",
+      "cite": {
+        "page": 8,
+        "quote": "4   A2   data input or output (referenced to VCC(A))"
+      }
+    },
+    {
+      "package": "VSSOP8",
+      "number": "5",
+      "name": "A1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Data input or output (referenced to VCC(A))",
+      "cite": {
+        "page": 8,
+        "quote": "5   A1   data input or output (referenced to VCC(A))"
+      }
+    },
+    {
+      "package": "VSSOP8",
+      "number": "6",
+      "name": "OE",
+      "role": "signal",
+      "type": "input",
+      "function": "Output enable input (active HIGH; referenced to VCC(A))",
+      "cite": {
+        "page": 8,
+        "quote": "6   OE   output enable input (active HIGH; referenced to VCC(A))"
+      }
+    },
+    {
+      "package": "VSSOP8",
+      "number": "7",
+      "name": "VCC(B)",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage B",
+      "cite": {
+        "page": 8,
+        "quote": "7   VCC(B)   supply voltage B"
+      }
+    },
+    {
+      "package": "VSSOP8",
+      "number": "8",
+      "name": "B1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Data input or output (referenced to VCC(B))",
+      "cite": {
+        "page": 8,
+        "quote": "8   B1   data input or output (referenced to VCC(B))"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "1",
+      "name": "B2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Data input or output (referenced to VCC(B))",
+      "cite": {
+        "page": 8,
+        "quote": "1   B2   data input or output (referenced to VCC(B))"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "2",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground (0V)",
+      "cite": {
+        "page": 8,
+        "quote": "2   GND   ground (0V)"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "3",
+      "name": "VCC(A)",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage A",
+      "cite": {
+        "page": 8,
+        "quote": "3   VCC(A)   supply voltage A"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "4",
+      "name": "A2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Data input or output (referenced to VCC(A))",
+      "cite": {
+        "page": 8,
+        "quote": "4   A2   data input or output (referenced to VCC(A))"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "5",
+      "name": "A1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Data input or output (referenced to VCC(A))",
+      "cite": {
+        "page": 8,
+        "quote": "5   A1   data input or output (referenced to VCC(A))"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "6",
+      "name": "OE",
+      "role": "signal",
+      "type": "input",
+      "function": "Output enable input (active HIGH; referenced to VCC(A))",
+      "cite": {
+        "page": 8,
+        "quote": "6   OE   output enable input (active HIGH; referenced to VCC(A))"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "7",
+      "name": "VCC(B)",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage B",
+      "cite": {
+        "page": 8,
+        "quote": "7   VCC(B)   supply voltage B"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "8",
+      "name": "B1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Data input or output (referenced to VCC(B))",
+      "cite": {
+        "page": 8,
+        "quote": "8   B1   data input or output (referenced to VCC(B))"
+      }
+    },
+    {
+      "package": "XSON8",
+      "number": "1",
+      "name": "B2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Data input or output (referenced to VCC(B))",
+      "cite": {
+        "page": 8,
+        "quote": "1   B2   data input or output (referenced to VCC(B))"
+      }
+    },
+    {
+      "package": "XSON8",
+      "number": "2",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground (0V)",
+      "cite": {
+        "page": 8,
+        "quote": "2   GND   ground (0V)"
+      }
+    },
+    {
+      "package": "XSON8",
+      "number": "3",
+      "name": "VCC(A)",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage A",
+      "cite": {
+        "page": 8,
+        "quote": "3   VCC(A)   supply voltage A"
+      }
+    },
+    {
+      "package": "XSON8",
+      "number": "4",
+      "name": "A2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Data input or output (referenced to VCC(A))",
+      "cite": {
+        "page": 8,
+        "quote": "4   A2   data input or output (referenced to VCC(A))"
+      }
+    },
+    {
+      "package": "XSON8",
+      "number": "5",
+      "name": "A1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Data input or output (referenced to VCC(A))",
+      "cite": {
+        "page": 8,
+        "quote": "5   A1   data input or output (referenced to VCC(A))"
+      }
+    },
+    {
+      "package": "XSON8",
+      "number": "6",
+      "name": "OE",
+      "role": "signal",
+      "type": "input",
+      "function": "Output enable input (active HIGH; referenced to VCC(A))",
+      "cite": {
+        "page": 8,
+        "quote": "6   OE   output enable input (active HIGH; referenced to VCC(A))"
+      }
+    },
+    {
+      "package": "XSON8",
+      "number": "7",
+      "name": "VCC(B)",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage B",
+      "cite": {
+        "page": 8,
+        "quote": "7   VCC(B)   supply voltage B"
+      }
+    },
+    {
+      "package": "XSON8",
+      "number": "8",
+      "name": "B1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Data input or output (referenced to VCC(B))",
+      "cite": {
+        "page": 8,
+        "quote": "8   B1   data input or output (referenced to VCC(B))"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage A",
+      "pins": "VCC(A)",
+      "min": -0.5,
+      "max": 6.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 11,
+        "quote": "supply voltage A   VCC(A)   -   -0.5   +6.5   V"
+      }
+    },
+    {
+      "parameter": "Supply voltage B",
+      "pins": "VCC(B)",
+      "min": -0.5,
+      "max": 6.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 11,
+        "quote": "supply voltage B   VCC(B)   -   -0.5   +6.5   V"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "OE",
+      "min": -0.5,
+      "max": 6.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 11,
+        "quote": "OE[1]   -0.5   +6.5   V"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "A, B",
+      "min": -0.5,
+      "max": 6.5,
+      "unit": "V",
+      "conditions": "Power-down or 3-state mode",
+      "cite": {
+        "page": 11,
+        "quote": "input voltage   VI   [1]   -0.5   +6.5   V"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "A, B",
+      "min": -0.5,
+      "max": null,
+      "unit": "V",
+      "conditions": "Active mode; max VCCI+0.5V (not to exceed 6.5V)",
+      "cite": {
+        "page": 11,
+        "quote": "A, B port; Active mode[1][2][3]   -0.5   V +0.5   V"
+      }
+    },
+    {
+      "parameter": "Output voltage",
+      "pins": "A, B",
+      "min": -0.5,
+      "max": 6.5,
+      "unit": "V",
+      "conditions": "Power-down or 3-state mode",
+      "cite": {
+        "page": 11,
+        "quote": "output voltage   VO   3-state mode"
+      }
+    },
+    {
+      "parameter": "Output voltage",
+      "pins": "A, B",
+      "min": -0.5,
+      "max": null,
+      "unit": "V",
+      "conditions": "Active mode; max VCCO+0.5V (not to exceed 6.5V)",
+      "cite": {
+        "page": 11,
+        "quote": "A, B port; Active mode[1][3][4]   -0.5 V +0.5   V"
+      }
+    },
+    {
+      "parameter": "Input clamping current",
+      "pins": "",
+      "min": -50,
+      "max": null,
+      "unit": "mA",
+      "conditions": "VI<0V",
+      "cite": {
+        "page": 11,
+        "quote": "input clamping current   IIK   VI<0V   -50   -   mA"
+      }
+    },
+    {
+      "parameter": "Output clamping current",
+      "pins": "",
+      "min": -50,
+      "max": null,
+      "unit": "mA",
+      "conditions": "VO<0V",
+      "cite": {
+        "page": 11,
+        "quote": "output clamping current   IOK   VO<0V   -50   -   mA"
+      }
+    },
+    {
+      "parameter": "Output current",
+      "pins": "A, B",
+      "min": -50,
+      "max": 50,
+      "unit": "mA",
+      "conditions": "VO=0V to VCCO",
+      "cite": {
+        "page": 11,
+        "quote": "output current   I   V =0V to V   [4]   -   ±50   mA"
+      }
+    },
+    {
+      "parameter": "Supply current",
+      "pins": "VCC(A), VCC(B)",
+      "min": null,
+      "max": 100,
+      "unit": "mA",
+      "conditions": "ICC(A) or ICC(B)",
+      "cite": {
+        "page": 11,
+        "quote": "supply current   ICC   ICC(A) or ICC(B)   -   100   mA"
+      }
+    },
+    {
+      "parameter": "Ground current",
+      "pins": "GND",
+      "min": -100,
+      "max": null,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 11,
+        "quote": "ground current   IGND   -   -100   -   mA"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 11,
+        "quote": "storage temperature   Tstg   -   -65   +150   ℃"
+      }
+    },
+    {
+      "parameter": "Total power dissipation",
+      "pins": "",
+      "min": null,
+      "max": 500,
+      "unit": "mW",
+      "conditions": "",
+      "cite": {
+        "page": 11,
+        "quote": "total power dissipation   Ptot   -   -   500   mW"
+      }
+    },
+    {
+      "parameter": "Soldering temperature",
+      "pins": "",
+      "min": null,
+      "max": 260,
+      "unit": "°C",
+      "conditions": "10s",
+      "cite": {
+        "page": 11,
+        "quote": "soldering temperature   TL   10s   260   ℃"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage A",
+      "pins": "VCC(A)",
+      "min": 1.65,
+      "max": 3.6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 11,
+        "quote": "supply voltage A   VCC(A)   -   1.65   3.6   V"
+      }
+    },
+    {
+      "parameter": "Supply voltage B",
+      "pins": "VCC(B)",
+      "min": 2.3,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 11,
+        "quote": "supply voltage B   VCC(B)   -   2.3   5.5   V"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "OE",
+      "min": 0,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 11,
+        "quote": "OE   0   5.5   V"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "A",
+      "min": 0,
+      "max": 3.6,
+      "unit": "V",
+      "conditions": "Power-down or 3-state mode",
+      "cite": {
+        "page": 11,
+        "quote": "Power-down or   A port   0   3.6   V"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "B",
+      "min": 0,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "Power-down or 3-state mode",
+      "cite": {
+        "page": 11,
+        "quote": "3-state mode   B port   0   5.5   V"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "A, B",
+      "min": 0,
+      "max": null,
+      "unit": "V",
+      "conditions": "Active mode; max VCCI",
+      "cite": {
+        "page": 11,
+        "quote": "Active mode   A, B port   0   VCCI   V"
+      }
+    },
+    {
+      "parameter": "Output voltage",
+      "pins": "A",
+      "min": 0,
+      "max": 3.6,
+      "unit": "V",
+      "conditions": "Power-down or 3-state mode",
+      "cite": {
+        "page": 11,
+        "quote": "i-corePower-down or   A port   0   3.6   V"
+      }
+    },
+    {
+      "parameter": "Output voltage",
+      "pins": "B",
+      "min": 0,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "Power-down or 3-state mode",
+      "cite": {
+        "page": 11,
+        "quote": "output voltage   VO   3-state mode   B port   0   5.5   V"
+      }
+    },
+    {
+      "parameter": "Output voltage",
+      "pins": "A, B",
+      "min": 0,
+      "max": null,
+      "unit": "V",
+      "conditions": "Active mode; max VCCO",
+      "cite": {
+        "page": 11,
+        "quote": "Active mode   A, B port   0   VCCO   V"
+      }
+    },
+    {
+      "parameter": "Ambient temperature",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 11,
+        "quote": "ambient temperature Tamb   -   -40   +125   ℃"
+      }
+    },
+    {
+      "parameter": "Input transition rise and fall rate",
+      "pins": "A, B",
+      "min": null,
+      "max": 10,
+      "unit": "ns/V",
+      "conditions": "Push-pull driving; VCC(A)=1.65V to 3.6V; VCC(B)=2.3V to 5.5V",
+      "cite": {
+        "page": 11,
+        "quote": "A or B port;   VCC(A)=1.65V to 3.6V;"
+      }
+    },
+    {
+      "parameter": "Input transition rise and fall rate",
+      "pins": "OE",
+      "min": null,
+      "max": 10,
+      "unit": "ns/V",
+      "conditions": "VCC(A)=1.65V to 3.6V; VCC(B)=2.3V to 5.5V",
+      "cite": {
+        "page": 11,
+        "quote": "OE input   -   10   ns/V"
+      }
+    }
+  ],
+  "notes": [
+    "VCC(A) must be less than or equal to VCC(B).",
+    "The A and B sides of an unused I/O pair must be held in the same state, both at VCCI or both at GND.",
+    "OE is active HIGH and referenced to VCC(A); a LOW level at OE puts the outputs in the high-impedance OFF state.",
+    "If VCC(A) or VCC(B) is at GND, the I/Os are high-impedance (IOFF partial power-down).",
+    "VCCI+0.5V or VCCO+0.5V should not exceed 6.5V (abs max).",
+    "TSSOP8, VSSOP8 and XSON8 share one pinout. The datasheet also covers AiPTS0101 (SOT23-6/SOT363), AiPTS0103 (QFN10), AiPTS0104 (SOP14/TSSOP14/VQFN14) and AiPTS0108 (TSSOP20), which have different pinouts and are not included here."
+  ],
+  "source": {
+    "sha256": "9f99e8d25cddad8a68d54576d8e3b43611cc8e258fc11b3689dd9ba9fcc92a70",
+    "pages": 36,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/0ca44154ba83ec9695b768c90f1af1af.pdf?productCode=C52121086",
+    "lcsc": "C52121086",
+    "supplierPackage": "VSSOP-8",
+    "supplierManufacturer": "Wuxi I-core Elec"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 54,
+      "verified": 54,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[10]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[11]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[12]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[13]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[14]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "operating[4]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "operating[5]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "operating[6]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "operating[7]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "operating[8]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "operating[9]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "operating[10]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "operating[11]",
+          "page": 11,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T19:59:11.037Z"
+}

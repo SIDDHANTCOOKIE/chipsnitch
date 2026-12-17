@@ -1,0 +1,1166 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "NXP Semiconductors",
+  "mpn": "PCA9306DC1,125",
+  "description": "Dual bidirectional I2C-bus and SMBus voltage-level translator with enable input, Vref(1) 1.0 V to 3.6 V and Vbias(ref)(2) 1.8 V to 5.5 V.",
+  "packages": [
+    {
+      "name": "VSSOP8",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "PCA9306DC1   P06   VSSOP8   plastic very thin shrink small outline package; 8 leads;   SOT765-1"
+      }
+    },
+    {
+      "name": "SO8",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "SO8   plastic small outline package; 8 leads; body width 3.9 mm"
+      }
+    },
+    {
+      "name": "TSSOP8",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "PCA9306DP   306P   TSSOP8   plastic thin shrink small outline package; 8 leads;"
+      }
+    },
+    {
+      "name": "XSON8",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "PCA9306GF   06   XSON8   extremely thin small outline package; no leads; 8 terminals;"
+      }
+    },
+    {
+      "name": "X2SON8",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "PCA9306JK   06   X2SON8   extremely thin small outline package; no leads; 8 terminals;"
+      }
+    },
+    {
+      "name": "XQFN8",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "PCA9306GM   P6X   XQFN8   plastic extremely thin quad flat package; no leads;"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "VSSOP8",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground (0 V)",
+      "cite": {
+        "page": 5,
+        "quote": "GND   1   ground (0 V)"
+      }
+    },
+    {
+      "package": "VSSOP8",
+      "number": "2",
+      "name": "VREF1",
+      "role": "power",
+      "type": "power_in",
+      "function": "Low-voltage side reference supply for SCL1 and SDA1",
+      "cite": {
+        "page": 5,
+        "quote": "VREF1   2   low-voltage side reference supply voltage for SCL1 and"
+      }
+    },
+    {
+      "package": "VSSOP8",
+      "number": "3",
+      "name": "SCL1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial clock, low-voltage side; pull-up to VREF1",
+      "cite": {
+        "page": 5,
+        "quote": "SCL1   3   serial clock, low-voltage side; connect to VREF1 through a"
+      }
+    },
+    {
+      "package": "VSSOP8",
+      "number": "4",
+      "name": "SDA1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data, low-voltage side; pull-up to VREF1",
+      "cite": {
+        "page": 5,
+        "quote": "SDA1   4   serial data, low-voltage side; connect to VREF1 through a"
+      }
+    },
+    {
+      "package": "VSSOP8",
+      "number": "5",
+      "name": "SDA2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data, high-voltage side; pull-up to VREF2",
+      "cite": {
+        "page": 5,
+        "quote": "SDA2   5   serial data, high-voltage side; connect to VREF2 through a"
+      }
+    },
+    {
+      "package": "VSSOP8",
+      "number": "6",
+      "name": "SCL2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial clock, high-voltage side; pull-up to VREF2",
+      "cite": {
+        "page": 5,
+        "quote": "SCL2   6   serial clock, high-voltage side; connect to VREF2 through a"
+      }
+    },
+    {
+      "package": "VSSOP8",
+      "number": "7",
+      "name": "VREF2",
+      "role": "power",
+      "type": "power_in",
+      "function": "High-voltage side reference supply for SCL2 and SDA2",
+      "cite": {
+        "page": 5,
+        "quote": "VREF2   7   high-voltage side reference supply voltage for SCL2 and"
+      }
+    },
+    {
+      "package": "VSSOP8",
+      "number": "8",
+      "name": "EN",
+      "role": "signal",
+      "type": "input",
+      "function": "Switch enable input; connect to VREF2 and pull up through high resistor",
+      "cite": {
+        "page": 5,
+        "quote": "EN   8   switch enable input; connect to VREF2 and pull-up through"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground (0 V)",
+      "cite": {
+        "page": 5,
+        "quote": "GND   1   ground (0 V)"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "2",
+      "name": "VREF1",
+      "role": "power",
+      "type": "power_in",
+      "function": "Low-voltage side reference supply for SCL1 and SDA1",
+      "cite": {
+        "page": 5,
+        "quote": "VREF1   2   low-voltage side reference supply voltage for SCL1 and"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "3",
+      "name": "SCL1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial clock, low-voltage side; pull-up to VREF1",
+      "cite": {
+        "page": 5,
+        "quote": "SCL1   3   serial clock, low-voltage side; connect to VREF1 through a"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "4",
+      "name": "SDA1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data, low-voltage side; pull-up to VREF1",
+      "cite": {
+        "page": 5,
+        "quote": "SDA1   4   serial data, low-voltage side; connect to VREF1 through a"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "5",
+      "name": "SDA2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data, high-voltage side; pull-up to VREF2",
+      "cite": {
+        "page": 5,
+        "quote": "SDA2   5   serial data, high-voltage side; connect to VREF2 through a"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "6",
+      "name": "SCL2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial clock, high-voltage side; pull-up to VREF2",
+      "cite": {
+        "page": 5,
+        "quote": "SCL2   6   serial clock, high-voltage side; connect to VREF2 through a"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "7",
+      "name": "VREF2",
+      "role": "power",
+      "type": "power_in",
+      "function": "High-voltage side reference supply for SCL2 and SDA2",
+      "cite": {
+        "page": 5,
+        "quote": "VREF2   7   high-voltage side reference supply voltage for SCL2 and"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "8",
+      "name": "EN",
+      "role": "signal",
+      "type": "input",
+      "function": "Switch enable input; connect to VREF2 and pull up through high resistor",
+      "cite": {
+        "page": 5,
+        "quote": "EN   8   switch enable input; connect to VREF2 and pull-up through"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground (0 V)",
+      "cite": {
+        "page": 5,
+        "quote": "GND   1   ground (0 V)"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "2",
+      "name": "VREF1",
+      "role": "power",
+      "type": "power_in",
+      "function": "Low-voltage side reference supply for SCL1 and SDA1",
+      "cite": {
+        "page": 5,
+        "quote": "VREF1   2   low-voltage side reference supply voltage for SCL1 and"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "3",
+      "name": "SCL1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial clock, low-voltage side; pull-up to VREF1",
+      "cite": {
+        "page": 5,
+        "quote": "SCL1   3   serial clock, low-voltage side; connect to VREF1 through a"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "4",
+      "name": "SDA1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data, low-voltage side; pull-up to VREF1",
+      "cite": {
+        "page": 5,
+        "quote": "SDA1   4   serial data, low-voltage side; connect to VREF1 through a"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "5",
+      "name": "SDA2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data, high-voltage side; pull-up to VREF2",
+      "cite": {
+        "page": 5,
+        "quote": "SDA2   5   serial data, high-voltage side; connect to VREF2 through a"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "6",
+      "name": "SCL2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial clock, high-voltage side; pull-up to VREF2",
+      "cite": {
+        "page": 5,
+        "quote": "SCL2   6   serial clock, high-voltage side; connect to VREF2 through a"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "7",
+      "name": "VREF2",
+      "role": "power",
+      "type": "power_in",
+      "function": "High-voltage side reference supply for SCL2 and SDA2",
+      "cite": {
+        "page": 5,
+        "quote": "VREF2   7   high-voltage side reference supply voltage for SCL2 and"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "8",
+      "name": "EN",
+      "role": "signal",
+      "type": "input",
+      "function": "Switch enable input; connect to VREF2 and pull up through high resistor",
+      "cite": {
+        "page": 5,
+        "quote": "EN   8   switch enable input; connect to VREF2 and pull-up through"
+      }
+    },
+    {
+      "package": "XSON8",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground (0 V)",
+      "cite": {
+        "page": 5,
+        "quote": "GND   1   ground (0 V)"
+      }
+    },
+    {
+      "package": "XSON8",
+      "number": "2",
+      "name": "VREF1",
+      "role": "power",
+      "type": "power_in",
+      "function": "Low-voltage side reference supply for SCL1 and SDA1",
+      "cite": {
+        "page": 5,
+        "quote": "VREF1   2   low-voltage side reference supply voltage for SCL1 and"
+      }
+    },
+    {
+      "package": "XSON8",
+      "number": "3",
+      "name": "SCL1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial clock, low-voltage side; pull-up to VREF1",
+      "cite": {
+        "page": 5,
+        "quote": "SCL1   3   serial clock, low-voltage side; connect to VREF1 through a"
+      }
+    },
+    {
+      "package": "XSON8",
+      "number": "4",
+      "name": "SDA1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data, low-voltage side; pull-up to VREF1",
+      "cite": {
+        "page": 5,
+        "quote": "SDA1   4   serial data, low-voltage side; connect to VREF1 through a"
+      }
+    },
+    {
+      "package": "XSON8",
+      "number": "5",
+      "name": "SDA2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data, high-voltage side; pull-up to VREF2",
+      "cite": {
+        "page": 5,
+        "quote": "SDA2   5   serial data, high-voltage side; connect to VREF2 through a"
+      }
+    },
+    {
+      "package": "XSON8",
+      "number": "6",
+      "name": "SCL2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial clock, high-voltage side; pull-up to VREF2",
+      "cite": {
+        "page": 5,
+        "quote": "SCL2   6   serial clock, high-voltage side; connect to VREF2 through a"
+      }
+    },
+    {
+      "package": "XSON8",
+      "number": "7",
+      "name": "VREF2",
+      "role": "power",
+      "type": "power_in",
+      "function": "High-voltage side reference supply for SCL2 and SDA2",
+      "cite": {
+        "page": 5,
+        "quote": "VREF2   7   high-voltage side reference supply voltage for SCL2 and"
+      }
+    },
+    {
+      "package": "XSON8",
+      "number": "8",
+      "name": "EN",
+      "role": "signal",
+      "type": "input",
+      "function": "Switch enable input; connect to VREF2 and pull up through high resistor",
+      "cite": {
+        "page": 5,
+        "quote": "EN   8   switch enable input; connect to VREF2 and pull-up through"
+      }
+    },
+    {
+      "package": "X2SON8",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground (0 V)",
+      "cite": {
+        "page": 5,
+        "quote": "GND   1   ground (0 V)"
+      }
+    },
+    {
+      "package": "X2SON8",
+      "number": "2",
+      "name": "VREF1",
+      "role": "power",
+      "type": "power_in",
+      "function": "Low-voltage side reference supply for SCL1 and SDA1",
+      "cite": {
+        "page": 5,
+        "quote": "VREF1   2   low-voltage side reference supply voltage for SCL1 and"
+      }
+    },
+    {
+      "package": "X2SON8",
+      "number": "3",
+      "name": "SCL1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial clock, low-voltage side; pull-up to VREF1",
+      "cite": {
+        "page": 5,
+        "quote": "SCL1   3   serial clock, low-voltage side; connect to VREF1 through a"
+      }
+    },
+    {
+      "package": "X2SON8",
+      "number": "4",
+      "name": "SDA1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data, low-voltage side; pull-up to VREF1",
+      "cite": {
+        "page": 5,
+        "quote": "SDA1   4   serial data, low-voltage side; connect to VREF1 through a"
+      }
+    },
+    {
+      "package": "X2SON8",
+      "number": "5",
+      "name": "SDA2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data, high-voltage side; pull-up to VREF2",
+      "cite": {
+        "page": 5,
+        "quote": "SDA2   5   serial data, high-voltage side; connect to VREF2 through a"
+      }
+    },
+    {
+      "package": "X2SON8",
+      "number": "6",
+      "name": "SCL2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial clock, high-voltage side; pull-up to VREF2",
+      "cite": {
+        "page": 5,
+        "quote": "SCL2   6   serial clock, high-voltage side; connect to VREF2 through a"
+      }
+    },
+    {
+      "package": "X2SON8",
+      "number": "7",
+      "name": "VREF2",
+      "role": "power",
+      "type": "power_in",
+      "function": "High-voltage side reference supply for SCL2 and SDA2",
+      "cite": {
+        "page": 5,
+        "quote": "VREF2   7   high-voltage side reference supply voltage for SCL2 and"
+      }
+    },
+    {
+      "package": "X2SON8",
+      "number": "8",
+      "name": "EN",
+      "role": "signal",
+      "type": "input",
+      "function": "Switch enable input; connect to VREF2 and pull up through high resistor",
+      "cite": {
+        "page": 5,
+        "quote": "EN   8   switch enable input; connect to VREF2 and pull-up through"
+      }
+    },
+    {
+      "package": "XQFN8",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground (0 V)",
+      "cite": {
+        "page": 5,
+        "quote": "GND   1   ground (0 V)"
+      }
+    },
+    {
+      "package": "XQFN8",
+      "number": "2",
+      "name": "VREF1",
+      "role": "power",
+      "type": "power_in",
+      "function": "Low-voltage side reference supply for SCL1 and SDA1",
+      "cite": {
+        "page": 5,
+        "quote": "VREF1   2   low-voltage side reference supply voltage for SCL1 and"
+      }
+    },
+    {
+      "package": "XQFN8",
+      "number": "3",
+      "name": "SCL1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial clock, low-voltage side; pull-up to VREF1",
+      "cite": {
+        "page": 5,
+        "quote": "SCL1   3   serial clock, low-voltage side; connect to VREF1 through a"
+      }
+    },
+    {
+      "package": "XQFN8",
+      "number": "4",
+      "name": "SDA1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data, low-voltage side; pull-up to VREF1",
+      "cite": {
+        "page": 5,
+        "quote": "SDA1   4   serial data, low-voltage side; connect to VREF1 through a"
+      }
+    },
+    {
+      "package": "XQFN8",
+      "number": "5",
+      "name": "SDA2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data, high-voltage side; pull-up to VREF2",
+      "cite": {
+        "page": 5,
+        "quote": "SDA2   5   serial data, high-voltage side; connect to VREF2 through a"
+      }
+    },
+    {
+      "package": "XQFN8",
+      "number": "6",
+      "name": "SCL2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial clock, high-voltage side; pull-up to VREF2",
+      "cite": {
+        "page": 5,
+        "quote": "SCL2   6   serial clock, high-voltage side; connect to VREF2 through a"
+      }
+    },
+    {
+      "package": "XQFN8",
+      "number": "7",
+      "name": "VREF2",
+      "role": "power",
+      "type": "power_in",
+      "function": "High-voltage side reference supply for SCL2 and SDA2",
+      "cite": {
+        "page": 5,
+        "quote": "VREF2   7   high-voltage side reference supply voltage for SCL2 and"
+      }
+    },
+    {
+      "package": "XQFN8",
+      "number": "8",
+      "name": "EN",
+      "role": "signal",
+      "type": "input",
+      "function": "Switch enable input; connect to VREF2 and pull up through high resistor",
+      "cite": {
+        "page": 5,
+        "quote": "EN   8   switch enable input; connect to VREF2 and pull-up through"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Reference voltage (1)",
+      "pins": "VREF1",
+      "min": -0.5,
+      "max": 6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 6,
+        "quote": "Vref(1)   reference voltage (1)   -0.5   +6   V"
+      }
+    },
+    {
+      "parameter": "Reference bias voltage (2)",
+      "pins": "VREF2",
+      "min": -0.5,
+      "max": 6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 6,
+        "quote": "Vbias(ref)(2)   reference bias voltage (2)   -0.5   +6   V"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "",
+      "min": -0.5,
+      "max": 6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 6,
+        "quote": "VI   input voltage   -0.5   +6   V"
+      }
+    },
+    {
+      "parameter": "Voltage on an input/output pin",
+      "pins": "SCL1, SDA1, SCL2, SDA2",
+      "min": -0.5,
+      "max": 6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 6,
+        "quote": "VI/O   voltage on an input/output pin   -0.5   +6   V"
+      }
+    },
+    {
+      "parameter": "Channel current (DC)",
+      "pins": "",
+      "min": null,
+      "max": 128,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 6,
+        "quote": "Ich   channel current (DC)   -   128   mA"
+      }
+    },
+    {
+      "parameter": "Input clamping current",
+      "pins": "",
+      "min": null,
+      "max": -50,
+      "unit": "mA",
+      "conditions": "VI < 0 V",
+      "cite": {
+        "page": 6,
+        "quote": "IIK   input clamping current   VI < 0 V   -   -50   mA"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 6,
+        "quote": "Tstg   storage temperature   -65   +150   °C"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Voltage on an input/output pin",
+      "pins": "SCL1, SDA1, SCL2, SDA2",
+      "min": 0,
+      "max": 5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 6,
+        "quote": "VI/O   voltage on an input/output pin   SCL1, SDA1, SCL2,   0   5   V"
+      }
+    },
+    {
+      "parameter": "Reference voltage (1)",
+      "pins": "VREF1",
+      "min": 0,
+      "max": 5,
+      "unit": "V",
+      "conditions": "Vref(1) ≤ Vbias(ref)(2) - 1 V for best results",
+      "cite": {
+        "page": 6,
+        "quote": "Vref(1)   reference voltage (1)   VREF1   0   5   V"
+      }
+    },
+    {
+      "parameter": "Reference bias voltage (2)",
+      "pins": "VREF2",
+      "min": 0,
+      "max": 5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 6,
+        "quote": "Vbias(ref)(2)   reference bias voltage (2)   VREF2   0   5   V"
+      }
+    },
+    {
+      "parameter": "Input voltage on pin EN",
+      "pins": "EN",
+      "min": 0,
+      "max": 5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 6,
+        "quote": "VI(EN)   input voltage on pin EN   0   5   V"
+      }
+    },
+    {
+      "parameter": "Pass switch current",
+      "pins": "",
+      "min": null,
+      "max": 64,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 6,
+        "quote": "Isw(pass)   pass switch current   -   64   mA"
+      }
+    },
+    {
+      "parameter": "Ambient temperature",
+      "pins": "",
+      "min": -40,
+      "max": 105,
+      "unit": "°C",
+      "conditions": "operating in free-air",
+      "cite": {
+        "page": 6,
+        "quote": "Tamb   ambient temperature   operating in free-air   -40   +105   °C"
+      }
+    }
+  ],
+  "notes": [
+    "For bidirectional translation, EN must be connected to VREF2 and both pulled to the high-side Vpu(D) through a pull-up resistor (typically 200 kΩ); a filter capacitor on VREF2 is recommended.",
+    "Vref(1) ≤ Vbias(ref)(2) - 1 V for best level-shifting results; EN should be at least 1 V higher than Vref(1).",
+    "Pull-up resistors are required on each side of the translator (SCL1/SDA1 to VREF1, SCL2/SDA2 to Vpu(D)).",
+    "If either bus output is totem pole, data must be unidirectional or direction-controlled to prevent contention; open-drain on both sides needs no direction control.",
+    "EN LOW disconnects ports (high impedance); EN HIGH connects SCL1=SCL2, SDA1=SDA2.",
+    "Device is a pass switch, not a buffer: it does not isolate bus capacitance when enabled."
+  ],
+  "source": {
+    "sha256": "68146537d3a0f1ac116d8adfa54335dd724f605e8a5782fcb10b6aae665142bf",
+    "pages": 39,
+    "url": "https://www.nxp.com/docs/en/data-sheet/PCA9306.pdf",
+    "lcsc": "C2677422",
+    "supplierPackage": "VSSOP-8-0.5mm",
+    "supplierManufacturer": "NXP"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 67,
+      "verified": 67,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "packages[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "packages[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "packages[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[27]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[28]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[29]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[30]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[31]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[32]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[33]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[34]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[35]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[36]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[37]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[38]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[39]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[40]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[41]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[42]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[43]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[44]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[45]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[46]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[47]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "operating[4]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "operating[5]",
+          "page": 6,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T18:58:52.538Z"
+}

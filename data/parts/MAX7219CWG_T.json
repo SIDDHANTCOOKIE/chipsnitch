@@ -1,0 +1,1586 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Maxim Integrated Products",
+  "mpn": "MAX7219CWG+T",
+  "description": "Serially interfaced (3-wire, 10MHz) common-cathode LED display driver for up to 8 seven-segment digits, bar graphs or 64 individual LEDs, with BCD code-B decoder, multiplex scan circuitry and 8x8 static RAM.",
+  "packages": [
+    {
+      "name": "24 Wide SO",
+      "pin_count": 24,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "MAX7219CWG   0°C to +70°C 24 Wide SO"
+      }
+    },
+    {
+      "name": "24 Narrow Plastic DIP",
+      "pin_count": 24,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "MAX7219CNG   0°C to +70°C 24 Narrow Plastic DIP"
+      }
+    },
+    {
+      "name": "24 Narrow CERDIP",
+      "pin_count": 24,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "MAX7219ERG -40°C to +85°C 24 Narrow CERDIP"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "24 Wide SO",
+      "number": "1",
+      "name": "DIN",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial-data input, shifted in on CLK rising edge",
+      "cite": {
+        "page": 1,
+        "quote": "DIN 1   24 DOUT"
+      }
+    },
+    {
+      "package": "24 Wide SO",
+      "number": "2",
+      "name": "DIG 0",
+      "role": "signal",
+      "type": "output",
+      "function": "Digit 0 drive line, sinks current from display common cathode",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 0 2   23 SEG D"
+      }
+    },
+    {
+      "package": "24 Wide SO",
+      "number": "3",
+      "name": "DIG 4",
+      "role": "signal",
+      "type": "output",
+      "function": "Digit 4 drive line, sinks current from display common cathode",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 4 3   22 SEG DP"
+      }
+    },
+    {
+      "package": "24 Wide SO",
+      "number": "4",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground (both GND pins must be connected)",
+      "cite": {
+        "page": 1,
+        "quote": "GND 4   21 SEG E"
+      }
+    },
+    {
+      "package": "24 Wide SO",
+      "number": "5",
+      "name": "DIG 6",
+      "role": "signal",
+      "type": "output",
+      "function": "Digit 6 drive line, sinks current from display common cathode",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 6 5"
+      }
+    },
+    {
+      "package": "24 Wide SO",
+      "number": "6",
+      "name": "DIG 2",
+      "role": "signal",
+      "type": "output",
+      "function": "Digit 2 drive line, sinks current from display common cathode",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 2 6   19 V+"
+      }
+    },
+    {
+      "package": "24 Wide SO",
+      "number": "7",
+      "name": "DIG 3",
+      "role": "signal",
+      "type": "output",
+      "function": "Digit 3 drive line, sinks current from display common cathode",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 3 7   18 ISET"
+      }
+    },
+    {
+      "package": "24 Wide SO",
+      "number": "8",
+      "name": "DIG 7",
+      "role": "signal",
+      "type": "output",
+      "function": "Digit 7 drive line, sinks current from display common cathode",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 7 8   17 SEG G"
+      }
+    },
+    {
+      "package": "24 Wide SO",
+      "number": "9",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground (both GND pins must be connected)",
+      "cite": {
+        "page": 1,
+        "quote": "GND 9   16 SEG B"
+      }
+    },
+    {
+      "package": "24 Wide SO",
+      "number": "10",
+      "name": "DIG 5",
+      "role": "signal",
+      "type": "output",
+      "function": "Digit 5 drive line, sinks current from display common cathode",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 5 10   15 SEG F"
+      }
+    },
+    {
+      "package": "24 Wide SO",
+      "number": "11",
+      "name": "DIG 1",
+      "role": "signal",
+      "type": "output",
+      "function": "Digit 1 drive line, sinks current from display common cathode",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 1 11   14 SEG A"
+      }
+    },
+    {
+      "package": "24 Wide SO",
+      "number": "12",
+      "name": "LOAD",
+      "role": "signal",
+      "type": "input",
+      "function": "Load-data input; last 16 bits latched on rising edge (CS on MAX7221)",
+      "cite": {
+        "page": 1,
+        "quote": "LOAD (CS) 12   13 CLK"
+      }
+    },
+    {
+      "package": "24 Wide SO",
+      "number": "13",
+      "name": "CLK",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial-clock input, 10MHz max",
+      "cite": {
+        "page": 1,
+        "quote": "LOAD (CS) 12   13 CLK"
+      }
+    },
+    {
+      "package": "24 Wide SO",
+      "number": "14",
+      "name": "SEG A",
+      "role": "signal",
+      "type": "output",
+      "function": "Segment A drive, sources current to display",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 1 11   14 SEG A"
+      }
+    },
+    {
+      "package": "24 Wide SO",
+      "number": "15",
+      "name": "SEG F",
+      "role": "signal",
+      "type": "output",
+      "function": "Segment F drive, sources current to display",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 5 10   15 SEG F"
+      }
+    },
+    {
+      "package": "24 Wide SO",
+      "number": "16",
+      "name": "SEG B",
+      "role": "signal",
+      "type": "output",
+      "function": "Segment B drive, sources current to display",
+      "cite": {
+        "page": 1,
+        "quote": "GND 9   16 SEG B"
+      }
+    },
+    {
+      "package": "24 Wide SO",
+      "number": "17",
+      "name": "SEG G",
+      "role": "signal",
+      "type": "output",
+      "function": "Segment G drive, sources current to display",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 7 8   17 SEG G"
+      }
+    },
+    {
+      "package": "24 Wide SO",
+      "number": "18",
+      "name": "ISET",
+      "role": "signal",
+      "type": "analog",
+      "function": "Connect to V+ through RSET to set peak segment current",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 3 7   18 ISET"
+      }
+    },
+    {
+      "package": "24 Wide SO",
+      "number": "19",
+      "name": "V+",
+      "role": "power",
+      "type": "power_in",
+      "function": "Positive supply voltage, connect to +5V",
+      "cite": {
+        "page": 5,
+        "quote": "19   V+   Positive Supply Voltage. Connect to +5V."
+      }
+    },
+    {
+      "package": "24 Wide SO",
+      "number": "20",
+      "name": "SEG C",
+      "role": "signal",
+      "type": "output",
+      "function": "Segment C drive, sources current to display",
+      "cite": {
+        "page": 1,
+        "quote": "20 SEG C"
+      }
+    },
+    {
+      "package": "24 Wide SO",
+      "number": "21",
+      "name": "SEG E",
+      "role": "signal",
+      "type": "output",
+      "function": "Segment E drive, sources current to display",
+      "cite": {
+        "page": 1,
+        "quote": "GND 4   21 SEG E"
+      }
+    },
+    {
+      "package": "24 Wide SO",
+      "number": "22",
+      "name": "SEG DP",
+      "role": "signal",
+      "type": "output",
+      "function": "Decimal point drive, sources current to display",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 4 3   22 SEG DP"
+      }
+    },
+    {
+      "package": "24 Wide SO",
+      "number": "23",
+      "name": "SEG D",
+      "role": "signal",
+      "type": "output",
+      "function": "Segment D drive, sources current to display",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 0 2   23 SEG D"
+      }
+    },
+    {
+      "package": "24 Wide SO",
+      "number": "24",
+      "name": "DOUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Serial-data output for daisy-chaining, never high-impedance",
+      "cite": {
+        "page": 1,
+        "quote": "DIN 1   24 DOUT"
+      }
+    },
+    {
+      "package": "24 Narrow Plastic DIP",
+      "number": "1",
+      "name": "DIN",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial-data input, shifted in on CLK rising edge",
+      "cite": {
+        "page": 1,
+        "quote": "DIN 1   24 DOUT"
+      }
+    },
+    {
+      "package": "24 Narrow Plastic DIP",
+      "number": "2",
+      "name": "DIG 0",
+      "role": "signal",
+      "type": "output",
+      "function": "Digit 0 drive line, sinks current from display common cathode",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 0 2   23 SEG D"
+      }
+    },
+    {
+      "package": "24 Narrow Plastic DIP",
+      "number": "3",
+      "name": "DIG 4",
+      "role": "signal",
+      "type": "output",
+      "function": "Digit 4 drive line, sinks current from display common cathode",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 4 3   22 SEG DP"
+      }
+    },
+    {
+      "package": "24 Narrow Plastic DIP",
+      "number": "4",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground (both GND pins must be connected)",
+      "cite": {
+        "page": 1,
+        "quote": "GND 4   21 SEG E"
+      }
+    },
+    {
+      "package": "24 Narrow Plastic DIP",
+      "number": "5",
+      "name": "DIG 6",
+      "role": "signal",
+      "type": "output",
+      "function": "Digit 6 drive line, sinks current from display common cathode",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 6 5"
+      }
+    },
+    {
+      "package": "24 Narrow Plastic DIP",
+      "number": "6",
+      "name": "DIG 2",
+      "role": "signal",
+      "type": "output",
+      "function": "Digit 2 drive line, sinks current from display common cathode",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 2 6   19 V+"
+      }
+    },
+    {
+      "package": "24 Narrow Plastic DIP",
+      "number": "7",
+      "name": "DIG 3",
+      "role": "signal",
+      "type": "output",
+      "function": "Digit 3 drive line, sinks current from display common cathode",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 3 7   18 ISET"
+      }
+    },
+    {
+      "package": "24 Narrow Plastic DIP",
+      "number": "8",
+      "name": "DIG 7",
+      "role": "signal",
+      "type": "output",
+      "function": "Digit 7 drive line, sinks current from display common cathode",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 7 8   17 SEG G"
+      }
+    },
+    {
+      "package": "24 Narrow Plastic DIP",
+      "number": "9",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground (both GND pins must be connected)",
+      "cite": {
+        "page": 1,
+        "quote": "GND 9   16 SEG B"
+      }
+    },
+    {
+      "package": "24 Narrow Plastic DIP",
+      "number": "10",
+      "name": "DIG 5",
+      "role": "signal",
+      "type": "output",
+      "function": "Digit 5 drive line, sinks current from display common cathode",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 5 10   15 SEG F"
+      }
+    },
+    {
+      "package": "24 Narrow Plastic DIP",
+      "number": "11",
+      "name": "DIG 1",
+      "role": "signal",
+      "type": "output",
+      "function": "Digit 1 drive line, sinks current from display common cathode",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 1 11   14 SEG A"
+      }
+    },
+    {
+      "package": "24 Narrow Plastic DIP",
+      "number": "12",
+      "name": "LOAD",
+      "role": "signal",
+      "type": "input",
+      "function": "Load-data input; last 16 bits latched on rising edge (CS on MAX7221)",
+      "cite": {
+        "page": 1,
+        "quote": "LOAD (CS) 12   13 CLK"
+      }
+    },
+    {
+      "package": "24 Narrow Plastic DIP",
+      "number": "13",
+      "name": "CLK",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial-clock input, 10MHz max",
+      "cite": {
+        "page": 1,
+        "quote": "LOAD (CS) 12   13 CLK"
+      }
+    },
+    {
+      "package": "24 Narrow Plastic DIP",
+      "number": "14",
+      "name": "SEG A",
+      "role": "signal",
+      "type": "output",
+      "function": "Segment A drive, sources current to display",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 1 11   14 SEG A"
+      }
+    },
+    {
+      "package": "24 Narrow Plastic DIP",
+      "number": "15",
+      "name": "SEG F",
+      "role": "signal",
+      "type": "output",
+      "function": "Segment F drive, sources current to display",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 5 10   15 SEG F"
+      }
+    },
+    {
+      "package": "24 Narrow Plastic DIP",
+      "number": "16",
+      "name": "SEG B",
+      "role": "signal",
+      "type": "output",
+      "function": "Segment B drive, sources current to display",
+      "cite": {
+        "page": 1,
+        "quote": "GND 9   16 SEG B"
+      }
+    },
+    {
+      "package": "24 Narrow Plastic DIP",
+      "number": "17",
+      "name": "SEG G",
+      "role": "signal",
+      "type": "output",
+      "function": "Segment G drive, sources current to display",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 7 8   17 SEG G"
+      }
+    },
+    {
+      "package": "24 Narrow Plastic DIP",
+      "number": "18",
+      "name": "ISET",
+      "role": "signal",
+      "type": "analog",
+      "function": "Connect to V+ through RSET to set peak segment current",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 3 7   18 ISET"
+      }
+    },
+    {
+      "package": "24 Narrow Plastic DIP",
+      "number": "19",
+      "name": "V+",
+      "role": "power",
+      "type": "power_in",
+      "function": "Positive supply voltage, connect to +5V",
+      "cite": {
+        "page": 5,
+        "quote": "19   V+   Positive Supply Voltage. Connect to +5V."
+      }
+    },
+    {
+      "package": "24 Narrow Plastic DIP",
+      "number": "20",
+      "name": "SEG C",
+      "role": "signal",
+      "type": "output",
+      "function": "Segment C drive, sources current to display",
+      "cite": {
+        "page": 1,
+        "quote": "20 SEG C"
+      }
+    },
+    {
+      "package": "24 Narrow Plastic DIP",
+      "number": "21",
+      "name": "SEG E",
+      "role": "signal",
+      "type": "output",
+      "function": "Segment E drive, sources current to display",
+      "cite": {
+        "page": 1,
+        "quote": "GND 4   21 SEG E"
+      }
+    },
+    {
+      "package": "24 Narrow Plastic DIP",
+      "number": "22",
+      "name": "SEG DP",
+      "role": "signal",
+      "type": "output",
+      "function": "Decimal point drive, sources current to display",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 4 3   22 SEG DP"
+      }
+    },
+    {
+      "package": "24 Narrow Plastic DIP",
+      "number": "23",
+      "name": "SEG D",
+      "role": "signal",
+      "type": "output",
+      "function": "Segment D drive, sources current to display",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 0 2   23 SEG D"
+      }
+    },
+    {
+      "package": "24 Narrow Plastic DIP",
+      "number": "24",
+      "name": "DOUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Serial-data output for daisy-chaining, never high-impedance",
+      "cite": {
+        "page": 1,
+        "quote": "DIN 1   24 DOUT"
+      }
+    },
+    {
+      "package": "24 Narrow CERDIP",
+      "number": "1",
+      "name": "DIN",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial-data input, shifted in on CLK rising edge",
+      "cite": {
+        "page": 1,
+        "quote": "DIN 1   24 DOUT"
+      }
+    },
+    {
+      "package": "24 Narrow CERDIP",
+      "number": "2",
+      "name": "DIG 0",
+      "role": "signal",
+      "type": "output",
+      "function": "Digit 0 drive line, sinks current from display common cathode",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 0 2   23 SEG D"
+      }
+    },
+    {
+      "package": "24 Narrow CERDIP",
+      "number": "3",
+      "name": "DIG 4",
+      "role": "signal",
+      "type": "output",
+      "function": "Digit 4 drive line, sinks current from display common cathode",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 4 3   22 SEG DP"
+      }
+    },
+    {
+      "package": "24 Narrow CERDIP",
+      "number": "4",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground (both GND pins must be connected)",
+      "cite": {
+        "page": 1,
+        "quote": "GND 4   21 SEG E"
+      }
+    },
+    {
+      "package": "24 Narrow CERDIP",
+      "number": "5",
+      "name": "DIG 6",
+      "role": "signal",
+      "type": "output",
+      "function": "Digit 6 drive line, sinks current from display common cathode",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 6 5"
+      }
+    },
+    {
+      "package": "24 Narrow CERDIP",
+      "number": "6",
+      "name": "DIG 2",
+      "role": "signal",
+      "type": "output",
+      "function": "Digit 2 drive line, sinks current from display common cathode",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 2 6   19 V+"
+      }
+    },
+    {
+      "package": "24 Narrow CERDIP",
+      "number": "7",
+      "name": "DIG 3",
+      "role": "signal",
+      "type": "output",
+      "function": "Digit 3 drive line, sinks current from display common cathode",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 3 7   18 ISET"
+      }
+    },
+    {
+      "package": "24 Narrow CERDIP",
+      "number": "8",
+      "name": "DIG 7",
+      "role": "signal",
+      "type": "output",
+      "function": "Digit 7 drive line, sinks current from display common cathode",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 7 8   17 SEG G"
+      }
+    },
+    {
+      "package": "24 Narrow CERDIP",
+      "number": "9",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground (both GND pins must be connected)",
+      "cite": {
+        "page": 1,
+        "quote": "GND 9   16 SEG B"
+      }
+    },
+    {
+      "package": "24 Narrow CERDIP",
+      "number": "10",
+      "name": "DIG 5",
+      "role": "signal",
+      "type": "output",
+      "function": "Digit 5 drive line, sinks current from display common cathode",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 5 10   15 SEG F"
+      }
+    },
+    {
+      "package": "24 Narrow CERDIP",
+      "number": "11",
+      "name": "DIG 1",
+      "role": "signal",
+      "type": "output",
+      "function": "Digit 1 drive line, sinks current from display common cathode",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 1 11   14 SEG A"
+      }
+    },
+    {
+      "package": "24 Narrow CERDIP",
+      "number": "12",
+      "name": "LOAD",
+      "role": "signal",
+      "type": "input",
+      "function": "Load-data input; last 16 bits latched on rising edge (CS on MAX7221)",
+      "cite": {
+        "page": 1,
+        "quote": "LOAD (CS) 12   13 CLK"
+      }
+    },
+    {
+      "package": "24 Narrow CERDIP",
+      "number": "13",
+      "name": "CLK",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial-clock input, 10MHz max",
+      "cite": {
+        "page": 1,
+        "quote": "LOAD (CS) 12   13 CLK"
+      }
+    },
+    {
+      "package": "24 Narrow CERDIP",
+      "number": "14",
+      "name": "SEG A",
+      "role": "signal",
+      "type": "output",
+      "function": "Segment A drive, sources current to display",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 1 11   14 SEG A"
+      }
+    },
+    {
+      "package": "24 Narrow CERDIP",
+      "number": "15",
+      "name": "SEG F",
+      "role": "signal",
+      "type": "output",
+      "function": "Segment F drive, sources current to display",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 5 10   15 SEG F"
+      }
+    },
+    {
+      "package": "24 Narrow CERDIP",
+      "number": "16",
+      "name": "SEG B",
+      "role": "signal",
+      "type": "output",
+      "function": "Segment B drive, sources current to display",
+      "cite": {
+        "page": 1,
+        "quote": "GND 9   16 SEG B"
+      }
+    },
+    {
+      "package": "24 Narrow CERDIP",
+      "number": "17",
+      "name": "SEG G",
+      "role": "signal",
+      "type": "output",
+      "function": "Segment G drive, sources current to display",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 7 8   17 SEG G"
+      }
+    },
+    {
+      "package": "24 Narrow CERDIP",
+      "number": "18",
+      "name": "ISET",
+      "role": "signal",
+      "type": "analog",
+      "function": "Connect to V+ through RSET to set peak segment current",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 3 7   18 ISET"
+      }
+    },
+    {
+      "package": "24 Narrow CERDIP",
+      "number": "19",
+      "name": "V+",
+      "role": "power",
+      "type": "power_in",
+      "function": "Positive supply voltage, connect to +5V",
+      "cite": {
+        "page": 5,
+        "quote": "19   V+   Positive Supply Voltage. Connect to +5V."
+      }
+    },
+    {
+      "package": "24 Narrow CERDIP",
+      "number": "20",
+      "name": "SEG C",
+      "role": "signal",
+      "type": "output",
+      "function": "Segment C drive, sources current to display",
+      "cite": {
+        "page": 1,
+        "quote": "20 SEG C"
+      }
+    },
+    {
+      "package": "24 Narrow CERDIP",
+      "number": "21",
+      "name": "SEG E",
+      "role": "signal",
+      "type": "output",
+      "function": "Segment E drive, sources current to display",
+      "cite": {
+        "page": 1,
+        "quote": "GND 4   21 SEG E"
+      }
+    },
+    {
+      "package": "24 Narrow CERDIP",
+      "number": "22",
+      "name": "SEG DP",
+      "role": "signal",
+      "type": "output",
+      "function": "Decimal point drive, sources current to display",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 4 3   22 SEG DP"
+      }
+    },
+    {
+      "package": "24 Narrow CERDIP",
+      "number": "23",
+      "name": "SEG D",
+      "role": "signal",
+      "type": "output",
+      "function": "Segment D drive, sources current to display",
+      "cite": {
+        "page": 1,
+        "quote": "DIG 0 2   23 SEG D"
+      }
+    },
+    {
+      "package": "24 Narrow CERDIP",
+      "number": "24",
+      "name": "DOUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Serial-data output for daisy-chaining, never high-impedance",
+      "cite": {
+        "page": 1,
+        "quote": "DIN 1   24 DOUT"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage (with respect to GND)",
+      "pins": "V+",
+      "min": -0.3,
+      "max": 6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "-0.3V to 6V"
+      }
+    },
+    {
+      "parameter": "Input voltage (with respect to GND)",
+      "pins": "DIN, CLK, LOAD, CS",
+      "min": -0.3,
+      "max": 6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "DIN, CLK, LOAD, CS"
+      }
+    },
+    {
+      "parameter": "Voltage, all other pins (with respect to GND)",
+      "pins": "All other pins",
+      "min": -0.3,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = V+ + 0.3V",
+      "cite": {
+        "page": 2,
+        "quote": "-0.3V to (V+ + 0.3V)"
+      }
+    },
+    {
+      "parameter": "Digit sink current",
+      "pins": "DIG0–DIG7",
+      "min": null,
+      "max": 500,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "DIG0–DIG7 Sink Current"
+      }
+    },
+    {
+      "parameter": "Segment source current",
+      "pins": "SEGA–G, DP",
+      "min": null,
+      "max": 100,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "SEGA–G, DP Source Current"
+      }
+    },
+    {
+      "parameter": "Continuous power dissipation",
+      "pins": "",
+      "min": null,
+      "max": 0.87,
+      "unit": "W",
+      "conditions": "Narrow Plastic DIP, TA = +85°C",
+      "cite": {
+        "page": 2,
+        "quote": "0.87W"
+      }
+    },
+    {
+      "parameter": "Continuous power dissipation",
+      "pins": "",
+      "min": null,
+      "max": 0.76,
+      "unit": "W",
+      "conditions": "Wide SO, TA = +85°C",
+      "cite": {
+        "page": 2,
+        "quote": "0.76W"
+      }
+    },
+    {
+      "parameter": "Continuous power dissipation",
+      "pins": "",
+      "min": null,
+      "max": 1.1,
+      "unit": "W",
+      "conditions": "Narrow CERDIP, TA = +85°C",
+      "cite": {
+        "page": 2,
+        "quote": "Narrow CERDIP"
+      }
+    },
+    {
+      "parameter": "Operating temperature range",
+      "pins": "",
+      "min": 0,
+      "max": 70,
+      "unit": "°C",
+      "conditions": "MAX7219C_G/MAX7221C_G",
+      "cite": {
+        "page": 2,
+        "quote": "MAX7219C_G/MAX7221C_G"
+      }
+    },
+    {
+      "parameter": "Operating temperature range",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "MAX7219E_G/MAX7221E_G",
+      "cite": {
+        "page": 2,
+        "quote": "MAX7219E_G/MAX7221E_G"
+      }
+    },
+    {
+      "parameter": "Storage temperature range",
+      "pins": "",
+      "min": -65,
+      "max": 160,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "-65°C to +160°C"
+      }
+    },
+    {
+      "parameter": "Lead temperature",
+      "pins": "",
+      "min": null,
+      "max": 300,
+      "unit": "°C",
+      "conditions": "soldering, 10sec",
+      "cite": {
+        "page": 2,
+        "quote": "Lead Temperature (soldering, 10sec)"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Operating supply voltage",
+      "pins": "V+",
+      "min": 4,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "Operating Supply Voltage   V+   4.0   5.5   V"
+      }
+    },
+    {
+      "parameter": "Ambient temperature",
+      "pins": "",
+      "min": 0,
+      "max": 70,
+      "unit": "°C",
+      "conditions": "MAX7219CWG (commercial grade)",
+      "cite": {
+        "page": 1,
+        "quote": "MAX7219CWG   0°C to +70°C 24 Wide SO"
+      }
+    },
+    {
+      "parameter": "Maximum segment current (recommended)",
+      "pins": "SEG A–SEG G, DP",
+      "min": null,
+      "max": 40,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 10,
+        "quote": "ment current is 40mA. For segment current levels"
+      }
+    },
+    {
+      "parameter": "Junction temperature",
+      "pins": "",
+      "min": null,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 11,
+        "quote": "Maximum Junction Temperature (TJ) = +150°C"
+      }
+    }
+  ],
+  "notes": [
+    "Both GND pins (4 and 9) must be connected to ground.",
+    "Connect a 10µF electrolytic and a 0.1µF ceramic capacitor between V+ and GND as close to the device as possible.",
+    "RSET goes from V+ to ISET; peak segment current is about 100x ISET current. 9.53kΩ gives about 40mA (the text says the minimum is '9.53Ω', which looks like a typo for 9.53kΩ). Use RSET = 47kΩ when external segment drivers are used.",
+    "With scan limit set to 3 digits or fewer, limit segment current per Table 9 (1 digit: 10mA, 2: 20mA, 3: 30mA) to avoid excessive digit-driver dissipation.",
+    "On power-up all control registers reset, the display is blanked and the device is in shutdown mode; it must be programmed before use.",
+    "For minimum shutdown current, logic inputs should be at GND or V+ (CMOS levels).",
+    "Place the device close to the LED display and keep connections short to limit wiring inductance and EMI.",
+    "Cascade by connecting DOUT to DIN of the next device with all LOAD/CS inputs tied together; DOUT is never high-impedance.",
+    "Wide SO θJA = +85°C/W; check power dissipation with PD = (V+ x 8mA) + (V+ - VLED)(DUTY x ISEG x N)."
+  ],
+  "source": {
+    "sha256": "d2b005309f20f8647286ee4817a9a6e3c03bf31bf5a6facd46b4eee80818061c",
+    "pages": 16,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/3b178ae47d5d4591ac7df5186640fe4d.pdf?productCode=C9964",
+    "lcsc": "C9964",
+    "supplierPackage": "SOIC-24-300mil",
+    "supplierManufacturer": "MAXIM"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 91,
+      "verified": 91,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[27]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[28]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[29]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[30]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[31]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[32]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[33]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[34]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[35]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[36]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[37]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[38]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[39]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[40]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[41]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[42]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[43]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[44]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[45]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[46]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[47]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[48]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[49]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[50]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[51]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[52]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[53]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[54]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[55]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[56]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[57]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[58]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[59]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[60]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[61]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[62]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[63]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[64]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[65]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[66]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[67]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[68]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[69]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[70]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[71]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[10]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[11]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 10,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 11,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:14:46.732Z"
+}

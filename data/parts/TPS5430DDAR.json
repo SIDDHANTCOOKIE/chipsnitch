@@ -1,0 +1,468 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Texas Instruments",
+  "mpn": "TPS5430DDAR",
+  "description": "3-A, 500 kHz step-down (buck) converter with an integrated 110-mΩ high-side MOSFET. The TPS5430 takes 5.5 V to 36 V in; the TPS5431 takes 5.5 V to 23 V. Comes in an 8-pin SOIC PowerPAD package.",
+  "packages": [
+    {
+      "name": "DDA 8-Pin SOIC with Thermal Pad",
+      "pin_count": 8,
+      "exposed_pad": true,
+      "cite": {
+        "page": 3,
+        "quote": "8-Pin SOIC with Thermal Pad"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "DDA 8-Pin SOIC with Thermal Pad",
+      "number": "1",
+      "name": "BOOT",
+      "role": "signal",
+      "type": "output",
+      "function": "Boost capacitor for the high-side FET gate driver; 0.01 uF low-ESR capacitor from BOOT to PH",
+      "cite": {
+        "page": 3,
+        "quote": "BOOT   1   O"
+      }
+    },
+    {
+      "package": "DDA 8-Pin SOIC with Thermal Pad",
+      "number": "2",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Not connected internally",
+      "cite": {
+        "page": 3,
+        "quote": "NC   2, 3   — Not connected internally."
+      }
+    },
+    {
+      "package": "DDA 8-Pin SOIC with Thermal Pad",
+      "number": "3",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Not connected internally",
+      "cite": {
+        "page": 3,
+        "quote": "NC   2, 3   — Not connected internally."
+      }
+    },
+    {
+      "package": "DDA 8-Pin SOIC with Thermal Pad",
+      "number": "4",
+      "name": "VSENSE",
+      "role": "signal",
+      "type": "input",
+      "function": "Feedback voltage for the regulator; connect to output voltage divider",
+      "cite": {
+        "page": 3,
+        "quote": "VSENSE   4   I   Feedback voltage for the regulator."
+      }
+    },
+    {
+      "package": "DDA 8-Pin SOIC with Thermal Pad",
+      "number": "5",
+      "name": "ENA",
+      "role": "signal",
+      "type": "input",
+      "function": "On/off control; below 0.5 V the device stops switching; float to enable",
+      "cite": {
+        "page": 3,
+        "quote": "ENA   5   I   On/off control."
+      }
+    },
+    {
+      "package": "DDA 8-Pin SOIC with Thermal Pad",
+      "number": "6",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground; connect to PowerPAD",
+      "cite": {
+        "page": 3,
+        "quote": "GND   6   — Ground. Connect to PowerPAD."
+      }
+    },
+    {
+      "package": "DDA 8-Pin SOIC with Thermal Pad",
+      "number": "7",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input supply voltage; bypass to GND close to package with low-ESR ceramic capacitor",
+      "cite": {
+        "page": 3,
+        "quote": "VIN   7   —"
+      }
+    },
+    {
+      "package": "DDA 8-Pin SOIC with Thermal Pad",
+      "number": "8",
+      "name": "PH",
+      "role": "signal",
+      "type": "input",
+      "function": "Source of the high-side power MOSFET; connect to external inductor and diode",
+      "cite": {
+        "page": 3,
+        "quote": "PH   8   I   Source of the high side power MOSFET."
+      }
+    },
+    {
+      "package": "DDA 8-Pin SOIC with Thermal Pad",
+      "number": "EP",
+      "name": "PowerPAD",
+      "role": "gnd",
+      "type": "passive",
+      "function": "Exposed thermal pad; GND pin must be connected to it",
+      "cite": {
+        "page": 3,
+        "quote": "PowerPAD   — GND pin must be connected to the exposed pad for proper operation."
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Input voltage",
+      "pins": "VIN",
+      "min": -0.3,
+      "max": 40,
+      "unit": "V",
+      "conditions": "TPS5430",
+      "cite": {
+        "page": 4,
+        "quote": "VIN   –0.3   40(3)"
+      }
+    },
+    {
+      "parameter": "Input voltage (steady-state)",
+      "pins": "PH",
+      "min": -0.6,
+      "max": 40,
+      "unit": "V",
+      "conditions": "TPS5430",
+      "cite": {
+        "page": 4,
+        "quote": "PH (steady-state)   –0.6   40"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "VIN",
+      "min": -0.3,
+      "max": 25,
+      "unit": "V",
+      "conditions": "TPS5431",
+      "cite": {
+        "page": 4,
+        "quote": "VIN   –0.3   25"
+      }
+    },
+    {
+      "parameter": "Input voltage (steady-state)",
+      "pins": "PH",
+      "min": -0.6,
+      "max": 25,
+      "unit": "V",
+      "conditions": "TPS5431",
+      "cite": {
+        "page": 4,
+        "quote": "PH (steady-state)   –0.6   25"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "ENA",
+      "min": -0.3,
+      "max": 7,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "ENA   –0.3   7"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "BOOT-PH",
+      "min": -0.3,
+      "max": 10,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "BOOT-PH   –0.3   10   V"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "VSENSE",
+      "min": -0.3,
+      "max": 3,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "VSENSE   –0.3   3"
+      }
+    },
+    {
+      "parameter": "Input voltage (transient)",
+      "pins": "PH",
+      "min": -1.2,
+      "max": null,
+      "unit": "V",
+      "conditions": "transient < 10 ns",
+      "cite": {
+        "page": 4,
+        "quote": "PH (transient < 10 ns)   –1.2"
+      }
+    },
+    {
+      "parameter": "Source current",
+      "pins": "PH",
+      "min": null,
+      "max": null,
+      "unit": "A",
+      "conditions": "Internally limited",
+      "cite": {
+        "page": 4,
+        "quote": "IO   Source current   PH   Internally"
+      }
+    },
+    {
+      "parameter": "Leakage current",
+      "pins": "PH",
+      "min": null,
+      "max": 10,
+      "unit": "μA",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Ilkg   Leakage current   PH   10   μA"
+      }
+    },
+    {
+      "parameter": "Operating virtual junction temperature",
+      "pins": "",
+      "min": -40,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "TJ   Operating virtual junction temperature range   –40   150   °C"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Tstg   Storage temperature range   –65   150   °C"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Input voltage",
+      "pins": "VIN",
+      "min": 5.5,
+      "max": 36,
+      "unit": "V",
+      "conditions": "TPS5430",
+      "cite": {
+        "page": 4,
+        "quote": "TPS5430   5.5   36"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "VIN",
+      "min": 5.5,
+      "max": 23,
+      "unit": "V",
+      "conditions": "TPS5431",
+      "cite": {
+        "page": 4,
+        "quote": "TPS5431   5.5   23"
+      }
+    },
+    {
+      "parameter": "Operating junction temperature",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "TJ   Operating junction temperature   –40   125   °C"
+      }
+    }
+  ],
+  "notes": [
+    "The GND pin (6) must be connected to the exposed PowerPAD for the part to work properly.",
+    "ENA has an internal pull-up, so leaving it floating enables the part. Pulling it below 0.5 V shuts the part down. To control it, use open-drain or open-collector logic.",
+    "Put a 0.01 uF low-ESR X7R/X5R ceramic capacitor between BOOT and PH.",
+    "Bypass VIN to GND close to the package with a high-quality, low-ESR ceramic capacitor.",
+    "An external catch diode is needed between PH and GND. Its reverse voltage rating must be above VIN(MAX) + 0.5 V.",
+    "If VIN gets close to its absolute maximum rating, the voltage on PH can go above its own absolute maximum rating.",
+    "The pin table marks PH as an input ('I'), even though it is the switch node."
+  ],
+  "source": {
+    "sha256": "17110ccdcdb43451c6d634e0c91039f4df432a20ce77ec1aea116a762d928f5c",
+    "pages": 35,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/7850812068ea4d9ea7625566993d56e4.pdf?productCode=C9864",
+    "lcsc": "C9864",
+    "supplierPackage": "SOIC-8-EP",
+    "supplierManufacturer": "TI"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 25,
+      "verified": 25,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[10]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[11]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 4,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T18:00:08.704Z"
+}

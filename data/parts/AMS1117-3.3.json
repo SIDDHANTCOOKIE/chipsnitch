@@ -1,0 +1,490 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Advanced Monolithic Systems",
+  "mpn": "AMS1117-3.3",
+  "description": "1A low dropout three-terminal linear voltage regulator, fixed 3.3V output version (series also offers adjustable and other fixed voltages), in SOT-223, TO-252 and SO-8 packages.",
+  "packages": [
+    {
+      "name": "SOT-223",
+      "pin_count": 3,
+      "exposed_pad": true,
+      "cite": {
+        "page": 1,
+        "quote": "PIN CONNECTIONS   SOT-223 Top View"
+      }
+    },
+    {
+      "name": "TO-252",
+      "pin_count": 3,
+      "exposed_pad": true,
+      "cite": {
+        "page": 1,
+        "quote": "TO-252 FRONT VIEW"
+      }
+    },
+    {
+      "name": "8L SOIC",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "8L SOIC Top View"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOT-223",
+      "number": "1",
+      "name": "Ground/Adjust",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground (fixed versions) / adjust input (adjustable version)",
+      "cite": {
+        "page": 1,
+        "quote": "1- Ground/Adjust"
+      }
+    },
+    {
+      "package": "SOT-223",
+      "number": "2",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulated output",
+      "cite": {
+        "page": 1,
+        "quote": "2- VOUT"
+      }
+    },
+    {
+      "package": "SOT-223",
+      "number": "3",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input supply",
+      "cite": {
+        "page": 1,
+        "quote": "3- VIN"
+      }
+    },
+    {
+      "package": "SOT-223",
+      "number": "EP",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Tab, internally connected to output",
+      "cite": {
+        "page": 1,
+        "quote": "TAB IS"
+      }
+    },
+    {
+      "package": "TO-252",
+      "number": "1",
+      "name": "Ground/Adjust",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground (fixed versions) / adjust input (adjustable version)",
+      "cite": {
+        "page": 1,
+        "quote": "1- Ground/Adjust"
+      }
+    },
+    {
+      "package": "TO-252",
+      "number": "2",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulated output",
+      "cite": {
+        "page": 1,
+        "quote": "2- VOUT"
+      }
+    },
+    {
+      "package": "TO-252",
+      "number": "3",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input supply",
+      "cite": {
+        "page": 1,
+        "quote": "3- VIN"
+      }
+    },
+    {
+      "package": "TO-252",
+      "number": "EP",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Tab, internally connected to output",
+      "cite": {
+        "page": 1,
+        "quote": "TAB IS"
+      }
+    },
+    {
+      "package": "8L SOIC",
+      "number": "1",
+      "name": "GND/ADJ",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground (fixed versions) / adjust input (adjustable version)",
+      "cite": {
+        "page": 1,
+        "quote": "GND/ADJ 1"
+      }
+    },
+    {
+      "package": "8L SOIC",
+      "number": "2",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulated output",
+      "cite": {
+        "page": 1,
+        "quote": "8L SOIC Top View"
+      }
+    },
+    {
+      "package": "8L SOIC",
+      "number": "3",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulated output",
+      "cite": {
+        "page": 1,
+        "quote": "8L SOIC Top View"
+      }
+    },
+    {
+      "package": "8L SOIC",
+      "number": "4",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input supply",
+      "cite": {
+        "page": 1,
+        "quote": "8L SOIC Top View"
+      }
+    },
+    {
+      "package": "8L SOIC",
+      "number": "5",
+      "name": "N/C",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connection",
+      "cite": {
+        "page": 1,
+        "quote": "5 N/C"
+      }
+    },
+    {
+      "package": "8L SOIC",
+      "number": "6",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulated output",
+      "cite": {
+        "page": 1,
+        "quote": "8L SOIC Top View"
+      }
+    },
+    {
+      "package": "8L SOIC",
+      "number": "7",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulated output",
+      "cite": {
+        "page": 1,
+        "quote": "8L SOIC Top View"
+      }
+    },
+    {
+      "package": "8L SOIC",
+      "number": "8",
+      "name": "N/C",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connection",
+      "cite": {
+        "page": 1,
+        "quote": "8 N/C"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Power dissipation",
+      "pins": "",
+      "min": null,
+      "max": null,
+      "unit": "W",
+      "conditions": "Internally limited",
+      "cite": {
+        "page": 2,
+        "quote": "Power Dissipation"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "VIN",
+      "min": null,
+      "max": 15,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "Input Voltage"
+      }
+    },
+    {
+      "parameter": "Operating junction temperature, control section",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "Control Section"
+      }
+    },
+    {
+      "parameter": "Operating junction temperature, power transistor",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "Power Transistor"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "Storage temperature"
+      }
+    },
+    {
+      "parameter": "Lead temperature",
+      "pins": "",
+      "min": null,
+      "max": 265,
+      "unit": "°C",
+      "conditions": "Soldering, 25 sec",
+      "cite": {
+        "page": 2,
+        "quote": "Lead Temperature (25 sec)"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Operating junction temperature",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "From ordering information",
+      "cite": {
+        "page": 1,
+        "quote": "OPERATING JUNCTION"
+      }
+    }
+  ],
+  "notes": [
+    "SOT-223 / TO-252 tab is connected to the output (VOUT), not ground.",
+    "An output capacitor is required for stability; 22µF solid tantalum on the output ensures stability for all operating conditions.",
+    "Dropout voltage max 1.3V at 0.8A; for currents over 0.8A dropout is higher.",
+    "Maximum junction temperature must not exceed 125°C; thermal shutdown at ~165°C.",
+    "Thermal resistance: SOT-223 θJA 90°C/W (46 to >90°C/W depending on copper area), TO-252 80°C/W, SO-8 160°C/W; junction-to-case 15°C/W.",
+    "A diode from output to input is recommended when a crowbar circuit is used at the input or with large output capacitors (1000µF–5000µF).",
+    "On fixed versions the ground pin can be used for negative-side load sensing."
+  ],
+  "source": {
+    "sha256": "189a2651878a87d590b768eaa9b44217a3fdf460352ce6ecaff127221282a3f0",
+    "pages": 8,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/e6935943fc6b1bbf350a1a0f3e90dc4a.pdf?productCode=C6186",
+    "lcsc": "C6186",
+    "supplierPackage": "SOT-223",
+    "supplierManufacturer": "Advanced Monolithic Systems"
+  },
+  "verification": {
+    "confidence": 0.94,
+    "citations": {
+      "total": 26,
+      "verified": 26,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 1,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "package-count",
+        "message": "package \"SOT-223\" reads as 4 pins but is declared with 3"
+      },
+      {
+        "severity": "warning",
+        "code": "supplier-package",
+        "message": "supplier lists SOT-223 (4 pins), but no extracted package has 4 pins"
+      }
+    ]
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T18:01:17.977Z"
+}

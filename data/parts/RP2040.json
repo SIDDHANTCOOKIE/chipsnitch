@@ -1,0 +1,1201 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Raspberry Pi (Trading) Ltd",
+  "mpn": "RP2040",
+  "description": "Dual ARM Cortex-M0+ microcontroller (up to 133 MHz) with 264 kB SRAM, external QSPI flash XIP, 30 GPIO (4 ADC inputs), USB 1.1 host/device, PIO and an on-chip core voltage regulator, in a 7x7 mm QFN-56 package.",
+  "packages": [
+    {
+      "name": "QFN-56 7x7mm",
+      "pin_count": 56,
+      "exposed_pad": true,
+      "cite": {
+        "page": 13,
+        "quote": "Pinout for QFN-56"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "1",
+      "name": "IOVDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "IO supply",
+      "cite": {
+        "page": 631,
+        "quote": "IOVDD   1, 10, 22, 33, 42, 49   IO supply"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "10",
+      "name": "IOVDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "IO supply",
+      "cite": {
+        "page": 631,
+        "quote": "IOVDD   1, 10, 22, 33, 42, 49   IO supply"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "22",
+      "name": "IOVDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "IO supply",
+      "cite": {
+        "page": 631,
+        "quote": "IOVDD   1, 10, 22, 33, 42, 49   IO supply"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "33",
+      "name": "IOVDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "IO supply",
+      "cite": {
+        "page": 631,
+        "quote": "IOVDD   1, 10, 22, 33, 42, 49   IO supply"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "42",
+      "name": "IOVDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "IO supply",
+      "cite": {
+        "page": 631,
+        "quote": "IOVDD   1, 10, 22, 33, 42, 49   IO supply"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "49",
+      "name": "IOVDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "IO supply",
+      "cite": {
+        "page": 631,
+        "quote": "IOVDD   1, 10, 22, 33, 42, 49   IO supply"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "2",
+      "name": "GPIO0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO (fault tolerant), reset pull-down",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO0   2   Digital IO (FT)   IOVDD   Pull-Down   User IO"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "3",
+      "name": "GPIO1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO (fault tolerant), reset pull-down",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO1   3   Digital IO (FT)   IOVDD   Pull-Down   User IO"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "4",
+      "name": "GPIO2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO (fault tolerant), reset pull-down",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO2   4   Digital IO (FT)   IOVDD   Pull-Down   User IO"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "5",
+      "name": "GPIO3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO (fault tolerant), reset pull-down",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO3   5   Digital IO (FT)   IOVDD   Pull-Down   User IO"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "6",
+      "name": "GPIO4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO (fault tolerant), reset pull-down",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO4   6   Digital IO (FT)   IOVDD   Pull-Down   User IO"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "7",
+      "name": "GPIO5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO (fault tolerant), reset pull-down",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO5   7   Digital IO (FT)   IOVDD   Pull-Down   User IO"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "8",
+      "name": "GPIO6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO (fault tolerant), reset pull-down",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO6   8   Digital IO (FT)   IOVDD   Pull-Down   User IO"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "9",
+      "name": "GPIO7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO (fault tolerant), reset pull-down",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO7   9   Digital IO (FT)   IOVDD   Pull-Down   User IO"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "11",
+      "name": "GPIO8",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO (fault tolerant), reset pull-down",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO8   11   Digital IO (FT)   IOVDD   Pull-Down   User IO"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "12",
+      "name": "GPIO9",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO (fault tolerant), reset pull-down",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO9   12   Digital IO (FT)   IOVDD   Pull-Down   User IO"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "13",
+      "name": "GPIO10",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO (fault tolerant), reset pull-down",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO10   13   Digital IO (FT)   IOVDD   Pull-Down   User IO"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "14",
+      "name": "GPIO11",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO (fault tolerant), reset pull-down",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO11   14   Digital IO (FT)   IOVDD   Pull-Down   User IO"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "15",
+      "name": "GPIO12",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO (fault tolerant), reset pull-down",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO12   15   Digital IO (FT)   IOVDD   Pull-Down   User IO"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "16",
+      "name": "GPIO13",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO (fault tolerant), reset pull-down",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO13   16   Digital IO (FT)   IOVDD   Pull-Down   User IO"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "17",
+      "name": "GPIO14",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO (fault tolerant), reset pull-down",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO14   17   Digital IO (FT)   IOVDD   Pull-Down   User IO"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "18",
+      "name": "GPIO15",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO (fault tolerant), reset pull-down",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO15   18   Digital IO (FT)   IOVDD   Pull-Down   User IO"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "19",
+      "name": "TESTEN",
+      "role": "signal",
+      "type": "input",
+      "function": "Factory test enable; connect to GND",
+      "cite": {
+        "page": 631,
+        "quote": "TESTEN   19   Digital In   IOVDD   Pull-Down   Test enable"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "20",
+      "name": "XIN",
+      "role": "signal",
+      "type": "analog",
+      "function": "Crystal oscillator input; may also be driven by a square wave",
+      "cite": {
+        "page": 631,
+        "quote": "XIN   20   Analogue (XOSC)   IOVDD   Crystal oscillator. XIN"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "21",
+      "name": "XOUT",
+      "role": "signal",
+      "type": "analog",
+      "function": "Crystal oscillator output",
+      "cite": {
+        "page": 631,
+        "quote": "XOUT   21   Analogue (XOSC)   IOVDD   Crystal oscillator."
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "23",
+      "name": "DVDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Core supply (nominal 1.1 V)",
+      "cite": {
+        "page": 631,
+        "quote": "DVDD   23, 50   Core supply"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "50",
+      "name": "DVDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Core supply (nominal 1.1 V)",
+      "cite": {
+        "page": 631,
+        "quote": "DVDD   23, 50   Core supply"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "24",
+      "name": "SWCLK",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial wire debug clock, reset pull-up",
+      "cite": {
+        "page": 631,
+        "quote": "SWCLK   24   Digital In (FT)   IOVDD   Pull-Up   Debug clock"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "25",
+      "name": "SWD",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial wire debug data, reset pull-up",
+      "cite": {
+        "page": 631,
+        "quote": "SWD   25   Digital IO (FT)   IOVDD   Pull-Up   Debug data"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "26",
+      "name": "RUN",
+      "role": "signal",
+      "type": "input",
+      "function": "Chip enable / active-low global reset, reset pull-up",
+      "cite": {
+        "page": 631,
+        "quote": "RUN   26   Digital In (FT)   IOVDD   Pull-Up   Chip enable /"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "27",
+      "name": "GPIO16",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO (fault tolerant), reset pull-down",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO16   27   Digital IO (FT)   IOVDD   Pull-Down   User IO"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "28",
+      "name": "GPIO17",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO (fault tolerant), reset pull-down",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO17   28   Digital IO (FT)   IOVDD   Pull-Down   User IO"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "29",
+      "name": "GPIO18",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO (fault tolerant), reset pull-down",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO18   29   Digital IO (FT)   IOVDD   Pull-Down   User IO"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "30",
+      "name": "GPIO19",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO (fault tolerant), reset pull-down",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO19   30   Digital IO (FT)   IOVDD   Pull-Down   User IO"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "31",
+      "name": "GPIO20",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO (fault tolerant), reset pull-down",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO20   31   Digital IO (FT)   IOVDD   Pull-Down   User IO"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "32",
+      "name": "GPIO21",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO (fault tolerant), reset pull-down",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO21   32   Digital IO (FT)   IOVDD   Pull-Down   User IO"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "34",
+      "name": "GPIO22",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO (fault tolerant), reset pull-down",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO22   34   Digital IO (FT)   IOVDD   Pull-Down   User IO"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "35",
+      "name": "GPIO23",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO (fault tolerant), reset pull-down",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO23   35   Digital IO (FT)   IOVDD   Pull-Down   User IO"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "36",
+      "name": "GPIO24",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO (fault tolerant), reset pull-down",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO24   36   Digital IO (FT)   IOVDD   Pull-Down   User IO"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "37",
+      "name": "GPIO25",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO (fault tolerant), reset pull-down",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO25   37   Digital IO (FT)   IOVDD   Pull-Down   User IO"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "38",
+      "name": "GPIO26/ADC0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO or ADC input 0",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO26 / ADC0   38   Digital IO /   IOVDD /   Pull-Down   User IO or ADC"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "39",
+      "name": "GPIO27/ADC1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO or ADC input 1",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO27 / ADC1   39   Digital IO /   IOVDD /   Pull-Down   User IO or ADC"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "40",
+      "name": "GPIO28/ADC2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO or ADC input 2",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO28 / ADC2   40   Digital IO /   IOVDD /   Pull-Down   User IO or ADC"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "41",
+      "name": "GPIO29/ADC3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User IO or ADC input 3",
+      "cite": {
+        "page": 630,
+        "quote": "GPIO29 / ADC3   41   Digital IO /   IOVDD /   Pull-Down   User IO or ADC"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "43",
+      "name": "ADC_AVDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "ADC supply (nominal 3.3 V)",
+      "cite": {
+        "page": 631,
+        "quote": "ADC_AVDD   43   ADC supply"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "44",
+      "name": "VREG_VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Voltage regulator input supply",
+      "cite": {
+        "page": 631,
+        "quote": "VREG_VIN   44   Voltage regulator input supply"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "45",
+      "name": "VREG_VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Core voltage regulator output (nominal 1.1 V, 100 mA max)",
+      "cite": {
+        "page": 631,
+        "quote": "VREG_VOUT   45   Voltage regulator output"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "46",
+      "name": "USB_DM",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "USB Data -ve; 27 ohm series resistor required",
+      "cite": {
+        "page": 631,
+        "quote": "USB_DM   46   USB IO   USB_VDD   USB Data -ve. 27Ω"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "47",
+      "name": "USB_DP",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "USB Data +ve; 27 ohm series resistor required",
+      "cite": {
+        "page": 631,
+        "quote": "USB_DP   47   USB IO   USB_VDD   USB Data +ve. 27Ω"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "48",
+      "name": "USB_VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "USB PHY supply (nominal 3.3 V)",
+      "cite": {
+        "page": 631,
+        "quote": "USB_VDD   48   USB supply"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "51",
+      "name": "QSPI_SD3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "QSPI data 3",
+      "cite": {
+        "page": 631,
+        "quote": "QSPI_SD3   51   Digital IO   IOVDD   QSPI data"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "52",
+      "name": "QSPI_SCLK",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "QSPI clock",
+      "cite": {
+        "page": 631,
+        "quote": "QSPI_SCLK   52   Digital IO   IOVDD   Pull-Down   QSPI clock"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "53",
+      "name": "QSPI_SD0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "QSPI data 0",
+      "cite": {
+        "page": 631,
+        "quote": "QSPI_SD0   53   Digital IO   IOVDD   QSPI data"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "54",
+      "name": "QSPI_SD2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "QSPI data 2",
+      "cite": {
+        "page": 631,
+        "quote": "QSPI_SD2   54   Digital IO   IOVDD   QSPI data"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "55",
+      "name": "QSPI_SD1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "QSPI data 1",
+      "cite": {
+        "page": 631,
+        "quote": "QSPI_SD1   55   Digital IO   IOVDD   QSPI data"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "56",
+      "name": "QSPI_CSn",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "QSPI chip select, reset pull-up",
+      "cite": {
+        "page": 631,
+        "quote": "QSPI_CSn   56   Digital IO   IOVDD   Pull-Up   QSPI chip select"
+      }
+    },
+    {
+      "package": "QFN-56 7x7mm",
+      "number": "EP",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Common ground connection via central pad (listed as pin 57)",
+      "cite": {
+        "page": 631,
+        "quote": "GND   57   Common ground connection via"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "I/O supply voltage",
+      "pins": "IOVDD",
+      "min": -0.5,
+      "max": 3.63,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 632,
+        "quote": "I/O Supply Voltage   IOVDD   -0.5   3.63   V"
+      }
+    },
+    {
+      "parameter": "Voltage at IO",
+      "pins": "GPIO, QSPI",
+      "min": -0.5,
+      "max": null,
+      "unit": "V",
+      "conditions": "Maximum is IOVDD + 0.5 V",
+      "cite": {
+        "page": 632,
+        "quote": "Voltage at IO   VPIN   -0.5   IOVDD + 0.5   V"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Case temperature",
+      "pins": "",
+      "min": -20,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 632,
+        "quote": "Case   TC   -20   85   °C"
+      }
+    },
+    {
+      "parameter": "IO supply voltage (nominal)",
+      "pins": "IOVDD",
+      "min": 1.8,
+      "max": 3.3,
+      "unit": "V",
+      "conditions": "nominal",
+      "cite": {
+        "page": 13,
+        "quote": "IOVDD   Power supply for digital GPIOs, nominal voltage 1.8 V to 3.3 V"
+      }
+    },
+    {
+      "parameter": "Regulator input voltage (nominal)",
+      "pins": "VREG_VIN",
+      "min": 1.8,
+      "max": 3.3,
+      "unit": "V",
+      "conditions": "nominal",
+      "cite": {
+        "page": 14,
+        "quote": "VREG_VIN   Power input for the internal core voltage regulator, nominal voltage 1.8 V to 3.3 V"
+      }
+    },
+    {
+      "parameter": "USB PHY supply voltage (nominal)",
+      "pins": "USB_VDD",
+      "min": 3.3,
+      "max": 3.3,
+      "unit": "V",
+      "conditions": "nominal",
+      "cite": {
+        "page": 14,
+        "quote": "USB_VDD   Power supply for internal USB Full Speed PHY, nominal voltage 3.3 V"
+      }
+    },
+    {
+      "parameter": "ADC supply voltage (nominal)",
+      "pins": "ADC_AVDD",
+      "min": 3.3,
+      "max": 3.3,
+      "unit": "V",
+      "conditions": "nominal",
+      "cite": {
+        "page": 14,
+        "quote": "ADC_AVDD   Power supply for analogue-to-digital converter, nominal voltage 3.3 V"
+      }
+    },
+    {
+      "parameter": "Core supply voltage (nominal)",
+      "pins": "DVDD",
+      "min": 1.1,
+      "max": 1.1,
+      "unit": "V",
+      "conditions": "nominal",
+      "cite": {
+        "page": 14,
+        "quote": "DVDD   Digital core power supply, nominal voltage 1.1 V. Can be connected to VREG_VOUT, or to some"
+      }
+    },
+    {
+      "parameter": "Regulator output current",
+      "pins": "VREG_VOUT",
+      "min": null,
+      "max": 0.1,
+      "unit": "A",
+      "conditions": "nominal output 1.1 V, 100 mA max",
+      "cite": {
+        "page": 14,
+        "quote": "VREG_VOUT   Power output for the internal core voltage regulator, nominal voltage 1.1 V, 100 mA max current"
+      }
+    },
+    {
+      "parameter": "ADC input voltage range",
+      "pins": "GPIO26-29/ADC0-3",
+      "min": 0,
+      "max": null,
+      "unit": "V",
+      "conditions": "Maximum is ADC_AVDD",
+      "cite": {
+        "page": 634,
+        "quote": "ADC Input Voltage   VPIN_ADC   0   ADC_AVDD   V"
+      }
+    }
+  ],
+  "notes": [
+    "The central exposed pad (pin 57) is the only GND connection and must be soldered to ground.",
+    "TESTEN (pin 19) is a factory test pin and must be tied to GND.",
+    "RUN is an active-low reset; if no external reset is needed it can be tied directly to IOVDD.",
+    "USB_DP and USB_DM each need an external 27 Ω series resistor. The bus pull-ups and pull-downs are internal.",
+    "The USB bootloader needs a 12 MHz crystal or a 12 MHz clock on XIN. If XIN is driven single-ended, leave XOUT disconnected.",
+    "DVDD (nominal 1.1 V) can be supplied from VREG_VOUT, which is rated 100 mA max, or from another board-level supply.",
+    "The total current sourced by GPIO and QSPI pins from IOVDD must stay at or below 50 mA. The same 50 mA limit applies to the total current sunk into IOVSS.",
+    "GPIO pins are fault tolerant: very little current flows into them below 3.63 V while IOVDD is 0 V.",
+    "QSPI pins connect to external flash for execute-in-place. If flash access is not needed, they can be used as GPIO."
+  ],
+  "source": {
+    "sha256": "8ca7cede0476b9a7dcb4e5f7669e2dc249c55ea6f9782a63cdd0fae228580724",
+    "pages": 647,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/3dad1d8f987a4e00bfc677055df1f959.pdf?productCode=C2040",
+    "lcsc": "C2040",
+    "supplierPackage": "LQFN-56(7x7)",
+    "supplierManufacturer": "Raspberry Pi"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 68,
+      "verified": 68,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 13,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 631,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 631,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 631,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 631,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 631,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 631,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 631,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 631,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 631,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 631,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 631,
+          "status": "exact"
+        },
+        {
+          "at": "pins[27]",
+          "page": 631,
+          "status": "exact"
+        },
+        {
+          "at": "pins[28]",
+          "page": 631,
+          "status": "exact"
+        },
+        {
+          "at": "pins[29]",
+          "page": 631,
+          "status": "exact"
+        },
+        {
+          "at": "pins[30]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[31]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[32]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[33]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[34]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[35]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[36]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[37]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[38]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[39]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[40]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[41]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[42]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[43]",
+          "page": 630,
+          "status": "exact"
+        },
+        {
+          "at": "pins[44]",
+          "page": 631,
+          "status": "exact"
+        },
+        {
+          "at": "pins[45]",
+          "page": 631,
+          "status": "exact"
+        },
+        {
+          "at": "pins[46]",
+          "page": 631,
+          "status": "exact"
+        },
+        {
+          "at": "pins[47]",
+          "page": 631,
+          "status": "exact"
+        },
+        {
+          "at": "pins[48]",
+          "page": 631,
+          "status": "exact"
+        },
+        {
+          "at": "pins[49]",
+          "page": 631,
+          "status": "exact"
+        },
+        {
+          "at": "pins[50]",
+          "page": 631,
+          "status": "exact"
+        },
+        {
+          "at": "pins[51]",
+          "page": 631,
+          "status": "exact"
+        },
+        {
+          "at": "pins[52]",
+          "page": 631,
+          "status": "exact"
+        },
+        {
+          "at": "pins[53]",
+          "page": 631,
+          "status": "exact"
+        },
+        {
+          "at": "pins[54]",
+          "page": 631,
+          "status": "exact"
+        },
+        {
+          "at": "pins[55]",
+          "page": 631,
+          "status": "exact"
+        },
+        {
+          "at": "pins[56]",
+          "page": 631,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 632,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 632,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 632,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 13,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 14,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 14,
+          "status": "exact"
+        },
+        {
+          "at": "operating[4]",
+          "page": 14,
+          "status": "exact"
+        },
+        {
+          "at": "operating[5]",
+          "page": 14,
+          "status": "exact"
+        },
+        {
+          "at": "operating[6]",
+          "page": 14,
+          "status": "exact"
+        },
+        {
+          "at": "operating[7]",
+          "page": 634,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:08:42.519Z"
+}

@@ -1,0 +1,923 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "HGSEMI",
+  "mpn": "MC33269MP-3.3/TR",
+  "description": "MC33269 1A low-dropout positive linear regulator (1.2V dropout at 1A), fixed 1.2/1.5/1.8/2.5/3.3/5.0V and adjustable versions, with current limit and thermal shutdown.",
+  "packages": [
+    {
+      "name": "SOT-223",
+      "pin_count": 3,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "MC33269MP-1.8/TR   SOT-223   269-18"
+      }
+    },
+    {
+      "name": "TO-220-3",
+      "pin_count": 3,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "MC33269T-1.8   TO-220-3"
+      }
+    },
+    {
+      "name": "TO-263-3",
+      "pin_count": 3,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "MC33269S-1.8/TR   TO-263-3"
+      }
+    },
+    {
+      "name": "TO-252-2",
+      "pin_count": 3,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "MC33269DT-1.8/TR   TO-252-2"
+      }
+    },
+    {
+      "name": "SOP-8",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "MC33269M-1.8/TR   SOP-8"
+      }
+    },
+    {
+      "name": "DFN-8 3*3",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "MC33269DQ3-1.8/TR   DFN-8 3*3"
+      }
+    },
+    {
+      "name": "DFN-8 4*4",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "MC33269DQ4-1.8/TR   DFN-8 4*4"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOT-223",
+      "number": "1",
+      "name": "GND/ADJ",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground (fixed versions) / ADJ feedback (adjustable version)",
+      "cite": {
+        "page": 5,
+        "quote": "GND/ADJ --/O 地/ADJ。"
+      }
+    },
+    {
+      "package": "SOT-223",
+      "number": "2",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Output voltage",
+      "cite": {
+        "page": 5,
+        "quote": "2   5,6,7 2,3,6,7 VOUT"
+      }
+    },
+    {
+      "package": "SOT-223",
+      "number": "3",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input supply voltage",
+      "cite": {
+        "page": 5,
+        "quote": "VIN   I   输入工作电压。"
+      }
+    },
+    {
+      "package": "TO-220-3",
+      "number": "1",
+      "name": "GND/ADJ",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground (fixed versions) / ADJ feedback (adjustable version)",
+      "cite": {
+        "page": 5,
+        "quote": "GND/ADJ --/O 地/ADJ。"
+      }
+    },
+    {
+      "package": "TO-220-3",
+      "number": "2",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Output voltage",
+      "cite": {
+        "page": 5,
+        "quote": "2   5,6,7 2,3,6,7 VOUT"
+      }
+    },
+    {
+      "package": "TO-220-3",
+      "number": "3",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input supply voltage",
+      "cite": {
+        "page": 5,
+        "quote": "VIN   I   输入工作电压。"
+      }
+    },
+    {
+      "package": "TO-263-3",
+      "number": "1",
+      "name": "GND/ADJ",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground (fixed versions) / ADJ feedback (adjustable version)",
+      "cite": {
+        "page": 5,
+        "quote": "GND/ADJ --/O 地/ADJ。"
+      }
+    },
+    {
+      "package": "TO-263-3",
+      "number": "2",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Output voltage",
+      "cite": {
+        "page": 5,
+        "quote": "2   5,6,7 2,3,6,7 VOUT"
+      }
+    },
+    {
+      "package": "TO-263-3",
+      "number": "3",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input supply voltage",
+      "cite": {
+        "page": 5,
+        "quote": "VIN   I   输入工作电压。"
+      }
+    },
+    {
+      "package": "TO-252-2",
+      "number": "1",
+      "name": "GND/ADJ",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground (fixed versions) / ADJ feedback (adjustable version)",
+      "cite": {
+        "page": 5,
+        "quote": "GND/ADJ --/O 地/ADJ。"
+      }
+    },
+    {
+      "package": "TO-252-2",
+      "number": "2",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Output voltage",
+      "cite": {
+        "page": 5,
+        "quote": "2   5,6,7 2,3,6,7 VOUT"
+      }
+    },
+    {
+      "package": "TO-252-2",
+      "number": "3",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input supply voltage",
+      "cite": {
+        "page": 5,
+        "quote": "VIN   I   输入工作电压。"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "1",
+      "name": "GND/ADJ",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground (fixed versions) / ADJ feedback (adjustable version)",
+      "cite": {
+        "page": 5,
+        "quote": "GND/ADJ --/O 地/ADJ。"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "2",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Output voltage",
+      "cite": {
+        "page": 5,
+        "quote": "2   5,6,7 2,3,6,7 VOUT"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "3",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Output voltage",
+      "cite": {
+        "page": 5,
+        "quote": "2   5,6,7 2,3,6,7 VOUT"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "4",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input supply voltage",
+      "cite": {
+        "page": 5,
+        "quote": "VIN   I   输入工作电压。"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "5",
+      "name": "N/C",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 5,
+        "quote": "N/C   -   内部无连接"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "6",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Output voltage",
+      "cite": {
+        "page": 5,
+        "quote": "2   5,6,7 2,3,6,7 VOUT"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "7",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Output voltage",
+      "cite": {
+        "page": 5,
+        "quote": "2   5,6,7 2,3,6,7 VOUT"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "8",
+      "name": "N/C",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 5,
+        "quote": "N/C   -   内部无连接"
+      }
+    },
+    {
+      "package": "DFN-8 3*3",
+      "number": "1",
+      "name": "GND/ADJ",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground (fixed versions) / ADJ feedback (adjustable version)",
+      "cite": {
+        "page": 5,
+        "quote": "GND/ADJ --/O 地/ADJ。"
+      }
+    },
+    {
+      "package": "DFN-8 3*3",
+      "number": "2",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input supply voltage",
+      "cite": {
+        "page": 5,
+        "quote": "3   2,3,4   4   VIN"
+      }
+    },
+    {
+      "package": "DFN-8 3*3",
+      "number": "3",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input supply voltage",
+      "cite": {
+        "page": 5,
+        "quote": "3   2,3,4   4   VIN"
+      }
+    },
+    {
+      "package": "DFN-8 3*3",
+      "number": "4",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input supply voltage",
+      "cite": {
+        "page": 5,
+        "quote": "3   2,3,4   4   VIN"
+      }
+    },
+    {
+      "package": "DFN-8 3*3",
+      "number": "5",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Output voltage",
+      "cite": {
+        "page": 5,
+        "quote": "2   5,6,7 2,3,6,7 VOUT"
+      }
+    },
+    {
+      "package": "DFN-8 3*3",
+      "number": "6",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Output voltage",
+      "cite": {
+        "page": 5,
+        "quote": "2   5,6,7 2,3,6,7 VOUT"
+      }
+    },
+    {
+      "package": "DFN-8 3*3",
+      "number": "7",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Output voltage",
+      "cite": {
+        "page": 5,
+        "quote": "2   5,6,7 2,3,6,7 VOUT"
+      }
+    },
+    {
+      "package": "DFN-8 3*3",
+      "number": "8",
+      "name": "N/C",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 5,
+        "quote": "N/C   -   内部无连接"
+      }
+    },
+    {
+      "package": "DFN-8 4*4",
+      "number": "1",
+      "name": "GND/ADJ",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground (fixed versions) / ADJ feedback (adjustable version)",
+      "cite": {
+        "page": 5,
+        "quote": "GND/ADJ --/O 地/ADJ。"
+      }
+    },
+    {
+      "package": "DFN-8 4*4",
+      "number": "2",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input supply voltage",
+      "cite": {
+        "page": 5,
+        "quote": "3   2,3,4   4   VIN"
+      }
+    },
+    {
+      "package": "DFN-8 4*4",
+      "number": "3",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input supply voltage",
+      "cite": {
+        "page": 5,
+        "quote": "3   2,3,4   4   VIN"
+      }
+    },
+    {
+      "package": "DFN-8 4*4",
+      "number": "4",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input supply voltage",
+      "cite": {
+        "page": 5,
+        "quote": "3   2,3,4   4   VIN"
+      }
+    },
+    {
+      "package": "DFN-8 4*4",
+      "number": "5",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Output voltage",
+      "cite": {
+        "page": 5,
+        "quote": "2   5,6,7 2,3,6,7 VOUT"
+      }
+    },
+    {
+      "package": "DFN-8 4*4",
+      "number": "6",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Output voltage",
+      "cite": {
+        "page": 5,
+        "quote": "2   5,6,7 2,3,6,7 VOUT"
+      }
+    },
+    {
+      "package": "DFN-8 4*4",
+      "number": "7",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Output voltage",
+      "cite": {
+        "page": 5,
+        "quote": "2   5,6,7 2,3,6,7 VOUT"
+      }
+    },
+    {
+      "package": "DFN-8 4*4",
+      "number": "8",
+      "name": "N/C",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 5,
+        "quote": "N/C   -   内部无连接"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Input voltage",
+      "pins": "VIN",
+      "min": null,
+      "max": 20,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "输入工作电压   VIN   20   V"
+      }
+    },
+    {
+      "parameter": "Lead temperature (soldering 10 s)",
+      "pins": "",
+      "min": null,
+      "max": 245,
+      "unit": "°C",
+      "conditions": "TO-263/TO-220",
+      "cite": {
+        "page": 3,
+        "quote": "TO-263/TO-220   245"
+      }
+    },
+    {
+      "parameter": "Lead temperature (soldering 10 s)",
+      "pins": "",
+      "min": null,
+      "max": 260,
+      "unit": "°C",
+      "conditions": "TO-252/SOP-8/DFN/SOT-223",
+      "cite": {
+        "page": 3,
+        "quote": "TO-252/SOP-8/DFN/SOT-223   260"
+      }
+    },
+    {
+      "parameter": "Junction temperature",
+      "pins": "",
+      "min": null,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "工作结温范围   TJ   150   °C"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "储存温度   TSTG   -65 ~ +150   °C"
+      }
+    },
+    {
+      "parameter": "Power dissipation",
+      "pins": "",
+      "min": null,
+      "max": null,
+      "unit": "mW",
+      "conditions": "Internally limited (note 2)",
+      "cite": {
+        "page": 3,
+        "quote": "功耗   P   内部限制 (注 2)   mW"
+      }
+    },
+    {
+      "parameter": "ESD capability (minimum)",
+      "pins": "",
+      "min": 2000,
+      "max": null,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "ESD 能力 (最小值)   ESD   2000   V"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Input voltage",
+      "pins": "VIN",
+      "min": null,
+      "max": 15,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "输入电压   VIN   15   V"
+      }
+    },
+    {
+      "parameter": "Junction temperature",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "工作结温范围   TJ   -40℃ ~ +125℃   °C"
+      }
+    }
+  ],
+  "notes": [
+    "The tab (TO-220/TO-263/TO-252/SOT-223) is internally VOUT ('TAB IS Vout'); it is not numbered in the pin table and must not be tied to GND.",
+    "Pin 1 is GND on fixed-voltage versions (e.g. -3.3) and ADJ on the -ADJ version.",
+    "Adjustable version needs at least a 22 µF tantalum capacitor on the output for stability; fixed versions can use a smaller capacitor, chosen to suit the application.",
+    "Dropout is about 1.1 V typ / 1.3 V max at 1 A. For the 3.3 V version, output regulation is specified over 4.75 V ≤ VIN ≤ 10 V.",
+    "Max power dissipation PD = (TJmax − Tamb)/θJA; the thermal shutdown point is 150 °C. The datasheet gives no θJA for SOT-223."
+  ],
+  "source": {
+    "sha256": "373371d053f083e1d15514e7911b601e18f29d7e911e5f18babea7d39876732c",
+    "pages": 13,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/609a0d7be4d0324d2c3ace4f50eac614.pdf?productCode=C46614067",
+    "lcsc": "C46614067",
+    "supplierPackage": "SOT-223",
+    "supplierManufacturer": "HGSEMI"
+  },
+  "verification": {
+    "confidence": 0.91,
+    "citations": {
+      "total": 52,
+      "verified": 52,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "packages[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "packages[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "packages[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "packages[6]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[27]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[28]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[29]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[30]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[31]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[32]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[33]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[34]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[35]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 4,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "package-count",
+        "message": "package \"SOT-223\" reads as 4 pins but is declared with 3"
+      },
+      {
+        "severity": "warning",
+        "code": "package-count",
+        "message": "package \"TO-252-2\" reads as 2 pins but is declared with 3"
+      },
+      {
+        "severity": "warning",
+        "code": "supplier-package",
+        "message": "supplier lists SOT-223 (4 pins), but no extracted package has 4 pins"
+      }
+    ]
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T19:00:15.343Z"
+}

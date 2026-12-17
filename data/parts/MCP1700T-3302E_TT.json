@@ -1,0 +1,596 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Microchip Technology Inc.",
+  "mpn": "MCP1700T-3302E/TT",
+  "description": "MCP1700 low quiescent current (1.6 μA typ.) CMOS LDO regulator, 2.3V–6.0V input, up to 250 mA output (VR ≥ 2.5V); this order code is the 3.3V option in SOT-23.",
+  "packages": [
+    {
+      "name": "SOT-23",
+      "pin_count": 3,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "3-Pin SOT-23"
+      }
+    },
+    {
+      "name": "SOT-89",
+      "pin_count": 3,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "3-Pin SOT-89"
+      }
+    },
+    {
+      "name": "TO-92",
+      "pin_count": 3,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "3-Pin TO-92"
+      }
+    },
+    {
+      "name": "2x2 DFN-6",
+      "pin_count": 6,
+      "exposed_pad": true,
+      "cite": {
+        "page": 1,
+        "quote": "* Includes Exposed Thermal Pad (EP); see Table 3-1."
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOT-23",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground terminal",
+      "cite": {
+        "page": 10,
+        "quote": "GND   Ground Terminal"
+      }
+    },
+    {
+      "package": "SOT-23",
+      "number": "2",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulated voltage output",
+      "cite": {
+        "page": 10,
+        "quote": "VOUT   Regulated Voltage Output"
+      }
+    },
+    {
+      "package": "SOT-23",
+      "number": "3",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Unregulated supply voltage input",
+      "cite": {
+        "page": 10,
+        "quote": "VIN   Unregulated Supply Voltage"
+      }
+    },
+    {
+      "package": "SOT-89",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground terminal",
+      "cite": {
+        "page": 10,
+        "quote": "GND   Ground Terminal"
+      }
+    },
+    {
+      "package": "SOT-89",
+      "number": "3",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulated voltage output",
+      "cite": {
+        "page": 10,
+        "quote": "VOUT   Regulated Voltage Output"
+      }
+    },
+    {
+      "package": "SOT-89",
+      "number": "2",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Unregulated supply voltage input",
+      "cite": {
+        "page": 10,
+        "quote": "VIN   Unregulated Supply Voltage"
+      }
+    },
+    {
+      "package": "TO-92",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground terminal",
+      "cite": {
+        "page": 10,
+        "quote": "GND   Ground Terminal"
+      }
+    },
+    {
+      "package": "TO-92",
+      "number": "3",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulated voltage output",
+      "cite": {
+        "page": 10,
+        "quote": "VOUT   Regulated Voltage Output"
+      }
+    },
+    {
+      "package": "TO-92",
+      "number": "2",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Unregulated supply voltage input",
+      "cite": {
+        "page": 10,
+        "quote": "VIN   Unregulated Supply Voltage"
+      }
+    },
+    {
+      "package": "2x2 DFN-6",
+      "number": "3",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground terminal",
+      "cite": {
+        "page": 10,
+        "quote": "GND   Ground Terminal"
+      }
+    },
+    {
+      "package": "2x2 DFN-6",
+      "number": "6",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulated voltage output",
+      "cite": {
+        "page": 10,
+        "quote": "VOUT   Regulated Voltage Output"
+      }
+    },
+    {
+      "package": "2x2 DFN-6",
+      "number": "1",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Unregulated supply voltage input",
+      "cite": {
+        "page": 10,
+        "quote": "VIN   Unregulated Supply Voltage"
+      }
+    },
+    {
+      "package": "2x2 DFN-6",
+      "number": "2",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connect (no internal connection)",
+      "cite": {
+        "page": 10,
+        "quote": "2, 4, 5   NC   No Connect"
+      }
+    },
+    {
+      "package": "2x2 DFN-6",
+      "number": "4",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connect (no internal connection)",
+      "cite": {
+        "page": 10,
+        "quote": "2, 4, 5   NC   No Connect"
+      }
+    },
+    {
+      "package": "2x2 DFN-6",
+      "number": "5",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connect (no internal connection)",
+      "cite": {
+        "page": 10,
+        "quote": "2, 4, 5   NC   No Connect"
+      }
+    },
+    {
+      "package": "2x2 DFN-6",
+      "number": "EP",
+      "name": "EP",
+      "role": "gnd",
+      "type": "passive",
+      "function": "Exposed thermal pad (pin 7), internally connected to GND; connect to GND potential",
+      "cite": {
+        "page": 10,
+        "quote": "7   EP   Exposed Thermal Pad"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage (VDD)",
+      "pins": "VIN",
+      "min": null,
+      "max": 6.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "......+6.5V"
+      }
+    },
+    {
+      "parameter": "All inputs and outputs w.r.t. VSS",
+      "pins": "",
+      "min": -0.3,
+      "max": null,
+      "unit": "V",
+      "conditions": "(VSS - 0.3V) to (VIN + 0.3V); max is VIN + 0.3V",
+      "cite": {
+        "page": 3,
+        "quote": "All inputs and outputs w.r.t. ......... (VSS - 0.3V) to (VIN + 0.3V)"
+      }
+    },
+    {
+      "parameter": "Peak output current",
+      "pins": "VOUT",
+      "min": null,
+      "max": null,
+      "unit": "mA",
+      "conditions": "Internally limited",
+      "cite": {
+        "page": 3,
+        "quote": "Peak Output Current ....................................Internally Limited"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Storage temperature .....................................-65°C to +150°C"
+      }
+    },
+    {
+      "parameter": "Maximum junction temperature",
+      "pins": "",
+      "min": null,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Maximum Junction Temperature ................................... 150°C"
+      }
+    },
+    {
+      "parameter": "Operating junction temperature",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Operating Junction Temperature...................-40°C to +125°C"
+      }
+    },
+    {
+      "parameter": "ESD protection (HBM)",
+      "pins": "all pins",
+      "min": null,
+      "max": 4,
+      "unit": "kV",
+      "conditions": "Human body model",
+      "cite": {
+        "page": 3,
+        "quote": "ESD protection on all pins (HBM;MM)"
+      }
+    },
+    {
+      "parameter": "ESD protection (MM)",
+      "pins": "all pins",
+      "min": null,
+      "max": 400,
+      "unit": "V",
+      "conditions": "Machine model",
+      "cite": {
+        "page": 3,
+        "quote": "ESD protection on all pins (HBM;MM)"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Input operating voltage",
+      "pins": "VIN",
+      "min": 2.3,
+      "max": 6,
+      "unit": "V",
+      "conditions": "Also VIN ≥ VR + 3.0% + VDROPOUT (Note 1)",
+      "cite": {
+        "page": 3,
+        "quote": "Input Operating   VIN   2.3   —   6.0   V   Note 1"
+      }
+    },
+    {
+      "parameter": "Maximum output current",
+      "pins": "VOUT",
+      "min": 250,
+      "max": null,
+      "unit": "mA",
+      "conditions": "VR ≥ 2.5V (applies to 3.3V option); 200 mA for VR < 2.5V",
+      "cite": {
+        "page": 3,
+        "quote": "IOUT_mA   250"
+      }
+    },
+    {
+      "parameter": "Specified temperature range",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "TA",
+      "cite": {
+        "page": 4,
+        "quote": "Specified Temperature Range   TA   -40   +125   °C"
+      }
+    },
+    {
+      "parameter": "Operating temperature range",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "TJ",
+      "cite": {
+        "page": 4,
+        "quote": "Operating Temperature Range   TJ   -40   +125   °C"
+      }
+    },
+    {
+      "parameter": "Output capacitance",
+      "pins": "VOUT",
+      "min": 1,
+      "max": null,
+      "unit": "μF",
+      "conditions": "Ceramic, tantalum or aluminum electrolytic",
+      "cite": {
+        "page": 12,
+        "quote": "A minimum output capacitance of 1.0 μF is required for"
+      }
+    }
+  ],
+  "notes": [
+    "Output capacitor of at least 1.0 μF is required for stability; ESR from 0 to 2.0 Ω (ceramic, tantalum or aluminum electrolytic all OK).",
+    "Place the output capacitor physically as close to the VOUT pin as practical.",
+    "Low source impedance is needed on VIN; 1 μF input capacitor is sufficient for most applications.",
+    "DFN-6 only: exposed thermal pad (EP) is internally connected to GND and must be tied to the same potential (GND) on the PCB.",
+    "DFN-6 NC pins (2, 4, 5) have no internal connection.",
+    "Maximum output current is 250 mA for VR ≥ 2.5V and 200 mA for VR < 2.5V.",
+    "SOT-23 pinout: 1=GND, 2=VOUT, 3=VIN (differs from SOT-89/TO-92 where 2=VIN, 3=VOUT).",
+    "Thermal shutdown at typically 140°C; SOT-23 θJA is 336 °C/W, so check power dissipation."
+  ],
+  "source": {
+    "sha256": "9fdcf07713347004d159dca6cc58a6337275af6b32d15669e6ea217c7be711ff",
+    "pages": 28,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/7067ca8d0a4a4d1c94e21bf9a7a6740b.pdf?productCode=C39051",
+    "lcsc": "C39051",
+    "supplierPackage": "SOT-23",
+    "supplierManufacturer": "MICROCHIP"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 33,
+      "verified": 33,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[3]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 10,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 10,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 10,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 10,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 10,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 10,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 10,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 10,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 10,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 10,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 10,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 10,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 10,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 10,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 10,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 10,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[4]",
+          "page": 12,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:03:14.608Z"
+}

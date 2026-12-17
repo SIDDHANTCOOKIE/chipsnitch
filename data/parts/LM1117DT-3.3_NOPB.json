@@ -1,0 +1,677 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Texas Instruments",
+  "mpn": "LM1117DT-3.3/NOPB",
+  "description": "LM1117 800mA low-dropout linear regulator (1.2V dropout at 800mA), offered in adjustable and fixed 1.8/2.5/3.3/5V versions; this part is the fixed 3.3V version in TO-252.",
+  "packages": [
+    {
+      "name": "TO-252 (NDP)",
+      "pin_count": 3,
+      "exposed_pad": true,
+      "cite": {
+        "page": 3,
+        "quote": "3 引脚 TO-252 NDP 封装"
+      }
+    },
+    {
+      "name": "SOT-223 (DCY)",
+      "pin_count": 4,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "4 引脚 SOT DCY 封装"
+      }
+    },
+    {
+      "name": "TO-220 (NDE)",
+      "pin_count": 3,
+      "exposed_pad": true,
+      "cite": {
+        "page": 3,
+        "quote": "3 引脚 TO-220 NDE 封装"
+      }
+    },
+    {
+      "name": "TO-263 (KTT)",
+      "pin_count": 3,
+      "exposed_pad": true,
+      "cite": {
+        "page": 3,
+        "quote": "3 引脚 TO-263 KTT 封装"
+      }
+    },
+    {
+      "name": "WSON (NGN)",
+      "pin_count": 8,
+      "exposed_pad": true,
+      "cite": {
+        "page": 3,
+        "quote": "8 引脚 WSON NGN 封装"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "TO-252 (NDP)",
+      "number": "1",
+      "name": "ADJ/GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Adjust pin on adjustable version; ground pin on fixed-output version",
+      "cite": {
+        "page": 3,
+        "quote": "固定输出版本的接地引脚"
+      }
+    },
+    {
+      "package": "TO-252 (NDP)",
+      "number": "2",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulator output voltage",
+      "cite": {
+        "page": 3,
+        "quote": "O 稳压器的输出电压引脚"
+      }
+    },
+    {
+      "package": "TO-252 (NDP)",
+      "number": "3",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Regulator input voltage",
+      "cite": {
+        "page": 3,
+        "quote": "I 稳压器的输入电压引脚"
+      }
+    },
+    {
+      "package": "TO-252 (NDP)",
+      "number": "EP",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Tab, regulator output voltage",
+      "cite": {
+        "page": 3,
+        "quote": "O 稳压器的输出电压引脚"
+      }
+    },
+    {
+      "package": "SOT-223 (DCY)",
+      "number": "1",
+      "name": "ADJ/GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Adjust pin on adjustable version; ground pin on fixed-output version",
+      "cite": {
+        "page": 3,
+        "quote": "固定输出版本的接地引脚"
+      }
+    },
+    {
+      "package": "SOT-223 (DCY)",
+      "number": "2",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulator output voltage",
+      "cite": {
+        "page": 3,
+        "quote": "O 稳压器的输出电压引脚"
+      }
+    },
+    {
+      "package": "SOT-223 (DCY)",
+      "number": "3",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Regulator input voltage",
+      "cite": {
+        "page": 3,
+        "quote": "I 稳压器的输入电压引脚"
+      }
+    },
+    {
+      "package": "SOT-223 (DCY)",
+      "number": "4",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulator output voltage (tab)",
+      "cite": {
+        "page": 3,
+        "quote": "O 稳压器的输出电压引脚"
+      }
+    },
+    {
+      "package": "TO-220 (NDE)",
+      "number": "1",
+      "name": "ADJ/GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Adjust pin on adjustable version; ground pin on fixed-output version",
+      "cite": {
+        "page": 3,
+        "quote": "固定输出版本的接地引脚"
+      }
+    },
+    {
+      "package": "TO-220 (NDE)",
+      "number": "2",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulator output voltage",
+      "cite": {
+        "page": 3,
+        "quote": "O 稳压器的输出电压引脚"
+      }
+    },
+    {
+      "package": "TO-220 (NDE)",
+      "number": "3",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Regulator input voltage",
+      "cite": {
+        "page": 3,
+        "quote": "I 稳压器的输入电压引脚"
+      }
+    },
+    {
+      "package": "TO-220 (NDE)",
+      "number": "EP",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Tab, regulator output voltage",
+      "cite": {
+        "page": 3,
+        "quote": "O 稳压器的输出电压引脚"
+      }
+    },
+    {
+      "package": "TO-263 (KTT)",
+      "number": "1",
+      "name": "ADJ/GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Adjust pin on adjustable version; ground pin on fixed-output version",
+      "cite": {
+        "page": 3,
+        "quote": "固定输出版本的接地引脚"
+      }
+    },
+    {
+      "package": "TO-263 (KTT)",
+      "number": "2",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulator output voltage",
+      "cite": {
+        "page": 3,
+        "quote": "O 稳压器的输出电压引脚"
+      }
+    },
+    {
+      "package": "TO-263 (KTT)",
+      "number": "3",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Regulator input voltage",
+      "cite": {
+        "page": 3,
+        "quote": "I 稳压器的输入电压引脚"
+      }
+    },
+    {
+      "package": "TO-263 (KTT)",
+      "number": "EP",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Tab, regulator output voltage",
+      "cite": {
+        "page": 3,
+        "quote": "O 稳压器的输出电压引脚"
+      }
+    },
+    {
+      "package": "WSON (NGN)",
+      "number": "1",
+      "name": "ADJ/GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Adjust pin on adjustable version; ground pin on fixed-output version",
+      "cite": {
+        "page": 3,
+        "quote": "固定输出版本的接地引脚"
+      }
+    },
+    {
+      "package": "WSON (NGN)",
+      "number": "2",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Regulator input voltage",
+      "cite": {
+        "page": 3,
+        "quote": "I 稳压器的输入电压引脚"
+      }
+    },
+    {
+      "package": "WSON (NGN)",
+      "number": "3",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Regulator input voltage",
+      "cite": {
+        "page": 3,
+        "quote": "I 稳压器的输入电压引脚"
+      }
+    },
+    {
+      "package": "WSON (NGN)",
+      "number": "4",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Regulator input voltage",
+      "cite": {
+        "page": 3,
+        "quote": "I 稳压器的输入电压引脚"
+      }
+    },
+    {
+      "package": "WSON (NGN)",
+      "number": "5",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulator output voltage",
+      "cite": {
+        "page": 3,
+        "quote": "O 稳压器的输出电压引脚"
+      }
+    },
+    {
+      "package": "WSON (NGN)",
+      "number": "6",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulator output voltage",
+      "cite": {
+        "page": 3,
+        "quote": "O 稳压器的输出电压引脚"
+      }
+    },
+    {
+      "package": "WSON (NGN)",
+      "number": "7",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulator output voltage",
+      "cite": {
+        "page": 3,
+        "quote": "O 稳压器的输出电压引脚"
+      }
+    },
+    {
+      "package": "WSON (NGN)",
+      "number": "8",
+      "name": "NOT CONNECTED",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Not connected",
+      "cite": {
+        "page": 3,
+        "quote": "NOT CONNECTED"
+      }
+    },
+    {
+      "package": "WSON (NGN)",
+      "number": "EP",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Thermal tab, regulator output voltage",
+      "cite": {
+        "page": 3,
+        "quote": "O 稳压器的输出电压引脚"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Maximum input voltage (VIN to GND)",
+      "pins": "VIN",
+      "min": null,
+      "max": 20,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "最大输入电压（VIN 至 GND）"
+      }
+    },
+    {
+      "parameter": "Power dissipation",
+      "pins": "",
+      "min": null,
+      "max": null,
+      "unit": "W",
+      "conditions": "Internally limited",
+      "cite": {
+        "page": 4,
+        "quote": "受内部限制"
+      }
+    },
+    {
+      "parameter": "Junction temperature",
+      "pins": "",
+      "min": null,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "结温 (T )(2)"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "贮存温度，Tstg"
+      }
+    },
+    {
+      "parameter": "ESD (HBM)",
+      "pins": "",
+      "min": -2000,
+      "max": 2000,
+      "unit": "V",
+      "conditions": "ANSI/ESDA/JEDEC JS-001",
+      "cite": {
+        "page": 4,
+        "quote": "人体放电模型 (HBM)"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Input voltage (VIN to GND)",
+      "pins": "VIN",
+      "min": null,
+      "max": 15,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "输入电压（VIN 至 GND）"
+      }
+    },
+    {
+      "parameter": "Junction temperature",
+      "pins": "",
+      "min": 0,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "LM1117",
+      "cite": {
+        "page": 4,
+        "quote": "LM1117   0   125   °C"
+      }
+    },
+    {
+      "parameter": "Junction temperature",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "LM1117I",
+      "cite": {
+        "page": 4,
+        "quote": "LM1117I   −40   125"
+      }
+    }
+  ],
+  "notes": [
+    "The output needs a tantalum capacitor of at least 10µF for stability and good transient response.",
+    "The tab (TO-252/TO-263/TO-220/SOT-223 pin 4/WSON) is connected to VOUT, not GND.",
+    "WSON: pins 2, 3 and 4 must be connected together, and pins 5, 6 and 7 must be connected together.",
+    "Pin 1 (ADJ/GND) is the ground pin on fixed-output versions such as -3.3, and the adjust pin on the ADJ version.",
+    "Dropout is about 1.2V at 800mA (1.3V max over temperature). A 3.3V output needs VIN ≥ 4.75V for the specified regulation.",
+    "ADJ version: a minimum load current of 5mA max is needed to keep regulating.",
+    "For best load regulation, connect the load directly to the output and ground terminals."
+  ],
+  "source": {
+    "sha256": "261163e273ae66910448c6b3332b8c55eb86f982e33cfa38fa13085a5274f558",
+    "pages": 43,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/c9d147845884edd288f32f6233cb6c51.pdf?productCode=C969102",
+    "lcsc": "C969102",
+    "supplierPackage": "TO-252",
+    "supplierManufacturer": "TI"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 38,
+      "verified": 38,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "packages[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "packages[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 4,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:03:54.190Z"
+}

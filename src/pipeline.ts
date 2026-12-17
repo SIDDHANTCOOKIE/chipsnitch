@@ -1,3 +1,4 @@
+import { fileURLToPath } from 'node:url';
 import { copyFile, mkdir, readFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
@@ -25,6 +26,8 @@ export interface Options {
   cacheDir?: string;
   /** OCR scanned datasheets (default true). */
   ocr?: boolean;
+  /** Reuse a record from the bundled data/parts dataset when the PDF hash matches (default true). */
+  sharedData?: boolean;
 }
 
 export interface Prepared {
@@ -89,6 +92,15 @@ function withOcrNote<V extends { findings: Finding[] }>(v: V, source: SourceInfo
   return { ...v, findings: [{ severity: 'warning', code: 'ocr-text', message: 'the datasheet is a scan: its text was read with OCR, so a quote can match a misread. Check pin numbers against the PDF.' }, ...v.findings] };
 }
 
+const SHARED_DIR = fileURLToPath(new URL('../data/parts/', import.meta.url));
+
+/** The bundled record for this cache key, if it was extracted from a PDF with this hash. */
+async function sharedRecord(recordPath: string, sha256: string): Promise<PartRecord | null> {
+  const key = path.basename(path.dirname(recordPath));
+  const rec = await readJson<PartRecord>(path.join(SHARED_DIR, `${key}.json`));
+  return rec && rec.source?.sha256 === sha256 ? rec : null;
+}
+
 function providerOf(opts: Options): Provider {
   return typeof opts.provider === 'object' ? opts.provider : makeProvider(opts.provider, opts.model);
 }
@@ -103,6 +115,16 @@ export async function getPart(input: string, opts: Options = {}): Promise<PartRe
     // Verification is deterministic and cheap: re-run it so cached records get newer checks.
     const { schema: _old, verification: _v, ...facts } = cached;
     return { schema: 'chipsnitch/part@1', ...facts, verification: withOcrNote(verifyExtraction(facts, prep.text.pages, prep.resolved.package), prep.source) };
+  }
+
+  // The shared dataset: a record someone already extracted from this exact PDF (same sha256).
+  // Verification re-runs against this machine's copy, so the record is checked, not trusted.
+  const shared = opts.refresh || opts.sharedData === false ? null : await sharedRecord(prep.paths.record, prep.source.sha256);
+  if (shared) {
+    const { schema: _s, verification: _v, source: _src, ...facts } = shared;
+    const record: PartRecord = { schema: 'chipsnitch/part@1', ...facts, source: prep.source, verification: withOcrNote(verifyExtraction(facts, prep.text.pages, prep.resolved.package), prep.source) };
+    await writeAtomic(prep.paths.record, JSON.stringify(record, null, 2));
+    return record;
   }
 
   const provider = providerOf(opts);

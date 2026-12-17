@@ -1,0 +1,690 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "InvenSense",
+  "mpn": "MPU-6050",
+  "description": "6-axis MotionTracking device (3-axis gyroscope, 3-axis accelerometer and Digital Motion Processor) with an I2C interface and a VLOGIC reference pin, in a 4x4x0.9mm 24-pin QFN package.",
+  "packages": [
+    {
+      "name": "QFN Package 24-pin, 4mm x 4mm x 0.9mm",
+      "pin_count": 24,
+      "exposed_pad": false,
+      "cite": {
+        "page": 21,
+        "quote": "24-pin, 4mm x 4mm x 0.9mm"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "QFN Package 24-pin, 4mm x 4mm x 0.9mm",
+      "number": "1",
+      "name": "CLKIN",
+      "role": "signal",
+      "type": "input",
+      "function": "Optional external reference clock input; connect to GND if unused",
+      "cite": {
+        "page": 21,
+        "quote": "CLKIN   Optional external reference clock input. Connect to GND if unused."
+      }
+    },
+    {
+      "package": "QFN Package 24-pin, 4mm x 4mm x 0.9mm",
+      "number": "2",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Not internally connected; may be used for PCB trace routing",
+      "cite": {
+        "page": 21,
+        "quote": "Y   Y   NC   Not internally connected. May be used for PCB trace routing."
+      }
+    },
+    {
+      "package": "QFN Package 24-pin, 4mm x 4mm x 0.9mm",
+      "number": "3",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Not internally connected; may be used for PCB trace routing",
+      "cite": {
+        "page": 21,
+        "quote": "Y   Y   NC   Not internally connected. May be used for PCB trace routing."
+      }
+    },
+    {
+      "package": "QFN Package 24-pin, 4mm x 4mm x 0.9mm",
+      "number": "4",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Not internally connected; may be used for PCB trace routing",
+      "cite": {
+        "page": 21,
+        "quote": "Y   Y   NC   Not internally connected. May be used for PCB trace routing."
+      }
+    },
+    {
+      "package": "QFN Package 24-pin, 4mm x 4mm x 0.9mm",
+      "number": "5",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Not internally connected; may be used for PCB trace routing",
+      "cite": {
+        "page": 21,
+        "quote": "Y   Y   NC   Not internally connected. May be used for PCB trace routing."
+      }
+    },
+    {
+      "package": "QFN Package 24-pin, 4mm x 4mm x 0.9mm",
+      "number": "6",
+      "name": "AUX_DA",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "I2C master serial data for external sensors",
+      "cite": {
+        "page": 21,
+        "quote": "AUX_DA   I2C master serial data, for connecting to external sensors"
+      }
+    },
+    {
+      "package": "QFN Package 24-pin, 4mm x 4mm x 0.9mm",
+      "number": "7",
+      "name": "AUX_CL",
+      "role": "signal",
+      "type": "output",
+      "function": "I2C master serial clock for external sensors",
+      "cite": {
+        "page": 21,
+        "quote": "AUX_CL   I2C Master serial clock, for connecting to external sensors"
+      }
+    },
+    {
+      "package": "QFN Package 24-pin, 4mm x 4mm x 0.9mm",
+      "number": "8",
+      "name": "VLOGIC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Digital I/O supply voltage",
+      "cite": {
+        "page": 21,
+        "quote": "8   Y   VLOGIC   Digital I/O supply voltage"
+      }
+    },
+    {
+      "package": "QFN Package 24-pin, 4mm x 4mm x 0.9mm",
+      "number": "9",
+      "name": "AD0",
+      "role": "signal",
+      "type": "input",
+      "function": "I2C slave address LSB",
+      "cite": {
+        "page": 21,
+        "quote": "9   Y   AD0   I2C Slave Address LSB (AD0)"
+      }
+    },
+    {
+      "package": "QFN Package 24-pin, 4mm x 4mm x 0.9mm",
+      "number": "10",
+      "name": "REGOUT",
+      "role": "signal",
+      "type": "passive",
+      "function": "Regulator filter capacitor connection",
+      "cite": {
+        "page": 21,
+        "quote": "REGOUT   Regulator filter capacitor connection"
+      }
+    },
+    {
+      "package": "QFN Package 24-pin, 4mm x 4mm x 0.9mm",
+      "number": "11",
+      "name": "FSYNC",
+      "role": "signal",
+      "type": "input",
+      "function": "Frame synchronization digital input; connect to GND if unused",
+      "cite": {
+        "page": 21,
+        "quote": "FSYNC   Frame synchronization digital input. Connect to GND if unused."
+      }
+    },
+    {
+      "package": "QFN Package 24-pin, 4mm x 4mm x 0.9mm",
+      "number": "12",
+      "name": "INT",
+      "role": "signal",
+      "type": "output",
+      "function": "Interrupt digital output (totem pole or open-drain)",
+      "cite": {
+        "page": 21,
+        "quote": "INT   Interrupt digital output (totem pole or open-drain)"
+      }
+    },
+    {
+      "package": "QFN Package 24-pin, 4mm x 4mm x 0.9mm",
+      "number": "13",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power supply voltage and digital I/O supply voltage",
+      "cite": {
+        "page": 21,
+        "quote": "VDD   Power supply voltage and Digital I/O supply voltage"
+      }
+    },
+    {
+      "package": "QFN Package 24-pin, 4mm x 4mm x 0.9mm",
+      "number": "14",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Not internally connected; may be used for PCB trace routing",
+      "cite": {
+        "page": 21,
+        "quote": "Y   Y   NC   Not internally connected. May be used for PCB trace routing."
+      }
+    },
+    {
+      "package": "QFN Package 24-pin, 4mm x 4mm x 0.9mm",
+      "number": "15",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Not internally connected; may be used for PCB trace routing",
+      "cite": {
+        "page": 21,
+        "quote": "Y   Y   NC   Not internally connected. May be used for PCB trace routing."
+      }
+    },
+    {
+      "package": "QFN Package 24-pin, 4mm x 4mm x 0.9mm",
+      "number": "16",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Not internally connected; may be used for PCB trace routing",
+      "cite": {
+        "page": 21,
+        "quote": "Y   Y   NC   Not internally connected. May be used for PCB trace routing."
+      }
+    },
+    {
+      "package": "QFN Package 24-pin, 4mm x 4mm x 0.9mm",
+      "number": "17",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Not internally connected; may be used for PCB trace routing",
+      "cite": {
+        "page": 21,
+        "quote": "Y   Y   NC   Not internally connected. May be used for PCB trace routing."
+      }
+    },
+    {
+      "package": "QFN Package 24-pin, 4mm x 4mm x 0.9mm",
+      "number": "18",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Power supply ground",
+      "cite": {
+        "page": 21,
+        "quote": "GND   Power supply ground"
+      }
+    },
+    {
+      "package": "QFN Package 24-pin, 4mm x 4mm x 0.9mm",
+      "number": "19",
+      "name": "RESV",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Reserved; do not connect",
+      "cite": {
+        "page": 21,
+        "quote": "19, 21   Y   Y   RESV   Reserved. Do not connect."
+      }
+    },
+    {
+      "package": "QFN Package 24-pin, 4mm x 4mm x 0.9mm",
+      "number": "20",
+      "name": "CPOUT",
+      "role": "signal",
+      "type": "passive",
+      "function": "Charge pump capacitor connection",
+      "cite": {
+        "page": 21,
+        "quote": "CPOUT   Charge pump capacitor connection"
+      }
+    },
+    {
+      "package": "QFN Package 24-pin, 4mm x 4mm x 0.9mm",
+      "number": "21",
+      "name": "RESV",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Reserved; do not connect",
+      "cite": {
+        "page": 21,
+        "quote": "19, 21   Y   Y   RESV   Reserved. Do not connect."
+      }
+    },
+    {
+      "package": "QFN Package 24-pin, 4mm x 4mm x 0.9mm",
+      "number": "22",
+      "name": "RESV",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Reserved; do not connect",
+      "cite": {
+        "page": 21,
+        "quote": "22   Y   Y   RESV   Reserved. Do not connect."
+      }
+    },
+    {
+      "package": "QFN Package 24-pin, 4mm x 4mm x 0.9mm",
+      "number": "23",
+      "name": "SCL",
+      "role": "signal",
+      "type": "input",
+      "function": "I2C serial clock",
+      "cite": {
+        "page": 21,
+        "quote": "23   Y   SCL   I2C serial clock (SCL)"
+      }
+    },
+    {
+      "package": "QFN Package 24-pin, 4mm x 4mm x 0.9mm",
+      "number": "24",
+      "name": "SDA",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "I2C serial data",
+      "cite": {
+        "page": 21,
+        "quote": "24   Y   SDA   I2C serial data (SDA)"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply Voltage",
+      "pins": "VDD",
+      "min": -0.5,
+      "max": 6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 20,
+        "quote": "Supply Voltage, VDD   -0.5V to +6V"
+      }
+    },
+    {
+      "parameter": "VLOGIC Input Voltage Level",
+      "pins": "VLOGIC",
+      "min": -0.5,
+      "max": null,
+      "unit": "V",
+      "conditions": "Max = VDD + 0.5V (MPU-6050)",
+      "cite": {
+        "page": 20,
+        "quote": "VLOGIC Input Voltage Level (MPU-6050)   -0.5V to VDD + 0.5V"
+      }
+    },
+    {
+      "parameter": "REGOUT voltage",
+      "pins": "REGOUT",
+      "min": -0.5,
+      "max": 2,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 20,
+        "quote": "REGOUT   -0.5V to 2V"
+      }
+    },
+    {
+      "parameter": "Input Voltage Level",
+      "pins": "CLKIN, AUX_DA, AD0, FSYNC, INT, SCL, SDA",
+      "min": -0.5,
+      "max": null,
+      "unit": "V",
+      "conditions": "Max = VDD + 0.5V",
+      "cite": {
+        "page": 20,
+        "quote": "Input Voltage Level (CLKIN, AUX_DA, AD0, FSYNC, INT,"
+      }
+    },
+    {
+      "parameter": "CPOUT voltage",
+      "pins": "CPOUT",
+      "min": -0.5,
+      "max": 30,
+      "unit": "V",
+      "conditions": "2.5V ≤ VDD ≤ 3.6V",
+      "cite": {
+        "page": 20,
+        "quote": "CPOUT (2.5V ≤ VDD ≤ 3.6V )   -0.5V to 30V"
+      }
+    },
+    {
+      "parameter": "Acceleration (Any Axis, unpowered)",
+      "pins": "",
+      "min": null,
+      "max": 10000,
+      "unit": "g",
+      "conditions": "for 0.2ms",
+      "cite": {
+        "page": 20,
+        "quote": "Acceleration (Any Axis, unpowered)   10,000g for 0.2ms"
+      }
+    },
+    {
+      "parameter": "Operating Temperature Range",
+      "pins": "",
+      "min": -40,
+      "max": 105,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 20,
+        "quote": "Operating Temperature Range   -40°C to +105°C"
+      }
+    },
+    {
+      "parameter": "Storage Temperature Range",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 20,
+        "quote": "Storage Temperature Range   -40°C to +125°C"
+      }
+    },
+    {
+      "parameter": "ESD Protection (HBM)",
+      "pins": "",
+      "min": null,
+      "max": 2000,
+      "unit": "V",
+      "conditions": "HBM",
+      "cite": {
+        "page": 20,
+        "quote": "2kV (HBM);"
+      }
+    },
+    {
+      "parameter": "ESD Protection (MM)",
+      "pins": "",
+      "min": null,
+      "max": 250,
+      "unit": "V",
+      "conditions": "MM",
+      "cite": {
+        "page": 20,
+        "quote": "250V (MM)"
+      }
+    },
+    {
+      "parameter": "Latch-up",
+      "pins": "",
+      "min": -100,
+      "max": 100,
+      "unit": "mA",
+      "conditions": "JEDEC Class II (2), 125°C",
+      "cite": {
+        "page": 20,
+        "quote": "JEDEC Class II (2),125°C"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VDD",
+      "min": 2.375,
+      "max": 3.46,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 8,
+        "quote": "VDD   2.375V-3.46V   2.375V-3.46V"
+      }
+    },
+    {
+      "parameter": "VLOGIC voltage",
+      "pins": "VLOGIC",
+      "min": 1.71,
+      "max": null,
+      "unit": "V",
+      "conditions": "Max = VDD",
+      "cite": {
+        "page": 8,
+        "quote": "VLOGIC   n/a   1.71V to VDD"
+      }
+    }
+  ],
+  "notes": [
+    "VLOGIC must be ≤ VDD at all times (page 33).",
+    "CLKIN (pin 1) and FSYNC (pin 11): connect to GND if unused.",
+    "RESV pins 19, 21 and 22 are reserved: do not connect.",
+    "NC pins 2-5 and 14-17 are not connected inside the chip and may be used for PCB trace routing.",
+    "SDA and SCL typically need pull-up resistors to VDD. The maximum I2C bus speed is 400 kHz.",
+    "The I2C address is b110100X, where pin AD0 sets the LSB (low = 0x68, high = 0x69).",
+    "REGOUT needs a regulator filter capacitor and CPOUT needs a charge pump capacitor. Values are in the BOM section, which is not in the extracted text.",
+    "The datasheet pages provided do not mention an exposed pad, so none is listed. Check the package drawing (section 11.2/11.3) before deciding how to connect the center pad."
+  ],
+  "source": {
+    "sha256": "a4fdf69590b8cbab1cf0a5bcd359327b0ac022061fb233855aff2e191e7e3584",
+    "pages": 52,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/bba2ae92bee94263bbad2d14bc8967f1.pdf?productCode=C24112",
+    "lcsc": "C24112",
+    "supplierPackage": "QFN-24-EP(4x4)",
+    "supplierManufacturer": "TDK InvenSense"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 38,
+      "verified": 38,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 21,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 21,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 21,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 21,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 21,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 21,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 21,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 21,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 21,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 21,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 21,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 21,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 21,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 21,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 21,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 21,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 21,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 21,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 21,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 21,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 21,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 21,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 21,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 21,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 21,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 20,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 20,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 20,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 20,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 20,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 20,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 20,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 20,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 20,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 20,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[10]",
+          "page": 20,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 8,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:09:37.764Z"
+}

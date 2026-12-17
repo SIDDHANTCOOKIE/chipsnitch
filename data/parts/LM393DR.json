@@ -1,0 +1,770 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Texas Instruments",
+  "mpn": "LM393DR",
+  "description": "Dual differential voltage comparator with open-collector outputs, 2 V to 36 V single or dual supply (LMx93/LM2903 family).",
+  "packages": [
+    {
+      "name": "8-Pin SOIC, VSSOP, GDIP, PDIP, SO, or TSSOP",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "8-Pin SOIC, VSSOP, GDIP, PDIP, SO, or TSSOP"
+      }
+    },
+    {
+      "name": "FK 20-Pin CQCC",
+      "pin_count": 20,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "20-Pin CQCC"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "8-Pin SOIC, VSSOP, GDIP, PDIP, SO, or TSSOP",
+      "number": "1",
+      "name": "1OUT",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Output pin of comparator 1 (open-collector)",
+      "cite": {
+        "page": 3,
+        "quote": "1OUT   1   2   Output   Output pin of comparator 1"
+      }
+    },
+    {
+      "package": "8-Pin SOIC, VSSOP, GDIP, PDIP, SO, or TSSOP",
+      "number": "2",
+      "name": "1IN-",
+      "role": "signal",
+      "type": "input",
+      "function": "Negative input pin of comparator 1",
+      "cite": {
+        "page": 3,
+        "quote": "1IN-   2   5   Input   Negative input pin of comparator 1"
+      }
+    },
+    {
+      "package": "8-Pin SOIC, VSSOP, GDIP, PDIP, SO, or TSSOP",
+      "number": "3",
+      "name": "1IN+",
+      "role": "signal",
+      "type": "input",
+      "function": "Positive input pin of comparator 1",
+      "cite": {
+        "page": 3,
+        "quote": "1IN+   3   7   Input   Positive input pin of comparator 1"
+      }
+    },
+    {
+      "package": "8-Pin SOIC, VSSOP, GDIP, PDIP, SO, or TSSOP",
+      "number": "4",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "GND   4   10   Input   Ground"
+      }
+    },
+    {
+      "package": "8-Pin SOIC, VSSOP, GDIP, PDIP, SO, or TSSOP",
+      "number": "5",
+      "name": "2IN+",
+      "role": "signal",
+      "type": "input",
+      "function": "Positive input pin of comparator 2",
+      "cite": {
+        "page": 3,
+        "quote": "2IN+   5   12   Input   Positive input pin of comparator 2"
+      }
+    },
+    {
+      "package": "8-Pin SOIC, VSSOP, GDIP, PDIP, SO, or TSSOP",
+      "number": "6",
+      "name": "2IN-",
+      "role": "signal",
+      "type": "input",
+      "function": "Negative input pin of comparator 2",
+      "cite": {
+        "page": 3,
+        "quote": "2IN-   6   15   Input   Negative input pin of comparator 2"
+      }
+    },
+    {
+      "package": "8-Pin SOIC, VSSOP, GDIP, PDIP, SO, or TSSOP",
+      "number": "7",
+      "name": "2OUT",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Output pin of comparator 2 (open-collector)",
+      "cite": {
+        "page": 3,
+        "quote": "2OUT   7   17   Output   Output pin of comparator 2"
+      }
+    },
+    {
+      "package": "8-Pin SOIC, VSSOP, GDIP, PDIP, SO, or TSSOP",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply pin",
+      "cite": {
+        "page": 3,
+        "quote": "VCC   8   20   Input   Supply Pin"
+      }
+    },
+    {
+      "package": "FK 20-Pin CQCC",
+      "number": "1",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 3,
+        "quote": "NC   —   N/A   No Connect (No Internal Connection)"
+      }
+    },
+    {
+      "package": "FK 20-Pin CQCC",
+      "number": "2",
+      "name": "1OUT",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Output pin of comparator 1 (open-collector)",
+      "cite": {
+        "page": 3,
+        "quote": "1OUT   1   2   Output   Output pin of comparator 1"
+      }
+    },
+    {
+      "package": "FK 20-Pin CQCC",
+      "number": "3",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 3,
+        "quote": "NC   —   N/A   No Connect (No Internal Connection)"
+      }
+    },
+    {
+      "package": "FK 20-Pin CQCC",
+      "number": "4",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 3,
+        "quote": "NC   —   N/A   No Connect (No Internal Connection)"
+      }
+    },
+    {
+      "package": "FK 20-Pin CQCC",
+      "number": "5",
+      "name": "1IN-",
+      "role": "signal",
+      "type": "input",
+      "function": "Negative input pin of comparator 1",
+      "cite": {
+        "page": 3,
+        "quote": "1IN-   2   5   Input   Negative input pin of comparator 1"
+      }
+    },
+    {
+      "package": "FK 20-Pin CQCC",
+      "number": "6",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 3,
+        "quote": "NC   —   N/A   No Connect (No Internal Connection)"
+      }
+    },
+    {
+      "package": "FK 20-Pin CQCC",
+      "number": "7",
+      "name": "1IN+",
+      "role": "signal",
+      "type": "input",
+      "function": "Positive input pin of comparator 1",
+      "cite": {
+        "page": 3,
+        "quote": "1IN+   3   7   Input   Positive input pin of comparator 1"
+      }
+    },
+    {
+      "package": "FK 20-Pin CQCC",
+      "number": "8",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 3,
+        "quote": "NC   —   N/A   No Connect (No Internal Connection)"
+      }
+    },
+    {
+      "package": "FK 20-Pin CQCC",
+      "number": "9",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 3,
+        "quote": "NC   —   N/A   No Connect (No Internal Connection)"
+      }
+    },
+    {
+      "package": "FK 20-Pin CQCC",
+      "number": "10",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "GND   4   10   Input   Ground"
+      }
+    },
+    {
+      "package": "FK 20-Pin CQCC",
+      "number": "11",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 3,
+        "quote": "NC   —   N/A   No Connect (No Internal Connection)"
+      }
+    },
+    {
+      "package": "FK 20-Pin CQCC",
+      "number": "12",
+      "name": "2IN+",
+      "role": "signal",
+      "type": "input",
+      "function": "Positive input pin of comparator 2",
+      "cite": {
+        "page": 3,
+        "quote": "2IN+   5   12   Input   Positive input pin of comparator 2"
+      }
+    },
+    {
+      "package": "FK 20-Pin CQCC",
+      "number": "13",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 3,
+        "quote": "NC   —   N/A   No Connect (No Internal Connection)"
+      }
+    },
+    {
+      "package": "FK 20-Pin CQCC",
+      "number": "14",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 3,
+        "quote": "NC   —   N/A   No Connect (No Internal Connection)"
+      }
+    },
+    {
+      "package": "FK 20-Pin CQCC",
+      "number": "15",
+      "name": "2IN-",
+      "role": "signal",
+      "type": "input",
+      "function": "Negative input pin of comparator 2",
+      "cite": {
+        "page": 3,
+        "quote": "2IN-   6   15   Input   Negative input pin of comparator 2"
+      }
+    },
+    {
+      "package": "FK 20-Pin CQCC",
+      "number": "16",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 3,
+        "quote": "NC   —   N/A   No Connect (No Internal Connection)"
+      }
+    },
+    {
+      "package": "FK 20-Pin CQCC",
+      "number": "17",
+      "name": "2OUT",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Output pin of comparator 2 (open-collector)",
+      "cite": {
+        "page": 3,
+        "quote": "2OUT   7   17   Output   Output pin of comparator 2"
+      }
+    },
+    {
+      "package": "FK 20-Pin CQCC",
+      "number": "18",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 3,
+        "quote": "NC   —   N/A   No Connect (No Internal Connection)"
+      }
+    },
+    {
+      "package": "FK 20-Pin CQCC",
+      "number": "19",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 3,
+        "quote": "NC   —   N/A   No Connect (No Internal Connection)"
+      }
+    },
+    {
+      "package": "FK 20-Pin CQCC",
+      "number": "20",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply pin",
+      "cite": {
+        "page": 3,
+        "quote": "VCC   8   20   Input   Supply Pin"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": null,
+      "max": 36,
+      "unit": "V",
+      "conditions": "With respect to network ground",
+      "cite": {
+        "page": 4,
+        "quote": "Supply voltage(2)   36   V"
+      }
+    },
+    {
+      "parameter": "Differential input voltage",
+      "pins": "IN+, IN-",
+      "min": -36,
+      "max": 36,
+      "unit": "V",
+      "conditions": "IN+ with respect to IN-",
+      "cite": {
+        "page": 4,
+        "quote": "Differential input voltage(3)   ±36   V"
+      }
+    },
+    {
+      "parameter": "Input voltage (either input)",
+      "pins": "1IN+, 1IN-, 2IN+, 2IN-",
+      "min": -0.3,
+      "max": 36,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "VI   Input voltage (either input)   –0.3   36   V"
+      }
+    },
+    {
+      "parameter": "Output voltage",
+      "pins": "1OUT, 2OUT",
+      "min": null,
+      "max": 36,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "VO   Output voltage   36   V"
+      }
+    },
+    {
+      "parameter": "Output current",
+      "pins": "1OUT, 2OUT",
+      "min": null,
+      "max": 20,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "IO   Output current   20   mA"
+      }
+    },
+    {
+      "parameter": "Duration of output short circuit to ground",
+      "pins": "1OUT, 2OUT",
+      "min": null,
+      "max": null,
+      "unit": "",
+      "conditions": "Unlimited",
+      "cite": {
+        "page": 4,
+        "quote": "Duration of output short circuit to ground(4)   Unlimited"
+      }
+    },
+    {
+      "parameter": "Operating virtual-junction temperature",
+      "pins": "",
+      "min": null,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "TJ   Operating virtual-junction temperature   150   °C"
+      }
+    },
+    {
+      "parameter": "Case temperature for 60 s",
+      "pins": "",
+      "min": null,
+      "max": 260,
+      "unit": "°C",
+      "conditions": "FK package",
+      "cite": {
+        "page": 4,
+        "quote": "Case temperature for 60 s   FK package   260   °C"
+      }
+    },
+    {
+      "parameter": "Lead temperature 1,6 mm from case for 60 s",
+      "pins": "",
+      "min": null,
+      "max": 300,
+      "unit": "°C",
+      "conditions": "J package",
+      "cite": {
+        "page": 4,
+        "quote": "Lead temperature 1,6 mm (1/16 in) from case for 60 s J package   300   °C"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Tstg   Storage temperature   –65   150   °C"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": 2,
+      "max": 30,
+      "unit": "V",
+      "conditions": "Non-V devices (includes LM393)",
+      "cite": {
+        "page": 4,
+        "quote": "VCC (non-V devices)   2   30   V"
+      }
+    },
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": 2,
+      "max": 32,
+      "unit": "V",
+      "conditions": "V-suffix devices",
+      "cite": {
+        "page": 4,
+        "quote": "VCC (V devices)   2   32   V"
+      }
+    },
+    {
+      "parameter": "Junction temperature",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "TJ   Junction Temperature   –40   125   °C"
+      }
+    }
+  ],
+  "notes": [
+    "Outputs are open-collector (described as open-drain NPN): a pull-up resistor is needed to get a logic high; outputs can be wired-AND together.",
+    "Neither input may go more than 0.3 V below ground; common-mode input range is 0 to VCC-1.5 V at 25°C (0 to VCC-2 V over full temperature range).",
+    "Short circuits from outputs to VCC can cause excessive heating and eventual destruction.",
+    "LM393 is characterized for 0°C to 70°C operation.",
+    "Use a bypass capacitor on the supply pin; with no negative supply, do not put a capacitor between the IC's GND pin and system ground.",
+    "FK (CQCC) package NC pins have no internal connection."
+  ],
+  "source": {
+    "sha256": "878875a0142dd4b88a080a3291bf6ce3d51d103059ee7e9dc59d70edbbb31550",
+    "pages": 25,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/4ffff5eb96c540b2a2b34daa62bfa57f.pdf?productCode=C67470",
+    "lcsc": "C67470",
+    "supplierPackage": "SOIC-8",
+    "supplierManufacturer": "TI"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 43,
+      "verified": 43,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[27]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 4,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:14:00.125Z"
+}

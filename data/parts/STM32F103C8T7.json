@@ -1,0 +1,1281 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "STMicroelectronics",
+  "mpn": "STM32F103C8T7",
+  "description": "Medium-density performance line ARM Cortex-M3 32-bit MCU, 72 MHz, 64/128 KB Flash, 20 KB SRAM, USB, CAN, 7 timers, 2 ADCs, 2.0-3.6 V supply.",
+  "packages": [
+    {
+      "name": "LQFP48",
+      "pin_count": 48,
+      "exposed_pad": false,
+      "cite": {
+        "page": 4,
+        "quote": "LQFP48 7 x 7 mm, 48-pin low-profile quad flat package information"
+      }
+    },
+    {
+      "name": "UFQFPN48",
+      "pin_count": 48,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "UFQFPN48 7 x 7 mm, 0.5 mm pitch, package information"
+      }
+    },
+    {
+      "name": "VFQFPN36",
+      "pin_count": 36,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "VFQFPN36 6 x 6 mm, 0.5 mm pitch, package information"
+      }
+    },
+    {
+      "name": "LQFP64",
+      "pin_count": 64,
+      "exposed_pad": false,
+      "cite": {
+        "page": 4,
+        "quote": "LQFP64 10 x 10 mm, 64-pin low-profile quad flat package information"
+      }
+    },
+    {
+      "name": "TFBGA64",
+      "pin_count": 64,
+      "exposed_pad": false,
+      "cite": {
+        "page": 4,
+        "quote": "TFBGA64 5 x 5 mm, thin profile fine pitch package information"
+      }
+    },
+    {
+      "name": "LQFP100",
+      "pin_count": 100,
+      "exposed_pad": false,
+      "cite": {
+        "page": 4,
+        "quote": "LQFP100 14 x 14 mm, 100-pin low-profile quad flat package information"
+      }
+    },
+    {
+      "name": "LFBGA100",
+      "pin_count": 100,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "LFBGA100 10 x 10 mm, low-profile fine pitch ball grid array"
+      }
+    },
+    {
+      "name": "UFBGA100",
+      "pin_count": 100,
+      "exposed_pad": false,
+      "cite": {
+        "page": 4,
+        "quote": "UFBGA100 7x 7 mm, ultra fine pitch ball grid array package information"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "LQFP48",
+      "number": "1",
+      "name": "VBAT",
+      "role": "power",
+      "type": "power_in",
+      "function": "Backup supply for RTC and backup registers",
+      "cite": {
+        "page": 28,
+        "quote": "B2 E2 1 B2 1 6 -   VBAT   S -   VBAT   -   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "2",
+      "name": "PC13-TAMPER-RTC",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PC13 / TAMPER-RTC",
+      "cite": {
+        "page": 28,
+        "quote": "A2 C1 2 A2 2 7 -   (5)   I/O -   PC13   TAMPER-RTC   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "3",
+      "name": "PC14-OSC32_IN",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PC14 / 32 kHz oscillator input",
+      "cite": {
+        "page": 28,
+        "quote": "A1 D1 3 A1 3 8 - PC14-OSC32_IN(5) I/O -   PC14(6)   OSC32_IN   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "4",
+      "name": "PC15-OSC32_OUT",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PC15 / 32 kHz oscillator output",
+      "cite": {
+        "page": 28,
+        "quote": "B1 E1 4 B1 4 9 -   (5) I/O -   PC15   OSC32_OUT   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "5",
+      "name": "OSC_IN",
+      "role": "signal",
+      "type": "input",
+      "function": "HSE oscillator input (remappable to PD0)",
+      "cite": {
+        "page": 28,
+        "quote": "C1 F1 5 C1 5 12 2   OSC_IN   I -   OSC_IN   -   PD0(7)"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "6",
+      "name": "OSC_OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "HSE oscillator output (remappable to PD1)",
+      "cite": {
+        "page": 28,
+        "quote": "D1 G1 6 D1 6 13 3   OSC_OUT   O - OSC_OUT   PD1(7)"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "7",
+      "name": "NRST",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Reset",
+      "cite": {
+        "page": 28,
+        "quote": "E1 H2 7 E1 7 14 4   NRST   I/O -   NRST   -   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "8",
+      "name": "VSSA",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Analog ground",
+      "cite": {
+        "page": 28,
+        "quote": "G1 J1 8 F1 12 19 5   VSSA   S -   VSSA   -   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "9",
+      "name": "VDDA",
+      "role": "power",
+      "type": "power_in",
+      "function": "Analog supply",
+      "cite": {
+        "page": 28,
+        "quote": "K1 M1 9 H1 13 22 6   VDDA   S -   VDDA   -   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "10",
+      "name": "PA0-WKUP",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA0 / WKUP / ADC12_IN0 / USART2_CTS / TIM2_CH1_ETR",
+      "cite": {
+        "page": 29,
+        "quote": "G2 L2 10 G2 14 23 7   PA0-WKUP   I/O -   PA0   ADC12_IN0/   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "11",
+      "name": "PA1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA1 / ADC12_IN1 / USART2_RTS / TIM2_CH2",
+      "cite": {
+        "page": 29,
+        "quote": "H2 M2 11 H2 15 24 8   PA1   I/O -   PA1   ADC12_IN1/   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "12",
+      "name": "PA2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA2 / ADC12_IN2 / USART2_TX / TIM2_CH3",
+      "cite": {
+        "page": 29,
+        "quote": "J2 K3 12 F3 16 25 9   PA2   I/O -   PA2   ADC12_IN2/   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "13",
+      "name": "PA3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA3 / ADC12_IN3 / USART2_RX / TIM2_CH4",
+      "cite": {
+        "page": 29,
+        "quote": "K2 L3 13 G3 17 26 10   PA3   I/O -   PA3   ADC12_IN3/   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "14",
+      "name": "PA4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA4 / SPI1_NSS / USART2_CK / ADC12_IN4",
+      "cite": {
+        "page": 29,
+        "quote": "G3 M3 14 H3 20 29 11   PA4   I/O -   PA4   USART2_CK(9)/   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "15",
+      "name": "PA5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA5 / SPI1_SCK / ADC12_IN5",
+      "cite": {
+        "page": 29,
+        "quote": "H3 K4 15 F4 21 30 12   PA5   I/O -   PA5   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "16",
+      "name": "PA6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA6 / SPI1_MISO / ADC12_IN6 / TIM3_CH1",
+      "cite": {
+        "page": 29,
+        "quote": "J3 L4 16 G4 22 31 13   PA6   I/O -   PA6   ADC12_IN6/   TIM1_BKIN"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "17",
+      "name": "PA7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA7 / SPI1_MOSI / ADC12_IN7 / TIM3_CH2",
+      "cite": {
+        "page": 29,
+        "quote": "K3 M4 17 H4 23 32 14   PA7   I/O -   PA7   ADC12_IN7/   TIM1_CH1N"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "18",
+      "name": "PB0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB0 / ADC12_IN8 / TIM3_CH3",
+      "cite": {
+        "page": 29,
+        "quote": "J4 M5 18 F5 26 35 15   PB0   I/O -   PB0   (9) TIM1_CH2N"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "19",
+      "name": "PB1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB1 / ADC12_IN9 / TIM3_CH4",
+      "cite": {
+        "page": 29,
+        "quote": "K4 M6 19 G5 27 36 16   PB1   I/O -   PB1   (9) TIM1_CH3N"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "20",
+      "name": "PB2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB2 / BOOT1",
+      "cite": {
+        "page": 30,
+        "quote": "G5 L6 20 G6 28 37 17   PB2   I/O FT PB2/BOOT1   -   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "21",
+      "name": "PB10",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB10 / I2C2_SCL / USART3_TX",
+      "cite": {
+        "page": 30,
+        "quote": "J7 L10 21 G7 29 47 -   PB10   I/O FT   PB10   (9) TIM2_CH3"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "22",
+      "name": "PB11",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB11 / I2C2_SDA / USART3_RX",
+      "cite": {
+        "page": 30,
+        "quote": "K7 L11 22 H7 30 48 -   PB11   I/O FT   PB11   (9) TIM2_CH4"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "23",
+      "name": "VSS_1",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 30,
+        "quote": "E7 F12 23 D6 31 49 18   VSS_1   S -   VSS_1   -   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "24",
+      "name": "VDD_1",
+      "role": "power",
+      "type": "power_in",
+      "function": "Digital supply",
+      "cite": {
+        "page": 30,
+        "quote": "F7 G12 24 E6 32 50 19   VDD_1   S -   VDD_1   -   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "25",
+      "name": "PB12",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB12 / SPI2_NSS / I2C2_SMBAl / USART3_CK / TIM1_BKIN",
+      "cite": {
+        "page": 30,
+        "quote": "K8 L12 25 H8 33 51 -   PB12   I/O FT   PB12   (9)   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "26",
+      "name": "PB13",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB13 / SPI2_SCK / USART3_CTS / TIM1_CH1N",
+      "cite": {
+        "page": 30,
+        "quote": "J8 K12 26 G8 34 52 -   PB13   I/O FT   PB13   USART3_CTS(9)/   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "27",
+      "name": "PB14",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB14 / SPI2_MISO / USART3_RTS / TIM1_CH2N",
+      "cite": {
+        "page": 30,
+        "quote": "H8 K11 27 F8 35 53 -   PB14   I/O FT   PB14   USART3_RTS(9)   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "28",
+      "name": "PB15",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB15 / SPI2_MOSI / TIM1_CH3N",
+      "cite": {
+        "page": 30,
+        "quote": "G8 K10 28 F7 36 54 -   PB15   I/O FT   PB15   (9)   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "29",
+      "name": "PA8",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA8 / USART1_CK / TIM1_CH1 / MCO",
+      "cite": {
+        "page": 31,
+        "quote": "D9 D11 29 D7 41 67 20   PA8   I/O FT   PA8   TIM1_CH1(9)/   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "30",
+      "name": "PA9",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA9 / USART1_TX / TIM1_CH2",
+      "cite": {
+        "page": 31,
+        "quote": "C9 D10 30 C7 42 68 21   PA9   I/O FT   PA9   (9)   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "31",
+      "name": "PA10",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA10 / USART1_RX / TIM1_CH3",
+      "cite": {
+        "page": 31,
+        "quote": "D10 C12 31 C6 43 69 22   PA10   I/O FT   PA10   (9)   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "32",
+      "name": "PA11",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA11 / USART1_CTS / CANRX / USBDM / TIM1_CH4",
+      "cite": {
+        "page": 31,
+        "quote": "C10 B12 32 C8 44 70 23   PA11   I/O FT   PA11   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "33",
+      "name": "PA12",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA12 / USART1_RTS / CANTX / USBDP / TIM1_ETR",
+      "cite": {
+        "page": 31,
+        "quote": "B10 A12 33 B8 45 71 24   PA12   I/O FT   PA12   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "34",
+      "name": "PA13",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "JTMS/SWDIO (default), remap PA13",
+      "cite": {
+        "page": 31,
+        "quote": "A10 A11 34 A8 46 72 25   PA13   I/O FT JTMS/SWDIO   -   PA13"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "35",
+      "name": "VSS_2",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 31,
+        "quote": "E6 F11 35 D5 47 74 26   VSS_2   S -   VSS_2   -   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "36",
+      "name": "VDD_2",
+      "role": "power",
+      "type": "power_in",
+      "function": "Digital supply",
+      "cite": {
+        "page": 31,
+        "quote": "F6 G11 36 E5 48 75 27   VDD_2   S -   VDD_2   -   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "37",
+      "name": "PA14",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "JTCK/SWCLK (default), remap PA14",
+      "cite": {
+        "page": 32,
+        "quote": "A9 A10 37 A7 49 76 28   PA14   I/O FT JTCK/SWCLK   -   PA14"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "38",
+      "name": "PA15",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "JTDI (default), remap TIM2_CH1_ETR/PA15/SPI1_NSS",
+      "cite": {
+        "page": 32,
+        "quote": "A8 A9 38 A6 50 77 29   PA15   I/O FT   JTDI   -   ETR/ PA15"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "39",
+      "name": "PB3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "JTDO (default), remap PB3/TRACESWO/TIM2_CH2/SPI1_SCK",
+      "cite": {
+        "page": 32,
+        "quote": "A7 A8 39 A5 55 89 30   PB3   I/O FT   JTDO   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "40",
+      "name": "PB4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "JNTRST (default), remap PB4/TIM3_CH1/SPI1_MISO",
+      "cite": {
+        "page": 32,
+        "quote": "A6 A7 40 A4 56 90 31   PB4   I/O FT JNTRST   -   PB4/"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "41",
+      "name": "PB5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB5 / I2C1_SMBAl, remap TIM3_CH2/SPI1_MOSI",
+      "cite": {
+        "page": 32,
+        "quote": "C5 C5 41 C4 57 91 32   PB5   I/O   PB5   I2C1_SMBAl"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "42",
+      "name": "PB6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB6 / I2C1_SCL / TIM4_CH1, remap USART1_TX",
+      "cite": {
+        "page": 32,
+        "quote": "B5 B5 42 D3 58 92 33   PB6   I/O FT   PB6   (9) USART1_TX"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "43",
+      "name": "PB7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB7 / I2C1_SDA / TIM4_CH2, remap USART1_RX",
+      "cite": {
+        "page": 32,
+        "quote": "A5 B4 43 C3 59 93 34   PB7   I/O FT   PB7   (9) USART1_RX"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "44",
+      "name": "BOOT0",
+      "role": "signal",
+      "type": "input",
+      "function": "Boot mode select",
+      "cite": {
+        "page": 32,
+        "quote": "D5 A4 44 B4 60 94 35   BOOT0   I   BOOT0   -   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "45",
+      "name": "PB8",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB8 / TIM4_CH3, remap I2C1_SCL/CANRX",
+      "cite": {
+        "page": 33,
+        "quote": "B4 A3 45 B3 61 95 -   PB8   I/O FT   PB8   TIM4_CH3"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "46",
+      "name": "PB9",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB9 / TIM4_CH4, remap I2C1_SDA/CANTX",
+      "cite": {
+        "page": 33,
+        "quote": "A4 B3 46 A3 62 96 -   PB9   I/O FT   PB9   TIM4_CH4"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "47",
+      "name": "VSS_3",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 33,
+        "quote": "E5 D3 47 D4 63 99 36   VSS_3   S -   VSS_3   -   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "48",
+      "name": "VDD_3",
+      "role": "power",
+      "type": "power_in",
+      "function": "Digital supply",
+      "cite": {
+        "page": 33,
+        "quote": "F5 C4 48 E4 64 100 1   VDD_3   S -   VDD_3   -   -"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "External main supply voltage VDD-VSS (including VDDA and VDD)",
+      "pins": "VDD, VDDA",
+      "min": -0.3,
+      "max": 4,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 37,
+        "quote": "VDD −VSS   (1)   –0.3   4.0"
+      }
+    },
+    {
+      "parameter": "Input voltage on five volt tolerant pin",
+      "pins": "FT pins",
+      "min": -0.3,
+      "max": null,
+      "unit": "V",
+      "conditions": "min VSS-0.3 V, max VDD+4.0 V",
+      "cite": {
+        "page": 37,
+        "quote": "Input voltage on five volt tolerant pin   VSS −0.3   VDD +4.0"
+      }
+    },
+    {
+      "parameter": "Input voltage on any other pin",
+      "pins": "non-FT pins",
+      "min": -0.3,
+      "max": 4,
+      "unit": "V",
+      "conditions": "min relative to VSS (VSS-0.3)",
+      "cite": {
+        "page": 37,
+        "quote": "Input voltage on any other pin   VSS −0.3   4.0"
+      }
+    },
+    {
+      "parameter": "Variations between different VDD power pins",
+      "pins": "VDD",
+      "min": null,
+      "max": 50,
+      "unit": "mV",
+      "conditions": "",
+      "cite": {
+        "page": 37,
+        "quote": "|ΔVDDx| Variations between different VDD power pins   -   50"
+      }
+    },
+    {
+      "parameter": "Variations between all the different ground pins",
+      "pins": "VSS",
+      "min": null,
+      "max": 50,
+      "unit": "mV",
+      "conditions": "",
+      "cite": {
+        "page": 37,
+        "quote": "|VSSX −VSS|   -   50"
+      }
+    },
+    {
+      "parameter": "Electrostatic discharge voltage (human body model)",
+      "pins": "",
+      "min": null,
+      "max": 2000,
+      "unit": "V",
+      "conditions": "TA = +25 °C, JESD22-A114, class 2",
+      "cite": {
+        "page": 60,
+        "quote": "VESD(HBM)   conforming to   2   2000"
+      }
+    },
+    {
+      "parameter": "Electrostatic discharge voltage (charge device model)",
+      "pins": "",
+      "min": null,
+      "max": 500,
+      "unit": "V",
+      "conditions": "TA = +25 °C, ANSI/ESD STM5.3.1, class II",
+      "cite": {
+        "page": 60,
+        "quote": "VESD(CDM) voltage (charge device   conforming to   II   500"
+      }
+    },
+    {
+      "parameter": "Total current into VDD/VDDA power lines (source)",
+      "pins": "VDD, VDDA",
+      "min": null,
+      "max": 150,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 37,
+        "quote": "I   Total current into V /V power lines (source)(1)   150"
+      }
+    },
+    {
+      "parameter": "Total current out of VSS ground lines (sink)",
+      "pins": "VSS",
+      "min": null,
+      "max": 150,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 37,
+        "quote": "IVSS   Total current out of VSS ground lines (sink)(1)   150"
+      }
+    },
+    {
+      "parameter": "Output current sunk by any I/O and control pin",
+      "pins": "I/O",
+      "min": null,
+      "max": 25,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 37,
+        "quote": "Output current sunk by any I/O and control pin   25"
+      }
+    },
+    {
+      "parameter": "Output current source by any I/Os and control pin",
+      "pins": "I/O",
+      "min": -25,
+      "max": null,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 37,
+        "quote": "Output current source by any I/Os and control pin   −25   mA"
+      }
+    },
+    {
+      "parameter": "Injected current on five volt tolerant pins",
+      "pins": "FT pins",
+      "min": -5,
+      "max": 0,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 37,
+        "quote": "Injected current on five volt tolerant pins(3)   -5/+0"
+      }
+    },
+    {
+      "parameter": "Injected current on any other pin",
+      "pins": "non-FT pins",
+      "min": -5,
+      "max": 5,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 37,
+        "quote": "Injected current on any other pin   ± 5"
+      }
+    },
+    {
+      "parameter": "Total injected current (sum of all I/O and control pins)",
+      "pins": "",
+      "min": -25,
+      "max": 25,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 37,
+        "quote": "Total injected current (sum of all I/O and control pins)(5)   ± 25"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Operating voltage",
+      "pins": "VDD",
+      "min": 2,
+      "max": 3.6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 10,
+        "quote": "Operating voltage   2.0 to 3.6 V"
+      }
+    },
+    {
+      "parameter": "Ambient temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "standard range",
+      "cite": {
+        "page": 10,
+        "quote": "Ambient temperatures: -40 to +85 °C / -40 to +105 °C (see Table 9)"
+      }
+    },
+    {
+      "parameter": "Ambient temperature",
+      "pins": "",
+      "min": -40,
+      "max": 105,
+      "unit": "°C",
+      "conditions": "extended range",
+      "cite": {
+        "page": 10,
+        "quote": "Ambient temperatures: -40 to +85 °C / -40 to +105 °C (see Table 9)"
+      }
+    },
+    {
+      "parameter": "Junction temperature",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 10,
+        "quote": "Junction temperature: -40 to + 125 °C (see Table 9)"
+      }
+    }
+  ],
+  "notes": [
+    "All main power (VDD, VDDA) and ground (VSS, VSSA) pins must always be connected to the external power supply, in the permitted range.",
+    "PC13, PC14, PC15 are supplied through the power switch (3 mA limit): in output mode speed must not exceed 2 MHz with max 30 pF load, and they must not be used as a current source (e.g. to drive an LED).",
+    "LQFP48 pins 5/6 are OSC_IN/OSC_OUT after reset; PD0/PD1 can be remapped onto them by software (only usable at 50 MHz in output mode).",
+    "PB2 doubles as BOOT1; BOOT0 is a dedicated input selecting boot mode.",
+    "PA13/PA14/PA15/PB3/PB4 default to JTAG/SWD functions after reset.",
+    "USB requires both HSE and PLL enabled with USBCLK at 48 MHz.",
+    "Pin table extracted only for the ordered LQFP48 package; other packages (UFQFPN48 has the same numbering as LQFP48, VFQFPN36, LQFP64, TFBGA64, LQFP100, LFBGA100, UFBGA100) are listed in Table 5 but their per-pin entries are not included here.",
+    "Table 8 (thermal) and Table 9 (general operating conditions) contents were not present in the provided text."
+  ],
+  "source": {
+    "sha256": "4741c03c5793745c1709ab48237ea23d204c4fc2ca735ceafa03367f32960917",
+    "pages": 117,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/c611d7c3e0d2dead3086a76e29d0eb76.pdf?productCode=C1121900",
+    "lcsc": "C1121900",
+    "supplierPackage": "LQFP-48(7x7)",
+    "supplierManufacturer": "ST"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 74,
+      "verified": 74,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "packages[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "packages[4]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "packages[5]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "packages[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "packages[7]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "pins[27]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "pins[28]",
+          "page": 31,
+          "status": "exact"
+        },
+        {
+          "at": "pins[29]",
+          "page": 31,
+          "status": "exact"
+        },
+        {
+          "at": "pins[30]",
+          "page": 31,
+          "status": "exact"
+        },
+        {
+          "at": "pins[31]",
+          "page": 31,
+          "status": "exact"
+        },
+        {
+          "at": "pins[32]",
+          "page": 31,
+          "status": "exact"
+        },
+        {
+          "at": "pins[33]",
+          "page": 31,
+          "status": "exact"
+        },
+        {
+          "at": "pins[34]",
+          "page": 31,
+          "status": "exact"
+        },
+        {
+          "at": "pins[35]",
+          "page": 31,
+          "status": "exact"
+        },
+        {
+          "at": "pins[36]",
+          "page": 32,
+          "status": "exact"
+        },
+        {
+          "at": "pins[37]",
+          "page": 32,
+          "status": "exact"
+        },
+        {
+          "at": "pins[38]",
+          "page": 32,
+          "status": "exact"
+        },
+        {
+          "at": "pins[39]",
+          "page": 32,
+          "status": "exact"
+        },
+        {
+          "at": "pins[40]",
+          "page": 32,
+          "status": "exact"
+        },
+        {
+          "at": "pins[41]",
+          "page": 32,
+          "status": "exact"
+        },
+        {
+          "at": "pins[42]",
+          "page": 32,
+          "status": "exact"
+        },
+        {
+          "at": "pins[43]",
+          "page": 32,
+          "status": "exact"
+        },
+        {
+          "at": "pins[44]",
+          "page": 33,
+          "status": "exact"
+        },
+        {
+          "at": "pins[45]",
+          "page": 33,
+          "status": "exact"
+        },
+        {
+          "at": "pins[46]",
+          "page": 33,
+          "status": "exact"
+        },
+        {
+          "at": "pins[47]",
+          "page": 33,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 37,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 37,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 37,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 37,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 37,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 60,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 60,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 37,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 37,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 37,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[10]",
+          "page": 37,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[11]",
+          "page": 37,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[12]",
+          "page": 37,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[13]",
+          "page": 37,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 10,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 10,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 10,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 10,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T19:58:02.258Z"
+}

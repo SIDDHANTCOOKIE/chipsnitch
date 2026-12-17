@@ -1,0 +1,369 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "GN Semiconductor (Shanghai) Co., Ltd.",
+  "mpn": "GN1117-3.3",
+  "description": "1A low-dropout positive linear regulator, fixed 3.3V output (GN1117 family, also ADJ/1.2/1.5/1.8/2.5/2.85/5V), in SOT223, TO252 and SOT89-3L packages.",
+  "packages": [
+    {
+      "name": "SOT223",
+      "pin_count": 3,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "SOT223   TO252   SOT89-3L"
+      }
+    },
+    {
+      "name": "TO252",
+      "pin_count": 3,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "SOT223   TO252   SOT89-3L"
+      }
+    },
+    {
+      "name": "SOT89-3L",
+      "pin_count": 3,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "SOT223   TO252   SOT89-3L"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOT223",
+      "number": "1",
+      "name": "ADJ/GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Adjust pin (ADJ version) / ground (fixed versions such as 3.3V)",
+      "cite": {
+        "page": 2,
+        "quote": "1   ADJ/GND   可调端/地"
+      }
+    },
+    {
+      "package": "SOT223",
+      "number": "2",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulator output",
+      "cite": {
+        "page": 2,
+        "quote": "2   VOUT   输出端"
+      }
+    },
+    {
+      "package": "SOT223",
+      "number": "3",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Regulator input",
+      "cite": {
+        "page": 2,
+        "quote": "3   VIN   输入端"
+      }
+    },
+    {
+      "package": "TO252",
+      "number": "1",
+      "name": "ADJ/GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Adjust pin (ADJ version) / ground (fixed versions such as 3.3V)",
+      "cite": {
+        "page": 2,
+        "quote": "1   ADJ/GND   可调端/地"
+      }
+    },
+    {
+      "package": "TO252",
+      "number": "2",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulator output",
+      "cite": {
+        "page": 2,
+        "quote": "2   VOUT   输出端"
+      }
+    },
+    {
+      "package": "TO252",
+      "number": "3",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Regulator input",
+      "cite": {
+        "page": 2,
+        "quote": "3   VIN   输入端"
+      }
+    },
+    {
+      "package": "SOT89-3L",
+      "number": "1",
+      "name": "ADJ/GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Adjust pin (ADJ version) / ground (fixed versions such as 3.3V)",
+      "cite": {
+        "page": 2,
+        "quote": "1   ADJ/GND   可调端/地"
+      }
+    },
+    {
+      "package": "SOT89-3L",
+      "number": "2",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulator output",
+      "cite": {
+        "page": 2,
+        "quote": "2   VOUT   输出端"
+      }
+    },
+    {
+      "package": "SOT89-3L",
+      "number": "3",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Regulator input",
+      "cite": {
+        "page": 2,
+        "quote": "3   VIN   输入端"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VIN",
+      "min": null,
+      "max": 18,
+      "unit": "V",
+      "conditions": "Tamb=25℃",
+      "cite": {
+        "page": 2,
+        "quote": "电源电压   VIN   —   —   18   V"
+      }
+    },
+    {
+      "parameter": "Operating ambient temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "℃",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "工作环境温度   Tamb   —   -40   85   ℃"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "℃",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "贮存温度   Tstg   —   -65   150   ℃"
+      }
+    },
+    {
+      "parameter": "Maximum junction temperature",
+      "pins": "",
+      "min": null,
+      "max": 150,
+      "unit": "℃",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "最大结温   TJ   —   —   150   ℃"
+      }
+    },
+    {
+      "parameter": "Soldering temperature",
+      "pins": "",
+      "min": null,
+      "max": 260,
+      "unit": "℃",
+      "conditions": "10 s",
+      "cite": {
+        "page": 2,
+        "quote": "焊接温度   TL   10 秒   260   ℃"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Input voltage",
+      "pins": "VIN",
+      "min": 2.75,
+      "max": 15,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "输入电压   VIN   2.75   —   15   V"
+      }
+    },
+    {
+      "parameter": "Output current",
+      "pins": "VOUT",
+      "min": 10,
+      "max": 1000,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "输出电流   IOUT   10   —   1000   mA"
+      }
+    }
+  ],
+  "notes": [
+    "Pin 1 is ADJ on the adjustable version and GND on fixed-output versions (e.g. GN1117-3.3).",
+    "Minimum output current is 10 mA in the recommended operating conditions; keep a minimum load.",
+    "Dropout voltage is 1.45 V typ / 1.65 V max at IOUT=1A, so VIN must be at least about 4.95 V for a 3.3 V output at full load.",
+    "Thermal resistance θJA: SOT223 53 ℃/W, TO252 28 ℃/W, SOT89-3L 54.7 ℃/W; PD=(TJ-TA)/θJA with TJ(max)=150℃.",
+    "The datasheet does not say which pin the SOT223/TO252 tab connects to."
+  ],
+  "source": {
+    "sha256": "a64e2f48925570a95632db21fe154f66645a45c00b1599e6c70caaf034be14be",
+    "pages": 10,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/c394ad620967c67c9295aff387fa2712.pdf?productCode=C7502470",
+    "lcsc": "C7502470",
+    "supplierPackage": "SOT-223-3L",
+    "supplierManufacturer": "GN Semic"
+  },
+  "verification": {
+    "confidence": 0.94,
+    "citations": {
+      "total": 19,
+      "verified": 19,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 2,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "package-count",
+        "message": "package \"TO252\" reads as 252 pins but is declared with 3"
+      },
+      {
+        "severity": "warning",
+        "code": "package-count",
+        "message": "package \"SOT89-3L\" reads as 89 pins but is declared with 3"
+      }
+    ]
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T19:52:19.728Z"
+}

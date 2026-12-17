@@ -1,0 +1,905 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Texas Instruments",
+  "mpn": "LM358DR",
+  "description": "Dual independent high-gain, frequency-compensated operational amplifier for single (3 V to 32 V) or split supply operation (LMx58/LM2904 family).",
+  "packages": [
+    {
+      "name": "SOIC (8) D package",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "8-Pin SOIC, VSSOP, PDIP, SO, TSSOP and CDIP"
+      }
+    },
+    {
+      "name": "LCCC (20) FK package",
+      "pin_count": 20,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "20-Pin LCCC"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOIC (8) D package",
+      "number": "1",
+      "name": "1OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Amplifier 1 output",
+      "cite": {
+        "page": 3,
+        "quote": "1OUT   2   1   O   Output"
+      }
+    },
+    {
+      "package": "SOIC (8) D package",
+      "number": "2",
+      "name": "1IN-",
+      "role": "signal",
+      "type": "input",
+      "function": "Amplifier 1 negative input",
+      "cite": {
+        "page": 3,
+        "quote": "1IN–   5   2   I   Negative input"
+      }
+    },
+    {
+      "package": "SOIC (8) D package",
+      "number": "3",
+      "name": "1IN+",
+      "role": "signal",
+      "type": "input",
+      "function": "Amplifier 1 positive input",
+      "cite": {
+        "page": 3,
+        "quote": "1IN+   7   3   I   Positive input"
+      }
+    },
+    {
+      "package": "SOIC (8) D package",
+      "number": "4",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground (or VCC- in split supply)",
+      "cite": {
+        "page": 3,
+        "quote": "GND   10   4   —   Ground"
+      }
+    },
+    {
+      "package": "SOIC (8) D package",
+      "number": "5",
+      "name": "2IN+",
+      "role": "signal",
+      "type": "input",
+      "function": "Amplifier 2 positive input",
+      "cite": {
+        "page": 3,
+        "quote": "2IN+   12   5   I   Positive input"
+      }
+    },
+    {
+      "package": "SOIC (8) D package",
+      "number": "6",
+      "name": "2IN-",
+      "role": "signal",
+      "type": "input",
+      "function": "Amplifier 2 negative input",
+      "cite": {
+        "page": 3,
+        "quote": "2IN–   15   6   I   Negative input"
+      }
+    },
+    {
+      "package": "SOIC (8) D package",
+      "number": "7",
+      "name": "2OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Amplifier 2 output",
+      "cite": {
+        "page": 3,
+        "quote": "2OUT   17   7   O   Output"
+      }
+    },
+    {
+      "package": "SOIC (8) D package",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power supply",
+      "cite": {
+        "page": 3,
+        "quote": "VCC   —   8   —   Power supply"
+      }
+    },
+    {
+      "package": "LCCC (20) FK package",
+      "number": "1",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection; do not connect",
+      "cite": {
+        "page": 3,
+        "quote": "NC   —   —   Do not connect"
+      }
+    },
+    {
+      "package": "LCCC (20) FK package",
+      "number": "2",
+      "name": "1OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Amplifier 1 output",
+      "cite": {
+        "page": 3,
+        "quote": "1OUT   2   1   O   Output"
+      }
+    },
+    {
+      "package": "LCCC (20) FK package",
+      "number": "3",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection; do not connect",
+      "cite": {
+        "page": 3,
+        "quote": "NC   —   —   Do not connect"
+      }
+    },
+    {
+      "package": "LCCC (20) FK package",
+      "number": "4",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection; do not connect",
+      "cite": {
+        "page": 3,
+        "quote": "NC   —   —   Do not connect"
+      }
+    },
+    {
+      "package": "LCCC (20) FK package",
+      "number": "5",
+      "name": "1IN-",
+      "role": "signal",
+      "type": "input",
+      "function": "Amplifier 1 negative input",
+      "cite": {
+        "page": 3,
+        "quote": "1IN–   5   2   I   Negative input"
+      }
+    },
+    {
+      "package": "LCCC (20) FK package",
+      "number": "6",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection; do not connect",
+      "cite": {
+        "page": 3,
+        "quote": "NC   —   —   Do not connect"
+      }
+    },
+    {
+      "package": "LCCC (20) FK package",
+      "number": "7",
+      "name": "1IN+",
+      "role": "signal",
+      "type": "input",
+      "function": "Amplifier 1 positive input",
+      "cite": {
+        "page": 3,
+        "quote": "1IN+   7   3   I   Positive input"
+      }
+    },
+    {
+      "package": "LCCC (20) FK package",
+      "number": "8",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection; do not connect",
+      "cite": {
+        "page": 3,
+        "quote": "NC   —   —   Do not connect"
+      }
+    },
+    {
+      "package": "LCCC (20) FK package",
+      "number": "9",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection; do not connect",
+      "cite": {
+        "page": 3,
+        "quote": "NC   —   —   Do not connect"
+      }
+    },
+    {
+      "package": "LCCC (20) FK package",
+      "number": "10",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "GND   10   4   —   Ground"
+      }
+    },
+    {
+      "package": "LCCC (20) FK package",
+      "number": "11",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection; do not connect",
+      "cite": {
+        "page": 3,
+        "quote": "NC   —   —   Do not connect"
+      }
+    },
+    {
+      "package": "LCCC (20) FK package",
+      "number": "12",
+      "name": "2IN+",
+      "role": "signal",
+      "type": "input",
+      "function": "Amplifier 2 positive input",
+      "cite": {
+        "page": 3,
+        "quote": "2IN+   12   5   I   Positive input"
+      }
+    },
+    {
+      "package": "LCCC (20) FK package",
+      "number": "13",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection; do not connect",
+      "cite": {
+        "page": 3,
+        "quote": "NC   —   —   Do not connect"
+      }
+    },
+    {
+      "package": "LCCC (20) FK package",
+      "number": "14",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection; do not connect",
+      "cite": {
+        "page": 3,
+        "quote": "NC   —   —   Do not connect"
+      }
+    },
+    {
+      "package": "LCCC (20) FK package",
+      "number": "15",
+      "name": "2IN-",
+      "role": "signal",
+      "type": "input",
+      "function": "Amplifier 2 negative input",
+      "cite": {
+        "page": 3,
+        "quote": "2IN–   15   6   I   Negative input"
+      }
+    },
+    {
+      "package": "LCCC (20) FK package",
+      "number": "16",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection; do not connect",
+      "cite": {
+        "page": 3,
+        "quote": "NC   —   —   Do not connect"
+      }
+    },
+    {
+      "package": "LCCC (20) FK package",
+      "number": "17",
+      "name": "2OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Amplifier 2 output",
+      "cite": {
+        "page": 3,
+        "quote": "2OUT   17   7   O   Output"
+      }
+    },
+    {
+      "package": "LCCC (20) FK package",
+      "number": "18",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection; do not connect",
+      "cite": {
+        "page": 3,
+        "quote": "NC   —   —   Do not connect"
+      }
+    },
+    {
+      "package": "LCCC (20) FK package",
+      "number": "19",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection; do not connect",
+      "cite": {
+        "page": 3,
+        "quote": "NC   —   —   Do not connect"
+      }
+    },
+    {
+      "package": "LCCC (20) FK package",
+      "number": "20",
+      "name": "VCC+",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power supply",
+      "cite": {
+        "page": 3,
+        "quote": "VCC+   20   —   —   Power supply"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": -0.3,
+      "max": 32,
+      "unit": "V",
+      "conditions": "LMx58, LMx58x, LM2904V; single supply (±16 V dual)",
+      "cite": {
+        "page": 4,
+        "quote": "V   Supply voltage(2)   –0.3   ±16 or 32   –0.3   ±13 or 26 V"
+      }
+    },
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": -0.3,
+      "max": 26,
+      "unit": "V",
+      "conditions": "LM2904; single supply (±13 V dual)",
+      "cite": {
+        "page": 4,
+        "quote": "V   Supply voltage(2)   –0.3   ±16 or 32   –0.3   ±13 or 26 V"
+      }
+    },
+    {
+      "parameter": "Differential input voltage",
+      "pins": "IN+, IN-",
+      "min": -32,
+      "max": 32,
+      "unit": "V",
+      "conditions": "LMx58, LMx58x, LM2904V",
+      "cite": {
+        "page": 4,
+        "quote": "V   Differential input voltage(3)   –32   32   –26   26   V"
+      }
+    },
+    {
+      "parameter": "Differential input voltage",
+      "pins": "IN+, IN-",
+      "min": -26,
+      "max": 26,
+      "unit": "V",
+      "conditions": "LM2904",
+      "cite": {
+        "page": 4,
+        "quote": "V   Differential input voltage(3)   –32   32   –26   26   V"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "IN+, IN-",
+      "min": -0.3,
+      "max": 32,
+      "unit": "V",
+      "conditions": "either input; LMx58, LMx58x, LM2904V",
+      "cite": {
+        "page": 4,
+        "quote": "VI   Input voltage   –0.3   32   –0.3   26   V"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "IN+, IN-",
+      "min": -0.3,
+      "max": 26,
+      "unit": "V",
+      "conditions": "either input; LM2904",
+      "cite": {
+        "page": 4,
+        "quote": "VI   Input voltage   –0.3   32   –0.3   26   V"
+      }
+    },
+    {
+      "parameter": "Operating free air temperature",
+      "pins": "",
+      "min": 0,
+      "max": 70,
+      "unit": "°C",
+      "conditions": "LM358, LM358A",
+      "cite": {
+        "page": 4,
+        "quote": "LM358, LM358A   0   70"
+      }
+    },
+    {
+      "parameter": "Operating free air temperature",
+      "pins": "",
+      "min": -55,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "LM158, LM158A",
+      "cite": {
+        "page": 4,
+        "quote": "LM158, LM158A   –55   125"
+      }
+    },
+    {
+      "parameter": "Operating free air temperature",
+      "pins": "",
+      "min": -25,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "LM258, LM258A",
+      "cite": {
+        "page": 4,
+        "quote": "LM258, LM258A   –25   85"
+      }
+    },
+    {
+      "parameter": "Operating free air temperature",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "LM2904",
+      "cite": {
+        "page": 4,
+        "quote": "LM2904   –40   125   –40   125"
+      }
+    },
+    {
+      "parameter": "Operating virtual junction temperature",
+      "pins": "",
+      "min": null,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "TJ   Operating virtual junction temperature   150   150   °C"
+      }
+    },
+    {
+      "parameter": "Case temperature for 60 seconds",
+      "pins": "",
+      "min": null,
+      "max": 260,
+      "unit": "°C",
+      "conditions": "FK package",
+      "cite": {
+        "page": 4,
+        "quote": "FK package   260   °C"
+      }
+    },
+    {
+      "parameter": "Lead temperature 1.6 mm from case for 60 seconds",
+      "pins": "",
+      "min": null,
+      "max": 300,
+      "unit": "°C",
+      "conditions": "JG package",
+      "cite": {
+        "page": 4,
+        "quote": "JG package   300   300   °C"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Tstg   Storage temperature   –65   150   –65   150   °C"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": 3,
+      "max": 30,
+      "unit": "V",
+      "conditions": "LMx58, LMx58x, LM2904V",
+      "cite": {
+        "page": 4,
+        "quote": "VCC   Supply voltage   3   30   3   26 V"
+      }
+    },
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": 3,
+      "max": 26,
+      "unit": "V",
+      "conditions": "LM2904",
+      "cite": {
+        "page": 4,
+        "quote": "VCC   Supply voltage   3   30   3   26 V"
+      }
+    },
+    {
+      "parameter": "Common-mode voltage",
+      "pins": "IN+, IN-",
+      "min": 0,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VCC – 2 V",
+      "cite": {
+        "page": 4,
+        "quote": "VCM   Common-mode voltage   0   VCC – 2   0 VCC – 2 V"
+      }
+    },
+    {
+      "parameter": "Operating free air temperature",
+      "pins": "",
+      "min": 0,
+      "max": 70,
+      "unit": "°C",
+      "conditions": "LM358",
+      "cite": {
+        "page": 4,
+        "quote": "LM358   0   70"
+      }
+    },
+    {
+      "parameter": "Operating free air temperature",
+      "pins": "",
+      "min": -55,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "LM158",
+      "cite": {
+        "page": 4,
+        "quote": "LM158   –55   125"
+      }
+    },
+    {
+      "parameter": "Operating free air temperature",
+      "pins": "",
+      "min": -25,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "LM258",
+      "cite": {
+        "page": 4,
+        "quote": "LM258   –25   85"
+      }
+    },
+    {
+      "parameter": "Operating free air temperature",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "LM2904",
+      "cite": {
+        "page": 4,
+        "quote": "LM2904   –40   125   –40   125"
+      }
+    }
+  ],
+  "notes": [
+    "Short circuits from outputs to VCC can cause excessive heating and eventual destruction.",
+    "Supply voltages above 32 V single supply (26 V for LM2904) or outside ±16 V dual supply (±13 V for LM2904) can permanently damage the device.",
+    "Place 0.1-µF low-ESR ceramic bypass capacitors close to the power-supply pins, between each supply pin and ground.",
+    "Input common-mode range is 0 to VCC – 2 V over full temperature range; VCC should be at least 1.5 V above the input common-mode voltage.",
+    "NC pins (LCCC package) have no internal connection; do not connect."
+  ],
+  "source": {
+    "sha256": "2d8f454c0c84cb116902af3400ad430b53a72b28bc0c582ac1792b67598bffc9",
+    "pages": 41,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/15e76e5a54e249468598e3cd1deb82d5.pdf?productCode=C5423",
+    "lcsc": "C5423",
+    "supplierPackage": "SOIC-8",
+    "supplierManufacturer": "TI"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 51,
+      "verified": 51,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[27]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[10]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[11]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[12]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[13]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[4]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[5]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[6]",
+          "page": 4,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T18:09:59.752Z"
+}

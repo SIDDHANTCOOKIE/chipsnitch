@@ -1,0 +1,1183 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Microchip Technology Inc.",
+  "mpn": "MCP6002T-I/SN",
+  "description": "MCP6001/1R/1U/2/4 family of 1 MHz, low-power (100 µA typ) rail-to-rail input/output CMOS op amps for 1.8V to 6.0V supplies; the MCP6002 is the dual version.",
+  "packages": [
+    {
+      "name": "MCP6001 5-Lead SC70, SOT-23",
+      "pin_count": 5,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "5-Lead SC70, SOT-23"
+      }
+    },
+    {
+      "name": "MCP6001R 5-Lead SOT-23",
+      "pin_count": 5,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "MCP6001   MCP6001R"
+      }
+    },
+    {
+      "name": "MCP6001U 5-Lead SOT-23",
+      "pin_count": 5,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "MCP6002   MCP6001U"
+      }
+    },
+    {
+      "name": "MCP6002 8-Lead PDIP, SOIC, MSOP",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "8-Lead PDIP, SOIC, MSOP"
+      }
+    },
+    {
+      "name": "MCP6002 8-Lead 2x3 DFN",
+      "pin_count": 8,
+      "exposed_pad": true,
+      "cite": {
+        "page": 1,
+        "quote": "8-Lead 2x3 DFN*"
+      }
+    },
+    {
+      "name": "MCP6004 14-Lead PDIP, SOIC, TSSOP",
+      "pin_count": 14,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "14-Lead PDIP, SOIC, TSSOP"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "MCP6001 5-Lead SC70, SOT-23",
+      "number": "1",
+      "name": "VOUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Analog output",
+      "cite": {
+        "page": 11,
+        "quote": "VOUT, VOUTA Analog Output (Op Amp A)"
+      }
+    },
+    {
+      "package": "MCP6001 5-Lead SC70, SOT-23",
+      "number": "2",
+      "name": "VSS",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Negative power supply",
+      "cite": {
+        "page": 11,
+        "quote": "Negative Power Supply"
+      }
+    },
+    {
+      "package": "MCP6001 5-Lead SC70, SOT-23",
+      "number": "3",
+      "name": "VIN+",
+      "role": "signal",
+      "type": "input",
+      "function": "Noninverting input",
+      "cite": {
+        "page": 11,
+        "quote": "VIN+, VINA+ Noninverting Input (Op Amp A)"
+      }
+    },
+    {
+      "package": "MCP6001 5-Lead SC70, SOT-23",
+      "number": "4",
+      "name": "VIN-",
+      "role": "signal",
+      "type": "input",
+      "function": "Inverting input",
+      "cite": {
+        "page": 11,
+        "quote": "VIN-, VINA- Inverting Input (Op Amp A)"
+      }
+    },
+    {
+      "package": "MCP6001 5-Lead SC70, SOT-23",
+      "number": "5",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Positive power supply",
+      "cite": {
+        "page": 11,
+        "quote": "Positive Power Supply"
+      }
+    },
+    {
+      "package": "MCP6001R 5-Lead SOT-23",
+      "number": "1",
+      "name": "VOUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Analog output",
+      "cite": {
+        "page": 11,
+        "quote": "VOUT, VOUTA Analog Output (Op Amp A)"
+      }
+    },
+    {
+      "package": "MCP6001R 5-Lead SOT-23",
+      "number": "2",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Positive power supply",
+      "cite": {
+        "page": 11,
+        "quote": "Positive Power Supply"
+      }
+    },
+    {
+      "package": "MCP6001R 5-Lead SOT-23",
+      "number": "3",
+      "name": "VIN+",
+      "role": "signal",
+      "type": "input",
+      "function": "Noninverting input",
+      "cite": {
+        "page": 11,
+        "quote": "VIN+, VINA+ Noninverting Input (Op Amp A)"
+      }
+    },
+    {
+      "package": "MCP6001R 5-Lead SOT-23",
+      "number": "4",
+      "name": "VIN-",
+      "role": "signal",
+      "type": "input",
+      "function": "Inverting input",
+      "cite": {
+        "page": 11,
+        "quote": "VIN-, VINA- Inverting Input (Op Amp A)"
+      }
+    },
+    {
+      "package": "MCP6001R 5-Lead SOT-23",
+      "number": "5",
+      "name": "VSS",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Negative power supply",
+      "cite": {
+        "page": 11,
+        "quote": "Negative Power Supply"
+      }
+    },
+    {
+      "package": "MCP6001U 5-Lead SOT-23",
+      "number": "1",
+      "name": "VIN+",
+      "role": "signal",
+      "type": "input",
+      "function": "Noninverting input",
+      "cite": {
+        "page": 11,
+        "quote": "VIN+, VINA+ Noninverting Input (Op Amp A)"
+      }
+    },
+    {
+      "package": "MCP6001U 5-Lead SOT-23",
+      "number": "2",
+      "name": "VSS",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Negative power supply",
+      "cite": {
+        "page": 11,
+        "quote": "Negative Power Supply"
+      }
+    },
+    {
+      "package": "MCP6001U 5-Lead SOT-23",
+      "number": "3",
+      "name": "VIN-",
+      "role": "signal",
+      "type": "input",
+      "function": "Inverting input",
+      "cite": {
+        "page": 11,
+        "quote": "VIN-, VINA- Inverting Input (Op Amp A)"
+      }
+    },
+    {
+      "package": "MCP6001U 5-Lead SOT-23",
+      "number": "4",
+      "name": "VOUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Analog output",
+      "cite": {
+        "page": 11,
+        "quote": "VOUT, VOUTA Analog Output (Op Amp A)"
+      }
+    },
+    {
+      "package": "MCP6001U 5-Lead SOT-23",
+      "number": "5",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Positive power supply",
+      "cite": {
+        "page": 11,
+        "quote": "Positive Power Supply"
+      }
+    },
+    {
+      "package": "MCP6002 8-Lead PDIP, SOIC, MSOP",
+      "number": "1",
+      "name": "VOUTA",
+      "role": "signal",
+      "type": "output",
+      "function": "Analog output (op amp A)",
+      "cite": {
+        "page": 11,
+        "quote": "VOUT, VOUTA Analog Output (Op Amp A)"
+      }
+    },
+    {
+      "package": "MCP6002 8-Lead PDIP, SOIC, MSOP",
+      "number": "2",
+      "name": "VINA-",
+      "role": "signal",
+      "type": "input",
+      "function": "Inverting input (op amp A)",
+      "cite": {
+        "page": 11,
+        "quote": "VIN-, VINA- Inverting Input (Op Amp A)"
+      }
+    },
+    {
+      "package": "MCP6002 8-Lead PDIP, SOIC, MSOP",
+      "number": "3",
+      "name": "VINA+",
+      "role": "signal",
+      "type": "input",
+      "function": "Noninverting input (op amp A)",
+      "cite": {
+        "page": 11,
+        "quote": "VIN+, VINA+ Noninverting Input (Op Amp A)"
+      }
+    },
+    {
+      "package": "MCP6002 8-Lead PDIP, SOIC, MSOP",
+      "number": "4",
+      "name": "VSS",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Negative power supply",
+      "cite": {
+        "page": 11,
+        "quote": "Negative Power Supply"
+      }
+    },
+    {
+      "package": "MCP6002 8-Lead PDIP, SOIC, MSOP",
+      "number": "5",
+      "name": "VINB+",
+      "role": "signal",
+      "type": "input",
+      "function": "Noninverting input (op amp B)",
+      "cite": {
+        "page": 11,
+        "quote": "Noninverting Input (Op Amp B)"
+      }
+    },
+    {
+      "package": "MCP6002 8-Lead PDIP, SOIC, MSOP",
+      "number": "6",
+      "name": "VINB-",
+      "role": "signal",
+      "type": "input",
+      "function": "Inverting input (op amp B)",
+      "cite": {
+        "page": 11,
+        "quote": "Inverting Input (Op Amp B)"
+      }
+    },
+    {
+      "package": "MCP6002 8-Lead PDIP, SOIC, MSOP",
+      "number": "7",
+      "name": "VOUTB",
+      "role": "signal",
+      "type": "output",
+      "function": "Analog output (op amp B)",
+      "cite": {
+        "page": 11,
+        "quote": "VOUTB Analog Output (Op Amp B)"
+      }
+    },
+    {
+      "package": "MCP6002 8-Lead PDIP, SOIC, MSOP",
+      "number": "8",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Positive power supply",
+      "cite": {
+        "page": 11,
+        "quote": "Positive Power Supply"
+      }
+    },
+    {
+      "package": "MCP6002 8-Lead 2x3 DFN",
+      "number": "1",
+      "name": "VOUTA",
+      "role": "signal",
+      "type": "output",
+      "function": "Analog output (op amp A)",
+      "cite": {
+        "page": 11,
+        "quote": "VOUT, VOUTA Analog Output (Op Amp A)"
+      }
+    },
+    {
+      "package": "MCP6002 8-Lead 2x3 DFN",
+      "number": "2",
+      "name": "VINA-",
+      "role": "signal",
+      "type": "input",
+      "function": "Inverting input (op amp A)",
+      "cite": {
+        "page": 11,
+        "quote": "VIN-, VINA- Inverting Input (Op Amp A)"
+      }
+    },
+    {
+      "package": "MCP6002 8-Lead 2x3 DFN",
+      "number": "3",
+      "name": "VINA+",
+      "role": "signal",
+      "type": "input",
+      "function": "Noninverting input (op amp A)",
+      "cite": {
+        "page": 11,
+        "quote": "VIN+, VINA+ Noninverting Input (Op Amp A)"
+      }
+    },
+    {
+      "package": "MCP6002 8-Lead 2x3 DFN",
+      "number": "4",
+      "name": "VSS",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Negative power supply",
+      "cite": {
+        "page": 11,
+        "quote": "Negative Power Supply"
+      }
+    },
+    {
+      "package": "MCP6002 8-Lead 2x3 DFN",
+      "number": "5",
+      "name": "VINB+",
+      "role": "signal",
+      "type": "input",
+      "function": "Noninverting input (op amp B)",
+      "cite": {
+        "page": 11,
+        "quote": "Noninverting Input (Op Amp B)"
+      }
+    },
+    {
+      "package": "MCP6002 8-Lead 2x3 DFN",
+      "number": "6",
+      "name": "VINB-",
+      "role": "signal",
+      "type": "input",
+      "function": "Inverting input (op amp B)",
+      "cite": {
+        "page": 11,
+        "quote": "Inverting Input (Op Amp B)"
+      }
+    },
+    {
+      "package": "MCP6002 8-Lead 2x3 DFN",
+      "number": "7",
+      "name": "VOUTB",
+      "role": "signal",
+      "type": "output",
+      "function": "Analog output (op amp B)",
+      "cite": {
+        "page": 11,
+        "quote": "VOUTB Analog Output (Op Amp B)"
+      }
+    },
+    {
+      "package": "MCP6002 8-Lead 2x3 DFN",
+      "number": "8",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Positive power supply",
+      "cite": {
+        "page": 11,
+        "quote": "Positive Power Supply"
+      }
+    },
+    {
+      "package": "MCP6002 8-Lead 2x3 DFN",
+      "number": "EP",
+      "name": "EP",
+      "role": "gnd",
+      "type": "passive",
+      "function": "Exposed thermal pad; must be connected to VSS",
+      "cite": {
+        "page": 11,
+        "quote": "Exposed Thermal Pad (EP);"
+      }
+    },
+    {
+      "package": "MCP6004 14-Lead PDIP, SOIC, TSSOP",
+      "number": "1",
+      "name": "VOUTA",
+      "role": "signal",
+      "type": "output",
+      "function": "Analog output (op amp A)",
+      "cite": {
+        "page": 11,
+        "quote": "VOUT, VOUTA Analog Output (Op Amp A)"
+      }
+    },
+    {
+      "package": "MCP6004 14-Lead PDIP, SOIC, TSSOP",
+      "number": "2",
+      "name": "VINA-",
+      "role": "signal",
+      "type": "input",
+      "function": "Inverting input (op amp A)",
+      "cite": {
+        "page": 11,
+        "quote": "VIN-, VINA- Inverting Input (Op Amp A)"
+      }
+    },
+    {
+      "package": "MCP6004 14-Lead PDIP, SOIC, TSSOP",
+      "number": "3",
+      "name": "VINA+",
+      "role": "signal",
+      "type": "input",
+      "function": "Noninverting input (op amp A)",
+      "cite": {
+        "page": 11,
+        "quote": "VIN+, VINA+ Noninverting Input (Op Amp A)"
+      }
+    },
+    {
+      "package": "MCP6004 14-Lead PDIP, SOIC, TSSOP",
+      "number": "4",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Positive power supply",
+      "cite": {
+        "page": 11,
+        "quote": "Positive Power Supply"
+      }
+    },
+    {
+      "package": "MCP6004 14-Lead PDIP, SOIC, TSSOP",
+      "number": "5",
+      "name": "VINB+",
+      "role": "signal",
+      "type": "input",
+      "function": "Noninverting input (op amp B)",
+      "cite": {
+        "page": 11,
+        "quote": "Noninverting Input (Op Amp B)"
+      }
+    },
+    {
+      "package": "MCP6004 14-Lead PDIP, SOIC, TSSOP",
+      "number": "6",
+      "name": "VINB-",
+      "role": "signal",
+      "type": "input",
+      "function": "Inverting input (op amp B)",
+      "cite": {
+        "page": 11,
+        "quote": "Inverting Input (Op Amp B)"
+      }
+    },
+    {
+      "package": "MCP6004 14-Lead PDIP, SOIC, TSSOP",
+      "number": "7",
+      "name": "VOUTB",
+      "role": "signal",
+      "type": "output",
+      "function": "Analog output (op amp B)",
+      "cite": {
+        "page": 11,
+        "quote": "VOUTB Analog Output (Op Amp B)"
+      }
+    },
+    {
+      "package": "MCP6004 14-Lead PDIP, SOIC, TSSOP",
+      "number": "8",
+      "name": "VOUTC",
+      "role": "signal",
+      "type": "output",
+      "function": "Analog output (op amp C)",
+      "cite": {
+        "page": 11,
+        "quote": "VOUTC Analog Output (Op Amp C)"
+      }
+    },
+    {
+      "package": "MCP6004 14-Lead PDIP, SOIC, TSSOP",
+      "number": "9",
+      "name": "VINC-",
+      "role": "signal",
+      "type": "input",
+      "function": "Inverting input (op amp C)",
+      "cite": {
+        "page": 11,
+        "quote": "Inverting Input (Op Amp C)"
+      }
+    },
+    {
+      "package": "MCP6004 14-Lead PDIP, SOIC, TSSOP",
+      "number": "10",
+      "name": "VINC+",
+      "role": "signal",
+      "type": "input",
+      "function": "Noninverting input (op amp C)",
+      "cite": {
+        "page": 11,
+        "quote": "Noninverting Input (Op Amp C)"
+      }
+    },
+    {
+      "package": "MCP6004 14-Lead PDIP, SOIC, TSSOP",
+      "number": "11",
+      "name": "VSS",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Negative power supply",
+      "cite": {
+        "page": 11,
+        "quote": "Negative Power Supply"
+      }
+    },
+    {
+      "package": "MCP6004 14-Lead PDIP, SOIC, TSSOP",
+      "number": "12",
+      "name": "VIND+",
+      "role": "signal",
+      "type": "input",
+      "function": "Noninverting input (op amp D)",
+      "cite": {
+        "page": 11,
+        "quote": "Noninverting Input (Op Amp D)"
+      }
+    },
+    {
+      "package": "MCP6004 14-Lead PDIP, SOIC, TSSOP",
+      "number": "13",
+      "name": "VIND-",
+      "role": "signal",
+      "type": "input",
+      "function": "Inverting input (op amp D)",
+      "cite": {
+        "page": 11,
+        "quote": "Inverting Input (Op Amp D)"
+      }
+    },
+    {
+      "package": "MCP6004 14-Lead PDIP, SOIC, TSSOP",
+      "number": "14",
+      "name": "VOUTD",
+      "role": "signal",
+      "type": "output",
+      "function": "Analog output (op amp D)",
+      "cite": {
+        "page": 11,
+        "quote": "VOUTD Analog Output (Op Amp D)"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage VDD – VSS",
+      "pins": "VDD, VSS",
+      "min": null,
+      "max": 7,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "......7.0V"
+      }
+    },
+    {
+      "parameter": "Current at analog input pins",
+      "pins": "VIN+, VIN-",
+      "min": -2,
+      "max": 2,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Current at Analog Input Pins (VIN+, VIN-)"
+      }
+    },
+    {
+      "parameter": "Analog input voltage",
+      "pins": "VIN+, VIN-",
+      "min": null,
+      "max": null,
+      "unit": "V",
+      "conditions": "VSS – 1.0V to VDD + 1.0V (relative to supplies)",
+      "cite": {
+        "page": 3,
+        "quote": "VSS – 1.0V to VDD + 1.0V"
+      }
+    },
+    {
+      "parameter": "All other inputs and outputs voltage",
+      "pins": "",
+      "min": null,
+      "max": null,
+      "unit": "V",
+      "conditions": "VSS – 0.3V to VDD + 0.3V (relative to supplies)",
+      "cite": {
+        "page": 3,
+        "quote": "VSS – 0.3V to VDD + 0.3V"
+      }
+    },
+    {
+      "parameter": "Difference input voltage",
+      "pins": "VIN+, VIN-",
+      "min": null,
+      "max": null,
+      "unit": "V",
+      "conditions": "|VDD – VSS|",
+      "cite": {
+        "page": 3,
+        "quote": "Difference Input Voltage"
+      }
+    },
+    {
+      "parameter": "Output short-circuit current",
+      "pins": "VOUT",
+      "min": null,
+      "max": null,
+      "unit": "",
+      "conditions": "Continuous",
+      "cite": {
+        "page": 3,
+        "quote": "Output Short-Circuit Current"
+      }
+    },
+    {
+      "parameter": "Current at output and supply pins",
+      "pins": "VOUT, VDD, VSS",
+      "min": -30,
+      "max": 30,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Current at Output and Supply Pins"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "-65°C to +150°C"
+      }
+    },
+    {
+      "parameter": "Maximum junction temperature",
+      "pins": "",
+      "min": null,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Maximum Junction Temperature (TJ)"
+      }
+    },
+    {
+      "parameter": "ESD protection",
+      "pins": "All pins",
+      "min": null,
+      "max": 4,
+      "unit": "kV",
+      "conditions": "HBM",
+      "cite": {
+        "page": 3,
+        "quote": "ESD Protection On All Pins (HBM; MM)"
+      }
+    },
+    {
+      "parameter": "ESD protection",
+      "pins": "All pins",
+      "min": null,
+      "max": 200,
+      "unit": "V",
+      "conditions": "MM",
+      "cite": {
+        "page": 3,
+        "quote": "ESD Protection On All Pins (HBM; MM)"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage (VDD – VSS)",
+      "pins": "VDD, VSS",
+      "min": 1.8,
+      "max": 6,
+      "unit": "V",
+      "conditions": "6.0V operation screened for date codes November 2007 and later",
+      "cite": {
+        "page": 11,
+        "quote": "The positive power supply (VDD) is 1.8V to 6.0V higher"
+      }
+    },
+    {
+      "parameter": "Common-mode input range",
+      "pins": "VIN+, VIN-",
+      "min": null,
+      "max": null,
+      "unit": "V",
+      "conditions": "VSS – 0.3V to VDD + 0.3V",
+      "cite": {
+        "page": 3,
+        "quote": "Common-Mode Input Range"
+      }
+    },
+    {
+      "parameter": "Industrial temperature range",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "I temperature grade (e.g. MCP6002T-I/SN)",
+      "cite": {
+        "page": 4,
+        "quote": "Industrial Temperature Range"
+      }
+    },
+    {
+      "parameter": "Extended temperature range",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "E temperature grade",
+      "cite": {
+        "page": 4,
+        "quote": "Extended Temperature Range"
+      }
+    },
+    {
+      "parameter": "Operating temperature range",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "Industrial devices operate over this range with reduced performance; TJ must not exceed +150°C",
+      "cite": {
+        "page": 4,
+        "quote": "Operating Temperature Range"
+      }
+    }
+  ],
+  "notes": [
+    "DFN exposed thermal pad (EP) is internally connected to VSS and must be connected to VSS on the PCB.",
+    "VDD needs bypass capacitors; in single-supply use connect VSS to ground.",
+    "Limit current into VIN+/VIN- to ±2 mA; use series resistors (and optional diodes to VDD) when inputs may go below VSS or above VDD.",
+    "Input stage transition occurs at VCM = VDD – 1.1V; avoid this region for best distortion and gain linearity with noninverting gains.",
+    "Electrical specs other than 6.0V operation are measured at 1.8V and 5.5V; parts with date codes before Dec 2004 were tested to ±7 mV VOS limits.",
+    "MCP6002 SOIC-8 thermal resistance θJA = 163 °C/W."
+  ],
+  "source": {
+    "sha256": "a9b33cface59f4cdd12f6b3a17617237297a8f5d5c543457776861e644342384",
+    "pages": 50,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/e34ab395f01d53f1e893b6004de17b98.pdf?productCode=C7377",
+    "lcsc": "C7377",
+    "supplierPackage": "SOIC-8",
+    "supplierManufacturer": "MICROCHIP"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 68,
+      "verified": 68,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[3]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[4]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[5]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[27]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[28]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[29]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[30]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[31]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[32]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[33]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[34]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[35]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[36]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[37]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[38]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[39]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[40]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[41]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[42]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[43]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[44]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "pins[45]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[10]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[4]",
+          "page": 4,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:12:03.880Z"
+}

@@ -1,0 +1,243 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Zhuhai Hongjiacheng Technology co., Ltd",
+  "mpn": "MMBT3904",
+  "description": "NPN general-purpose small-signal transistor, 40V VCEO, 200mA, 200mW, in SOT-23 plastic package.",
+  "packages": [
+    {
+      "name": "SOT-23",
+      "pin_count": 3,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "SOT-23 Plastic-Encapsulate Transistors"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOT-23",
+      "number": "1",
+      "name": "B",
+      "role": "signal",
+      "type": "input",
+      "function": "Base",
+      "cite": {
+        "page": 1,
+        "quote": "B   E   2"
+      }
+    },
+    {
+      "package": "SOT-23",
+      "number": "2",
+      "name": "E",
+      "role": "signal",
+      "type": "passive",
+      "function": "Emitter",
+      "cite": {
+        "page": 1,
+        "quote": "B   E   2"
+      }
+    },
+    {
+      "package": "SOT-23",
+      "number": "3",
+      "name": "C",
+      "role": "signal",
+      "type": "passive",
+      "function": "Collector",
+      "cite": {
+        "page": 1,
+        "quote": "Function Diagram"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Collector-Base Voltage (VCBO)",
+      "pins": "C, B",
+      "min": null,
+      "max": 60,
+      "unit": "V",
+      "conditions": "Ta=25℃",
+      "cite": {
+        "page": 1,
+        "quote": "Collector-Base Voltage   VCBO   60"
+      }
+    },
+    {
+      "parameter": "Collector-Emitter Voltage (VCEO)",
+      "pins": "C, E",
+      "min": null,
+      "max": 40,
+      "unit": "V",
+      "conditions": "Ta=25℃",
+      "cite": {
+        "page": 1,
+        "quote": "Collector-Emitter Voltage   VCEO   V   40"
+      }
+    },
+    {
+      "parameter": "Emitter-Base Voltage (VEBO)",
+      "pins": "E, B",
+      "min": null,
+      "max": 6,
+      "unit": "V",
+      "conditions": "Ta=25℃",
+      "cite": {
+        "page": 1,
+        "quote": "Emitter-Base Voltage   VEBO   6.0"
+      }
+    },
+    {
+      "parameter": "Collector Current (IC)",
+      "pins": "C",
+      "min": null,
+      "max": 200,
+      "unit": "mA",
+      "conditions": "Ta=25℃",
+      "cite": {
+        "page": 1,
+        "quote": "Collector Current   IC   mA   200"
+      }
+    },
+    {
+      "parameter": "Collector Power Dissipation (PC)",
+      "pins": "",
+      "min": null,
+      "max": 200,
+      "unit": "mW",
+      "conditions": "Ta=25℃",
+      "cite": {
+        "page": 1,
+        "quote": "Collector Power Dissipation   PC   mW   200"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -55,
+      "max": 150,
+      "unit": "℃",
+      "conditions": "",
+      "cite": {
+        "page": 1,
+        "quote": "Storage temperature   Tstg   ℃   -55 ~+150"
+      }
+    },
+    {
+      "parameter": "Junction temperature",
+      "pins": "",
+      "min": -55,
+      "max": 150,
+      "unit": "℃",
+      "conditions": "",
+      "cite": {
+        "page": 1,
+        "quote": "Junction temperature   Tj   ℃   -55 ~+150"
+      }
+    },
+    {
+      "parameter": "Typical Thermal Resistance junction-to-ambient",
+      "pins": "",
+      "min": null,
+      "max": 625,
+      "unit": "℃/W",
+      "conditions": "typical",
+      "cite": {
+        "page": 1,
+        "quote": "Typical Thermal Resistance   RθJ-A   ℃ /W   625"
+      }
+    }
+  ],
+  "operating": [],
+  "notes": [
+    "SOT-23 pinout from function diagram: pin 1 = Base, pin 2 = Emitter, pin 3 = Collector.",
+    "Complementary PNP part is MMBT3906.",
+    "hFE ranks: L = 100-200, H = 200-300 (IC=10mA, VCE=1.0V).",
+    "The datasheet has no recommended operating conditions table."
+  ],
+  "source": {
+    "sha256": "99de97ac538492cd81f3122f735560386ee78cba6e78ae1549e86a76045cb478",
+    "pages": 3,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/d976ec302fc5db0d525f0fb7333952e3.pdf?productCode=C7420353",
+    "lcsc": "C7420353",
+    "supplierPackage": "SOT-23",
+    "supplierManufacturer": "R+O"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 12,
+      "verified": 12,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 1,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:12:22.264Z"
+}

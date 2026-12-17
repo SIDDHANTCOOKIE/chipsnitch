@@ -1,0 +1,1094 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Texas Instruments",
+  "mpn": "DRV8833",
+  "description": "Dual H-bridge motor driver (2.7 V to 10.8 V) for two brushed DC motors or one bipolar stepper, with PWM current regulation, sleep mode and fault output.",
+  "packages": [
+    {
+      "name": "HTSSOP-16 (PWP) with PowerPAD",
+      "pin_count": 16,
+      "exposed_pad": true,
+      "cite": {
+        "page": 3,
+        "quote": "PWP Package"
+      }
+    },
+    {
+      "name": "WQFN-16 (RTY) with PowerPAD",
+      "pin_count": 16,
+      "exposed_pad": true,
+      "cite": {
+        "page": 3,
+        "quote": "16-Pin HTSSOP   RTY Package"
+      }
+    },
+    {
+      "name": "TSSOP-16 (PW)",
+      "pin_count": 16,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "PW Package"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "HTSSOP-16 (PWP) with PowerPAD",
+      "number": "1",
+      "name": "nSLEEP",
+      "role": "signal",
+      "type": "input",
+      "function": "Sleep mode input; high enables, low sleeps; internal pulldown",
+      "cite": {
+        "page": 3,
+        "quote": "nSLEEP   15   1   I   Sleep mode input"
+      }
+    },
+    {
+      "package": "HTSSOP-16 (PWP) with PowerPAD",
+      "number": "2",
+      "name": "AOUT1",
+      "role": "signal",
+      "type": "output",
+      "function": "Bridge A output 1",
+      "cite": {
+        "page": 4,
+        "quote": "AOUT1   16   2   O   Bridge A output 1"
+      }
+    },
+    {
+      "package": "HTSSOP-16 (PWP) with PowerPAD",
+      "number": "3",
+      "name": "AISEN",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Bridge A ground / current sense resistor",
+      "cite": {
+        "page": 4,
+        "quote": "AISEN   1   3   IO   Bridge A ground / ISENSE"
+      }
+    },
+    {
+      "package": "HTSSOP-16 (PWP) with PowerPAD",
+      "number": "4",
+      "name": "AOUT2",
+      "role": "signal",
+      "type": "output",
+      "function": "Bridge A output 2",
+      "cite": {
+        "page": 4,
+        "quote": "AOUT2   2   4   O   Bridge A output 2"
+      }
+    },
+    {
+      "package": "HTSSOP-16 (PWP) with PowerPAD",
+      "number": "5",
+      "name": "BOUT2",
+      "role": "signal",
+      "type": "output",
+      "function": "Bridge B output 2",
+      "cite": {
+        "page": 4,
+        "quote": "BOUT2   3   5   O   Bridge B output 2"
+      }
+    },
+    {
+      "package": "HTSSOP-16 (PWP) with PowerPAD",
+      "number": "6",
+      "name": "BISEN",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Bridge B ground / current sense resistor",
+      "cite": {
+        "page": 4,
+        "quote": "BISEN   4   6   IO   Bridge B ground / ISENSE"
+      }
+    },
+    {
+      "package": "HTSSOP-16 (PWP) with PowerPAD",
+      "number": "7",
+      "name": "BOUT1",
+      "role": "signal",
+      "type": "output",
+      "function": "Bridge B output 1",
+      "cite": {
+        "page": 4,
+        "quote": "BOUT1   5   7   O   Bridge B output 1"
+      }
+    },
+    {
+      "package": "HTSSOP-16 (PWP) with PowerPAD",
+      "number": "8",
+      "name": "nFAULT",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Fault output, low on overtemperature/overcurrent",
+      "cite": {
+        "page": 4,
+        "quote": "nFAULT   6   8   OD   Fault output"
+      }
+    },
+    {
+      "package": "HTSSOP-16 (PWP) with PowerPAD",
+      "number": "9",
+      "name": "BIN1",
+      "role": "signal",
+      "type": "input",
+      "function": "Bridge B input 1; internal pulldown",
+      "cite": {
+        "page": 3,
+        "quote": "BIN1   7   9   I   Bridge B input 1"
+      }
+    },
+    {
+      "package": "HTSSOP-16 (PWP) with PowerPAD",
+      "number": "10",
+      "name": "BIN2",
+      "role": "signal",
+      "type": "input",
+      "function": "Bridge B input 2; internal pulldown",
+      "cite": {
+        "page": 3,
+        "quote": "BIN2   8   10   I   Bridge B input 2"
+      }
+    },
+    {
+      "package": "HTSSOP-16 (PWP) with PowerPAD",
+      "number": "11",
+      "name": "VCP",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "High-side gate drive voltage; 0.01 uF to VM",
+      "cite": {
+        "page": 3,
+        "quote": "VCP   9   11   IO   High-side gate drive voltage"
+      }
+    },
+    {
+      "package": "HTSSOP-16 (PWP) with PowerPAD",
+      "number": "12",
+      "name": "VM",
+      "role": "power",
+      "type": "power_in",
+      "function": "Device/motor power supply",
+      "cite": {
+        "page": 3,
+        "quote": "VM   10   12   —   Device power supply"
+      }
+    },
+    {
+      "package": "HTSSOP-16 (PWP) with PowerPAD",
+      "number": "13",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Device ground",
+      "cite": {
+        "page": 3,
+        "quote": "GND   13   —"
+      }
+    },
+    {
+      "package": "HTSSOP-16 (PWP) with PowerPAD",
+      "number": "14",
+      "name": "VINT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Internal supply bypass; 2.2 uF to GND",
+      "cite": {
+        "page": 3,
+        "quote": "VINT   12   14   —   Internal supply bypass"
+      }
+    },
+    {
+      "package": "HTSSOP-16 (PWP) with PowerPAD",
+      "number": "15",
+      "name": "AIN2",
+      "role": "signal",
+      "type": "input",
+      "function": "Bridge A input 2; internal pulldown",
+      "cite": {
+        "page": 3,
+        "quote": "AIN2   13   15   I   Bridge A input 2"
+      }
+    },
+    {
+      "package": "HTSSOP-16 (PWP) with PowerPAD",
+      "number": "16",
+      "name": "AIN1",
+      "role": "signal",
+      "type": "input",
+      "function": "Bridge A input 1; internal pulldown",
+      "cite": {
+        "page": 3,
+        "quote": "AIN1   14   16   I   Bridge A input 1"
+      }
+    },
+    {
+      "package": "HTSSOP-16 (PWP) with PowerPAD",
+      "number": "EP",
+      "name": "PPAD",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "PowerPAD, must be connected to ground",
+      "cite": {
+        "page": 3,
+        "quote": "PPAD   has PowerPAD."
+      }
+    },
+    {
+      "package": "WQFN-16 (RTY) with PowerPAD",
+      "number": "1",
+      "name": "AISEN",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Bridge A ground / current sense resistor",
+      "cite": {
+        "page": 4,
+        "quote": "AISEN   1   3   IO   Bridge A ground / ISENSE"
+      }
+    },
+    {
+      "package": "WQFN-16 (RTY) with PowerPAD",
+      "number": "2",
+      "name": "AOUT2",
+      "role": "signal",
+      "type": "output",
+      "function": "Bridge A output 2",
+      "cite": {
+        "page": 4,
+        "quote": "AOUT2   2   4   O   Bridge A output 2"
+      }
+    },
+    {
+      "package": "WQFN-16 (RTY) with PowerPAD",
+      "number": "3",
+      "name": "BOUT2",
+      "role": "signal",
+      "type": "output",
+      "function": "Bridge B output 2",
+      "cite": {
+        "page": 4,
+        "quote": "BOUT2   3   5   O   Bridge B output 2"
+      }
+    },
+    {
+      "package": "WQFN-16 (RTY) with PowerPAD",
+      "number": "4",
+      "name": "BISEN",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Bridge B ground / current sense resistor",
+      "cite": {
+        "page": 4,
+        "quote": "BISEN   4   6   IO   Bridge B ground / ISENSE"
+      }
+    },
+    {
+      "package": "WQFN-16 (RTY) with PowerPAD",
+      "number": "5",
+      "name": "BOUT1",
+      "role": "signal",
+      "type": "output",
+      "function": "Bridge B output 1",
+      "cite": {
+        "page": 4,
+        "quote": "BOUT1   5   7   O   Bridge B output 1"
+      }
+    },
+    {
+      "package": "WQFN-16 (RTY) with PowerPAD",
+      "number": "6",
+      "name": "nFAULT",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Fault output, low on overtemperature/overcurrent",
+      "cite": {
+        "page": 4,
+        "quote": "nFAULT   6   8   OD   Fault output"
+      }
+    },
+    {
+      "package": "WQFN-16 (RTY) with PowerPAD",
+      "number": "7",
+      "name": "BIN1",
+      "role": "signal",
+      "type": "input",
+      "function": "Bridge B input 1; internal pulldown",
+      "cite": {
+        "page": 3,
+        "quote": "BIN1   7   9   I   Bridge B input 1"
+      }
+    },
+    {
+      "package": "WQFN-16 (RTY) with PowerPAD",
+      "number": "8",
+      "name": "BIN2",
+      "role": "signal",
+      "type": "input",
+      "function": "Bridge B input 2; internal pulldown",
+      "cite": {
+        "page": 3,
+        "quote": "BIN2   8   10   I   Bridge B input 2"
+      }
+    },
+    {
+      "package": "WQFN-16 (RTY) with PowerPAD",
+      "number": "9",
+      "name": "VCP",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "High-side gate drive voltage; 0.01 uF to VM",
+      "cite": {
+        "page": 3,
+        "quote": "VCP   9   11   IO   High-side gate drive voltage"
+      }
+    },
+    {
+      "package": "WQFN-16 (RTY) with PowerPAD",
+      "number": "10",
+      "name": "VM",
+      "role": "power",
+      "type": "power_in",
+      "function": "Device/motor power supply",
+      "cite": {
+        "page": 3,
+        "quote": "VM   10   12   —   Device power supply"
+      }
+    },
+    {
+      "package": "WQFN-16 (RTY) with PowerPAD",
+      "number": "11",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Device ground",
+      "cite": {
+        "page": 3,
+        "quote": "11   Device ground. HTSSOP package"
+      }
+    },
+    {
+      "package": "WQFN-16 (RTY) with PowerPAD",
+      "number": "12",
+      "name": "VINT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Internal supply bypass; 2.2 uF to GND",
+      "cite": {
+        "page": 3,
+        "quote": "VINT   12   14   —   Internal supply bypass"
+      }
+    },
+    {
+      "package": "WQFN-16 (RTY) with PowerPAD",
+      "number": "13",
+      "name": "AIN2",
+      "role": "signal",
+      "type": "input",
+      "function": "Bridge A input 2; internal pulldown",
+      "cite": {
+        "page": 3,
+        "quote": "AIN2   13   15   I   Bridge A input 2"
+      }
+    },
+    {
+      "package": "WQFN-16 (RTY) with PowerPAD",
+      "number": "14",
+      "name": "AIN1",
+      "role": "signal",
+      "type": "input",
+      "function": "Bridge A input 1; internal pulldown",
+      "cite": {
+        "page": 3,
+        "quote": "AIN1   14   16   I   Bridge A input 1"
+      }
+    },
+    {
+      "package": "WQFN-16 (RTY) with PowerPAD",
+      "number": "15",
+      "name": "nSLEEP",
+      "role": "signal",
+      "type": "input",
+      "function": "Sleep mode input; high enables, low sleeps; internal pulldown",
+      "cite": {
+        "page": 3,
+        "quote": "nSLEEP   15   1   I   Sleep mode input"
+      }
+    },
+    {
+      "package": "WQFN-16 (RTY) with PowerPAD",
+      "number": "16",
+      "name": "AOUT1",
+      "role": "signal",
+      "type": "output",
+      "function": "Bridge A output 1",
+      "cite": {
+        "page": 4,
+        "quote": "AOUT1   16   2   O   Bridge A output 1"
+      }
+    },
+    {
+      "package": "WQFN-16 (RTY) with PowerPAD",
+      "number": "EP",
+      "name": "PPAD",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "PowerPAD (GND), connect to ground",
+      "cite": {
+        "page": 1,
+        "quote": "package with PowerPAD™ (Eco-friendly: RoHS & no"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "1",
+      "name": "nSLEEP",
+      "role": "signal",
+      "type": "input",
+      "function": "Sleep mode input; high enables, low sleeps; internal pulldown",
+      "cite": {
+        "page": 3,
+        "quote": "nSLEEP   15   1   I   Sleep mode input"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "2",
+      "name": "AOUT1",
+      "role": "signal",
+      "type": "output",
+      "function": "Bridge A output 1",
+      "cite": {
+        "page": 4,
+        "quote": "AOUT1   16   2   O   Bridge A output 1"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "3",
+      "name": "AISEN",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Bridge A ground / current sense resistor",
+      "cite": {
+        "page": 4,
+        "quote": "AISEN   1   3   IO   Bridge A ground / ISENSE"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "4",
+      "name": "AOUT2",
+      "role": "signal",
+      "type": "output",
+      "function": "Bridge A output 2",
+      "cite": {
+        "page": 4,
+        "quote": "AOUT2   2   4   O   Bridge A output 2"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "5",
+      "name": "BOUT2",
+      "role": "signal",
+      "type": "output",
+      "function": "Bridge B output 2",
+      "cite": {
+        "page": 4,
+        "quote": "BOUT2   3   5   O   Bridge B output 2"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "6",
+      "name": "BISEN",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Bridge B ground / current sense resistor",
+      "cite": {
+        "page": 4,
+        "quote": "BISEN   4   6   IO   Bridge B ground / ISENSE"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "7",
+      "name": "BOUT1",
+      "role": "signal",
+      "type": "output",
+      "function": "Bridge B output 1",
+      "cite": {
+        "page": 4,
+        "quote": "BOUT1   5   7   O   Bridge B output 1"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "8",
+      "name": "nFAULT",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Fault output, low on overtemperature/overcurrent",
+      "cite": {
+        "page": 4,
+        "quote": "nFAULT   6   8   OD   Fault output"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "9",
+      "name": "BIN1",
+      "role": "signal",
+      "type": "input",
+      "function": "Bridge B input 1; internal pulldown",
+      "cite": {
+        "page": 3,
+        "quote": "BIN1   7   9   I   Bridge B input 1"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "10",
+      "name": "BIN2",
+      "role": "signal",
+      "type": "input",
+      "function": "Bridge B input 2; internal pulldown",
+      "cite": {
+        "page": 3,
+        "quote": "BIN2   8   10   I   Bridge B input 2"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "11",
+      "name": "VCP",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "High-side gate drive voltage; 0.01 uF to VM",
+      "cite": {
+        "page": 3,
+        "quote": "VCP   9   11   IO   High-side gate drive voltage"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "12",
+      "name": "VM",
+      "role": "power",
+      "type": "power_in",
+      "function": "Device/motor power supply",
+      "cite": {
+        "page": 3,
+        "quote": "VM   10   12   —   Device power supply"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "13",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Device ground",
+      "cite": {
+        "page": 3,
+        "quote": "GND   13   —"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "14",
+      "name": "VINT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Internal supply bypass; 2.2 uF to GND",
+      "cite": {
+        "page": 3,
+        "quote": "VINT   12   14   —   Internal supply bypass"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "15",
+      "name": "AIN2",
+      "role": "signal",
+      "type": "input",
+      "function": "Bridge A input 2; internal pulldown",
+      "cite": {
+        "page": 3,
+        "quote": "AIN2   13   15   I   Bridge A input 2"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "16",
+      "name": "AIN1",
+      "role": "signal",
+      "type": "input",
+      "function": "Bridge A input 1; internal pulldown",
+      "cite": {
+        "page": 3,
+        "quote": "AIN1   14   16   I   Bridge A input 1"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Power supply voltage",
+      "pins": "VM",
+      "min": -0.3,
+      "max": 11.8,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "VM   Power supply voltage   –0.3   11.8   V"
+      }
+    },
+    {
+      "parameter": "Digital input pin voltage",
+      "pins": "AIN1, AIN2, BIN1, BIN2, nSLEEP",
+      "min": -0.5,
+      "max": 7,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "Digital input pin voltage   –0.5   7   V"
+      }
+    },
+    {
+      "parameter": "xISEN pin voltage",
+      "pins": "AISEN, BISEN",
+      "min": -0.3,
+      "max": 0.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "xISEN pin voltage   –0.3   0.5   V"
+      }
+    },
+    {
+      "parameter": "Peak motor drive output current",
+      "pins": "AOUT1, AOUT2, BOUT1, BOUT2",
+      "min": null,
+      "max": null,
+      "unit": "A",
+      "conditions": "Internally limited",
+      "cite": {
+        "page": 5,
+        "quote": "Peak motor drive output current   Internally limited   A"
+      }
+    },
+    {
+      "parameter": "Operating junction temperature",
+      "pins": "",
+      "min": -40,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "TJ   Operating junction temperature   –40   150   °C"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -60,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "Tstg   Storage temperature   –60   150   °C"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Motor power supply voltage range",
+      "pins": "VM",
+      "min": 2.7,
+      "max": 10.8,
+      "unit": "V",
+      "conditions": "TA = 25°C; RDS(ON) increases and max output current reduced below 5 V",
+      "cite": {
+        "page": 5,
+        "quote": "Motor power supply voltage range(1)   2.7   10.8   V"
+      }
+    },
+    {
+      "parameter": "Digital input pin voltage range",
+      "pins": "AIN1, AIN2, BIN1, BIN2, nSLEEP",
+      "min": -0.3,
+      "max": 5.75,
+      "unit": "V",
+      "conditions": "TA = 25°C",
+      "cite": {
+        "page": 5,
+        "quote": "VDIGIN   Digital input pin voltage range   -0.3   5.75   V"
+      }
+    },
+    {
+      "parameter": "Continuous RMS or DC output current per bridge",
+      "pins": "",
+      "min": null,
+      "max": 1.5,
+      "unit": "A",
+      "conditions": "RTY package only; VM = 5 V, power dissipation and thermal limits must be observed",
+      "cite": {
+        "page": 5,
+        "quote": "RTY package continuous RMS or DC output current per bridge(2)   1.5   A"
+      }
+    }
+  ],
+  "notes": [
+    "Both the GND pin and the device PowerPAD must be connected to ground.",
+    "Bypass VINT to GND with a 2.2-μF, 6.3-V capacitor.",
+    "Bypass VM to GND with a 10-μF (minimum) ceramic capacitor.",
+    "Connect a 0.01-μF, 16-V (minimum) X7R ceramic capacitor from VCP to VM.",
+    "If current control is not needed, connect AISEN/BISEN directly to GND; otherwise use a sense resistor (ICHOP = 200 mV / RISENSE).",
+    "nSLEEP has an internal 500-kΩ pulldown and a 6.5-V Zener clamp; if pulled up to VM, use a 20 kΩ to 75 kΩ pullup resistor (input current >250 μA can damage it).",
+    "Logic inputs AIN1/AIN2/BIN1/BIN2 have internal pulldowns.",
+    "nFAULT is open-drain and needs an external pullup.",
+    "After nSLEEP goes high, wait up to 1 ms (tWAKE) before the outputs respond.",
+    "The 1.5-A RMS per-bridge current rating is given for the RTY (WQFN) package; the TSSOP (PW) package has much higher thermal resistance (103.1 °C/W)."
+  ],
+  "source": {
+    "sha256": "43a3be38d8097dc0f86c255f87dcfdebb447355b09a6ca6074df926bdc2abf30",
+    "pages": 31,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/3d86b6fa488c4f549741f86b89cb8f61.pdf?productCode=C50506",
+    "lcsc": "C50506",
+    "supplierPackage": "TSSOP-16-EP",
+    "supplierManufacturer": "TI"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 62,
+      "verified": 62,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[27]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[28]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[29]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[30]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[31]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[32]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[33]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[34]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[35]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[36]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[37]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[38]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[39]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[40]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[41]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[42]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[43]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[44]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[45]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[46]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[47]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[48]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[49]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 5,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:13:13.620Z"
+}

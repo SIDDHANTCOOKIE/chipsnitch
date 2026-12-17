@@ -1,0 +1,244 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Alpha & Omega Semiconductor",
+  "mpn": "AO3400A",
+  "description": "30V, 5.7A N-channel trench MOSFET in SOT23 with low RDS(ON) (<26.5mΩ at VGS=10V), for load switch or PWM applications.",
+  "packages": [
+    {
+      "name": "SOT23",
+      "pin_count": 3,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "SOT23SOT23"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOT23",
+      "number": "1",
+      "name": "G",
+      "role": "signal",
+      "type": "input",
+      "function": "Gate",
+      "cite": {
+        "page": 1,
+        "quote": "GG   SS"
+      }
+    },
+    {
+      "package": "SOT23",
+      "number": "2",
+      "name": "S",
+      "role": "signal",
+      "type": "passive",
+      "function": "Source",
+      "cite": {
+        "page": 1,
+        "quote": "GG   SS"
+      }
+    },
+    {
+      "package": "SOT23",
+      "number": "3",
+      "name": "D",
+      "role": "signal",
+      "type": "passive",
+      "function": "Drain",
+      "cite": {
+        "page": 1,
+        "quote": "Top ViewTop View   Bottom ViewBottom View   DD"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Drain-Source Voltage",
+      "pins": "D, S",
+      "min": null,
+      "max": 30,
+      "unit": "V",
+      "conditions": "TA=25°C",
+      "cite": {
+        "page": 1,
+        "quote": "Drain-Source VoltageDrain-Source Voltage   VVDSDS   3030   VV"
+      }
+    },
+    {
+      "parameter": "Gate-Source Voltage",
+      "pins": "G, S",
+      "min": -12,
+      "max": 12,
+      "unit": "V",
+      "conditions": "TA=25°C",
+      "cite": {
+        "page": 1,
+        "quote": "Gate-Source Voltage   VGS   ±12   V"
+      }
+    },
+    {
+      "parameter": "Continuous Drain Current",
+      "pins": "D",
+      "min": null,
+      "max": 5.7,
+      "unit": "A",
+      "conditions": "TA=25°C",
+      "cite": {
+        "page": 1,
+        "quote": "Continuous Drain   TA=25°C   5.7"
+      }
+    },
+    {
+      "parameter": "Continuous Drain Current",
+      "pins": "D",
+      "min": null,
+      "max": 4.7,
+      "unit": "A",
+      "conditions": "TA=70°C",
+      "cite": {
+        "page": 1,
+        "quote": "Current   TA=70°C   4.7   A"
+      }
+    },
+    {
+      "parameter": "Pulsed Drain Current",
+      "pins": "D",
+      "min": null,
+      "max": 30,
+      "unit": "A",
+      "conditions": "Repetitive rating, pulse width limited by TJ(MAX)=150°C (Note C)",
+      "cite": {
+        "page": 1,
+        "quote": "Pulsed Drain Current C   I   30"
+      }
+    },
+    {
+      "parameter": "Power Dissipation",
+      "pins": "",
+      "min": null,
+      "max": 1.4,
+      "unit": "W",
+      "conditions": "TA=25°C (Note B)",
+      "cite": {
+        "page": 1,
+        "quote": "TA=25°C   1.4"
+      }
+    },
+    {
+      "parameter": "Power Dissipation",
+      "pins": "",
+      "min": null,
+      "max": 0.9,
+      "unit": "W",
+      "conditions": "TA=70°C (Note B)",
+      "cite": {
+        "page": 1,
+        "quote": "Power Dissipation   TA=70°C   0.9"
+      }
+    },
+    {
+      "parameter": "Junction and Storage Temperature Range",
+      "pins": "",
+      "min": -55,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 1,
+        "quote": "Junction and Storage Temperature Range   TJ, TSTG   -55 to 150   °C"
+      }
+    }
+  ],
+  "operating": [],
+  "notes": [
+    "Pin numbers come from where G, S and D sit on the SOT23 top-view drawing (G bottom-left = 1, S bottom-right = 2, D top = 3). The extracted text has no numbered pin table, so check them against the package drawing.",
+    "The datasheet has no recommended operating conditions table.",
+    "VGS absolute maximum is ±12V. RDS(ON) is specified at VGS = 10V, 4.5V and 2.5V. VGS(th) is 0.65–1.45V.",
+    "RθJA is measured on a 1in² FR-4 board with 2oz copper. Power dissipation ratings use the ≤10s junction-to-ambient thermal resistance. Steady-state RθJA is 125°C/W max.",
+    "Maximum continuous body-diode current (IS) is 2A."
+  ],
+  "source": {
+    "sha256": "e5bfeef6cd3aa209f2e191ba42d5616259e8e7143ff01ed6c532b8ec3b13ab73",
+    "pages": 5,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/130876b936da464599428c58fd8de8f6.pdf?productCode=C20917",
+    "lcsc": "C20917",
+    "supplierPackage": "SOT-23",
+    "supplierManufacturer": "AOS"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 12,
+      "verified": 12,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 1,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:12:16.209Z"
+}

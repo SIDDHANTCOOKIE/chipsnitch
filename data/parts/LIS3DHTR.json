@@ -1,0 +1,536 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "STMicroelectronics",
+  "mpn": "LIS3DHTR",
+  "description": "Ultra-low-power 3-axis \"nano\" MEMS accelerometer with ±2/4/8/16 g full scale, I2C/SPI digital output, 32-level FIFO, two interrupt generators, auxiliary ADC and temperature sensor, in LGA-16.",
+  "packages": [
+    {
+      "name": "LGA-16",
+      "pin_count": 16,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "LIS3DHTR -40 to +85 LGA-16 Tape and reel"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "LGA-16",
+      "number": "1",
+      "name": "Vdd_IO",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power supply for I/O pins",
+      "cite": {
+        "page": 9,
+        "quote": "Power supply for I/O pins"
+      }
+    },
+    {
+      "package": "LGA-16",
+      "number": "2",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Not connected",
+      "cite": {
+        "page": 9,
+        "quote": "Not connected"
+      }
+    },
+    {
+      "package": "LGA-16",
+      "number": "3",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Not connected",
+      "cite": {
+        "page": 9,
+        "quote": "Not connected"
+      }
+    },
+    {
+      "package": "LGA-16",
+      "number": "4",
+      "name": "SCL/SPC",
+      "role": "signal",
+      "type": "input",
+      "function": "I2C serial clock (SCL) / SPI serial port clock (SPC)",
+      "cite": {
+        "page": 9,
+        "quote": "SPI serial port clock (SPC)"
+      }
+    },
+    {
+      "package": "LGA-16",
+      "number": "5",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "0 V supply",
+      "cite": {
+        "page": 9,
+        "quote": "0 V supply"
+      }
+    },
+    {
+      "package": "LGA-16",
+      "number": "6",
+      "name": "SDA/SDI/SDO",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "I2C serial data (SDA) / SPI serial data input (SDI) / 3-wire serial data output (SDO)",
+      "cite": {
+        "page": 9,
+        "quote": "SPI serial data input (SDI)"
+      }
+    },
+    {
+      "package": "LGA-16",
+      "number": "7",
+      "name": "SDO/SA0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "SPI serial data output (SDO) / I2C address LSB (SA0); internally pulled up",
+      "cite": {
+        "page": 9,
+        "quote": "SPI serial data output (SDO)"
+      }
+    },
+    {
+      "package": "LGA-16",
+      "number": "8",
+      "name": "CS",
+      "role": "signal",
+      "type": "input",
+      "function": "SPI enable / I2C-SPI mode selection (1: I2C enabled, 0: SPI mode)",
+      "cite": {
+        "page": 9,
+        "quote": "0: SPI communication mode / I2C disabled"
+      }
+    },
+    {
+      "package": "LGA-16",
+      "number": "9",
+      "name": "INT2",
+      "role": "signal",
+      "type": "output",
+      "function": "Inertial interrupt 2",
+      "cite": {
+        "page": 9,
+        "quote": "Inertial interrupt 2"
+      }
+    },
+    {
+      "package": "LGA-16",
+      "number": "10",
+      "name": "RES",
+      "role": "gnd",
+      "type": "passive",
+      "function": "Reserved; connect to GND",
+      "cite": {
+        "page": 9,
+        "quote": "Connect to GND"
+      }
+    },
+    {
+      "package": "LGA-16",
+      "number": "11",
+      "name": "INT1",
+      "role": "signal",
+      "type": "output",
+      "function": "Inertial interrupt 1",
+      "cite": {
+        "page": 9,
+        "quote": "Inertial interrupt 1"
+      }
+    },
+    {
+      "package": "LGA-16",
+      "number": "12",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "0 V supply",
+      "cite": {
+        "page": 9,
+        "quote": "0 V supply"
+      }
+    },
+    {
+      "package": "LGA-16",
+      "number": "13",
+      "name": "ADC3",
+      "role": "signal",
+      "type": "analog",
+      "function": "Analog-to-digital converter input 3",
+      "cite": {
+        "page": 9,
+        "quote": "Analog-to-digital converter input 3"
+      }
+    },
+    {
+      "package": "LGA-16",
+      "number": "14",
+      "name": "Vdd",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power supply",
+      "cite": {
+        "page": 9,
+        "quote": "Power supply"
+      }
+    },
+    {
+      "package": "LGA-16",
+      "number": "15",
+      "name": "ADC2",
+      "role": "signal",
+      "type": "analog",
+      "function": "Analog-to-digital converter input 2",
+      "cite": {
+        "page": 9,
+        "quote": "Analog-to-digital converter input 2"
+      }
+    },
+    {
+      "package": "LGA-16",
+      "number": "16",
+      "name": "ADC1",
+      "role": "signal",
+      "type": "analog",
+      "function": "Analog-to-digital converter input 1",
+      "cite": {
+        "page": 9,
+        "quote": "Analog-to-digital converter input 1"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "Vdd",
+      "min": -0.3,
+      "max": 4.8,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 15,
+        "quote": "Supply voltage   -0.3 to 4.8"
+      }
+    },
+    {
+      "parameter": "I/O pins supply voltage",
+      "pins": "Vdd_IO",
+      "min": -0.3,
+      "max": 4.8,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 15,
+        "quote": "I/O pins Supply voltage"
+      }
+    },
+    {
+      "parameter": "Input voltage on any control pin",
+      "pins": "CS, SCL/SPC, SDA/SDI/SDO, SDO/SA0",
+      "min": -0.3,
+      "max": null,
+      "unit": "V",
+      "conditions": "Max is Vdd_IO + 0.3 V",
+      "cite": {
+        "page": 15,
+        "quote": "Vin   -0.3 to Vdd_IO +0.3   V"
+      }
+    },
+    {
+      "parameter": "Acceleration (any axis, powered)",
+      "pins": "",
+      "min": null,
+      "max": 3000,
+      "unit": "g",
+      "conditions": "Vdd = 2.5 V, for 0.5 ms (10000 g for 0.2 ms)",
+      "cite": {
+        "page": 15,
+        "quote": "APOW Acceleration (any axis, powered, Vdd = 2.5 V)"
+      }
+    },
+    {
+      "parameter": "Acceleration (any axis, powered)",
+      "pins": "",
+      "min": null,
+      "max": 10000,
+      "unit": "g",
+      "conditions": "Vdd = 2.5 V, for 0.2 ms",
+      "cite": {
+        "page": 15,
+        "quote": "10000 g for 0.2 ms"
+      }
+    },
+    {
+      "parameter": "Acceleration (any axis, unpowered)",
+      "pins": "",
+      "min": null,
+      "max": 3000,
+      "unit": "g",
+      "conditions": "for 0.5 ms (10000 g for 0.2 ms)",
+      "cite": {
+        "page": 15,
+        "quote": "AUNP Acceleration (any axis, unpowered)"
+      }
+    },
+    {
+      "parameter": "Operating temperature range",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 15,
+        "quote": "Operating temperature range   -40 to +85"
+      }
+    },
+    {
+      "parameter": "Storage temperature range",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 15,
+        "quote": "TSTG Storage temperature range   -40 to +125"
+      }
+    },
+    {
+      "parameter": "Electrostatic discharge protection",
+      "pins": "",
+      "min": null,
+      "max": 2,
+      "unit": "kV",
+      "conditions": "HBM",
+      "cite": {
+        "page": 15,
+        "quote": "Electrostatic discharge protection   2 (HBM)"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "Vdd",
+      "min": 1.71,
+      "max": 3.6,
+      "unit": "V",
+      "conditions": "typ 2.5 V",
+      "cite": {
+        "page": 12,
+        "quote": "Vdd Supply voltage   1.71   2.5   3.6   V"
+      }
+    },
+    {
+      "parameter": "I/O pins supply voltage",
+      "pins": "Vdd_IO",
+      "min": 1.71,
+      "max": null,
+      "unit": "V",
+      "conditions": "Max is Vdd + 0.1 V",
+      "cite": {
+        "page": 12,
+        "quote": "Vdd_IO I/O pins supply voltage(2)   1.71   Vdd+0.1   V"
+      }
+    },
+    {
+      "parameter": "Operating temperature range",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 12,
+        "quote": "Top Operating temperature range   -40   +85   °C"
+      }
+    }
+  ],
+  "notes": [
+    "Pin 10 (RES) must be connected to GND.",
+    "To use I2C, CS must be tied high (connected to Vdd_IO); CS low selects SPI and disables I2C.",
+    "SCL and SDA need external pull-up resistors to Vdd_IO for I2C.",
+    "SDO/SA0 has an internal pull-up (about 49.2 kΩ typ at Vdd_IO = 1.8 V).",
+    "Supply voltage on any pin should never exceed 4.8 V.",
+    "Vdd can be removed while Vdd_IO stays on without blocking the communication buses; the measurement chain is then powered off.",
+    "Temperature sensor operation is guaranteed only for 2 V to 3.6 V."
+  ],
+  "source": {
+    "sha256": "852bfcf1a993f04cc147f26a26612a22fdc307c234f3e53d2c24c850ad421533",
+    "pages": 54,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/fe5ca48c88184deb9f920ce8b9b86aeb.pdf?productCode=C15134",
+    "lcsc": "C15134",
+    "supplierPackage": "LGA-16(3x3)",
+    "supplierManufacturer": "ST"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 29,
+      "verified": 29,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 15,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 15,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 15,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 15,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 15,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 15,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 15,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 15,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 15,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 12,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 12,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 12,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T18:06:32.451Z"
+}

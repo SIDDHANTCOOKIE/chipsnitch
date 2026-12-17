@@ -1,0 +1,1124 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Texas Instruments",
+  "mpn": "SN74AVC2T45",
+  "description": "2-bit non-inverting dual-supply bus transceiver with configurable level shifting (1.2 V to 3.6 V on each port) and a DIR direction-control input.",
+  "packages": [
+    {
+      "name": "VSSOP-8 (DCU)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "SN74AVC2T45DCU VSSOP (8)   2.30 mm × 2.00 mm"
+      }
+    },
+    {
+      "name": "SM8 (DCT)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "SN74AVC2T45DCT SM8 (8)   2.95 mm × 2.80 mm"
+      }
+    },
+    {
+      "name": "DSBGA-8 (YZP)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "SN74AVC2T45YZP DSBGA (8)   1.89 mm × 0.89 mm"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "VSSOP-8 (DCU)",
+      "number": "1",
+      "name": "VCCA",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply Voltage A",
+      "cite": {
+        "page": 3,
+        "quote": "VCCA   1   A1   —   Supply Voltage A"
+      }
+    },
+    {
+      "package": "VSSOP-8 (DCU)",
+      "number": "2",
+      "name": "A1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Output or input depending on state of DIR; output level depends on VCCA",
+      "cite": {
+        "page": 3,
+        "quote": "A1   2   B1   I/O   Output or input depending on state of DIR. Output level depends on VCCA."
+      }
+    },
+    {
+      "package": "VSSOP-8 (DCU)",
+      "number": "3",
+      "name": "A2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Output or input depending on state of DIR; output level depends on VCCA",
+      "cite": {
+        "page": 3,
+        "quote": "A2   3   C1   I/O   Output or input depending on state of DIR. Output level depends on VCCA."
+      }
+    },
+    {
+      "package": "VSSOP-8 (DCU)",
+      "number": "4",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "GND   4   D1   —   Ground"
+      }
+    },
+    {
+      "package": "VSSOP-8 (DCU)",
+      "number": "5",
+      "name": "DIR",
+      "role": "signal",
+      "type": "input",
+      "function": "Direction pin, connect to GND or to VCCA",
+      "cite": {
+        "page": 3,
+        "quote": "DIR   5   D2   I   Direction Pin, Connect to GND or to VCCA"
+      }
+    },
+    {
+      "package": "VSSOP-8 (DCU)",
+      "number": "6",
+      "name": "B2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Output or input depending on state of DIR; output level depends on VCCB",
+      "cite": {
+        "page": 3,
+        "quote": "B2   6   C2   I/O   Output or input depending on state of DIR. Output level depends on VCCB."
+      }
+    },
+    {
+      "package": "VSSOP-8 (DCU)",
+      "number": "7",
+      "name": "B1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Output or input depending on state of DIR; output level depends on VCCB",
+      "cite": {
+        "page": 3,
+        "quote": "B1   7   B2   I/O   Output or input depending on state of DIR. Output level depends on VCCB."
+      }
+    },
+    {
+      "package": "VSSOP-8 (DCU)",
+      "number": "8",
+      "name": "VCCB",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply Voltage B",
+      "cite": {
+        "page": 3,
+        "quote": "VCCB   8   A2   —   Supply Voltage B"
+      }
+    },
+    {
+      "package": "SM8 (DCT)",
+      "number": "1",
+      "name": "VCCA",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply Voltage A",
+      "cite": {
+        "page": 3,
+        "quote": "VCCA   1   A1   —   Supply Voltage A"
+      }
+    },
+    {
+      "package": "SM8 (DCT)",
+      "number": "2",
+      "name": "A1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Output or input depending on state of DIR; output level depends on VCCA",
+      "cite": {
+        "page": 3,
+        "quote": "A1   2   B1   I/O   Output or input depending on state of DIR. Output level depends on VCCA."
+      }
+    },
+    {
+      "package": "SM8 (DCT)",
+      "number": "3",
+      "name": "A2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Output or input depending on state of DIR; output level depends on VCCA",
+      "cite": {
+        "page": 3,
+        "quote": "A2   3   C1   I/O   Output or input depending on state of DIR. Output level depends on VCCA."
+      }
+    },
+    {
+      "package": "SM8 (DCT)",
+      "number": "4",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "GND   4   D1   —   Ground"
+      }
+    },
+    {
+      "package": "SM8 (DCT)",
+      "number": "5",
+      "name": "DIR",
+      "role": "signal",
+      "type": "input",
+      "function": "Direction pin, connect to GND or to VCCA",
+      "cite": {
+        "page": 3,
+        "quote": "DIR   5   D2   I   Direction Pin, Connect to GND or to VCCA"
+      }
+    },
+    {
+      "package": "SM8 (DCT)",
+      "number": "6",
+      "name": "B2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Output or input depending on state of DIR; output level depends on VCCB",
+      "cite": {
+        "page": 3,
+        "quote": "B2   6   C2   I/O   Output or input depending on state of DIR. Output level depends on VCCB."
+      }
+    },
+    {
+      "package": "SM8 (DCT)",
+      "number": "7",
+      "name": "B1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Output or input depending on state of DIR; output level depends on VCCB",
+      "cite": {
+        "page": 3,
+        "quote": "B1   7   B2   I/O   Output or input depending on state of DIR. Output level depends on VCCB."
+      }
+    },
+    {
+      "package": "SM8 (DCT)",
+      "number": "8",
+      "name": "VCCB",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply Voltage B",
+      "cite": {
+        "page": 3,
+        "quote": "VCCB   8   A2   —   Supply Voltage B"
+      }
+    },
+    {
+      "package": "DSBGA-8 (YZP)",
+      "number": "A1",
+      "name": "VCCA",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply Voltage A",
+      "cite": {
+        "page": 3,
+        "quote": "VCCA   1   A1   —   Supply Voltage A"
+      }
+    },
+    {
+      "package": "DSBGA-8 (YZP)",
+      "number": "A2",
+      "name": "VCCB",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply Voltage B",
+      "cite": {
+        "page": 3,
+        "quote": "VCCB   8   A2   —   Supply Voltage B"
+      }
+    },
+    {
+      "package": "DSBGA-8 (YZP)",
+      "number": "D1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "GND   4   D1   —   Ground"
+      }
+    },
+    {
+      "package": "DSBGA-8 (YZP)",
+      "number": "B1",
+      "name": "A1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Output or input depending on state of DIR; output level depends on VCCA",
+      "cite": {
+        "page": 3,
+        "quote": "A1   2   B1   I/O   Output or input depending on state of DIR. Output level depends on VCCA."
+      }
+    },
+    {
+      "package": "DSBGA-8 (YZP)",
+      "number": "C1",
+      "name": "A2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Output or input depending on state of DIR; output level depends on VCCA",
+      "cite": {
+        "page": 3,
+        "quote": "A2   3   C1   I/O   Output or input depending on state of DIR. Output level depends on VCCA."
+      }
+    },
+    {
+      "package": "DSBGA-8 (YZP)",
+      "number": "B2",
+      "name": "B1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Output or input depending on state of DIR; output level depends on VCCB",
+      "cite": {
+        "page": 3,
+        "quote": "B1   7   B2   I/O   Output or input depending on state of DIR. Output level depends on VCCB."
+      }
+    },
+    {
+      "package": "DSBGA-8 (YZP)",
+      "number": "C2",
+      "name": "B2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Output or input depending on state of DIR; output level depends on VCCB",
+      "cite": {
+        "page": 3,
+        "quote": "B2   6   C2   I/O   Output or input depending on state of DIR. Output level depends on VCCB."
+      }
+    },
+    {
+      "package": "DSBGA-8 (YZP)",
+      "number": "D2",
+      "name": "DIR",
+      "role": "signal",
+      "type": "input",
+      "function": "Direction pin, connect to GND or to VCCA",
+      "cite": {
+        "page": 3,
+        "quote": "DIR   5   D2   I   Direction Pin, Connect to GND or to VCCA"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCCA, VCCB",
+      "min": -0.5,
+      "max": 4.6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Supply voltage   –0.5   4.6   V"
+      }
+    },
+    {
+      "parameter": "Input voltage, I/O ports (A port)",
+      "pins": "A1, A2",
+      "min": -0.5,
+      "max": 4.6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "IO ports (A port)   –0.5   4.6"
+      }
+    },
+    {
+      "parameter": "Input voltage, I/O ports (B port)",
+      "pins": "B1, B2",
+      "min": -0.5,
+      "max": 4.6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "V   Input voltage(2)   IO ports (B port)   –0.5   4.6   V"
+      }
+    },
+    {
+      "parameter": "Input voltage, control inputs",
+      "pins": "DIR",
+      "min": -0.5,
+      "max": 4.6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Control inputs   –0.5   4.6"
+      }
+    },
+    {
+      "parameter": "Voltage applied to any output in the high-impedance or power-off state (A port)",
+      "pins": "A1, A2",
+      "min": -0.5,
+      "max": 4.6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "high-impedance or power- A port   –0.5   4.6"
+      }
+    },
+    {
+      "parameter": "Voltage applied to any output in the high-impedance or power-off state (B port)",
+      "pins": "B1, B2",
+      "min": -0.5,
+      "max": 4.6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "off state   B port   –0.5   4.6"
+      }
+    },
+    {
+      "parameter": "Voltage applied to any output in the high or low state (A port)",
+      "pins": "A1, A2",
+      "min": -0.5,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VCCA + 0.5 V",
+      "cite": {
+        "page": 4,
+        "quote": "(2) (3)   A port   –0.5   VCCA + 0.5"
+      }
+    },
+    {
+      "parameter": "Voltage applied to any output in the high or low state (B port)",
+      "pins": "B1, B2",
+      "min": -0.5,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VCCB + 0.5 V",
+      "cite": {
+        "page": 4,
+        "quote": "B port   –0.5   VCCB + 0.5"
+      }
+    },
+    {
+      "parameter": "Input clamp current",
+      "pins": "",
+      "min": -50,
+      "max": null,
+      "unit": "mA",
+      "conditions": "VI < 0",
+      "cite": {
+        "page": 4,
+        "quote": "IIK   Input clamp current   VI < 0   –50   mA"
+      }
+    },
+    {
+      "parameter": "Output clamp current",
+      "pins": "",
+      "min": -50,
+      "max": null,
+      "unit": "mA",
+      "conditions": "VO < 0",
+      "cite": {
+        "page": 4,
+        "quote": "IOK   Output clamp current   VO < 0   –50   mA"
+      }
+    },
+    {
+      "parameter": "Continuous output current",
+      "pins": "",
+      "min": -50,
+      "max": 50,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "IO   Continuous output current   ±50   mA"
+      }
+    },
+    {
+      "parameter": "Continuous current through VCCA, VCCB, or GND",
+      "pins": "VCCA, VCCB, GND",
+      "min": -100,
+      "max": 100,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Continuous current through VCCA, VCCB, or GND   ±100   mA"
+      }
+    },
+    {
+      "parameter": "Junction temperature",
+      "pins": "",
+      "min": null,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "TJ   Junction temperature   150   °C"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Tstg   Storage temperature   –65   150   °C"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage VCCA",
+      "pins": "VCCA",
+      "min": 1.2,
+      "max": 3.6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "VCCA   Supply voltage   1.2   3.6   V"
+      }
+    },
+    {
+      "parameter": "Supply voltage VCCB",
+      "pins": "VCCB",
+      "min": 1.2,
+      "max": 3.6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "VCCB   Supply voltage   1.2   3.6   V"
+      }
+    },
+    {
+      "parameter": "High-level input voltage, data inputs",
+      "pins": "A1, A2, B1, B2",
+      "min": 1.6,
+      "max": null,
+      "unit": "V",
+      "conditions": "VCCI = 1.95 V to 2.7 V (VCCI × 0.65 for 1.2 V to 1.95 V)",
+      "cite": {
+        "page": 5,
+        "quote": "input voltage   1.95 V to 2.7 V   1.6"
+      }
+    },
+    {
+      "parameter": "High-level input voltage, data inputs",
+      "pins": "A1, A2, B1, B2",
+      "min": 2,
+      "max": null,
+      "unit": "V",
+      "conditions": "VCCI = 2.7 V to 3.6 V",
+      "cite": {
+        "page": 5,
+        "quote": "2.7 V to 3.6 V   2"
+      }
+    },
+    {
+      "parameter": "Low-level input voltage, data inputs",
+      "pins": "A1, A2, B1, B2",
+      "min": null,
+      "max": 0.7,
+      "unit": "V",
+      "conditions": "VCCI = 1.95 V to 2.7 V (VCCI × 0.35 for 1.2 V to 1.95 V)",
+      "cite": {
+        "page": 5,
+        "quote": "input voltage   1.95 V to 2.7 V   0.7"
+      }
+    },
+    {
+      "parameter": "Low-level input voltage, data inputs",
+      "pins": "A1, A2, B1, B2",
+      "min": null,
+      "max": 0.8,
+      "unit": "V",
+      "conditions": "VCCI = 2.7 V to 3.6 V",
+      "cite": {
+        "page": 5,
+        "quote": "2.7 V to 3.6 V   0.8"
+      }
+    },
+    {
+      "parameter": "High-level input voltage, DIR (referenced to VCCA)",
+      "pins": "DIR",
+      "min": 1.6,
+      "max": null,
+      "unit": "V",
+      "conditions": "VCCA = 1.95 V to 2.7 V (VCCA × 0.65 for 1.2 V to 1.95 V; 2 V for 2.7 V to 3.6 V)",
+      "cite": {
+        "page": 5,
+        "quote": "1.95 V to 2.7 V   1.6   V"
+      }
+    },
+    {
+      "parameter": "Low-level input voltage, DIR (referenced to VCCA)",
+      "pins": "DIR",
+      "min": null,
+      "max": 0.7,
+      "unit": "V",
+      "conditions": "VCCA = 1.95 V to 2.7 V (VCCA × 0.35 for 1.2 V to 1.95 V; 0.8 V for 2.7 V to 3.6 V)",
+      "cite": {
+        "page": 5,
+        "quote": "1.95 V to 2.7 V   0.7   V"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "",
+      "min": 0,
+      "max": 3.6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "VI   Input voltage   0   3.6   V"
+      }
+    },
+    {
+      "parameter": "Output voltage, active state",
+      "pins": "",
+      "min": 0,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VCCO",
+      "cite": {
+        "page": 5,
+        "quote": "Active state   0   V   (5)"
+      }
+    },
+    {
+      "parameter": "Output voltage, 3-state",
+      "pins": "",
+      "min": 0,
+      "max": 3.6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "3-state   0   3.6"
+      }
+    },
+    {
+      "parameter": "High-level output current",
+      "pins": "",
+      "min": -3,
+      "max": null,
+      "unit": "mA",
+      "conditions": "VCCO = 1.2 V",
+      "cite": {
+        "page": 5,
+        "quote": "1.2 V   –3"
+      }
+    },
+    {
+      "parameter": "High-level output current",
+      "pins": "",
+      "min": -6,
+      "max": null,
+      "unit": "mA",
+      "conditions": "VCCO = 1.4 V to 1.6 V",
+      "cite": {
+        "page": 5,
+        "quote": "1.4 V to 1.6 V   –6"
+      }
+    },
+    {
+      "parameter": "High-level output current",
+      "pins": "",
+      "min": -8,
+      "max": null,
+      "unit": "mA",
+      "conditions": "VCCO = 1.65 V to 1.95 V",
+      "cite": {
+        "page": 5,
+        "quote": "IOH   High-level output current   1.65 V to 1.95 V   –8   mA"
+      }
+    },
+    {
+      "parameter": "High-level output current",
+      "pins": "",
+      "min": -9,
+      "max": null,
+      "unit": "mA",
+      "conditions": "VCCO = 2.3 V to 2.7 V",
+      "cite": {
+        "page": 5,
+        "quote": "2.3 V to 2.7 V   –9"
+      }
+    },
+    {
+      "parameter": "High-level output current",
+      "pins": "",
+      "min": -12,
+      "max": null,
+      "unit": "mA",
+      "conditions": "VCCO = 3 V to 3.6 V",
+      "cite": {
+        "page": 5,
+        "quote": "3 V to 3.6 V   –12"
+      }
+    },
+    {
+      "parameter": "Low-level output current",
+      "pins": "",
+      "min": null,
+      "max": 3,
+      "unit": "mA",
+      "conditions": "VCCO = 1.2 V",
+      "cite": {
+        "page": 5,
+        "quote": "1.2 V   3"
+      }
+    },
+    {
+      "parameter": "Low-level output current",
+      "pins": "",
+      "min": null,
+      "max": 6,
+      "unit": "mA",
+      "conditions": "VCCO = 1.4 V to 1.6 V",
+      "cite": {
+        "page": 5,
+        "quote": "1.4 V to 1.6 V   6"
+      }
+    },
+    {
+      "parameter": "Low-level output current",
+      "pins": "",
+      "min": null,
+      "max": 8,
+      "unit": "mA",
+      "conditions": "VCCO = 1.65 V to 1.95 V",
+      "cite": {
+        "page": 5,
+        "quote": "IOL   Low-level output current   1.65 V to 1.95 V   8   mA"
+      }
+    },
+    {
+      "parameter": "Low-level output current",
+      "pins": "",
+      "min": null,
+      "max": 9,
+      "unit": "mA",
+      "conditions": "VCCO = 2.3 V to 2.7 V",
+      "cite": {
+        "page": 5,
+        "quote": "2.3 V to 2.7 V   9"
+      }
+    },
+    {
+      "parameter": "Low-level output current",
+      "pins": "",
+      "min": null,
+      "max": 12,
+      "unit": "mA",
+      "conditions": "VCCO = 3 V to 3.6 V",
+      "cite": {
+        "page": 5,
+        "quote": "3 V to 3.6 V   12"
+      }
+    },
+    {
+      "parameter": "Input transition rise or fall rate",
+      "pins": "",
+      "min": null,
+      "max": 5,
+      "unit": "ns/V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "Input transition rise or fall rate   5 ns/V"
+      }
+    },
+    {
+      "parameter": "Operating free-air temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "TA   Operating free-air temperature   –40   85   °C"
+      }
+    }
+  ],
+  "notes": [
+    "Inputs on both the A and B ports are always active. Each must be driven HIGH or LOW so the internal CMOS does not draw excess leakage current.",
+    "All unused data inputs must be held at VCCI or GND. Unused data ports must not float: tie the unused port input and output directly to ground.",
+    "DIR must be connected to GND or VCCA. Its logic thresholds are referenced to VCCA.",
+    "VCC isolation: if either VCC input is at GND, both ports go to the high-impedance state. Ioff supports partial-power-down operation.",
+    "I/Os tolerate up to 4.6 V. The A-port output level follows VCCA and the B-port output level follows VCCB.",
+    "DSBGA (YZP) pinout is shown as a bottom view. The logic diagram pin numbers apply only to the DCT and DCU packages."
+  ],
+  "source": {
+    "sha256": "8292d5b19b77398c23bc4f9b080661d5ced269f30dad934e7cc5ab939727d2e2",
+    "pages": 31,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/cc635148c05527e18f9e87ba6d5ec890.pdf?productCode=C140318",
+    "lcsc": "C140318",
+    "supplierPackage": "VSSOP-8",
+    "supplierManufacturer": "TI"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 64,
+      "verified": 64,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[10]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[11]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[12]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[13]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[4]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[5]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[6]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[7]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[8]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[9]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[10]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[11]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[12]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[13]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[14]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[15]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[16]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[17]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[18]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[19]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[20]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[21]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[22]",
+          "page": 5,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T18:24:51.916Z"
+}

@@ -1,0 +1,1505 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Texas Instruments",
+  "mpn": "NE555DR",
+  "description": "Precision timer (NA555/NE555/SA555/SE555 family) for astable or monostable operation, with a TTL-compatible output that can sink or source up to 200 mA.",
+  "packages": [
+    {
+      "name": "SOIC-8 (D)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "NE555...D, P, PS, OR PW PACKAGE"
+      }
+    },
+    {
+      "name": "PDIP-8 (P)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "NE555...D, P, PS, OR PW PACKAGE"
+      }
+    },
+    {
+      "name": "SOP-8 (PS)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "NE555...D, P, PS, OR PW PACKAGE"
+      }
+    },
+    {
+      "name": "TSSOP-8 (PW)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "NE555...D, P, PS, OR PW PACKAGE"
+      }
+    },
+    {
+      "name": "CDIP-8 (JG)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "SE555...D, JG, OR P PACKAGE"
+      }
+    },
+    {
+      "name": "LCCC-20 (FK)",
+      "pin_count": 20,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "SE555...FK PACKAGE"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOIC-8 (D)",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 1,
+        "quote": "GND 1"
+      }
+    },
+    {
+      "package": "SOIC-8 (D)",
+      "number": "2",
+      "name": "TRIG",
+      "role": "signal",
+      "type": "input",
+      "function": "Trigger input; sets the flip-flop when it falls below 1/3 VCC",
+      "cite": {
+        "page": 1,
+        "quote": "TRIG 2"
+      }
+    },
+    {
+      "package": "SOIC-8 (D)",
+      "number": "3",
+      "name": "OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Timer output, sinks or sources up to 200 mA",
+      "cite": {
+        "page": 1,
+        "quote": "OUT 3"
+      }
+    },
+    {
+      "package": "SOIC-8 (D)",
+      "number": "4",
+      "name": "RESET",
+      "role": "signal",
+      "type": "input",
+      "function": "Active-low reset; overrides all other inputs",
+      "cite": {
+        "page": 1,
+        "quote": "RESET 4"
+      }
+    },
+    {
+      "package": "SOIC-8 (D)",
+      "number": "5",
+      "name": "CONT",
+      "role": "signal",
+      "type": "analog",
+      "function": "Control voltage; changes the threshold and trigger levels",
+      "cite": {
+        "page": 1,
+        "quote": "5 CONT"
+      }
+    },
+    {
+      "package": "SOIC-8 (D)",
+      "number": "6",
+      "name": "THRES",
+      "role": "signal",
+      "type": "input",
+      "function": "Threshold input; resets the flip-flop above 2/3 VCC",
+      "cite": {
+        "page": 1,
+        "quote": "6 THRES"
+      }
+    },
+    {
+      "package": "SOIC-8 (D)",
+      "number": "7",
+      "name": "DISCH",
+      "role": "signal",
+      "type": "unknown",
+      "function": "Discharge; low-impedance path to ground while the output is low",
+      "cite": {
+        "page": 1,
+        "quote": "7 DISCH"
+      }
+    },
+    {
+      "package": "SOIC-8 (D)",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 1,
+        "quote": "GND 1   8 V"
+      }
+    },
+    {
+      "package": "PDIP-8 (P)",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 1,
+        "quote": "GND 1"
+      }
+    },
+    {
+      "package": "PDIP-8 (P)",
+      "number": "2",
+      "name": "TRIG",
+      "role": "signal",
+      "type": "input",
+      "function": "Trigger input",
+      "cite": {
+        "page": 1,
+        "quote": "TRIG 2"
+      }
+    },
+    {
+      "package": "PDIP-8 (P)",
+      "number": "3",
+      "name": "OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Timer output",
+      "cite": {
+        "page": 1,
+        "quote": "OUT 3"
+      }
+    },
+    {
+      "package": "PDIP-8 (P)",
+      "number": "4",
+      "name": "RESET",
+      "role": "signal",
+      "type": "input",
+      "function": "Active-low reset",
+      "cite": {
+        "page": 1,
+        "quote": "RESET 4"
+      }
+    },
+    {
+      "package": "PDIP-8 (P)",
+      "number": "5",
+      "name": "CONT",
+      "role": "signal",
+      "type": "analog",
+      "function": "Control voltage",
+      "cite": {
+        "page": 1,
+        "quote": "5 CONT"
+      }
+    },
+    {
+      "package": "PDIP-8 (P)",
+      "number": "6",
+      "name": "THRES",
+      "role": "signal",
+      "type": "input",
+      "function": "Threshold input",
+      "cite": {
+        "page": 1,
+        "quote": "6 THRES"
+      }
+    },
+    {
+      "package": "PDIP-8 (P)",
+      "number": "7",
+      "name": "DISCH",
+      "role": "signal",
+      "type": "unknown",
+      "function": "Discharge",
+      "cite": {
+        "page": 1,
+        "quote": "7 DISCH"
+      }
+    },
+    {
+      "package": "PDIP-8 (P)",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 1,
+        "quote": "GND 1   8 V"
+      }
+    },
+    {
+      "package": "SOP-8 (PS)",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 1,
+        "quote": "GND 1"
+      }
+    },
+    {
+      "package": "SOP-8 (PS)",
+      "number": "2",
+      "name": "TRIG",
+      "role": "signal",
+      "type": "input",
+      "function": "Trigger input",
+      "cite": {
+        "page": 1,
+        "quote": "TRIG 2"
+      }
+    },
+    {
+      "package": "SOP-8 (PS)",
+      "number": "3",
+      "name": "OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Timer output",
+      "cite": {
+        "page": 1,
+        "quote": "OUT 3"
+      }
+    },
+    {
+      "package": "SOP-8 (PS)",
+      "number": "4",
+      "name": "RESET",
+      "role": "signal",
+      "type": "input",
+      "function": "Active-low reset",
+      "cite": {
+        "page": 1,
+        "quote": "RESET 4"
+      }
+    },
+    {
+      "package": "SOP-8 (PS)",
+      "number": "5",
+      "name": "CONT",
+      "role": "signal",
+      "type": "analog",
+      "function": "Control voltage",
+      "cite": {
+        "page": 1,
+        "quote": "5 CONT"
+      }
+    },
+    {
+      "package": "SOP-8 (PS)",
+      "number": "6",
+      "name": "THRES",
+      "role": "signal",
+      "type": "input",
+      "function": "Threshold input",
+      "cite": {
+        "page": 1,
+        "quote": "6 THRES"
+      }
+    },
+    {
+      "package": "SOP-8 (PS)",
+      "number": "7",
+      "name": "DISCH",
+      "role": "signal",
+      "type": "unknown",
+      "function": "Discharge",
+      "cite": {
+        "page": 1,
+        "quote": "7 DISCH"
+      }
+    },
+    {
+      "package": "SOP-8 (PS)",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 1,
+        "quote": "GND 1   8 V"
+      }
+    },
+    {
+      "package": "TSSOP-8 (PW)",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 1,
+        "quote": "GND 1"
+      }
+    },
+    {
+      "package": "TSSOP-8 (PW)",
+      "number": "2",
+      "name": "TRIG",
+      "role": "signal",
+      "type": "input",
+      "function": "Trigger input",
+      "cite": {
+        "page": 1,
+        "quote": "TRIG 2"
+      }
+    },
+    {
+      "package": "TSSOP-8 (PW)",
+      "number": "3",
+      "name": "OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Timer output",
+      "cite": {
+        "page": 1,
+        "quote": "OUT 3"
+      }
+    },
+    {
+      "package": "TSSOP-8 (PW)",
+      "number": "4",
+      "name": "RESET",
+      "role": "signal",
+      "type": "input",
+      "function": "Active-low reset",
+      "cite": {
+        "page": 1,
+        "quote": "RESET 4"
+      }
+    },
+    {
+      "package": "TSSOP-8 (PW)",
+      "number": "5",
+      "name": "CONT",
+      "role": "signal",
+      "type": "analog",
+      "function": "Control voltage",
+      "cite": {
+        "page": 1,
+        "quote": "5 CONT"
+      }
+    },
+    {
+      "package": "TSSOP-8 (PW)",
+      "number": "6",
+      "name": "THRES",
+      "role": "signal",
+      "type": "input",
+      "function": "Threshold input",
+      "cite": {
+        "page": 1,
+        "quote": "6 THRES"
+      }
+    },
+    {
+      "package": "TSSOP-8 (PW)",
+      "number": "7",
+      "name": "DISCH",
+      "role": "signal",
+      "type": "unknown",
+      "function": "Discharge",
+      "cite": {
+        "page": 1,
+        "quote": "7 DISCH"
+      }
+    },
+    {
+      "package": "TSSOP-8 (PW)",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 1,
+        "quote": "GND 1   8 V"
+      }
+    },
+    {
+      "package": "CDIP-8 (JG)",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 1,
+        "quote": "GND 1"
+      }
+    },
+    {
+      "package": "CDIP-8 (JG)",
+      "number": "2",
+      "name": "TRIG",
+      "role": "signal",
+      "type": "input",
+      "function": "Trigger input",
+      "cite": {
+        "page": 1,
+        "quote": "TRIG 2"
+      }
+    },
+    {
+      "package": "CDIP-8 (JG)",
+      "number": "3",
+      "name": "OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Timer output",
+      "cite": {
+        "page": 1,
+        "quote": "OUT 3"
+      }
+    },
+    {
+      "package": "CDIP-8 (JG)",
+      "number": "4",
+      "name": "RESET",
+      "role": "signal",
+      "type": "input",
+      "function": "Active-low reset",
+      "cite": {
+        "page": 1,
+        "quote": "RESET 4"
+      }
+    },
+    {
+      "package": "CDIP-8 (JG)",
+      "number": "5",
+      "name": "CONT",
+      "role": "signal",
+      "type": "analog",
+      "function": "Control voltage",
+      "cite": {
+        "page": 1,
+        "quote": "5 CONT"
+      }
+    },
+    {
+      "package": "CDIP-8 (JG)",
+      "number": "6",
+      "name": "THRES",
+      "role": "signal",
+      "type": "input",
+      "function": "Threshold input",
+      "cite": {
+        "page": 1,
+        "quote": "6 THRES"
+      }
+    },
+    {
+      "package": "CDIP-8 (JG)",
+      "number": "7",
+      "name": "DISCH",
+      "role": "signal",
+      "type": "unknown",
+      "function": "Discharge",
+      "cite": {
+        "page": 1,
+        "quote": "7 DISCH"
+      }
+    },
+    {
+      "package": "CDIP-8 (JG)",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 1,
+        "quote": "GND 1   8 V"
+      }
+    },
+    {
+      "package": "LCCC-20 (FK)",
+      "number": "1",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 1,
+        "quote": "NCGNDNCV NC"
+      }
+    },
+    {
+      "package": "LCCC-20 (FK)",
+      "number": "2",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 1,
+        "quote": "NCGNDNCV NC"
+      }
+    },
+    {
+      "package": "LCCC-20 (FK)",
+      "number": "3",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 1,
+        "quote": "NCGNDNCV NC"
+      }
+    },
+    {
+      "package": "LCCC-20 (FK)",
+      "number": "4",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 1,
+        "quote": "NC 4   18 NC"
+      }
+    },
+    {
+      "package": "LCCC-20 (FK)",
+      "number": "5",
+      "name": "TRIG",
+      "role": "signal",
+      "type": "input",
+      "function": "Trigger input",
+      "cite": {
+        "page": 1,
+        "quote": "TRIG 5   17"
+      }
+    },
+    {
+      "package": "LCCC-20 (FK)",
+      "number": "6",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 1,
+        "quote": "NC 6   16"
+      }
+    },
+    {
+      "package": "LCCC-20 (FK)",
+      "number": "7",
+      "name": "OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Timer output",
+      "cite": {
+        "page": 1,
+        "quote": "OUT 7   15"
+      }
+    },
+    {
+      "package": "LCCC-20 (FK)",
+      "number": "8",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 1,
+        "quote": "NC 8   14 NC"
+      }
+    },
+    {
+      "package": "LCCC-20 (FK)",
+      "number": "9",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 1,
+        "quote": "9 10 11 12 13"
+      }
+    },
+    {
+      "package": "LCCC-20 (FK)",
+      "number": "10",
+      "name": "RESET",
+      "role": "signal",
+      "type": "input",
+      "function": "Active-low reset",
+      "cite": {
+        "page": 1,
+        "quote": "RESETCONT"
+      }
+    },
+    {
+      "package": "LCCC-20 (FK)",
+      "number": "11",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 1,
+        "quote": "9 10 11 12 13"
+      }
+    },
+    {
+      "package": "LCCC-20 (FK)",
+      "number": "12",
+      "name": "CONT",
+      "role": "signal",
+      "type": "analog",
+      "function": "Control voltage",
+      "cite": {
+        "page": 1,
+        "quote": "RESETCONT"
+      }
+    },
+    {
+      "package": "LCCC-20 (FK)",
+      "number": "13",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 1,
+        "quote": "9 10 11 12 13"
+      }
+    },
+    {
+      "package": "LCCC-20 (FK)",
+      "number": "14",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 1,
+        "quote": "NC 8   14 NC"
+      }
+    },
+    {
+      "package": "LCCC-20 (FK)",
+      "number": "15",
+      "name": "THRES",
+      "role": "signal",
+      "type": "input",
+      "function": "Threshold input",
+      "cite": {
+        "page": 1,
+        "quote": "OUT 7   15"
+      }
+    },
+    {
+      "package": "LCCC-20 (FK)",
+      "number": "16",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 1,
+        "quote": "NC 6   16"
+      }
+    },
+    {
+      "package": "LCCC-20 (FK)",
+      "number": "17",
+      "name": "DISCH",
+      "role": "signal",
+      "type": "unknown",
+      "function": "Discharge",
+      "cite": {
+        "page": 1,
+        "quote": "TRIG 5   17"
+      }
+    },
+    {
+      "package": "LCCC-20 (FK)",
+      "number": "18",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 1,
+        "quote": "NC 4   18 NC"
+      }
+    },
+    {
+      "package": "LCCC-20 (FK)",
+      "number": "19",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 1,
+        "quote": "NCGNDNCV NC"
+      }
+    },
+    {
+      "package": "LCCC-20 (FK)",
+      "number": "20",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 1,
+        "quote": "NCGNDNCV NC"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": null,
+      "max": 18,
+      "unit": "V",
+      "conditions": "with respect to GND",
+      "cite": {
+        "page": 4,
+        "quote": "Supply voltage(2)   18   V"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "CONT, RESET, THRES, TRIG",
+      "min": null,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VCC",
+      "cite": {
+        "page": 4,
+        "quote": "Input voltage   CONT, RESET, THRES, TRIG   VCC   V"
+      }
+    },
+    {
+      "parameter": "Output current",
+      "pins": "OUT",
+      "min": -225,
+      "max": 225,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Output current   ±225   mA"
+      }
+    },
+    {
+      "parameter": "Package thermal impedance θJA",
+      "pins": "",
+      "min": null,
+      "max": 97,
+      "unit": "°C/W",
+      "conditions": "D package",
+      "cite": {
+        "page": 4,
+        "quote": "D package   97"
+      }
+    },
+    {
+      "parameter": "Package thermal impedance θJA",
+      "pins": "",
+      "min": null,
+      "max": 85,
+      "unit": "°C/W",
+      "conditions": "P package",
+      "cite": {
+        "page": 4,
+        "quote": "P package   85"
+      }
+    },
+    {
+      "parameter": "Package thermal impedance θJA",
+      "pins": "",
+      "min": null,
+      "max": 95,
+      "unit": "°C/W",
+      "conditions": "PS package",
+      "cite": {
+        "page": 4,
+        "quote": "PS package   95"
+      }
+    },
+    {
+      "parameter": "Package thermal impedance θJA",
+      "pins": "",
+      "min": null,
+      "max": 149,
+      "unit": "°C/W",
+      "conditions": "PW package",
+      "cite": {
+        "page": 4,
+        "quote": "PW package   149"
+      }
+    },
+    {
+      "parameter": "Package thermal impedance θJC",
+      "pins": "",
+      "min": null,
+      "max": 5.61,
+      "unit": "°C/W",
+      "conditions": "FK package",
+      "cite": {
+        "page": 4,
+        "quote": "FK package   5.61"
+      }
+    },
+    {
+      "parameter": "Package thermal impedance θJC",
+      "pins": "",
+      "min": null,
+      "max": 14.5,
+      "unit": "°C/W",
+      "conditions": "JG package",
+      "cite": {
+        "page": 4,
+        "quote": "JG package   14.5"
+      }
+    },
+    {
+      "parameter": "Operating virtual junction temperature",
+      "pins": "",
+      "min": null,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Operating virtual junction temperature   150   °C"
+      }
+    },
+    {
+      "parameter": "Case temperature for 60 s",
+      "pins": "",
+      "min": null,
+      "max": 260,
+      "unit": "°C",
+      "conditions": "FK package",
+      "cite": {
+        "page": 4,
+        "quote": "Case temperature for 60 s   FK package   260   °C"
+      }
+    },
+    {
+      "parameter": "Lead temperature 1.6 mm from case for 60 s",
+      "pins": "",
+      "min": null,
+      "max": 300,
+      "unit": "°C",
+      "conditions": "JG package",
+      "cite": {
+        "page": 4,
+        "quote": "JG package   300   °C"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Storage temperature range   –65   150   °C"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": 4.5,
+      "max": 16,
+      "unit": "V",
+      "conditions": "NA555, NE555, SA555",
+      "cite": {
+        "page": 4,
+        "quote": "NA555, NE555, SA555   4.5   16"
+      }
+    },
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": 4.5,
+      "max": 18,
+      "unit": "V",
+      "conditions": "SE555",
+      "cite": {
+        "page": 4,
+        "quote": "SE555   4.5   18"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "CONT, RESET, THRES, TRIG",
+      "min": null,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VCC",
+      "cite": {
+        "page": 4,
+        "quote": "CONT, RESET, THRES, and TRIG   VCC   V"
+      }
+    },
+    {
+      "parameter": "Output current",
+      "pins": "OUT",
+      "min": -200,
+      "max": 200,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Output current   ±200   mA"
+      }
+    },
+    {
+      "parameter": "Operating free-air temperature",
+      "pins": "",
+      "min": -40,
+      "max": 105,
+      "unit": "°C",
+      "conditions": "NA555",
+      "cite": {
+        "page": 4,
+        "quote": "NA555   –40   105"
+      }
+    },
+    {
+      "parameter": "Operating free-air temperature",
+      "pins": "",
+      "min": 0,
+      "max": 70,
+      "unit": "°C",
+      "conditions": "NE555",
+      "cite": {
+        "page": 4,
+        "quote": "NE555   0   70"
+      }
+    },
+    {
+      "parameter": "Operating free-air temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "SA555",
+      "cite": {
+        "page": 4,
+        "quote": "SA555   –40   85"
+      }
+    },
+    {
+      "parameter": "Operating free-air temperature",
+      "pins": "",
+      "min": -55,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "SE555",
+      "cite": {
+        "page": 4,
+        "quote": "SE555   –55   125"
+      }
+    }
+  ],
+  "notes": [
+    "If RESET is not used, connect it to VCC to prevent false triggering.",
+    "The datasheet says decoupling CONT to ground with a capacitor (0.01 µF in the example) can improve operation.",
+    "Keep CONT, RESET, THRES and TRIG at or below VCC.",
+    "The D, JG, P, PS and PW packages share the same 8-pin numbering. On the FK package, pins marked NC have no internal connection.",
+    "NE555 (the NE555DR part) is rated for 0°C to 70°C and a maximum supply of 16 V (recommended)."
+  ],
+  "source": {
+    "sha256": "7f8ff1763d06a4550a804ded123a80e73ddb81e8ec9d193d6cb76aeb8f3a4f5e",
+    "pages": 30,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/351bc9dfa58444c8ac1abb0fb5d36ad8.pdf?productCode=C7593",
+    "lcsc": "C7593",
+    "supplierPackage": "SOIC-8",
+    "supplierManufacturer": "TI"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 87,
+      "verified": 87,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[3]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[4]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[5]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[27]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[28]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[29]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[30]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[31]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[32]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[33]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[34]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[35]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[36]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[37]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[38]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[39]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[40]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[41]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[42]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[43]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[44]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[45]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[46]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[47]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[48]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[49]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[50]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[51]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[52]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[53]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[54]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[55]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[56]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[57]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[58]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[59]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[10]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[11]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[12]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[4]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[5]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[6]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[7]",
+          "page": 4,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T18:09:09.165Z"
+}

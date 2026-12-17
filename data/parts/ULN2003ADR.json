@@ -1,0 +1,1511 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Texas Instruments",
+  "mpn": "ULN2003ADR",
+  "description": "Seven-channel high-voltage (50 V), high-current (500 mA) NPN Darlington transistor array with common-cathode output clamp diodes and 2.7-kΩ series base resistors, for TTL/5-V CMOS inputs.",
+  "packages": [
+    {
+      "name": "SOIC-16 (D)",
+      "pin_count": 16,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "ULN2003A . . . D, N, NS, OR PW PACKAGE"
+      }
+    },
+    {
+      "name": "PDIP-16 (N)",
+      "pin_count": 16,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "ULN2003A . . . D, N, NS, OR PW PACKAGE"
+      }
+    },
+    {
+      "name": "SOP-16 (NS)",
+      "pin_count": 16,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "ULN2003A . . . D, N, NS, OR PW PACKAGE"
+      }
+    },
+    {
+      "name": "TSSOP-16 (PW)",
+      "pin_count": 16,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "ULN2003A . . . D, N, NS, OR PW PACKAGE"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOIC-16 (D)",
+      "number": "1",
+      "name": "1B",
+      "role": "signal",
+      "type": "input",
+      "function": "Darlington 1 input (base)",
+      "cite": {
+        "page": 1,
+        "quote": "1B 1   16 1C"
+      }
+    },
+    {
+      "package": "SOIC-16 (D)",
+      "number": "2",
+      "name": "2B",
+      "role": "signal",
+      "type": "input",
+      "function": "Darlington 2 input (base)",
+      "cite": {
+        "page": 1,
+        "quote": "2B 2   15 2C"
+      }
+    },
+    {
+      "package": "SOIC-16 (D)",
+      "number": "3",
+      "name": "3B",
+      "role": "signal",
+      "type": "input",
+      "function": "Darlington 3 input (base)",
+      "cite": {
+        "page": 1,
+        "quote": "3B 3   14 3C"
+      }
+    },
+    {
+      "package": "SOIC-16 (D)",
+      "number": "4",
+      "name": "4B",
+      "role": "signal",
+      "type": "input",
+      "function": "Darlington 4 input (base)",
+      "cite": {
+        "page": 1,
+        "quote": "4B 4   13 4C"
+      }
+    },
+    {
+      "package": "SOIC-16 (D)",
+      "number": "5",
+      "name": "5B",
+      "role": "signal",
+      "type": "input",
+      "function": "Darlington 5 input (base)",
+      "cite": {
+        "page": 1,
+        "quote": "5B 5   12 5C"
+      }
+    },
+    {
+      "package": "SOIC-16 (D)",
+      "number": "6",
+      "name": "6B",
+      "role": "signal",
+      "type": "input",
+      "function": "Darlington 6 input (base)",
+      "cite": {
+        "page": 1,
+        "quote": "6B 6   11 6C"
+      }
+    },
+    {
+      "package": "SOIC-16 (D)",
+      "number": "7",
+      "name": "7B",
+      "role": "signal",
+      "type": "input",
+      "function": "Darlington 7 input (base)",
+      "cite": {
+        "page": 1,
+        "quote": "7B 7   10 7C"
+      }
+    },
+    {
+      "package": "SOIC-16 (D)",
+      "number": "8",
+      "name": "E",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Common emitter/substrate (ground)",
+      "cite": {
+        "page": 1,
+        "quote": "E 8   9 COM"
+      }
+    },
+    {
+      "package": "SOIC-16 (D)",
+      "number": "9",
+      "name": "COM",
+      "role": "signal",
+      "type": "passive",
+      "function": "Common cathode of output clamp diodes",
+      "cite": {
+        "page": 1,
+        "quote": "E 8   9 COM"
+      }
+    },
+    {
+      "package": "SOIC-16 (D)",
+      "number": "10",
+      "name": "7C",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Darlington 7 open-collector output",
+      "cite": {
+        "page": 1,
+        "quote": "7B 7   10 7C"
+      }
+    },
+    {
+      "package": "SOIC-16 (D)",
+      "number": "11",
+      "name": "6C",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Darlington 6 open-collector output",
+      "cite": {
+        "page": 1,
+        "quote": "6B 6   11 6C"
+      }
+    },
+    {
+      "package": "SOIC-16 (D)",
+      "number": "12",
+      "name": "5C",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Darlington 5 open-collector output",
+      "cite": {
+        "page": 1,
+        "quote": "5B 5   12 5C"
+      }
+    },
+    {
+      "package": "SOIC-16 (D)",
+      "number": "13",
+      "name": "4C",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Darlington 4 open-collector output",
+      "cite": {
+        "page": 1,
+        "quote": "4B 4   13 4C"
+      }
+    },
+    {
+      "package": "SOIC-16 (D)",
+      "number": "14",
+      "name": "3C",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Darlington 3 open-collector output",
+      "cite": {
+        "page": 1,
+        "quote": "3B 3   14 3C"
+      }
+    },
+    {
+      "package": "SOIC-16 (D)",
+      "number": "15",
+      "name": "2C",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Darlington 2 open-collector output",
+      "cite": {
+        "page": 1,
+        "quote": "2B 2   15 2C"
+      }
+    },
+    {
+      "package": "SOIC-16 (D)",
+      "number": "16",
+      "name": "1C",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Darlington 1 open-collector output",
+      "cite": {
+        "page": 1,
+        "quote": "1B 1   16 1C"
+      }
+    },
+    {
+      "package": "PDIP-16 (N)",
+      "number": "1",
+      "name": "1B",
+      "role": "signal",
+      "type": "input",
+      "function": "Darlington 1 input (base)",
+      "cite": {
+        "page": 1,
+        "quote": "1B 1   16 1C"
+      }
+    },
+    {
+      "package": "PDIP-16 (N)",
+      "number": "2",
+      "name": "2B",
+      "role": "signal",
+      "type": "input",
+      "function": "Darlington 2 input (base)",
+      "cite": {
+        "page": 1,
+        "quote": "2B 2   15 2C"
+      }
+    },
+    {
+      "package": "PDIP-16 (N)",
+      "number": "3",
+      "name": "3B",
+      "role": "signal",
+      "type": "input",
+      "function": "Darlington 3 input (base)",
+      "cite": {
+        "page": 1,
+        "quote": "3B 3   14 3C"
+      }
+    },
+    {
+      "package": "PDIP-16 (N)",
+      "number": "4",
+      "name": "4B",
+      "role": "signal",
+      "type": "input",
+      "function": "Darlington 4 input (base)",
+      "cite": {
+        "page": 1,
+        "quote": "4B 4   13 4C"
+      }
+    },
+    {
+      "package": "PDIP-16 (N)",
+      "number": "5",
+      "name": "5B",
+      "role": "signal",
+      "type": "input",
+      "function": "Darlington 5 input (base)",
+      "cite": {
+        "page": 1,
+        "quote": "5B 5   12 5C"
+      }
+    },
+    {
+      "package": "PDIP-16 (N)",
+      "number": "6",
+      "name": "6B",
+      "role": "signal",
+      "type": "input",
+      "function": "Darlington 6 input (base)",
+      "cite": {
+        "page": 1,
+        "quote": "6B 6   11 6C"
+      }
+    },
+    {
+      "package": "PDIP-16 (N)",
+      "number": "7",
+      "name": "7B",
+      "role": "signal",
+      "type": "input",
+      "function": "Darlington 7 input (base)",
+      "cite": {
+        "page": 1,
+        "quote": "7B 7   10 7C"
+      }
+    },
+    {
+      "package": "PDIP-16 (N)",
+      "number": "8",
+      "name": "E",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Common emitter/substrate (ground)",
+      "cite": {
+        "page": 1,
+        "quote": "E 8   9 COM"
+      }
+    },
+    {
+      "package": "PDIP-16 (N)",
+      "number": "9",
+      "name": "COM",
+      "role": "signal",
+      "type": "passive",
+      "function": "Common cathode of output clamp diodes",
+      "cite": {
+        "page": 1,
+        "quote": "E 8   9 COM"
+      }
+    },
+    {
+      "package": "PDIP-16 (N)",
+      "number": "10",
+      "name": "7C",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Darlington 7 open-collector output",
+      "cite": {
+        "page": 1,
+        "quote": "7B 7   10 7C"
+      }
+    },
+    {
+      "package": "PDIP-16 (N)",
+      "number": "11",
+      "name": "6C",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Darlington 6 open-collector output",
+      "cite": {
+        "page": 1,
+        "quote": "6B 6   11 6C"
+      }
+    },
+    {
+      "package": "PDIP-16 (N)",
+      "number": "12",
+      "name": "5C",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Darlington 5 open-collector output",
+      "cite": {
+        "page": 1,
+        "quote": "5B 5   12 5C"
+      }
+    },
+    {
+      "package": "PDIP-16 (N)",
+      "number": "13",
+      "name": "4C",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Darlington 4 open-collector output",
+      "cite": {
+        "page": 1,
+        "quote": "4B 4   13 4C"
+      }
+    },
+    {
+      "package": "PDIP-16 (N)",
+      "number": "14",
+      "name": "3C",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Darlington 3 open-collector output",
+      "cite": {
+        "page": 1,
+        "quote": "3B 3   14 3C"
+      }
+    },
+    {
+      "package": "PDIP-16 (N)",
+      "number": "15",
+      "name": "2C",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Darlington 2 open-collector output",
+      "cite": {
+        "page": 1,
+        "quote": "2B 2   15 2C"
+      }
+    },
+    {
+      "package": "PDIP-16 (N)",
+      "number": "16",
+      "name": "1C",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Darlington 1 open-collector output",
+      "cite": {
+        "page": 1,
+        "quote": "1B 1   16 1C"
+      }
+    },
+    {
+      "package": "SOP-16 (NS)",
+      "number": "1",
+      "name": "1B",
+      "role": "signal",
+      "type": "input",
+      "function": "Darlington 1 input (base)",
+      "cite": {
+        "page": 1,
+        "quote": "1B 1   16 1C"
+      }
+    },
+    {
+      "package": "SOP-16 (NS)",
+      "number": "2",
+      "name": "2B",
+      "role": "signal",
+      "type": "input",
+      "function": "Darlington 2 input (base)",
+      "cite": {
+        "page": 1,
+        "quote": "2B 2   15 2C"
+      }
+    },
+    {
+      "package": "SOP-16 (NS)",
+      "number": "3",
+      "name": "3B",
+      "role": "signal",
+      "type": "input",
+      "function": "Darlington 3 input (base)",
+      "cite": {
+        "page": 1,
+        "quote": "3B 3   14 3C"
+      }
+    },
+    {
+      "package": "SOP-16 (NS)",
+      "number": "4",
+      "name": "4B",
+      "role": "signal",
+      "type": "input",
+      "function": "Darlington 4 input (base)",
+      "cite": {
+        "page": 1,
+        "quote": "4B 4   13 4C"
+      }
+    },
+    {
+      "package": "SOP-16 (NS)",
+      "number": "5",
+      "name": "5B",
+      "role": "signal",
+      "type": "input",
+      "function": "Darlington 5 input (base)",
+      "cite": {
+        "page": 1,
+        "quote": "5B 5   12 5C"
+      }
+    },
+    {
+      "package": "SOP-16 (NS)",
+      "number": "6",
+      "name": "6B",
+      "role": "signal",
+      "type": "input",
+      "function": "Darlington 6 input (base)",
+      "cite": {
+        "page": 1,
+        "quote": "6B 6   11 6C"
+      }
+    },
+    {
+      "package": "SOP-16 (NS)",
+      "number": "7",
+      "name": "7B",
+      "role": "signal",
+      "type": "input",
+      "function": "Darlington 7 input (base)",
+      "cite": {
+        "page": 1,
+        "quote": "7B 7   10 7C"
+      }
+    },
+    {
+      "package": "SOP-16 (NS)",
+      "number": "8",
+      "name": "E",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Common emitter/substrate (ground)",
+      "cite": {
+        "page": 1,
+        "quote": "E 8   9 COM"
+      }
+    },
+    {
+      "package": "SOP-16 (NS)",
+      "number": "9",
+      "name": "COM",
+      "role": "signal",
+      "type": "passive",
+      "function": "Common cathode of output clamp diodes",
+      "cite": {
+        "page": 1,
+        "quote": "E 8   9 COM"
+      }
+    },
+    {
+      "package": "SOP-16 (NS)",
+      "number": "10",
+      "name": "7C",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Darlington 7 open-collector output",
+      "cite": {
+        "page": 1,
+        "quote": "7B 7   10 7C"
+      }
+    },
+    {
+      "package": "SOP-16 (NS)",
+      "number": "11",
+      "name": "6C",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Darlington 6 open-collector output",
+      "cite": {
+        "page": 1,
+        "quote": "6B 6   11 6C"
+      }
+    },
+    {
+      "package": "SOP-16 (NS)",
+      "number": "12",
+      "name": "5C",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Darlington 5 open-collector output",
+      "cite": {
+        "page": 1,
+        "quote": "5B 5   12 5C"
+      }
+    },
+    {
+      "package": "SOP-16 (NS)",
+      "number": "13",
+      "name": "4C",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Darlington 4 open-collector output",
+      "cite": {
+        "page": 1,
+        "quote": "4B 4   13 4C"
+      }
+    },
+    {
+      "package": "SOP-16 (NS)",
+      "number": "14",
+      "name": "3C",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Darlington 3 open-collector output",
+      "cite": {
+        "page": 1,
+        "quote": "3B 3   14 3C"
+      }
+    },
+    {
+      "package": "SOP-16 (NS)",
+      "number": "15",
+      "name": "2C",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Darlington 2 open-collector output",
+      "cite": {
+        "page": 1,
+        "quote": "2B 2   15 2C"
+      }
+    },
+    {
+      "package": "SOP-16 (NS)",
+      "number": "16",
+      "name": "1C",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Darlington 1 open-collector output",
+      "cite": {
+        "page": 1,
+        "quote": "1B 1   16 1C"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "1",
+      "name": "1B",
+      "role": "signal",
+      "type": "input",
+      "function": "Darlington 1 input (base)",
+      "cite": {
+        "page": 1,
+        "quote": "1B 1   16 1C"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "2",
+      "name": "2B",
+      "role": "signal",
+      "type": "input",
+      "function": "Darlington 2 input (base)",
+      "cite": {
+        "page": 1,
+        "quote": "2B 2   15 2C"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "3",
+      "name": "3B",
+      "role": "signal",
+      "type": "input",
+      "function": "Darlington 3 input (base)",
+      "cite": {
+        "page": 1,
+        "quote": "3B 3   14 3C"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "4",
+      "name": "4B",
+      "role": "signal",
+      "type": "input",
+      "function": "Darlington 4 input (base)",
+      "cite": {
+        "page": 1,
+        "quote": "4B 4   13 4C"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "5",
+      "name": "5B",
+      "role": "signal",
+      "type": "input",
+      "function": "Darlington 5 input (base)",
+      "cite": {
+        "page": 1,
+        "quote": "5B 5   12 5C"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "6",
+      "name": "6B",
+      "role": "signal",
+      "type": "input",
+      "function": "Darlington 6 input (base)",
+      "cite": {
+        "page": 1,
+        "quote": "6B 6   11 6C"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "7",
+      "name": "7B",
+      "role": "signal",
+      "type": "input",
+      "function": "Darlington 7 input (base)",
+      "cite": {
+        "page": 1,
+        "quote": "7B 7   10 7C"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "8",
+      "name": "E",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Common emitter/substrate (ground)",
+      "cite": {
+        "page": 1,
+        "quote": "E 8   9 COM"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "9",
+      "name": "COM",
+      "role": "signal",
+      "type": "passive",
+      "function": "Common cathode of output clamp diodes",
+      "cite": {
+        "page": 1,
+        "quote": "E 8   9 COM"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "10",
+      "name": "7C",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Darlington 7 open-collector output",
+      "cite": {
+        "page": 1,
+        "quote": "7B 7   10 7C"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "11",
+      "name": "6C",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Darlington 6 open-collector output",
+      "cite": {
+        "page": 1,
+        "quote": "6B 6   11 6C"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "12",
+      "name": "5C",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Darlington 5 open-collector output",
+      "cite": {
+        "page": 1,
+        "quote": "5B 5   12 5C"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "13",
+      "name": "4C",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Darlington 4 open-collector output",
+      "cite": {
+        "page": 1,
+        "quote": "4B 4   13 4C"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "14",
+      "name": "3C",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Darlington 3 open-collector output",
+      "cite": {
+        "page": 1,
+        "quote": "3B 3   14 3C"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "15",
+      "name": "2C",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Darlington 2 open-collector output",
+      "cite": {
+        "page": 1,
+        "quote": "2B 2   15 2C"
+      }
+    },
+    {
+      "package": "TSSOP-16 (PW)",
+      "number": "16",
+      "name": "1C",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Darlington 1 open-collector output",
+      "cite": {
+        "page": 1,
+        "quote": "1B 1   16 1C"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Collector-emitter voltage",
+      "pins": "1C-7C",
+      "min": null,
+      "max": 50,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "VCC   Collector-emitter voltage   50   V"
+      }
+    },
+    {
+      "parameter": "Clamp diode reverse voltage",
+      "pins": "COM",
+      "min": null,
+      "max": 50,
+      "unit": "V",
+      "conditions": "with respect to E",
+      "cite": {
+        "page": 4,
+        "quote": "Clamp diode reverse voltage(2)   50   V"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "1B-7B",
+      "min": null,
+      "max": 30,
+      "unit": "V",
+      "conditions": "with respect to E",
+      "cite": {
+        "page": 4,
+        "quote": "V   Input voltage(2)   30   V"
+      }
+    },
+    {
+      "parameter": "Peak collector current",
+      "pins": "1C-7C",
+      "min": null,
+      "max": 500,
+      "unit": "mA",
+      "conditions": "See Figure 14 and Figure 15",
+      "cite": {
+        "page": 4,
+        "quote": "Peak collector current   500   mA"
+      }
+    },
+    {
+      "parameter": "Output clamp current",
+      "pins": "1C-7C",
+      "min": null,
+      "max": 500,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "IOK   Output clamp current   500   mA"
+      }
+    },
+    {
+      "parameter": "Total emitter-terminal current",
+      "pins": "E",
+      "min": -2.5,
+      "max": null,
+      "unit": "A",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Total emitter-terminal current   –2.5   A"
+      }
+    },
+    {
+      "parameter": "Operating free-air temperature range",
+      "pins": "",
+      "min": -20,
+      "max": 70,
+      "unit": "°C",
+      "conditions": "ULN200xA (incl. ULN2003ADR)",
+      "cite": {
+        "page": 4,
+        "quote": "ULN200xA   –20   70"
+      }
+    },
+    {
+      "parameter": "Operating free-air temperature range",
+      "pins": "",
+      "min": -40,
+      "max": 105,
+      "unit": "°C",
+      "conditions": "ULN200xAI",
+      "cite": {
+        "page": 4,
+        "quote": "ULN200xAI   –40   105"
+      }
+    },
+    {
+      "parameter": "Operating free-air temperature range",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "ULQ200xA",
+      "cite": {
+        "page": 4,
+        "quote": "ULQ200xA   –40   85"
+      }
+    },
+    {
+      "parameter": "Operating free-air temperature range",
+      "pins": "",
+      "min": -40,
+      "max": 105,
+      "unit": "°C",
+      "conditions": "ULQ200xAT",
+      "cite": {
+        "page": 4,
+        "quote": "ULQ200xAT   –40   105"
+      }
+    },
+    {
+      "parameter": "Package thermal impedance θJA",
+      "pins": "",
+      "min": null,
+      "max": 73,
+      "unit": "°C/W",
+      "conditions": "D package",
+      "cite": {
+        "page": 4,
+        "quote": "D package   73"
+      }
+    },
+    {
+      "parameter": "Package thermal impedance θJA",
+      "pins": "",
+      "min": null,
+      "max": 67,
+      "unit": "°C/W",
+      "conditions": "N package",
+      "cite": {
+        "page": 4,
+        "quote": "N package   67"
+      }
+    },
+    {
+      "parameter": "Package thermal impedance θJA",
+      "pins": "",
+      "min": null,
+      "max": 64,
+      "unit": "°C/W",
+      "conditions": "NS package",
+      "cite": {
+        "page": 4,
+        "quote": "NS package   64"
+      }
+    },
+    {
+      "parameter": "Package thermal impedance θJA",
+      "pins": "",
+      "min": null,
+      "max": 108,
+      "unit": "°C/W",
+      "conditions": "PW package",
+      "cite": {
+        "page": 4,
+        "quote": "PW package   108"
+      }
+    },
+    {
+      "parameter": "Package thermal impedance θJC",
+      "pins": "",
+      "min": null,
+      "max": 36,
+      "unit": "°C/W",
+      "conditions": "D package",
+      "cite": {
+        "page": 4,
+        "quote": "(5) (6)   D package   36"
+      }
+    },
+    {
+      "parameter": "Package thermal impedance θJC",
+      "pins": "",
+      "min": null,
+      "max": 54,
+      "unit": "°C/W",
+      "conditions": "N package",
+      "cite": {
+        "page": 4,
+        "quote": "N package   54"
+      }
+    },
+    {
+      "parameter": "Operating virtual junction temperature",
+      "pins": "",
+      "min": null,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "TJ   Operating virtual junction temperature   150   °C"
+      }
+    },
+    {
+      "parameter": "Lead temperature",
+      "pins": "",
+      "min": null,
+      "max": 260,
+      "unit": "°C",
+      "conditions": "1.6 mm from case for 10 seconds",
+      "cite": {
+        "page": 4,
+        "quote": "Lead temperature for 1.6 mm (1/16 inch) from case for 10 seconds   260   °C"
+      }
+    },
+    {
+      "parameter": "Storage temperature range",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Tstg   Storage temperature range   –65   150   °C"
+      }
+    }
+  ],
+  "operating": [],
+  "notes": [
+    "All voltage ratings are referenced to the emitter/substrate terminal E (pin 8).",
+    "The collector-emitter diode is a parasitic structure and should not be used to conduct current; if collectors go below ground, add an external Schottky diode to clamp negative undershoots.",
+    "COM (pin 9) is the common cathode of the output clamp diodes used when switching inductive loads.",
+    "Total emitter-terminal current is limited to 2.5 A; maximum collector current per output depends on duty cycle and on how many outputs conduct at once (Figures 14/15).",
+    "ULN2003A (incl. ULN2003ADR) is rated for an operating free-air temperature of –20°C to 70°C only.",
+    "The datasheet has no recommended operating conditions table."
+  ],
+  "source": {
+    "sha256": "137f64899a01dd2bc8fe82fc65ffab0192fe252697755eb68dd50d87d8f5633a",
+    "pages": 29,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/b58d52a184474f0e887d6a8cd4a31576.pdf?productCode=C7512",
+    "lcsc": "C7512",
+    "supplierPackage": "SOIC-16",
+    "supplierManufacturer": "TI"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 87,
+      "verified": 87,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[3]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[27]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[28]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[29]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[30]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[31]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[32]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[33]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[34]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[35]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[36]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[37]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[38]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[39]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[40]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[41]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[42]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[43]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[44]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[45]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[46]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[47]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[48]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[49]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[50]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[51]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[52]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[53]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[54]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[55]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[56]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[57]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[58]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[59]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[60]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[61]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[62]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[63]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[10]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[11]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[12]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[13]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[14]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[15]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[16]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[17]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[18]",
+          "page": 4,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:13:22.123Z"
+}

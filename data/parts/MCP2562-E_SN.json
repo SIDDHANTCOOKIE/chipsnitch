@@ -1,0 +1,835 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Microchip Technology Inc.",
+  "mpn": "MCP2562-E/SN",
+  "description": "High-speed CAN transceiver supporting up to 1 Mb/s (ISO-11898-2/-5), with a VIO pin for 1.8V to 5.5V digital I/O and a low-current standby mode.",
+  "packages": [
+    {
+      "name": "SOIC-8",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "Available in PDIP-8L, SOIC-8L and 3x3 DFN-8L"
+      }
+    },
+    {
+      "name": "PDIP-8",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "Available in PDIP-8L, SOIC-8L and 3x3 DFN-8L"
+      }
+    },
+    {
+      "name": "3x3 DFN-8",
+      "pin_count": 8,
+      "exposed_pad": true,
+      "cite": {
+        "page": 1,
+        "quote": "* Includes Exposed Thermal Pad (EP); see Table 1-2."
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOIC-8",
+      "number": "1",
+      "name": "TXD",
+      "role": "signal",
+      "type": "input",
+      "function": "Transmit data input",
+      "cite": {
+        "page": 4,
+        "quote": "TXD   Transmit Data Input"
+      }
+    },
+    {
+      "package": "SOIC-8",
+      "number": "2",
+      "name": "VSS",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 4,
+        "quote": "2   2   2   2   VSS   Ground"
+      }
+    },
+    {
+      "package": "SOIC-8",
+      "number": "3",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 4,
+        "quote": "3   3   3   3   VDD Supply Voltage"
+      }
+    },
+    {
+      "package": "SOIC-8",
+      "number": "4",
+      "name": "RXD",
+      "role": "signal",
+      "type": "output",
+      "function": "Receive data output",
+      "cite": {
+        "page": 4,
+        "quote": "4   4   4   4   RXD Receive Data Output"
+      }
+    },
+    {
+      "package": "SOIC-8",
+      "number": "5",
+      "name": "VIO",
+      "role": "power",
+      "type": "power_in",
+      "function": "Digital I/O supply pin (MCP2562 only)",
+      "cite": {
+        "page": 4,
+        "quote": "VIO   Digital I/O Supply Pin – MCP2562 only"
+      }
+    },
+    {
+      "package": "SOIC-8",
+      "number": "6",
+      "name": "CANL",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "CAN low-level voltage I/O",
+      "cite": {
+        "page": 4,
+        "quote": "6   6   6   6   CANL CAN Low-Level Voltage I/O"
+      }
+    },
+    {
+      "package": "SOIC-8",
+      "number": "7",
+      "name": "CANH",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "CAN high-level voltage I/O",
+      "cite": {
+        "page": 4,
+        "quote": "7   7   7   7   CANH CAN High-Level Voltage I/O"
+      }
+    },
+    {
+      "package": "SOIC-8",
+      "number": "8",
+      "name": "STBY",
+      "role": "signal",
+      "type": "input",
+      "function": "Standby mode input",
+      "cite": {
+        "page": 4,
+        "quote": "8   8   8   8   STBY Standby Mode Input"
+      }
+    },
+    {
+      "package": "PDIP-8",
+      "number": "1",
+      "name": "TXD",
+      "role": "signal",
+      "type": "input",
+      "function": "Transmit data input",
+      "cite": {
+        "page": 4,
+        "quote": "TXD   Transmit Data Input"
+      }
+    },
+    {
+      "package": "PDIP-8",
+      "number": "2",
+      "name": "VSS",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 4,
+        "quote": "2   2   2   2   VSS   Ground"
+      }
+    },
+    {
+      "package": "PDIP-8",
+      "number": "3",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 4,
+        "quote": "3   3   3   3   VDD Supply Voltage"
+      }
+    },
+    {
+      "package": "PDIP-8",
+      "number": "4",
+      "name": "RXD",
+      "role": "signal",
+      "type": "output",
+      "function": "Receive data output",
+      "cite": {
+        "page": 4,
+        "quote": "4   4   4   4   RXD Receive Data Output"
+      }
+    },
+    {
+      "package": "PDIP-8",
+      "number": "5",
+      "name": "VIO",
+      "role": "power",
+      "type": "power_in",
+      "function": "Digital I/O supply pin (MCP2562 only)",
+      "cite": {
+        "page": 4,
+        "quote": "VIO   Digital I/O Supply Pin – MCP2562 only"
+      }
+    },
+    {
+      "package": "PDIP-8",
+      "number": "6",
+      "name": "CANL",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "CAN low-level voltage I/O",
+      "cite": {
+        "page": 4,
+        "quote": "6   6   6   6   CANL CAN Low-Level Voltage I/O"
+      }
+    },
+    {
+      "package": "PDIP-8",
+      "number": "7",
+      "name": "CANH",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "CAN high-level voltage I/O",
+      "cite": {
+        "page": 4,
+        "quote": "7   7   7   7   CANH CAN High-Level Voltage I/O"
+      }
+    },
+    {
+      "package": "PDIP-8",
+      "number": "8",
+      "name": "STBY",
+      "role": "signal",
+      "type": "input",
+      "function": "Standby mode input",
+      "cite": {
+        "page": 4,
+        "quote": "8   8   8   8   STBY Standby Mode Input"
+      }
+    },
+    {
+      "package": "3x3 DFN-8",
+      "number": "1",
+      "name": "TXD",
+      "role": "signal",
+      "type": "input",
+      "function": "Transmit data input",
+      "cite": {
+        "page": 4,
+        "quote": "TXD   Transmit Data Input"
+      }
+    },
+    {
+      "package": "3x3 DFN-8",
+      "number": "2",
+      "name": "VSS",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 4,
+        "quote": "2   2   2   2   VSS   Ground"
+      }
+    },
+    {
+      "package": "3x3 DFN-8",
+      "number": "3",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 4,
+        "quote": "3   3   3   3   VDD Supply Voltage"
+      }
+    },
+    {
+      "package": "3x3 DFN-8",
+      "number": "4",
+      "name": "RXD",
+      "role": "signal",
+      "type": "output",
+      "function": "Receive data output",
+      "cite": {
+        "page": 4,
+        "quote": "4   4   4   4   RXD Receive Data Output"
+      }
+    },
+    {
+      "package": "3x3 DFN-8",
+      "number": "5",
+      "name": "VIO",
+      "role": "power",
+      "type": "power_in",
+      "function": "Digital I/O supply pin (MCP2562 only)",
+      "cite": {
+        "page": 4,
+        "quote": "VIO   Digital I/O Supply Pin – MCP2562 only"
+      }
+    },
+    {
+      "package": "3x3 DFN-8",
+      "number": "6",
+      "name": "CANL",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "CAN low-level voltage I/O",
+      "cite": {
+        "page": 4,
+        "quote": "6   6   6   6   CANL CAN Low-Level Voltage I/O"
+      }
+    },
+    {
+      "package": "3x3 DFN-8",
+      "number": "7",
+      "name": "CANH",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "CAN high-level voltage I/O",
+      "cite": {
+        "page": 4,
+        "quote": "7   7   7   7   CANH CAN High-Level Voltage I/O"
+      }
+    },
+    {
+      "package": "3x3 DFN-8",
+      "number": "8",
+      "name": "STBY",
+      "role": "signal",
+      "type": "input",
+      "function": "Standby mode input",
+      "cite": {
+        "page": 4,
+        "quote": "8   8   8   8   STBY Standby Mode Input"
+      }
+    },
+    {
+      "package": "3x3 DFN-8",
+      "number": "EP",
+      "name": "EP",
+      "role": "gnd",
+      "type": "passive",
+      "function": "Exposed thermal pad (pin 9); recommended to connect to VSS",
+      "cite": {
+        "page": 4,
+        "quote": "9   —   9   —   EP   Exposed Thermal Pad"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage VDD",
+      "pins": "VDD",
+      "min": null,
+      "max": 7,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 8,
+        "quote": "VDD..........................................................................................................................................................................."
+      }
+    },
+    {
+      "parameter": "Supply voltage VIO",
+      "pins": "VIO",
+      "min": null,
+      "max": 7,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 8,
+        "quote": "VIO ............................................................................................................................................................................"
+      }
+    },
+    {
+      "parameter": "DC voltage at digital pins",
+      "pins": "TXD, RXD, STBY, VSS",
+      "min": -0.3,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VIO + 0.3V",
+      "cite": {
+        "page": 8,
+        "quote": "DC Voltage at TXD, RXD, STBY and VSS"
+      }
+    },
+    {
+      "parameter": "DC voltage at bus pins",
+      "pins": "CANH, CANL",
+      "min": -58,
+      "max": 58,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 8,
+        "quote": "DC Voltage at CANH, CANL and SPLIT"
+      }
+    },
+    {
+      "parameter": "Transient voltage on CANH, CANL (ISO-7637)",
+      "pins": "CANH, CANL",
+      "min": -150,
+      "max": 100,
+      "unit": "V",
+      "conditions": "ISO-7637, Figure 2-5",
+      "cite": {
+        "page": 8,
+        "quote": "Transient Voltage on CANH, CANL (ISO-7637) (Figure 2-5)"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -55,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 8,
+        "quote": "Storage temperature"
+      }
+    },
+    {
+      "parameter": "Operating ambient temperature",
+      "pins": "",
+      "min": -40,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 8,
+        "quote": "Operating ambient temperature"
+      }
+    },
+    {
+      "parameter": "Virtual junction temperature TVJ",
+      "pins": "",
+      "min": -40,
+      "max": 190,
+      "unit": "°C",
+      "conditions": "IEC60747-1",
+      "cite": {
+        "page": 8,
+        "quote": "Virtual Junction Temperature, TVJ (IEC60747-1)"
+      }
+    },
+    {
+      "parameter": "Soldering temperature of leads",
+      "pins": "",
+      "min": null,
+      "max": 300,
+      "unit": "°C",
+      "conditions": "10 seconds",
+      "cite": {
+        "page": 8,
+        "quote": "Soldering temperature of leads (10 seconds)"
+      }
+    },
+    {
+      "parameter": "ESD protection on CANH and CANL (IEC 61000-4-2)",
+      "pins": "CANH, CANL",
+      "min": -8,
+      "max": 8,
+      "unit": "kV",
+      "conditions": "MCP2562",
+      "cite": {
+        "page": 8,
+        "quote": "ESD protection on CANH and CANL pins for MCP2562 (IEC 61000-4-2)"
+      }
+    },
+    {
+      "parameter": "ESD protection on CANH and CANL (IEC 61000-4-2)",
+      "pins": "CANH, CANL",
+      "min": -14,
+      "max": 14,
+      "unit": "kV",
+      "conditions": "MCP2561 only",
+      "cite": {
+        "page": 8,
+        "quote": "ESD protection on CANH and CANL pins for MCP2561 (IEC 61000-4-2)"
+      }
+    },
+    {
+      "parameter": "ESD protection on CANH and CANL (HBM)",
+      "pins": "CANH, CANL",
+      "min": -8,
+      "max": 8,
+      "unit": "kV",
+      "conditions": "IEC 801; Human Body Model",
+      "cite": {
+        "page": 8,
+        "quote": "ESD protection on CANH and CANL pins (IEC 801; Human Body Model)"
+      }
+    },
+    {
+      "parameter": "ESD protection on all other pins (HBM)",
+      "pins": "",
+      "min": -4,
+      "max": 4,
+      "unit": "kV",
+      "conditions": "IEC 801; Human Body Model",
+      "cite": {
+        "page": 8,
+        "quote": "ESD protection on all other pins (IEC 801; Human Body Model)"
+      }
+    },
+    {
+      "parameter": "ESD protection on all pins (MM)",
+      "pins": "",
+      "min": -300,
+      "max": 300,
+      "unit": "V",
+      "conditions": "IEC 801; Machine Model",
+      "cite": {
+        "page": 8,
+        "quote": "ESD protection on all pins (IEC 801; Machine Model)"
+      }
+    },
+    {
+      "parameter": "ESD protection on all pins (CDM)",
+      "pins": "",
+      "min": -750,
+      "max": 750,
+      "unit": "V",
+      "conditions": "IEC 801; Charge Device Model",
+      "cite": {
+        "page": 8,
+        "quote": "ESD protection on all pins (IEC 801; Charge Device Model)"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "VDD supply voltage range",
+      "pins": "VDD",
+      "min": 4.5,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 9,
+        "quote": "Voltage Range   VDD   4.5   —   5.5"
+      }
+    },
+    {
+      "parameter": "VIO digital supply voltage range",
+      "pins": "VIO",
+      "min": 1.8,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 9,
+        "quote": "Digital Supply Voltage Range   VIO   1.8   —   5.5   V"
+      }
+    },
+    {
+      "parameter": "Ambient temperature",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "Extended (E) grade, e.g. MCP2562-E/SN",
+      "cite": {
+        "page": 1,
+        "quote": "- Extended (E): -40°C to +125°C"
+      }
+    },
+    {
+      "parameter": "Ambient temperature",
+      "pins": "",
+      "min": -40,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "High (H) grade",
+      "cite": {
+        "page": 1,
+        "quote": "- High (H): -40°C to +150°C"
+      }
+    }
+  ],
+  "notes": [
+    "MCP2562 has VIO on pin 5 instead of SPLIT. Only the MCP2561 has the SPLIT pin.",
+    "DFN exposed thermal pad (EP, pin 9): it is recommended to connect it to VSS for better EMI immunity and thermal resistance.",
+    "TXD has an internal pull-up (nominal 33 kΩ) to VIO, and STBY has an internal MOS pull-up to VIO. So an unconnected STBY selects Standby mode, and STBY must be driven low for Normal mode.",
+    "CAN bus wake-up needs both VDD and VIO to be in their valid ranges. CANH/CANL stay high-impedance until both VDD and VIO are above their undervoltage levels.",
+    "Permanent-dominant time-out of 1.25 ms (typical) on TXD and on the bus, so the longest allowed bit time is 69.44 µs.",
+    "RXD output is supplied from VIO."
+  ],
+  "source": {
+    "sha256": "c36b24e45446d8a1b7d90c0618a924cac0f117994390e60169287e6ba488c53e",
+    "pages": 30,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/0b957810d1fe4cbf9d9a26f9e89bbfbe.pdf?productCode=C53609",
+    "lcsc": "C53609",
+    "supplierPackage": "SOIC-8",
+    "supplierManufacturer": "MICROCHIP"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 47,
+      "verified": 47,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[10]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[11]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[12]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[13]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[14]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 1,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:06:14.246Z"
+}

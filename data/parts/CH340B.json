@@ -1,0 +1,459 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "WCH (Nanjing Qinheng Microelectronics)",
+  "mpn": "CH340B",
+  "description": "Full-speed USB to UART serial converter with internal clock and internal EEPROM for serial-number/configuration, supporting 5V or 3.3V supply, in SOP-16.",
+  "packages": [
+    {
+      "name": "SOP-16",
+      "pin_count": 16,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "SOP-16   3.9mm   150mil 1.27mm 50mil   标准的 16 脚贴片   CH340B"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOP-16",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Common ground, connect directly to USB bus ground",
+      "cite": {
+        "page": 2,
+        "quote": "GND 电源   公共接地端，直接连到 USB 总线的地线"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "2",
+      "name": "TXD",
+      "role": "signal",
+      "type": "output",
+      "function": "Serial data output",
+      "cite": {
+        "page": 2,
+        "quote": "TXD 输出   串行数据输出(CH340R 型号为反相输出)"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "3",
+      "name": "RXD",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial data input, internal controllable pull-up/pull-down",
+      "cite": {
+        "page": 2,
+        "quote": "RXD 输入   串行数据输入，内置可控的上拉和下拉电阻"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "4",
+      "name": "V3",
+      "role": "power",
+      "type": "power_in",
+      "function": "Tie to VCC for 3.3V supply; 0.1uF decoupling capacitor to GND for 5V supply",
+      "cite": {
+        "page": 2,
+        "quote": "5   4   10   8   V3   电源"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "5",
+      "name": "UD+",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "USB D+ data line, connect directly without series resistor",
+      "cite": {
+        "page": 2,
+        "quote": "UD+ USB 信号 直接连到 USB 总线的 D+数据线，不要串联电阻"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "6",
+      "name": "UD-",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "USB D- data line, connect directly without series resistor",
+      "cite": {
+        "page": 2,
+        "quote": "UD- USB 信号 直接连到 USB 总线的 D-数据线，不要串联电阻"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "7",
+      "name": "RST#",
+      "role": "signal",
+      "type": "input",
+      "function": "CH340B external reset input, active low, internal pull-up",
+      "cite": {
+        "page": 2,
+        "quote": "CH340B：外部复位输入，"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "8",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "CH340B: no connect, must be left floating",
+      "cite": {
+        "page": 2,
+        "quote": "NC. 空脚   CH340B：空脚，必须悬空"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "9",
+      "name": "CTS#",
+      "role": "signal",
+      "type": "input",
+      "function": "MODEM clear-to-send input, active low",
+      "cite": {
+        "page": 2,
+        "quote": "CTS# 输入   MODEM 联络输入信号，清除发送，低(高)有效"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "10",
+      "name": "DSR#",
+      "role": "signal",
+      "type": "input",
+      "function": "MODEM data-set-ready input, active low",
+      "cite": {
+        "page": 2,
+        "quote": "DSR# 输入 MODEM 联络输入信号，数据装置就绪，低(高)有效"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "11",
+      "name": "RI#",
+      "role": "signal",
+      "type": "input",
+      "function": "MODEM ring indicator input, active low",
+      "cite": {
+        "page": 2,
+        "quote": "RI# 输入   MODEM 联络输入信号，振铃指示，低(高)有效"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "12",
+      "name": "DCD#",
+      "role": "signal",
+      "type": "input",
+      "function": "MODEM carrier-detect input, active low",
+      "cite": {
+        "page": 2,
+        "quote": "DCD# 输入   MODEM 联络输入信号，载波检测，低(高)有效"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "13",
+      "name": "DTR#",
+      "role": "signal",
+      "type": "output",
+      "function": "MODEM data-terminal-ready output, active low",
+      "cite": {
+        "page": 3,
+        "quote": "DTR# 输出 MODEM 联络输出信号，数据终端就绪，低(高)有效"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "14",
+      "name": "RTS#",
+      "role": "signal",
+      "type": "output",
+      "function": "MODEM request-to-send output, active low",
+      "cite": {
+        "page": 3,
+        "quote": "RTS# 输出   MODEM 联络输出信号，请求发送，低(高)有效"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "15",
+      "name": "TNOW",
+      "role": "signal",
+      "type": "output",
+      "function": "Serial transmit-in-progress indicator, active high (RS485 direction control)",
+      "cite": {
+        "page": 3,
+        "quote": "CH340T/E/X/B：串口发送正在进行的状态指示，"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "16",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Positive supply input, needs external 0.1uF decoupling capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "VCC 电源 正电源输入端，需要外接 0.1uF 电源退耦电容"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Operating ambient temperature",
+      "pins": "",
+      "min": -20,
+      "max": 70,
+      "unit": "℃",
+      "conditions": "CH340C/N/K/E/X/B (applies to CH340B)",
+      "cite": {
+        "page": 5,
+        "quote": "环境温度   CH340C/N/K/E/X/B   -20   70   ℃"
+      }
+    },
+    {
+      "parameter": "Operating ambient temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "℃",
+      "conditions": "CH340G/T/R only",
+      "cite": {
+        "page": 5,
+        "quote": "工作时的   CH340G/T/R   -40   85   ℃"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -55,
+      "max": 125,
+      "unit": "℃",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "TS   储存时的环境温度   -55   125   ℃"
+      }
+    },
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": -0.5,
+      "max": 6,
+      "unit": "V",
+      "conditions": "VCC to supply, GND to ground",
+      "cite": {
+        "page": 5,
+        "quote": "VCC   电源电压（VCC 接电源，GND 接地）   -0.5   6.0   V"
+      }
+    },
+    {
+      "parameter": "Voltage on input or output pins",
+      "pins": "",
+      "min": -0.5,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VCC+0.5",
+      "cite": {
+        "page": 5,
+        "quote": "VIO   输入或者输出引脚上的电压   -0.5   VCC+0.5   V"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage (5V mode)",
+      "pins": "VCC",
+      "min": 4,
+      "max": 5.3,
+      "unit": "V",
+      "conditions": "V3 pin only has external capacitor, not tied to VCC; typ 5",
+      "cite": {
+        "page": 5,
+        "quote": "VCC 电源电压 V3 引脚仅外接电容，不连 VCC   4.0   5   5.3   V"
+      }
+    },
+    {
+      "parameter": "Supply voltage (3.3V mode)",
+      "pins": "VCC",
+      "min": 3.1,
+      "max": 3.6,
+      "unit": "V",
+      "conditions": "V3 tied to VCC; CH340C/N/K/E/X/B; typ 3.3",
+      "cite": {
+        "page": 5,
+        "quote": "电压 VCC 引脚 CH340C/N/K/E/X/B   3.1   3.3   3.6"
+      }
+    }
+  ],
+  "notes": [
+    "At 5V supply, V3 needs an external 0.1uF decoupling capacitor; at 3.3V supply, V3 must be connected to VCC and other circuits connected to the chip must not exceed 3.3V.",
+    "VCC requires an external 0.1uF decoupling capacitor; place decoupling caps close to the pins.",
+    "UD+ and UD- connect directly to the USB bus; do not add series resistors (USB pull-up is internal).",
+    "CH340B has a built-in clock; no external crystal or load capacitors needed.",
+    "Pin 8 (NC) on CH340B must be left floating.",
+    "RST# is an active-low external reset input with internal pull-up; chip also has internal power-on reset.",
+    "Unused I/O pins may be left floating.",
+    "If the product has its own supply, power the CH340 from that same supply to avoid I/O back-feed currents between supplies.",
+    "CH340B has internal EEPROM for serial number and configuration (VID/PID, product string)."
+  ],
+  "source": {
+    "sha256": "6a6922d3c4de2d4fc9b7fb2c938985d2bbd73cd381813f10e940b492baebb7c0",
+    "pages": 10,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/a3b2ca2c7638da2635df3f5b1d90bcc0.pdf?productCode=C81010",
+    "lcsc": "C81010",
+    "supplierPackage": "SOP-16",
+    "supplierManufacturer": "WCH"
+  },
+  "verification": {
+    "confidence": 0.97,
+    "citations": {
+      "total": 24,
+      "verified": 24,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 5,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "pin-number-unproven",
+        "message": "SOP-16: the quotes for pins 7, 8, 15 don't tie the name to the pin number (likely read from a pinout drawing); check the datasheet figure"
+      }
+    ]
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T19:53:01.942Z"
+}

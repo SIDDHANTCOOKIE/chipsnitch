@@ -1,0 +1,888 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "NXP Semiconductors",
+  "mpn": "PCF8563T/5",
+  "description": "Low-power CMOS real-time clock/calendar with 400 kHz I2C-bus interface, programmable open-drain clock output, open-drain interrupt output, alarm, timer and voltage-low detector.",
+  "packages": [
+    {
+      "name": "SO8",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 5,
+        "quote": "PCF8563T/5   SO8   Plastic small outline package; 8 leads; body width 3.9 mm   SOT96-1"
+      }
+    },
+    {
+      "name": "TSSOP8",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 5,
+        "quote": "PCF8563TS/5   TSSOP8   Plastic thin shrink small outline package; 8 leads; body width 3 mm SOT505-1"
+      }
+    },
+    {
+      "name": "HVSON10",
+      "pin_count": 10,
+      "exposed_pad": true,
+      "cite": {
+        "page": 5,
+        "quote": "PCF8563BS/4   HVSON10   Plastic thermal enhanced very thin small outline package; no leads; SOT650-1"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SO8",
+      "number": "1",
+      "name": "OSCI",
+      "role": "signal",
+      "type": "analog",
+      "function": "Oscillator input",
+      "cite": {
+        "page": 8,
+        "quote": "OSCI   1   1   Oscillator input"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "2",
+      "name": "OSCO",
+      "role": "signal",
+      "type": "analog",
+      "function": "Oscillator output",
+      "cite": {
+        "page": 8,
+        "quote": "OSCO   2   2   Oscillator output"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "3",
+      "name": "INT",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Interrupt output (open-drain; active LOW)",
+      "cite": {
+        "page": 8,
+        "quote": "INT   3   4   Interrupt output (open-drain; active LOW)"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "4",
+      "name": "VSS",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 8,
+        "quote": "VSS   4   5   Ground"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "5",
+      "name": "SDA",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data input and output",
+      "cite": {
+        "page": 8,
+        "quote": "SDA   5   6   Serial data input and output"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "6",
+      "name": "SCL",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial clock input",
+      "cite": {
+        "page": 8,
+        "quote": "SCL   6   7   Serial clock input"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "7",
+      "name": "CLKOUT",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Clock output, open-drain",
+      "cite": {
+        "page": 8,
+        "quote": "CLKOUT   7   8   Clock output, open-drain"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "8",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 8,
+        "quote": "VDD   8   9   Supply voltage"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "1",
+      "name": "OSCI",
+      "role": "signal",
+      "type": "analog",
+      "function": "Oscillator input",
+      "cite": {
+        "page": 8,
+        "quote": "OSCI   1   1   Oscillator input"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "2",
+      "name": "OSCO",
+      "role": "signal",
+      "type": "analog",
+      "function": "Oscillator output",
+      "cite": {
+        "page": 8,
+        "quote": "OSCO   2   2   Oscillator output"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "3",
+      "name": "INT",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Interrupt output (open-drain; active LOW)",
+      "cite": {
+        "page": 8,
+        "quote": "INT   3   4   Interrupt output (open-drain; active LOW)"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "4",
+      "name": "VSS",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 8,
+        "quote": "VSS   4   5   Ground"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "5",
+      "name": "SDA",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data input and output",
+      "cite": {
+        "page": 8,
+        "quote": "SDA   5   6   Serial data input and output"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "6",
+      "name": "SCL",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial clock input",
+      "cite": {
+        "page": 8,
+        "quote": "SCL   6   7   Serial clock input"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "7",
+      "name": "CLKOUT",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Clock output, open-drain",
+      "cite": {
+        "page": 8,
+        "quote": "CLKOUT   7   8   Clock output, open-drain"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "8",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 8,
+        "quote": "VDD   8   9   Supply voltage"
+      }
+    },
+    {
+      "package": "HVSON10",
+      "number": "1",
+      "name": "OSCI",
+      "role": "signal",
+      "type": "analog",
+      "function": "Oscillator input",
+      "cite": {
+        "page": 8,
+        "quote": "OSCI   1   1   Oscillator input"
+      }
+    },
+    {
+      "package": "HVSON10",
+      "number": "2",
+      "name": "OSCO",
+      "role": "signal",
+      "type": "analog",
+      "function": "Oscillator output",
+      "cite": {
+        "page": 8,
+        "quote": "OSCO   2   2   Oscillator output"
+      }
+    },
+    {
+      "package": "HVSON10",
+      "number": "3",
+      "name": "n.c.",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Not connected; don't connect and don't use as feed-through",
+      "cite": {
+        "page": 9,
+        "quote": "n.c.   -   3, 10   Not connected; don’t connect and don’t use it as a"
+      }
+    },
+    {
+      "package": "HVSON10",
+      "number": "4",
+      "name": "INT",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Interrupt output (open-drain; active LOW)",
+      "cite": {
+        "page": 8,
+        "quote": "INT   3   4   Interrupt output (open-drain; active LOW)"
+      }
+    },
+    {
+      "package": "HVSON10",
+      "number": "5",
+      "name": "VSS",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 8,
+        "quote": "VSS   4   5   Ground"
+      }
+    },
+    {
+      "package": "HVSON10",
+      "number": "6",
+      "name": "SDA",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data input and output",
+      "cite": {
+        "page": 8,
+        "quote": "SDA   5   6   Serial data input and output"
+      }
+    },
+    {
+      "package": "HVSON10",
+      "number": "7",
+      "name": "SCL",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial clock input",
+      "cite": {
+        "page": 8,
+        "quote": "SCL   6   7   Serial clock input"
+      }
+    },
+    {
+      "package": "HVSON10",
+      "number": "8",
+      "name": "CLKOUT",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Clock output, open-drain",
+      "cite": {
+        "page": 8,
+        "quote": "CLKOUT   7   8   Clock output, open-drain"
+      }
+    },
+    {
+      "package": "HVSON10",
+      "number": "9",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 8,
+        "quote": "VDD   8   9   Supply voltage"
+      }
+    },
+    {
+      "package": "HVSON10",
+      "number": "10",
+      "name": "n.c.",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Not connected; don't connect and don't use as feed-through",
+      "cite": {
+        "page": 9,
+        "quote": "n.c.   -   3, 10   Not connected; don’t connect and don’t use it as a"
+      }
+    },
+    {
+      "package": "HVSON10",
+      "number": "EP",
+      "name": "EP",
+      "role": "nc",
+      "type": "passive",
+      "function": "Die paddle, tied to VSS via high-ohmic attach; must be electrically isolated (solder to isolated copper)",
+      "cite": {
+        "page": 9,
+        "quote": "engineering practice to solder the exposed pad to an electrically isolated PCB copper pad for better heat transfer. But"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VDD",
+      "min": -0.5,
+      "max": 6.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 30,
+        "quote": "VDD   Supply voltage   -0.5   +6.5   V"
+      }
+    },
+    {
+      "parameter": "Supply current",
+      "pins": "VDD",
+      "min": -50,
+      "max": 50,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 30,
+        "quote": "IDD   Supply current   -50   +50   mA"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "SCL, SDA, OSCI",
+      "min": -0.5,
+      "max": 6.5,
+      "unit": "V",
+      "conditions": "On pins SCL, SDA, and OSCI",
+      "cite": {
+        "page": 30,
+        "quote": "VI   Input voltage   On pins SCL, SDA, and OSCI   -0.5   +6.5   V"
+      }
+    },
+    {
+      "parameter": "Output voltage",
+      "pins": "CLKOUT, INT",
+      "min": -0.5,
+      "max": 6.5,
+      "unit": "V",
+      "conditions": "On pins CLKOUT and INT",
+      "cite": {
+        "page": 30,
+        "quote": "VO   Output voltage   On pins CLKOUT and INT   -0.5   +6.5   V"
+      }
+    },
+    {
+      "parameter": "Input current",
+      "pins": "",
+      "min": -10,
+      "max": 10,
+      "unit": "mA",
+      "conditions": "At any input",
+      "cite": {
+        "page": 30,
+        "quote": "II   Input current   At any input   -10   +10   mA"
+      }
+    },
+    {
+      "parameter": "Output current",
+      "pins": "",
+      "min": -10,
+      "max": 10,
+      "unit": "mA",
+      "conditions": "At any output",
+      "cite": {
+        "page": 30,
+        "quote": "IO   Output current   At any output   -10   +10   mA"
+      }
+    },
+    {
+      "parameter": "Total power dissipation",
+      "pins": "",
+      "min": null,
+      "max": 300,
+      "unit": "mW",
+      "conditions": "",
+      "cite": {
+        "page": 30,
+        "quote": "Ptot   Total power dissipation   -   300   mW"
+      }
+    },
+    {
+      "parameter": "Electrostatic discharge voltage (HBM)",
+      "pins": "",
+      "min": -2000,
+      "max": 2000,
+      "unit": "V",
+      "conditions": "HBM; SO8 (PCF8563T/5) and TSSOP8 (PCF8563TS/5)",
+      "cite": {
+        "page": 30,
+        "quote": "SO8 (PCF8563T/5)   -   ±2000   V"
+      }
+    },
+    {
+      "parameter": "Electrostatic discharge voltage (HBM)",
+      "pins": "",
+      "min": -3500,
+      "max": 3500,
+      "unit": "V",
+      "conditions": "HBM; HVSON10 (PCF8563BS/4), SO8 (PCF8563T/F4), TSSOP8 (PCF8563TS/4)",
+      "cite": {
+        "page": 30,
+        "quote": "HVSON10 (PCF8563BS/4)   -   ±3500   V"
+      }
+    },
+    {
+      "parameter": "Electrostatic discharge voltage (CDM)",
+      "pins": "",
+      "min": -2000,
+      "max": 2000,
+      "unit": "V",
+      "conditions": "CDM; HVSON10 (PCF8563BS/4)",
+      "cite": {
+        "page": 30,
+        "quote": "HVSON10 (PCF8563BS/4)   -   ±2000   V"
+      }
+    },
+    {
+      "parameter": "Electrostatic discharge voltage (CDM)",
+      "pins": "",
+      "min": -1000,
+      "max": 1000,
+      "unit": "V",
+      "conditions": "CDM; SO8 (PCF8563T/F4)",
+      "cite": {
+        "page": 30,
+        "quote": "SO8 (PCF8563T/F4)   ±1000   V"
+      }
+    },
+    {
+      "parameter": "Electrostatic discharge voltage (CDM)",
+      "pins": "",
+      "min": -1500,
+      "max": 1500,
+      "unit": "V",
+      "conditions": "CDM; SO8 (PCF8563T/5)",
+      "cite": {
+        "page": 30,
+        "quote": "SO8 (PCF8563T/5)   ±1500   V"
+      }
+    },
+    {
+      "parameter": "Electrostatic discharge voltage (CDM)",
+      "pins": "",
+      "min": -1500,
+      "max": 1500,
+      "unit": "V",
+      "conditions": "CDM; TSSOP8 (PCF8563TS/4)",
+      "cite": {
+        "page": 30,
+        "quote": "TSSOP8 (PCF8563TS/4)   ±1500   V"
+      }
+    },
+    {
+      "parameter": "Electrostatic discharge voltage (CDM)",
+      "pins": "",
+      "min": -1750,
+      "max": 1750,
+      "unit": "V",
+      "conditions": "CDM; TSSOP8 (PCF8563TS/5)",
+      "cite": {
+        "page": 30,
+        "quote": "TSSOP8 (PCF8563TS/5)   ±1750   V"
+      }
+    },
+    {
+      "parameter": "Latch-up current",
+      "pins": "",
+      "min": null,
+      "max": 200,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 30,
+        "quote": "Ilu   Latch-up current   -   200   mA"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 30,
+        "quote": "Tstg   Storage temperature   -65   +150   °C"
+      }
+    },
+    {
+      "parameter": "Ambient temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "Operating device",
+      "cite": {
+        "page": 30,
+        "quote": "Tamb   Ambient temperature   Operating device   -40   +85   °C"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Clock operating voltage",
+      "pins": "VDD",
+      "min": 1,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "At room temperature",
+      "cite": {
+        "page": 3,
+        "quote": "Clock operating voltage: 1.0 V to 5.5 V at room temperature"
+      }
+    },
+    {
+      "parameter": "Supply voltage for 400 kHz I2C-bus operation",
+      "pins": "VDD",
+      "min": 1.8,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "400 kHz I2C-bus",
+      "cite": {
+        "page": 3,
+        "quote": "400 kHz two-wire I C-bus interface (at VDD = 1.8 V to 5.5 V)"
+      }
+    },
+    {
+      "parameter": "Ambient temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "Operating device",
+      "cite": {
+        "page": 30,
+        "quote": "Tamb   Ambient temperature   Operating device   -40   +85   °C"
+      }
+    }
+  ],
+  "notes": [
+    "PCF8563T/5 (SO8) is not recommended for new designs; the datasheet names PCF85063ATL as the replacement.",
+    "INT and CLKOUT are open-drain outputs. CLKOUT is enabled at power-on (32.768 kHz by default) and goes high-impedance when disabled. INT stays high-impedance when TIE and AIE are disabled.",
+    "I2C target address: A2h for write, A3h for read. Maximum bus speed is 400 kbit/s.",
+    "HVSON10 only: the exposed die paddle connects to VSS through high-ohmic silicon attach and must be electrically isolated. Solder it to an isolated copper pad if you like, and do not run traces under it.",
+    "HVSON10 only: n.c. pins 3 and 10 must not be connected or used as feed-throughs.",
+    "Requires a 32.768 kHz quartz crystal on OSCI/OSCO. One oscillator capacitor is built in.",
+    "The datasheet extract has no Recommended Operating Conditions table. The operating values given come from the features list and from the Tamb row of the limiting values table.",
+    "Store devices at +8 °C to +45 °C and 25 % to 75 % humidity, following NXP store and transport requirements."
+  ],
+  "source": {
+    "sha256": "2ed5d1b0a1051d0e81399417c4ff0ced0658fa36e13c0487670f9cb6dfb4f1d4",
+    "pages": 50,
+    "url": "https://www.nxp.com/docs/en/data-sheet/PCF8563.pdf",
+    "lcsc": "C7440",
+    "supplierPackage": "SO-8",
+    "supplierManufacturer": "NXP"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 50,
+      "verified": 50,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[10]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[11]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[12]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[13]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[14]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[15]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[16]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 30,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:13:56.077Z"
+}

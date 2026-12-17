@@ -1,0 +1,450 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "3PEAK",
+  "mpn": "TPP303080-T6TR",
+  "description": "30-V input, 3-A synchronous step-down (buck) regulator with internal power MOSFETs, 400 kHz fixed switching frequency and 0.6-V reference, in a TSOT23-6 package.",
+  "packages": [
+    {
+      "name": "TSOT23-6",
+      "pin_count": 6,
+      "exposed_pad": false,
+      "cite": {
+        "page": 4,
+        "quote": "TSOT23-6 Package"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "TSOT23-6",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Power and controller circuit ground",
+      "cite": {
+        "page": 4,
+        "quote": "1   GND   G"
+      }
+    },
+    {
+      "package": "TSOT23-6",
+      "number": "2",
+      "name": "SW",
+      "role": "signal",
+      "type": "output",
+      "function": "Switching node between high-side and low-side FET",
+      "cite": {
+        "page": 4,
+        "quote": "2   SW   O"
+      }
+    },
+    {
+      "package": "TSOT23-6",
+      "number": "3",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply input; decouple with 2x10 uF and 1x0.1 uF to GND",
+      "cite": {
+        "page": 4,
+        "quote": "3   VIN   P"
+      }
+    },
+    {
+      "package": "TSOT23-6",
+      "number": "4",
+      "name": "VFB",
+      "role": "signal",
+      "type": "input",
+      "function": "Voltage feedback; connect to output through resistor divider",
+      "cite": {
+        "page": 4,
+        "quote": "4   VFB   I   Voltage feedback pin. Connect to the output voltage with a feedback resistor divider."
+      }
+    },
+    {
+      "package": "TSOT23-6",
+      "number": "5",
+      "name": "EN",
+      "role": "signal",
+      "type": "input",
+      "function": "Enable input, active high, internal weak pull-up",
+      "cite": {
+        "page": 4,
+        "quote": "5   EN   I   Enable input. Active high. Internal weak pull-up."
+      }
+    },
+    {
+      "package": "TSOT23-6",
+      "number": "6",
+      "name": "VBST",
+      "role": "signal",
+      "type": "input",
+      "function": "High-side MOSFET gate supply; 0.1 uF bootstrap cap to SW",
+      "cite": {
+        "page": 4,
+        "quote": "6   VBST   I   High-side MOSFET gate supply pin. Connect 0.1-μF between VBST and SW pins."
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VIN",
+      "min": -0.3,
+      "max": 36,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "VIN   Supply Voltage   −0.3   36   V"
+      }
+    },
+    {
+      "parameter": "Switching node voltage",
+      "pins": "SW",
+      "min": -0.3,
+      "max": null,
+      "unit": "V",
+      "conditions": "DC; max is VIN + 0.3 V",
+      "cite": {
+        "page": 5,
+        "quote": "SW   Switching Node Voltage   −0.3   VIN + 0.3   V"
+      }
+    },
+    {
+      "parameter": "Switching node voltage",
+      "pins": "SW",
+      "min": -5,
+      "max": 36,
+      "unit": "V",
+      "conditions": "20 ns transient",
+      "cite": {
+        "page": 5,
+        "quote": "SW   Switching Node Voltage, 20ns   −5   36   V"
+      }
+    },
+    {
+      "parameter": "Switching node voltage",
+      "pins": "SW",
+      "min": -3,
+      "max": 36,
+      "unit": "V",
+      "conditions": "50 ns transient",
+      "cite": {
+        "page": 5,
+        "quote": "SW   Switching Node Voltage, 50ns   −3   36   V"
+      }
+    },
+    {
+      "parameter": "Bootstrap voltage",
+      "pins": "VBST",
+      "min": -0.3,
+      "max": 6,
+      "unit": "V",
+      "conditions": "VBST relative to SW",
+      "cite": {
+        "page": 5,
+        "quote": "Bootstrap Voltage   −0.3   6   V"
+      }
+    },
+    {
+      "parameter": "Feedback voltage",
+      "pins": "VFB",
+      "min": -0.3,
+      "max": 6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "FB   Feedback Voltage   −0.3   6   V"
+      }
+    },
+    {
+      "parameter": "Enable input voltage",
+      "pins": "EN",
+      "min": -0.3,
+      "max": 36,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "EN   Enable Input   −0.3   36   V"
+      }
+    },
+    {
+      "parameter": "Maximum junction temperature",
+      "pins": "",
+      "min": null,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "TJ   Maximum Junction Temperature   150   °C"
+      }
+    },
+    {
+      "parameter": "Operating temperature range",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "TA   Operating Temperature Range   −40   125   °C"
+      }
+    },
+    {
+      "parameter": "Storage temperature range",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "TSTG   Storage Temperature Range   −65   150   °C"
+      }
+    },
+    {
+      "parameter": "Lead temperature",
+      "pins": "",
+      "min": null,
+      "max": 260,
+      "unit": "°C",
+      "conditions": "Soldering 10 sec",
+      "cite": {
+        "page": 5,
+        "quote": "TL   Lead Temperature (Soldering 10 sec)   260   °C"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VIN",
+      "min": 4.5,
+      "max": 30,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 6,
+        "quote": "VIN   Supply Voltage   4.5   30   V"
+      }
+    },
+    {
+      "parameter": "Enable input voltage",
+      "pins": "EN",
+      "min": 0,
+      "max": 30,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 6,
+        "quote": "VEN   Enable Input Voltage   0   30   V"
+      }
+    },
+    {
+      "parameter": "Feedback input voltage",
+      "pins": "VFB",
+      "min": 0,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 6,
+        "quote": "VFB   Feedback Input Voltage   0   5.5   V"
+      }
+    },
+    {
+      "parameter": "Bootstrap voltage",
+      "pins": "VBST",
+      "min": 0,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "VBST relative to SW",
+      "cite": {
+        "page": 6,
+        "quote": "Bootstrap Voltage   0   5.5   V"
+      }
+    },
+    {
+      "parameter": "Switching node voltage",
+      "pins": "SW",
+      "min": 0,
+      "max": null,
+      "unit": "V",
+      "conditions": "max is VIN",
+      "cite": {
+        "page": 6,
+        "quote": "VSW   Switching Node Voltage   0   VIN   V"
+      }
+    },
+    {
+      "parameter": "Operating junction temperature",
+      "pins": "",
+      "min": -40,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 6,
+        "quote": "TJ   Operating Junction Temperature   −40   150   °C"
+      }
+    }
+  ],
+  "notes": [
+    "Decouple VIN with 2x10 uF and 1x0.1 uF capacitors between VIN and GND.",
+    "Connect a 0.1 uF bootstrap capacitor between VBST and SW.",
+    "EN is active high with an internal weak pull-up; the device is enabled if EN is left open.",
+    "Use a star connection to the GND pin with good contact.",
+    "Output voltage is set by a resistor divider to VFB (0.6 V reference, 2% accuracy).",
+    "Pin 1 is GND, pin 3 is VIN; check the KiCad symbol/footprint mapping because pinouts of other TSOT23-6 bucks differ."
+  ],
+  "source": {
+    "sha256": "ef12eb513ba9681af4b3ae1401ce6c7bb23412f2f6c92971c8711d4529f35680",
+    "pages": 24,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/cee1d05fd306ead5a585aa4f9c954901.pdf?productCode=C39062943",
+    "lcsc": "C39062943",
+    "supplierPackage": "TSOT-23-6",
+    "supplierManufacturer": "3PEAK"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 24,
+      "verified": 24,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[10]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "operating[4]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "operating[5]",
+          "page": 6,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T19:51:02.434Z"
+}

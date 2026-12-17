@@ -1,0 +1,766 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Atmel",
+  "mpn": "ATTINY85-20SU",
+  "description": "Low-power 8-bit AVR RISC microcontroller with 8K bytes in-system programmable Flash, 512 bytes EEPROM, 512 bytes SRAM, six I/O lines, a 10-bit ADC and USI (ATtiny25/45/85 family).",
+  "packages": [
+    {
+      "name": "PDIP/SOIC/TSSOP",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "PDIP/SOIC/TSSOP"
+      }
+    },
+    {
+      "name": "QFN/MLF",
+      "pin_count": 20,
+      "exposed_pad": true,
+      "cite": {
+        "page": 2,
+        "quote": "NOTE: Bottom pad should be soldered to ground."
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "PDIP/SOIC/TSSOP",
+      "number": "1",
+      "name": "PB5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B I/O; PCINT5/RESET/ADC0/dW (reset input by default)",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT5/RESET/ADC0/dW) PB5 1"
+      }
+    },
+    {
+      "package": "PDIP/SOIC/TSSOP",
+      "number": "2",
+      "name": "PB3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B I/O; PCINT3/XTAL1/CLKI/OC1B/ADC3",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT3/XTAL1/CLKI/OC1B/ADC3) PB3 2"
+      }
+    },
+    {
+      "package": "PDIP/SOIC/TSSOP",
+      "number": "3",
+      "name": "PB4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B I/O; PCINT4/XTAL2/CLKO/OC1B/ADC2",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT4/XTAL2/CLKO/OC1B/ADC2) PB4 3"
+      }
+    },
+    {
+      "package": "PDIP/SOIC/TSSOP",
+      "number": "4",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "GND 4"
+      }
+    },
+    {
+      "package": "PDIP/SOIC/TSSOP",
+      "number": "5",
+      "name": "PB0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B I/O; MOSI/DI/SDA/AIN0/OC0A/OC1A/AREF/PCINT0",
+      "cite": {
+        "page": 2,
+        "quote": "5 PB0 (MOSI/DI/SDA/AIN0/OC0A/OC1A/AREF/PCINT0)"
+      }
+    },
+    {
+      "package": "PDIP/SOIC/TSSOP",
+      "number": "6",
+      "name": "PB1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B I/O; MISO/DO/AIN1/OC0B/OC1A/PCINT1",
+      "cite": {
+        "page": 2,
+        "quote": "6 PB1 (MISO/DO/AIN1/OC0B/OC1A/PCINT1)"
+      }
+    },
+    {
+      "package": "PDIP/SOIC/TSSOP",
+      "number": "7",
+      "name": "PB2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B I/O; SCK/USCK/SCL/ADC1/T0/INT0/PCINT2",
+      "cite": {
+        "page": 2,
+        "quote": "7 PB2 (SCK/USCK/SCL/ADC1/T0/INT0/PCINT2)"
+      }
+    },
+    {
+      "package": "PDIP/SOIC/TSSOP",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 2,
+        "quote": "8 VCC"
+      }
+    },
+    {
+      "package": "QFN/MLF",
+      "number": "1",
+      "name": "PB5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B I/O; PCINT5/RESET/ADC0/dW (reset input by default)",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT5/RESET/ADC0/dW) PB5   1   15 VCC"
+      }
+    },
+    {
+      "package": "QFN/MLF",
+      "number": "2",
+      "name": "PB3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B I/O; PCINT3/XTAL1/CLKI/OC1B/ADC3",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT3/XTAL1/CLKI/OC1B/ADC3) PB3   2"
+      }
+    },
+    {
+      "package": "QFN/MLF",
+      "number": "3",
+      "name": "DNC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Do Not Connect",
+      "cite": {
+        "page": 2,
+        "quote": "DNC   3   13 DNC"
+      }
+    },
+    {
+      "package": "QFN/MLF",
+      "number": "4",
+      "name": "DNC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Do Not Connect",
+      "cite": {
+        "page": 2,
+        "quote": "DNC   4   12 PB1 (MISO/DO/AIN1/OC0B/OC1A/PCINT1)"
+      }
+    },
+    {
+      "package": "QFN/MLF",
+      "number": "5",
+      "name": "PB4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B I/O; PCINT4/XTAL2/CLKO/OC1B/ADC2",
+      "cite": {
+        "page": 2,
+        "quote": "(PCINT4/XTAL2/CLKO/OC1B/ADC2) PB4   5"
+      }
+    },
+    {
+      "package": "QFN/MLF",
+      "number": "6",
+      "name": "DNC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Do Not Connect",
+      "cite": {
+        "page": 2,
+        "quote": "DNCDNCGNDDNCDNC"
+      }
+    },
+    {
+      "package": "QFN/MLF",
+      "number": "7",
+      "name": "DNC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Do Not Connect",
+      "cite": {
+        "page": 2,
+        "quote": "DNCDNCGNDDNCDNC"
+      }
+    },
+    {
+      "package": "QFN/MLF",
+      "number": "8",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "DNCDNCGNDDNCDNC"
+      }
+    },
+    {
+      "package": "QFN/MLF",
+      "number": "9",
+      "name": "DNC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Do Not Connect",
+      "cite": {
+        "page": 2,
+        "quote": "DNCDNCGNDDNCDNC"
+      }
+    },
+    {
+      "package": "QFN/MLF",
+      "number": "10",
+      "name": "DNC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Do Not Connect",
+      "cite": {
+        "page": 2,
+        "quote": "DNCDNCGNDDNCDNC"
+      }
+    },
+    {
+      "package": "QFN/MLF",
+      "number": "11",
+      "name": "PB0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B I/O; MOSI/DI/SDA/AIN0/OC0A/OC1A/AREF/PCINT0",
+      "cite": {
+        "page": 2,
+        "quote": "11 PB0 (MOSI/DI/SDA/AIN0/OC0A/OC1A/AREF/PCINT0)"
+      }
+    },
+    {
+      "package": "QFN/MLF",
+      "number": "12",
+      "name": "PB1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B I/O; MISO/DO/AIN1/OC0B/OC1A/PCINT1",
+      "cite": {
+        "page": 2,
+        "quote": "12 PB1 (MISO/DO/AIN1/OC0B/OC1A/PCINT1)"
+      }
+    },
+    {
+      "package": "QFN/MLF",
+      "number": "13",
+      "name": "DNC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Do Not Connect",
+      "cite": {
+        "page": 2,
+        "quote": "DNC   3   13 DNC"
+      }
+    },
+    {
+      "package": "QFN/MLF",
+      "number": "14",
+      "name": "PB2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Port B I/O; SCK/USCK/SCL/ADC1/T0/INT0/PCINT2",
+      "cite": {
+        "page": 2,
+        "quote": "14 PB2 (SCK/USCK/SCL/ADC1/T0/INT0/PCINT2)"
+      }
+    },
+    {
+      "package": "QFN/MLF",
+      "number": "15",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 2,
+        "quote": "15 VCC"
+      }
+    },
+    {
+      "package": "QFN/MLF",
+      "number": "16",
+      "name": "DNC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Do Not Connect",
+      "cite": {
+        "page": 2,
+        "quote": "DNCDNCDNCDNCDNC"
+      }
+    },
+    {
+      "package": "QFN/MLF",
+      "number": "17",
+      "name": "DNC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Do Not Connect",
+      "cite": {
+        "page": 2,
+        "quote": "DNCDNCDNCDNCDNC"
+      }
+    },
+    {
+      "package": "QFN/MLF",
+      "number": "18",
+      "name": "DNC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Do Not Connect",
+      "cite": {
+        "page": 2,
+        "quote": "DNCDNCDNCDNCDNC"
+      }
+    },
+    {
+      "package": "QFN/MLF",
+      "number": "19",
+      "name": "DNC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Do Not Connect",
+      "cite": {
+        "page": 2,
+        "quote": "DNCDNCDNCDNCDNC"
+      }
+    },
+    {
+      "package": "QFN/MLF",
+      "number": "20",
+      "name": "DNC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Do Not Connect",
+      "cite": {
+        "page": 2,
+        "quote": "DNCDNCDNCDNCDNC"
+      }
+    },
+    {
+      "package": "QFN/MLF",
+      "number": "EP",
+      "name": "EP",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Bottom pad, solder to ground",
+      "cite": {
+        "page": 2,
+        "quote": "NOTE: Bottom pad should be soldered to ground."
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Operating temperature",
+      "pins": "",
+      "min": -55,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 161,
+        "quote": "-55C to +125C"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 161,
+        "quote": "-65°C to +150°C"
+      }
+    },
+    {
+      "parameter": "Voltage on any pin except RESET with respect to Ground",
+      "pins": "all except RESET",
+      "min": -0.5,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VCC+0.5V",
+      "cite": {
+        "page": 161,
+        "quote": "-0.5V to VCC+0.5V"
+      }
+    },
+    {
+      "parameter": "Voltage on RESET with respect to Ground",
+      "pins": "RESET (PB5)",
+      "min": -0.5,
+      "max": 13,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 161,
+        "quote": "Voltage on RESET with respect to Ground......-0.5V to +13.0V"
+      }
+    },
+    {
+      "parameter": "Maximum operating voltage",
+      "pins": "VCC",
+      "min": null,
+      "max": 6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 161,
+        "quote": "Maximum Operating Voltage"
+      }
+    },
+    {
+      "parameter": "DC current per I/O pin",
+      "pins": "PB0-PB5",
+      "min": null,
+      "max": 40,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 161,
+        "quote": "DC Current per I/O Pin"
+      }
+    },
+    {
+      "parameter": "DC current VCC and GND pins",
+      "pins": "VCC, GND",
+      "min": null,
+      "max": 200,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 161,
+        "quote": "DC Current VCC and GND Pins"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Operating voltage",
+      "pins": "VCC",
+      "min": 2.7,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "ATtiny25/45/85 (non-V)",
+      "cite": {
+        "page": 1,
+        "quote": "2.7 - 5.5V for ATtiny25/45/85"
+      }
+    },
+    {
+      "parameter": "Clock frequency",
+      "pins": "",
+      "min": 0,
+      "max": 10000000,
+      "unit": "Hz",
+      "conditions": "VCC = 2.7 - 5.5V, ATtiny25/45/85",
+      "cite": {
+        "page": 1,
+        "quote": "ATtiny25/45/85: 0 – 10 MHz @ 2.7 - 5.5V, 0 - 20 MHz @ 4.5 - 5.5V"
+      }
+    },
+    {
+      "parameter": "Clock frequency",
+      "pins": "",
+      "min": 0,
+      "max": 20000000,
+      "unit": "Hz",
+      "conditions": "VCC = 4.5 - 5.5V, ATtiny25/45/85",
+      "cite": {
+        "page": 1,
+        "quote": "ATtiny25/45/85: 0 – 10 MHz @ 2.7 - 5.5V, 0 - 20 MHz @ 4.5 - 5.5V"
+      }
+    },
+    {
+      "parameter": "Ambient temperature (DC characteristics)",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 161,
+        "quote": "Table 21-1. DC Characteristics. TA = -40C to +85C"
+      }
+    }
+  ],
+  "notes": [
+    "QFN/MLF: bottom pad should be soldered to ground.",
+    "DNC pins on QFN/MLF are Do Not Connect.",
+    "PB5 is RESET by default: a low level longer than the minimum pulse length generates a reset; it can be used as a weak I/O pin if reset is disabled. RESET pin tolerates up to 13.0V (high-voltage programming).",
+    "Port B pins are tri-stated while reset is active.",
+    "TSSOP package only for ATtiny45/V; ATTINY85-20SU uses the 8-pin PDIP/SOIC/TSSOP pinout (SOIC).",
+    "ATtiny85 (non-V): 2.7-5.5V; 20 MHz requires VCC 4.5-5.5V."
+  ],
+  "source": {
+    "sha256": "d46a1eae33c9f6e759e6a4745bb4507b0206af28b4591409c5e328dbbed0c00c",
+    "pages": 234,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/694ffce28fd4932f5575c9c734ea46e7.pdf?productCode=C31540447",
+    "lcsc": "C31540447",
+    "supplierPackage": "SOIC-8-208mil",
+    "supplierManufacturer": "MICROCHIP"
+  },
+  "verification": {
+    "confidence": 0.952,
+    "citations": {
+      "total": 42,
+      "verified": 40,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[27]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[28]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 161,
+          "status": "not_found"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 161,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 161,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 161,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 161,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 161,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 161,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 161,
+          "status": "not_found"
+        }
+      ]
+    },
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "citation-not-found",
+        "message": "abs_max[0]: quote \"-55C to +125C\" is not in the datasheet text",
+        "at": "abs_max[0]"
+      },
+      {
+        "severity": "warning",
+        "code": "citation-not-found",
+        "message": "operating[3]: quote \"Table 21-1. DC Characteristics. TA = -40C to +85C\" is not in the datasheet text",
+        "at": "operating[3]"
+      }
+    ]
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:08:27.639Z"
+}

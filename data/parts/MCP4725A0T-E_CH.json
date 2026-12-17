@@ -1,0 +1,364 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Microchip Technology",
+  "mpn": "MCP4725",
+  "description": "Single-channel 12-bit buffered voltage-output DAC with EEPROM and an I2C interface, in a SOT-23-6 package; it runs from 2.7V to 5.5V and uses VDD as its reference.",
+  "packages": [
+    {
+      "name": "SOT-23-6",
+      "pin_count": 6,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "SOT-23-6"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOT-23-6",
+      "number": "1",
+      "name": "VOUT",
+      "role": "signal",
+      "type": "analog",
+      "function": "Analog output voltage",
+      "cite": {
+        "page": 13,
+        "quote": "1   VOUT   Analog Output Voltage"
+      }
+    },
+    {
+      "package": "SOT-23-6",
+      "number": "2",
+      "name": "VSS",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground reference",
+      "cite": {
+        "page": 13,
+        "quote": "2   VSS   Ground Reference"
+      }
+    },
+    {
+      "package": "SOT-23-6",
+      "number": "3",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage and DAC reference input",
+      "cite": {
+        "page": 13,
+        "quote": "3   VDD   Supply Voltage"
+      }
+    },
+    {
+      "package": "SOT-23-6",
+      "number": "4",
+      "name": "SDA",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "I2C serial data (open-drain, needs pull-up)",
+      "cite": {
+        "page": 13,
+        "quote": "4   SDA   I2C Serial Data"
+      }
+    },
+    {
+      "package": "SOT-23-6",
+      "number": "5",
+      "name": "SCL",
+      "role": "signal",
+      "type": "input",
+      "function": "I2C serial clock input (needs pull-up)",
+      "cite": {
+        "page": 13,
+        "quote": "5   SCL   I2C Serial Clock Input"
+      }
+    },
+    {
+      "package": "SOT-23-6",
+      "number": "6",
+      "name": "A0",
+      "role": "signal",
+      "type": "input",
+      "function": "I2C address bit A0 select; tie to VSS or VDD or drive with logic",
+      "cite": {
+        "page": 13,
+        "quote": "6   A0   I2C Address Bit Selection pin (A0 bit)."
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VDD",
+      "min": null,
+      "max": 6.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "....6.5V"
+      }
+    },
+    {
+      "parameter": "All inputs and outputs w.r.t VSS",
+      "pins": "",
+      "min": -0.3,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VDD+0.3V",
+      "cite": {
+        "page": 3,
+        "quote": "–0.3V to VDD+0.3V"
+      }
+    },
+    {
+      "parameter": "Current at Input Pins",
+      "pins": "",
+      "min": -2,
+      "max": 2,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Current at Input Pins"
+      }
+    },
+    {
+      "parameter": "Current at Supply Pins",
+      "pins": "VDD, VSS",
+      "min": -50,
+      "max": 50,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Current at Supply Pins"
+      }
+    },
+    {
+      "parameter": "Current at Output Pins",
+      "pins": "",
+      "min": -25,
+      "max": 25,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Current at Output Pins"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "-65°C to +150°C"
+      }
+    },
+    {
+      "parameter": "Ambient temperature with power applied",
+      "pins": "",
+      "min": -55,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "-55°C to +125°C"
+      }
+    },
+    {
+      "parameter": "ESD protection (HBM)",
+      "pins": "all",
+      "min": 6,
+      "max": null,
+      "unit": "kV",
+      "conditions": "HBM",
+      "cite": {
+        "page": 3,
+        "quote": "≥ 6 kV HBM, ≥ 400V MM"
+      }
+    },
+    {
+      "parameter": "ESD protection (MM)",
+      "pins": "all",
+      "min": 400,
+      "max": null,
+      "unit": "V",
+      "conditions": "MM",
+      "cite": {
+        "page": 3,
+        "quote": "≥ 6 kV HBM, ≥ 400V MM"
+      }
+    },
+    {
+      "parameter": "Maximum junction temperature",
+      "pins": "",
+      "min": null,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Maximum Junction Temperature (TJ)"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Operating voltage",
+      "pins": "VDD",
+      "min": 2.7,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Operating Voltage   VDD   2.7   5.5   V"
+      }
+    },
+    {
+      "parameter": "Operating temperature range",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "Operating Temperature Range   TA   -40   —   +125   °C"
+      }
+    }
+  ],
+  "notes": [
+    "VDD is also the DAC reference. Bypass it with about 0.1 µF ceramic to ground, plus a 10 µF tantalum capacitor in parallel (recommended).",
+    "SDA is an open-drain pin and needs a pull-up resistor to VDD. The datasheet also says SCL needs a pull-up resistor to VDD.",
+    "A0 sets I2C address bit A0. Tie it to VSS or VDD, or drive it with logic levels.",
+    "Connect VSS to a ground plane through a low-impedance connection. If the board has an analog ground, using it is highly recommended.",
+    "For EEPROM loading at power-up, the VDD ramp rate should be at least 1 V/ms."
+  ],
+  "source": {
+    "sha256": "01ff8a0894e4573f999f37ad94bf2e24499badaa15cf3b408a586f5a5d55a4c4",
+    "pages": 50,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/82dcbb797a2d481781fde27244bff361.pdf?productCode=C144198",
+    "lcsc": "C144198",
+    "supplierPackage": "SOT-23-6",
+    "supplierManufacturer": "MICROCHIP"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 19,
+      "verified": 19,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 13,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 13,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 13,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 13,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 13,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 13,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 5,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:11:50.390Z"
+}

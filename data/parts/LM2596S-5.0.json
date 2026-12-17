@@ -1,0 +1,445 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "江苏国睿微电子有限公司",
+  "mpn": "LM2596S-5.0",
+  "description": "This is a 3 A step-down (buck) DC-DC switching regulator with a fixed 170 kHz PWM frequency, an input range of up to 40 V and an ON/OFF enable pin. The 5.0 V fixed-output version comes in a TO263-5L package.",
+  "packages": [
+    {
+      "name": "TO263-5L",
+      "pin_count": 5,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "TO220-5L TO263-5L   定义"
+      }
+    },
+    {
+      "name": "TO220-5L",
+      "pin_count": 5,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "TO220-5L TO263-5L   定义"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "TO263-5L",
+      "number": "1",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Positive supply input",
+      "cite": {
+        "page": 1,
+        "quote": "1   1   VIN   电源正极端"
+      }
+    },
+    {
+      "package": "TO263-5L",
+      "number": "2",
+      "name": "OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Power switch output (SW)",
+      "cite": {
+        "page": 1,
+        "quote": "2   2   OUT   电源开关输出端（SW）"
+      }
+    },
+    {
+      "package": "TO263-5L",
+      "number": "3",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Power ground",
+      "cite": {
+        "page": 1,
+        "quote": "3   3   GND   电源地端"
+      }
+    },
+    {
+      "package": "TO263-5L",
+      "number": "4",
+      "name": "FB",
+      "role": "signal",
+      "type": "input",
+      "function": "Feedback control input",
+      "cite": {
+        "page": 1,
+        "quote": "4   4   FB   反馈控制端"
+      }
+    },
+    {
+      "package": "TO263-5L",
+      "number": "5",
+      "name": "ON/OFF",
+      "role": "signal",
+      "type": "input",
+      "function": "Enable control input",
+      "cite": {
+        "page": 1,
+        "quote": "5   5   ON/OFF   启用使能端"
+      }
+    },
+    {
+      "package": "TO220-5L",
+      "number": "1",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Positive supply input",
+      "cite": {
+        "page": 1,
+        "quote": "1   1   VIN   电源正极端"
+      }
+    },
+    {
+      "package": "TO220-5L",
+      "number": "2",
+      "name": "OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Power switch output (SW)",
+      "cite": {
+        "page": 1,
+        "quote": "2   2   OUT   电源开关输出端（SW）"
+      }
+    },
+    {
+      "package": "TO220-5L",
+      "number": "3",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Power ground",
+      "cite": {
+        "page": 1,
+        "quote": "3   3   GND   电源地端"
+      }
+    },
+    {
+      "package": "TO220-5L",
+      "number": "4",
+      "name": "FB",
+      "role": "signal",
+      "type": "input",
+      "function": "Feedback control input",
+      "cite": {
+        "page": 1,
+        "quote": "4   4   FB   反馈控制端"
+      }
+    },
+    {
+      "package": "TO220-5L",
+      "number": "5",
+      "name": "ON/OFF",
+      "role": "signal",
+      "type": "input",
+      "function": "Enable control input",
+      "cite": {
+        "page": 1,
+        "quote": "5   5   ON/OFF   启用使能端"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Input voltage",
+      "pins": "VIN",
+      "min": -0.3,
+      "max": 45,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "VIN   输入端电压   -0.3~45   V"
+      }
+    },
+    {
+      "parameter": "FB voltage",
+      "pins": "FB",
+      "min": -0.3,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VIN",
+      "cite": {
+        "page": 3,
+        "quote": "VFB   FB 反馈端电压   -0.3~VIN   V"
+      }
+    },
+    {
+      "parameter": "Switch output voltage",
+      "pins": "OUT",
+      "min": -0.3,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VIN",
+      "cite": {
+        "page": 3,
+        "quote": "Vout   开关输出端电压   -0.3~VIN   V"
+      }
+    },
+    {
+      "parameter": "ON/OFF voltage",
+      "pins": "ON/OFF",
+      "min": -0.3,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VIN",
+      "cite": {
+        "page": 3,
+        "quote": "VON-OFF   启用使能端电压   -0.3~VIN   V"
+      }
+    },
+    {
+      "parameter": "Power dissipation",
+      "pins": "",
+      "min": null,
+      "max": null,
+      "unit": "mW",
+      "conditions": "TO263-5L, internally limited",
+      "cite": {
+        "page": 3,
+        "quote": "TO263-5L 封装   内部限制   mW"
+      }
+    },
+    {
+      "parameter": "Thermal resistance junction-ambient",
+      "pins": "",
+      "min": null,
+      "max": 30,
+      "unit": "°C/W",
+      "conditions": "No external heatsink, in free air",
+      "cite": {
+        "page": 3,
+        "quote": "RJA   不加外部散热片，置于空气中   30   ℃/W"
+      }
+    },
+    {
+      "parameter": "Operating temperature",
+      "pins": "",
+      "min": -20,
+      "max": 70,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Tw   工作温度范围   -20—70"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -40,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Tc   存储温度范围   -40—150"
+      }
+    },
+    {
+      "parameter": "Soldering temperature",
+      "pins": "",
+      "min": null,
+      "max": 260,
+      "unit": "°C",
+      "conditions": "10 s",
+      "cite": {
+        "page": 3,
+        "quote": "Th   焊接温度   260   ℃,10s"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Input voltage",
+      "pins": "VIN",
+      "min": 7,
+      "max": 40,
+      "unit": "V",
+      "conditions": "LM2596-50 (5.0 V version)",
+      "cite": {
+        "page": 3,
+        "quote": "输入电压   VIN   7   40   V"
+      }
+    },
+    {
+      "parameter": "Operating temperature",
+      "pins": "",
+      "min": -20,
+      "max": 70,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Tw   工作温度范围   -20—70"
+      }
+    }
+  ],
+  "notes": [
+    "ON/OFF is active low. VON-OFFL max 0.8 V turns the part ON, and VON-OFFH min 1.4 V turns it OFF (VIN = 12 V).",
+    "FB, OUT and ON/OFF must not go above VIN (absolute maximum -0.3 V to VIN).",
+    "Output current is 3 A. The peak current limit is typically 4.8 A. During overcurrent the switching frequency drops from 170 kHz to 50 kHz.",
+    "The 5.0 V version needs an input of 7 V to 40 V. The minimum dropout is 1.5 V.",
+    "Thermal resistance is 30 °C/W without a heatsink. Power dissipation is internally limited."
+  ],
+  "source": {
+    "sha256": "cf9f4d7838d299c9b34f9b97e895c4b72a2ac30bcce276a6d24f57f099b21e36",
+    "pages": 6,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/5ee8fd46de0b4d3132b2d8ae24689d76.pdf?productCode=C19631823",
+    "lcsc": "C19631823",
+    "supplierPackage": "TO-263-5L",
+    "supplierManufacturer": "GR"
+  },
+  "verification": {
+    "confidence": 0.91,
+    "citations": {
+      "total": 23,
+      "verified": 23,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 3,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "package-count",
+        "message": "package \"TO263-5L\" reads as 263 pins but is declared with 5"
+      },
+      {
+        "severity": "warning",
+        "code": "package-count",
+        "message": "package \"TO220-5L\" reads as 220 pins but is declared with 5"
+      },
+      {
+        "severity": "warning",
+        "code": "supplier-package",
+        "message": "supplier lists TO-263-5L (263 pins), but no extracted package has 263 pins"
+      }
+    ]
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:03:06.420Z"
+}

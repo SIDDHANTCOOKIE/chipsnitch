@@ -1,0 +1,1102 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "UMW (UTD Semiconductor Co.,Limited)",
+  "mpn": "SN74LVC1G14",
+  "description": "Single Schmitt-trigger inverter (NOT gate) in CMOS, 1.65 V to 5.5 V supply, up to 32 mA output drive at VCC=4.5 V.",
+  "packages": [
+    {
+      "name": "SOT23-5",
+      "pin_count": 5,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "SOT23-5/SC70-5   DFN/SON-6   DSBGA-5   X2SON-5"
+      }
+    },
+    {
+      "name": "SC70-5",
+      "pin_count": 5,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "SOT23-5/SC70-5   DFN/SON-6   DSBGA-5   X2SON-5"
+      }
+    },
+    {
+      "name": "SOT-553",
+      "pin_count": 5,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "Package: SOT23-5/SC70-5/SOT-553,"
+      }
+    },
+    {
+      "name": "DFN/SON-6",
+      "pin_count": 6,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "SOT23-5/SC70-5   DFN/SON-6   DSBGA-5   X2SON-5"
+      }
+    },
+    {
+      "name": "DSBGA-5",
+      "pin_count": 5,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "SOT23-5/SC70-5   DFN/SON-6   DSBGA-5   X2SON-5"
+      }
+    },
+    {
+      "name": "X2SON-5",
+      "pin_count": 5,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "SOT23-5/SC70-5   DFN/SON-6   DSBGA-5   X2SON-5"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOT23-5",
+      "number": "1",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connection (no internal bond)",
+      "cite": {
+        "page": 2,
+        "quote": "NC   1   1,5   A1, B2   1   Empty foot"
+      }
+    },
+    {
+      "package": "SOT23-5",
+      "number": "2",
+      "name": "A",
+      "role": "signal",
+      "type": "input",
+      "function": "Input",
+      "cite": {
+        "page": 2,
+        "quote": "A   2   2   B1   2   Input"
+      }
+    },
+    {
+      "package": "SOT23-5",
+      "number": "3",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Power supply ground",
+      "cite": {
+        "page": 2,
+        "quote": "GND   3   3   C1   3   Power supply ground"
+      }
+    },
+    {
+      "package": "SOT23-5",
+      "number": "4",
+      "name": "Y",
+      "role": "signal",
+      "type": "output",
+      "function": "Output",
+      "cite": {
+        "page": 2,
+        "quote": "Y   4   4   C2   4   Output"
+      }
+    },
+    {
+      "package": "SOT23-5",
+      "number": "5",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power supply positive",
+      "cite": {
+        "page": 2,
+        "quote": "VCC   5   6   A2   5   Power supply positive"
+      }
+    },
+    {
+      "package": "SC70-5",
+      "number": "1",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connection (no internal bond)",
+      "cite": {
+        "page": 2,
+        "quote": "NC   1   1,5   A1, B2   1   Empty foot"
+      }
+    },
+    {
+      "package": "SC70-5",
+      "number": "2",
+      "name": "A",
+      "role": "signal",
+      "type": "input",
+      "function": "Input",
+      "cite": {
+        "page": 2,
+        "quote": "A   2   2   B1   2   Input"
+      }
+    },
+    {
+      "package": "SC70-5",
+      "number": "3",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Power supply ground",
+      "cite": {
+        "page": 2,
+        "quote": "GND   3   3   C1   3   Power supply ground"
+      }
+    },
+    {
+      "package": "SC70-5",
+      "number": "4",
+      "name": "Y",
+      "role": "signal",
+      "type": "output",
+      "function": "Output",
+      "cite": {
+        "page": 2,
+        "quote": "Y   4   4   C2   4   Output"
+      }
+    },
+    {
+      "package": "SC70-5",
+      "number": "5",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power supply positive",
+      "cite": {
+        "page": 2,
+        "quote": "VCC   5   6   A2   5   Power supply positive"
+      }
+    },
+    {
+      "package": "SOT-553",
+      "number": "1",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connection (no internal bond)",
+      "cite": {
+        "page": 2,
+        "quote": "NC   1   1,5   A1, B2   1   Empty foot"
+      }
+    },
+    {
+      "package": "SOT-553",
+      "number": "2",
+      "name": "A",
+      "role": "signal",
+      "type": "input",
+      "function": "Input",
+      "cite": {
+        "page": 2,
+        "quote": "A   2   2   B1   2   Input"
+      }
+    },
+    {
+      "package": "SOT-553",
+      "number": "3",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Power supply ground",
+      "cite": {
+        "page": 2,
+        "quote": "GND   3   3   C1   3   Power supply ground"
+      }
+    },
+    {
+      "package": "SOT-553",
+      "number": "4",
+      "name": "Y",
+      "role": "signal",
+      "type": "output",
+      "function": "Output",
+      "cite": {
+        "page": 2,
+        "quote": "Y   4   4   C2   4   Output"
+      }
+    },
+    {
+      "package": "SOT-553",
+      "number": "5",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power supply positive",
+      "cite": {
+        "page": 2,
+        "quote": "VCC   5   6   A2   5   Power supply positive"
+      }
+    },
+    {
+      "package": "DFN/SON-6",
+      "number": "1",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connection (no internal bond)",
+      "cite": {
+        "page": 2,
+        "quote": "NC   1   1,5   A1, B2   1   Empty foot"
+      }
+    },
+    {
+      "package": "DFN/SON-6",
+      "number": "2",
+      "name": "A",
+      "role": "signal",
+      "type": "input",
+      "function": "Input",
+      "cite": {
+        "page": 2,
+        "quote": "A   2   2   B1   2   Input"
+      }
+    },
+    {
+      "package": "DFN/SON-6",
+      "number": "3",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Power supply ground",
+      "cite": {
+        "page": 2,
+        "quote": "GND   3   3   C1   3   Power supply ground"
+      }
+    },
+    {
+      "package": "DFN/SON-6",
+      "number": "4",
+      "name": "Y",
+      "role": "signal",
+      "type": "output",
+      "function": "Output",
+      "cite": {
+        "page": 2,
+        "quote": "Y   4   4   C2   4   Output"
+      }
+    },
+    {
+      "package": "DFN/SON-6",
+      "number": "5",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connection (no internal bond)",
+      "cite": {
+        "page": 2,
+        "quote": "NC   1   1,5   A1, B2   1   Empty foot"
+      }
+    },
+    {
+      "package": "DFN/SON-6",
+      "number": "6",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power supply positive",
+      "cite": {
+        "page": 2,
+        "quote": "VCC   5   6   A2   5   Power supply positive"
+      }
+    },
+    {
+      "package": "DSBGA-5",
+      "number": "A1",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connection (no internal bond)",
+      "cite": {
+        "page": 2,
+        "quote": "NC   1   1,5   A1, B2   1   Empty foot"
+      }
+    },
+    {
+      "package": "DSBGA-5",
+      "number": "B2",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connection (no internal bond)",
+      "cite": {
+        "page": 2,
+        "quote": "NC   1   1,5   A1, B2   1   Empty foot"
+      }
+    },
+    {
+      "package": "DSBGA-5",
+      "number": "B1",
+      "name": "A",
+      "role": "signal",
+      "type": "input",
+      "function": "Input",
+      "cite": {
+        "page": 2,
+        "quote": "A   2   2   B1   2   Input"
+      }
+    },
+    {
+      "package": "DSBGA-5",
+      "number": "C1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Power supply ground",
+      "cite": {
+        "page": 2,
+        "quote": "GND   3   3   C1   3   Power supply ground"
+      }
+    },
+    {
+      "package": "DSBGA-5",
+      "number": "C2",
+      "name": "Y",
+      "role": "signal",
+      "type": "output",
+      "function": "Output",
+      "cite": {
+        "page": 2,
+        "quote": "Y   4   4   C2   4   Output"
+      }
+    },
+    {
+      "package": "DSBGA-5",
+      "number": "A2",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power supply positive",
+      "cite": {
+        "page": 2,
+        "quote": "VCC   5   6   A2   5   Power supply positive"
+      }
+    },
+    {
+      "package": "X2SON-5",
+      "number": "1",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connection (no internal bond)",
+      "cite": {
+        "page": 2,
+        "quote": "NC   1   1,5   A1, B2   1   Empty foot"
+      }
+    },
+    {
+      "package": "X2SON-5",
+      "number": "2",
+      "name": "A",
+      "role": "signal",
+      "type": "input",
+      "function": "Input",
+      "cite": {
+        "page": 2,
+        "quote": "A   2   2   B1   2   Input"
+      }
+    },
+    {
+      "package": "X2SON-5",
+      "number": "3",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Power supply ground",
+      "cite": {
+        "page": 2,
+        "quote": "GND   3   3   C1   3   Power supply ground"
+      }
+    },
+    {
+      "package": "X2SON-5",
+      "number": "4",
+      "name": "Y",
+      "role": "signal",
+      "type": "output",
+      "function": "Output",
+      "cite": {
+        "page": 2,
+        "quote": "Y   4   4   C2   4   Output"
+      }
+    },
+    {
+      "package": "X2SON-5",
+      "number": "5",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power supply positive",
+      "cite": {
+        "page": 2,
+        "quote": "VCC   5   6   A2   5   Power supply positive"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage (operating voltage limit)",
+      "pins": "VCC",
+      "min": null,
+      "max": 6.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "operating voltage   VCC   6.5   V"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "A",
+      "min": -0.5,
+      "max": 6.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "Input   VIN   -0.5 ~ 6.5   V"
+      }
+    },
+    {
+      "parameter": "Output voltage",
+      "pins": "Y",
+      "min": -0.5,
+      "max": 6.5,
+      "unit": "V",
+      "conditions": "Output withstands this in VCC=0V power-off state",
+      "cite": {
+        "page": 2,
+        "quote": "Output voltage(1)   VOUT   -0.5 ~ 6.5   V"
+      }
+    },
+    {
+      "parameter": "Single pin output current",
+      "pins": "Y",
+      "min": null,
+      "max": 25,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "Single pin output current   IOUT   25   mA"
+      }
+    },
+    {
+      "parameter": "VCC or GND current",
+      "pins": "VCC, GND",
+      "min": null,
+      "max": 50,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "VCC or GND Current   ICC   50   mA"
+      }
+    },
+    {
+      "parameter": "Working temperature",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "Working Temperature   TA   -40 to 125   °C"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "Storage temperature   TS   -65 to 150   °C"
+      }
+    },
+    {
+      "parameter": "Lead soldering temperature",
+      "pins": "",
+      "min": null,
+      "max": 260,
+      "unit": "°C",
+      "conditions": "10 s",
+      "cite": {
+        "page": 2,
+        "quote": "Lead Soldering Temperature   TW   260, 10s   °C"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Operating voltage",
+      "pins": "VCC",
+      "min": 1.65,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Operating Voltage   VCC   1.65   5.5   V"
+      }
+    },
+    {
+      "parameter": "Input high level voltage",
+      "pins": "A",
+      "min": null,
+      "max": null,
+      "unit": "V",
+      "conditions": "VCC=1.65V~1.95V; min 0.65*VCC",
+      "cite": {
+        "page": 4,
+        "quote": "VC=1.65V~1.95V   0.65*VCC   V"
+      }
+    },
+    {
+      "parameter": "Input high level voltage",
+      "pins": "A",
+      "min": 1.7,
+      "max": null,
+      "unit": "V",
+      "conditions": "VCC=2.3V~2.7V",
+      "cite": {
+        "page": 4,
+        "quote": "Input High Level Voltage   VIH   VC=2.3V~2.7V   1.7   V"
+      }
+    },
+    {
+      "parameter": "Input high level voltage",
+      "pins": "A",
+      "min": null,
+      "max": null,
+      "unit": "V",
+      "conditions": "VCC=3V~5.5V; min 0.7*VCC",
+      "cite": {
+        "page": 4,
+        "quote": "VC=3V~5.5V   0.7*VCC   V"
+      }
+    },
+    {
+      "parameter": "Low-level input voltage",
+      "pins": "A",
+      "min": null,
+      "max": null,
+      "unit": "V",
+      "conditions": "VCC=1.65V~1.95V; max 0.35*VCC",
+      "cite": {
+        "page": 4,
+        "quote": "VC=1.65V~1.95V   0.35*VCC   V"
+      }
+    },
+    {
+      "parameter": "Low-level input voltage",
+      "pins": "A",
+      "min": null,
+      "max": 0.7,
+      "unit": "V",
+      "conditions": "VCC=2.3V~2.7V",
+      "cite": {
+        "page": 4,
+        "quote": "Low-level Input Voltage   VIL   VC=2.3V~2.7V   0.7   V"
+      }
+    },
+    {
+      "parameter": "Low-level input voltage",
+      "pins": "A",
+      "min": null,
+      "max": null,
+      "unit": "V",
+      "conditions": "VCC=3V~5.5V; max 0.3*VCC",
+      "cite": {
+        "page": 4,
+        "quote": "VC=3V~5.5V   0.3*VCC   V"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "A",
+      "min": 0,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Input Voltage   VI   0   5.5   V"
+      }
+    },
+    {
+      "parameter": "Output voltage",
+      "pins": "Y",
+      "min": 0,
+      "max": null,
+      "unit": "V",
+      "conditions": "max VCC",
+      "cite": {
+        "page": 4,
+        "quote": "Output Voltage   VO   0   VCC   V"
+      }
+    },
+    {
+      "parameter": "High level output current",
+      "pins": "Y",
+      "min": -4,
+      "max": null,
+      "unit": "mA",
+      "conditions": "VCC=1.65V",
+      "cite": {
+        "page": 4,
+        "quote": "VC=1.65V   -4   mA"
+      }
+    },
+    {
+      "parameter": "High level output current",
+      "pins": "Y",
+      "min": -8,
+      "max": null,
+      "unit": "mA",
+      "conditions": "VCC=2.3V",
+      "cite": {
+        "page": 4,
+        "quote": "VC=2.3V   -8   mA"
+      }
+    },
+    {
+      "parameter": "High level output current",
+      "pins": "Y",
+      "min": -16,
+      "max": null,
+      "unit": "mA",
+      "conditions": "VCC=3V",
+      "cite": {
+        "page": 4,
+        "quote": "VC=3V   -16   mA"
+      }
+    },
+    {
+      "parameter": "High level output current",
+      "pins": "Y",
+      "min": -32,
+      "max": null,
+      "unit": "mA",
+      "conditions": "VCC=4.5V",
+      "cite": {
+        "page": 4,
+        "quote": "VC=4.5V   -32   mA"
+      }
+    },
+    {
+      "parameter": "Low level output current",
+      "pins": "Y",
+      "min": null,
+      "max": 4,
+      "unit": "mA",
+      "conditions": "VCC=1.65V",
+      "cite": {
+        "page": 4,
+        "quote": "VC=1.65V   4   mA"
+      }
+    },
+    {
+      "parameter": "Low level output current",
+      "pins": "Y",
+      "min": null,
+      "max": 8,
+      "unit": "mA",
+      "conditions": "VCC=2.3V",
+      "cite": {
+        "page": 4,
+        "quote": "VC=2.3V   8   mA"
+      }
+    },
+    {
+      "parameter": "Low level output current",
+      "pins": "Y",
+      "min": null,
+      "max": 16,
+      "unit": "mA",
+      "conditions": "VCC=3V",
+      "cite": {
+        "page": 4,
+        "quote": "VC=3V   16   mA"
+      }
+    },
+    {
+      "parameter": "Low level output current",
+      "pins": "Y",
+      "min": null,
+      "max": 32,
+      "unit": "mA",
+      "conditions": "VCC=4.5V",
+      "cite": {
+        "page": 4,
+        "quote": "VC=4.5V   32   mA"
+      }
+    }
+  ],
+  "notes": [
+    "NC pins have no internal connection (\"NC null pin, no connecting wire inside\").",
+    "Output can withstand the absolute-max output voltage when VCC=0V (power-off).",
+    "SOT23-5, SC70-5 and SOT-553 share the same pinout: 1=NC, 2=A, 3=GND, 4=Y, 5=VCC.",
+    "Some input thresholds are given as fractions of VCC (VIH 0.65/0.7*VCC, VIL 0.35/0.3*VCC), not fixed volts."
+  ],
+  "source": {
+    "sha256": "805e99b1847f2f40e20d356e52bd3f40467987e3866e2caa05e1fa51eb47bcbe",
+    "pages": 15,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/67c175c28f8e71999b4beb0b0162af70.pdf?productCode=C434069",
+    "lcsc": "C434069",
+    "supplierPackage": "SOT-23-5",
+    "supplierManufacturer": "UMW"
+  },
+  "verification": {
+    "confidence": 0.97,
+    "citations": {
+      "total": 63,
+      "verified": 63,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[3]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[4]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[5]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[27]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[28]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[29]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[30]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[31]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[4]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[5]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[6]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[7]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[8]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[9]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[10]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[11]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[12]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[13]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[14]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[15]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[16]",
+          "page": 4,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "pin-count",
+        "message": "DSBGA-5: 6 pins listed, package has 5"
+      }
+    ]
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:11:06.589Z"
+}

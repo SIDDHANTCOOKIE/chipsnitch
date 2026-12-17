@@ -1,0 +1,469 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "WCH (Nanjing Qinheng Microelectronics)",
+  "mpn": "CH340G",
+  "description": "Full-speed USB to UART serial bridge with MODEM handshake signals (RTS, DTR, DCD, RI, DSR, CTS), 50bps–2Mbps, 5V or 3.3V supply, requiring an external 12MHz crystal (CH340G).",
+  "packages": [
+    {
+      "name": "SOP-16",
+      "pin_count": 16,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "SOP-16   3.9mm   150mil 1.27mm 50mil   标准的 16 脚贴片   CH340G"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOP-16",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Common ground, connect directly to USB bus ground",
+      "cite": {
+        "page": 2,
+        "quote": "8   1   3、0   3   GND 电源"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "2",
+      "name": "TXD",
+      "role": "signal",
+      "type": "output",
+      "function": "Serial data output",
+      "cite": {
+        "page": 2,
+        "quote": "3   2   8   6   TXD 输出"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "3",
+      "name": "RXD",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial data input, internal controllable pull-up/pull-down",
+      "cite": {
+        "page": 2,
+        "quote": "4   3   9   7   RXD 输入"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "4",
+      "name": "V3",
+      "role": "power",
+      "type": "power_in",
+      "function": "Connect to VCC at 3.3V supply; 0.1uF decoupling capacitor at 5V supply",
+      "cite": {
+        "page": 2,
+        "quote": "5   4   10   8   V3   电源"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "5",
+      "name": "UD+",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "USB D+ data line, connect directly, no series resistor",
+      "cite": {
+        "page": 2,
+        "quote": "6   5   1   1   UD+ USB 信号"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "6",
+      "name": "UD-",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "USB D- data line, connect directly, no series resistor",
+      "cite": {
+        "page": 2,
+        "quote": "7   6   2   2   UD- USB 信号"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "7",
+      "name": "XI",
+      "role": "signal",
+      "type": "input",
+      "function": "Crystal oscillator input, external 12MHz crystal and load capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "CH340T/R/G：晶体振荡的输入端，"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "8",
+      "name": "XO",
+      "role": "signal",
+      "type": "output",
+      "function": "Crystal oscillator output, external 12MHz crystal and load capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "CH340T/R/G：晶体振荡的输出端，"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "9",
+      "name": "CTS#",
+      "role": "signal",
+      "type": "input",
+      "function": "MODEM input, clear to send, active low",
+      "cite": {
+        "page": 2,
+        "quote": "11   9   5   无 CTS# 输入"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "10",
+      "name": "DSR#",
+      "role": "signal",
+      "type": "input",
+      "function": "MODEM input, data set ready, active low",
+      "cite": {
+        "page": 2,
+        "quote": "12   10   无   无 DSR# 输入"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "11",
+      "name": "RI#",
+      "role": "signal",
+      "type": "input",
+      "function": "MODEM input, ring indicator, active low",
+      "cite": {
+        "page": 2,
+        "quote": "13   11   无   无   RI# 输入"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "12",
+      "name": "DCD#",
+      "role": "signal",
+      "type": "input",
+      "function": "MODEM input, data carrier detect, active low",
+      "cite": {
+        "page": 2,
+        "quote": "14   12   无   无 DCD# 输入"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "13",
+      "name": "DTR#",
+      "role": "signal",
+      "type": "output",
+      "function": "MODEM output, data terminal ready, active low",
+      "cite": {
+        "page": 3,
+        "quote": "15   13   4   无 DTR# 输出"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "14",
+      "name": "RTS#",
+      "role": "signal",
+      "type": "output",
+      "function": "MODEM output, request to send, active low",
+      "cite": {
+        "page": 3,
+        "quote": "16   14   6   4   RTS# 输出"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "15",
+      "name": "R232",
+      "role": "signal",
+      "type": "input",
+      "function": "Auxiliary RS232 enable, active high, internal pull-down",
+      "cite": {
+        "page": 3,
+        "quote": "18   15   无   无 R232 输入"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "16",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Positive supply input, requires external 0.1uF decoupling capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "19   16   7   5   VCC 电源"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Operating ambient temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "℃",
+      "conditions": "CH340G/T/R",
+      "cite": {
+        "page": 5,
+        "quote": "工作时的   CH340G/T/R   -40   85   ℃"
+      }
+    },
+    {
+      "parameter": "Operating ambient temperature",
+      "pins": "",
+      "min": -20,
+      "max": 70,
+      "unit": "℃",
+      "conditions": "CH340C/N/K/E/X/B",
+      "cite": {
+        "page": 5,
+        "quote": "环境温度   CH340C/N/K/E/X/B   -20   70   ℃"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -55,
+      "max": 125,
+      "unit": "℃",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "TS   储存时的环境温度   -55   125   ℃"
+      }
+    },
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": -0.5,
+      "max": 6,
+      "unit": "V",
+      "conditions": "VCC to supply, GND to ground",
+      "cite": {
+        "page": 5,
+        "quote": "VCC   电源电压（VCC 接电源，GND 接地）   -0.5   6.0   V"
+      }
+    },
+    {
+      "parameter": "Voltage on input or output pins",
+      "pins": "",
+      "min": -0.5,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VCC+0.5",
+      "cite": {
+        "page": 5,
+        "quote": "VIO   输入或者输出引脚上的电压   -0.5   VCC+0.5   V"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage (5V mode)",
+      "pins": "VCC",
+      "min": 4,
+      "max": 5.3,
+      "unit": "V",
+      "conditions": "V3 pin only with external capacitor, not connected to VCC; typ 5V",
+      "cite": {
+        "page": 5,
+        "quote": "VCC 电源电压 V3 引脚仅外接电容，不连 VCC   4.0   5   5.3   V"
+      }
+    },
+    {
+      "parameter": "Supply voltage (3.3V mode)",
+      "pins": "VCC",
+      "min": 2.9,
+      "max": 3.6,
+      "unit": "V",
+      "conditions": "V3 connected to VCC, CH340G/T/R; typ 3.3V",
+      "cite": {
+        "page": 5,
+        "quote": "电源 V3 引脚连接   CH340G/T/R   2.9   3.3   3.6"
+      }
+    },
+    {
+      "parameter": "XI input clock frequency",
+      "pins": "XI",
+      "min": 11.98,
+      "max": 12.02,
+      "unit": "MHz",
+      "conditions": "typ 12.00MHz",
+      "cite": {
+        "page": 6,
+        "quote": "FCLK   XI 引脚的输入时钟信号的频率   11.98   12.00   12.02   MHz"
+      }
+    }
+  ],
+  "notes": [
+    "CH340G requires an external 12MHz crystal between XI and XO with load capacitors to ground (33pF typical; ceramic resonators use manufacturer-recommended values, typically 47pF).",
+    "5V operation: VCC = 5V and V3 gets a 0.1uF decoupling capacitor. 3.3V operation: tie V3 to VCC and feed 3.3V; other circuits connected to the CH340 must then not exceed 3.3V.",
+    "VCC needs a 0.1uF decoupling capacitor; place decoupling capacitors close to the pins.",
+    "UD+ and UD- connect directly to the USB bus; do not add series resistors (USB pull-up is internal).",
+    "Unused I/O pins may be left floating.",
+    "R232 (and IR#) are sampled only once after power-on reset; R232 high inverts the RXD input.",
+    "DTR# acts as a configuration input before USB configuration completes; an external 4.7kΩ pull-down requests higher USB supply current.",
+    "If the product has its own supply, power the CH340 from that supply too, to avoid back-current through I/O pins."
+  ],
+  "source": {
+    "sha256": "6a6922d3c4de2d4fc9b7fb2c938985d2bbd73cd381813f10e940b492baebb7c0",
+    "pages": 10,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/a3b2ca2c7638da2635df3f5b1d90bcc0.pdf?productCode=C14267",
+    "lcsc": "C14267",
+    "supplierPackage": "SOP-16",
+    "supplierManufacturer": "WCH"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 25,
+      "verified": 25,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 6,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:03:52.418Z"
+}

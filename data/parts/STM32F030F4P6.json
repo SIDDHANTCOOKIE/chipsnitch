@@ -1,0 +1,3114 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "STMicroelectronics",
+  "mpn": "STM32F030F4P6",
+  "description": "Value-line ARM Cortex-M0 32-bit MCU up to 48 MHz with 16 to 64 KB Flash, timers, 12-bit ADC and I2C/USART/SPI interfaces, 2.4-3.6 V operation (the F4 variant is in TSSOP20).",
+  "packages": [
+    {
+      "name": "TSSOP20",
+      "pin_count": 20,
+      "exposed_pad": false,
+      "cite": {
+        "page": 25,
+        "quote": "Figure 6. TSSOP20 package pinout"
+      }
+    },
+    {
+      "name": "LQFP64",
+      "pin_count": 64,
+      "exposed_pad": false,
+      "cite": {
+        "page": 23,
+        "quote": "Figure 3. LQFP64 64-pin package pinout"
+      }
+    },
+    {
+      "name": "LQFP48",
+      "pin_count": 48,
+      "exposed_pad": false,
+      "cite": {
+        "page": 24,
+        "quote": "Figure 4. LQFP48 48-pin package pinout"
+      }
+    },
+    {
+      "name": "LQFP32",
+      "pin_count": 32,
+      "exposed_pad": false,
+      "cite": {
+        "page": 24,
+        "quote": "Figure 5. LQFP32 32-pin package pinout"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "TSSOP20",
+      "number": "1",
+      "name": "BOOT0",
+      "role": "signal",
+      "type": "input",
+      "function": "Boot memory selection",
+      "cite": {
+        "page": 29,
+        "quote": "60 44 31 1   BOOT0   I   B   Boot memory selection"
+      }
+    },
+    {
+      "package": "TSSOP20",
+      "number": "2",
+      "name": "PF0/OSC_IN",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PF0 / HSE oscillator input",
+      "cite": {
+        "page": 26,
+        "quote": "5 5 2 2   I/O FT   -   OSC_IN"
+      }
+    },
+    {
+      "package": "TSSOP20",
+      "number": "3",
+      "name": "PF1/OSC_OUT",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PF1 / HSE oscillator output",
+      "cite": {
+        "page": 26,
+        "quote": "6 6 3 3   I/O FT   -   OSC_OUT"
+      }
+    },
+    {
+      "package": "TSSOP20",
+      "number": "4",
+      "name": "NRST",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Device reset input / internal reset output (active low)",
+      "cite": {
+        "page": 26,
+        "quote": "7 7 4 4   NRST   I/O RST"
+      }
+    },
+    {
+      "package": "TSSOP20",
+      "number": "5",
+      "name": "VDDA",
+      "role": "power",
+      "type": "power_in",
+      "function": "Analog power supply",
+      "cite": {
+        "page": 26,
+        "quote": "13 9 5 5   VDDA   S   Analog power supply"
+      }
+    },
+    {
+      "package": "TSSOP20",
+      "number": "6",
+      "name": "PA0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA0 / ADC_IN0, RTC_TAMP2, WKUP1",
+      "cite": {
+        "page": 26,
+        "quote": "14 10 6 6   PA0   I/O TTa   (3)   RTC_TAMP2,"
+      }
+    },
+    {
+      "package": "TSSOP20",
+      "number": "7",
+      "name": "PA1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA1 / ADC_IN1",
+      "cite": {
+        "page": 26,
+        "quote": "15 11 7 7   PA1   I/O TTa   USART2_RTS(3),   ADC_IN1"
+      }
+    },
+    {
+      "package": "TSSOP20",
+      "number": "8",
+      "name": "PA2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA2 / USART TX / ADC_IN2",
+      "cite": {
+        "page": 26,
+        "quote": "16 12 8 8   PA2   I/O TTa   USART2_TX(3),   ADC_IN2"
+      }
+    },
+    {
+      "package": "TSSOP20",
+      "number": "9",
+      "name": "PA3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA3 / USART RX / ADC_IN3",
+      "cite": {
+        "page": 26,
+        "quote": "17 13 9 9   PA3   I/O TTa   USART2_RX(3),   ADC_IN3"
+      }
+    },
+    {
+      "package": "TSSOP20",
+      "number": "10",
+      "name": "PA4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA4 / SPI1_NSS / ADC_IN4",
+      "cite": {
+        "page": 27,
+        "quote": "20 14 10 10   PA4   I/O TTa   (3)   ADC_IN4"
+      }
+    },
+    {
+      "package": "TSSOP20",
+      "number": "11",
+      "name": "PA5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA5 / SPI1_SCK / ADC_IN5",
+      "cite": {
+        "page": 27,
+        "quote": "21 15 11 11   PA5   I/O TTa   SPI1_SCK   ADC_IN5"
+      }
+    },
+    {
+      "package": "TSSOP20",
+      "number": "12",
+      "name": "PA6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA6 / SPI1_MISO / ADC_IN6",
+      "cite": {
+        "page": 27,
+        "quote": "22 16 12 12   PA6   I/O TTa   TIM1_BKIN,   ADC_IN6"
+      }
+    },
+    {
+      "package": "TSSOP20",
+      "number": "13",
+      "name": "PA7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA7 / SPI1_MOSI / ADC_IN7",
+      "cite": {
+        "page": 27,
+        "quote": "23 17 13 13   PA7   I/O TTa   ADC_IN7"
+      }
+    },
+    {
+      "package": "TSSOP20",
+      "number": "14",
+      "name": "PB1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB1 / TIM3_CH4 / ADC_IN9",
+      "cite": {
+        "page": 27,
+        "quote": "27 19 15 14   PB1   I/O TTa   TIM14_CH1,   ADC_IN9"
+      }
+    },
+    {
+      "package": "TSSOP20",
+      "number": "15",
+      "name": "VSS",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 30,
+        "quote": "63 47 32 15   VSS   S   Ground"
+      }
+    },
+    {
+      "package": "TSSOP20",
+      "number": "16",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Digital power supply",
+      "cite": {
+        "page": 30,
+        "quote": "64 48 1 16   VDD   S   Digital power supply"
+      }
+    },
+    {
+      "package": "TSSOP20",
+      "number": "17",
+      "name": "PA9",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA9 / USART1_TX / TIM1_CH2",
+      "cite": {
+        "page": 28,
+        "quote": "42 30 19 17   PA9   I/O FT   (3)   -"
+      }
+    },
+    {
+      "package": "TSSOP20",
+      "number": "18",
+      "name": "PA10",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA10 / USART1_RX / TIM1_CH3",
+      "cite": {
+        "page": 28,
+        "quote": "43 31 20 18   PA10   I/O FT   -"
+      }
+    },
+    {
+      "package": "TSSOP20",
+      "number": "19",
+      "name": "PA13",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA13 / SWDIO (default after reset)",
+      "cite": {
+        "page": 28,
+        "quote": "46 34 23 19   I/O FT   -"
+      }
+    },
+    {
+      "package": "TSSOP20",
+      "number": "20",
+      "name": "PA14",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA14 / SWCLK (default after reset)",
+      "cite": {
+        "page": 29,
+        "quote": "49 37 24 20   I/O FT   USART2_TX ,   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "1",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Complementary power supply",
+      "cite": {
+        "page": 26,
+        "quote": "1 1 -   -   VDD   S   Complementary power supply"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "2",
+      "name": "PC13",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PC13 / RTC_TAMP1, RTC_TS, RTC_OUT, WKUP2",
+      "cite": {
+        "page": 26,
+        "quote": "2 2 -   -   PC13   I/O TC   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "3",
+      "name": "PC14/OSC32_IN",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PC14 / LSE oscillator input",
+      "cite": {
+        "page": 26,
+        "quote": "3 3 -   -   I/O TC   -   OSC32_IN"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "4",
+      "name": "PC15/OSC32_OUT",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PC15 / LSE oscillator output",
+      "cite": {
+        "page": 26,
+        "quote": "4 4 -   -   I/O TC   -   OSC32_OUT"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "5",
+      "name": "PF0/OSC_IN",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PF0 / HSE oscillator input",
+      "cite": {
+        "page": 26,
+        "quote": "5 5 2 2   I/O FT   -   OSC_IN"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "6",
+      "name": "PF1/OSC_OUT",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PF1 / HSE oscillator output",
+      "cite": {
+        "page": 26,
+        "quote": "6 6 3 3   I/O FT   -   OSC_OUT"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "7",
+      "name": "NRST",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Device reset input / internal reset output (active low)",
+      "cite": {
+        "page": 26,
+        "quote": "7 7 4 4   NRST   I/O RST"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "8",
+      "name": "PC0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PC0 / ADC_IN10",
+      "cite": {
+        "page": 26,
+        "quote": "8 -   -   -   PC0   I/O TTa   EVENTOUT   ADC_IN10"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "9",
+      "name": "PC1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PC1 / ADC_IN11",
+      "cite": {
+        "page": 26,
+        "quote": "9 -   -   -   PC1   I/O TTa   EVENTOUT   ADC_IN11"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "10",
+      "name": "PC2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PC2 / ADC_IN12",
+      "cite": {
+        "page": 26,
+        "quote": "10 -   -   -   PC2   I/O TTa   EVENTOUT   ADC_IN12"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "11",
+      "name": "PC3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PC3 / ADC_IN13",
+      "cite": {
+        "page": 26,
+        "quote": "11 -   -   -   PC3   I/O TTa   EVENTOUT   ADC_IN13"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "12",
+      "name": "VSSA",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Analog ground",
+      "cite": {
+        "page": 26,
+        "quote": "12 8 -   -   VSSA   S   Analog ground"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "13",
+      "name": "VDDA",
+      "role": "power",
+      "type": "power_in",
+      "function": "Analog power supply",
+      "cite": {
+        "page": 26,
+        "quote": "13 9 5 5   VDDA   S   Analog power supply"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "14",
+      "name": "PA0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA0 / ADC_IN0, RTC_TAMP2, WKUP1",
+      "cite": {
+        "page": 26,
+        "quote": "14 10 6 6   PA0   I/O TTa   (3)   RTC_TAMP2,"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "15",
+      "name": "PA1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA1 / ADC_IN1",
+      "cite": {
+        "page": 26,
+        "quote": "15 11 7 7   PA1   I/O TTa   USART2_RTS(3),   ADC_IN1"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "16",
+      "name": "PA2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA2 / ADC_IN2",
+      "cite": {
+        "page": 26,
+        "quote": "16 12 8 8   PA2   I/O TTa   USART2_TX(3),   ADC_IN2"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "17",
+      "name": "PA3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA3 / ADC_IN3",
+      "cite": {
+        "page": 26,
+        "quote": "17 13 9 9   PA3   I/O TTa   USART2_RX(3),   ADC_IN3"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "18",
+      "name": "PF4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PF4",
+      "cite": {
+        "page": 26,
+        "quote": "18 -   -   -   PF4   I/O FT   EVENTOUT   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "19",
+      "name": "PF5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PF5",
+      "cite": {
+        "page": 26,
+        "quote": "19 -   -   -   PF5   I/O FT   EVENTOUT   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "20",
+      "name": "PA4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA4 / ADC_IN4",
+      "cite": {
+        "page": 27,
+        "quote": "20 14 10 10   PA4   I/O TTa   (3)   ADC_IN4"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "21",
+      "name": "PA5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA5 / ADC_IN5",
+      "cite": {
+        "page": 27,
+        "quote": "21 15 11 11   PA5   I/O TTa   SPI1_SCK   ADC_IN5"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "22",
+      "name": "PA6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA6 / ADC_IN6",
+      "cite": {
+        "page": 27,
+        "quote": "22 16 12 12   PA6   I/O TTa   TIM1_BKIN,   ADC_IN6"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "23",
+      "name": "PA7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA7 / ADC_IN7",
+      "cite": {
+        "page": 27,
+        "quote": "23 17 13 13   PA7   I/O TTa   ADC_IN7"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "24",
+      "name": "PC4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PC4 / ADC_IN14",
+      "cite": {
+        "page": 27,
+        "quote": "24 -   -   -   PC4   I/O TTa   EVENTOUT   ADC_IN14"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "25",
+      "name": "PC5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PC5 / ADC_IN15",
+      "cite": {
+        "page": 27,
+        "quote": "25 -   -   -   PC5   I/O TTa   -   ADC_IN15"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "26",
+      "name": "PB0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB0 / ADC_IN8",
+      "cite": {
+        "page": 27,
+        "quote": "26 18 14 -   PB0   I/O TTa   TIM1_CH2N,   ADC_IN8"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "27",
+      "name": "PB1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB1 / ADC_IN9",
+      "cite": {
+        "page": 27,
+        "quote": "27 19 15 14   PB1   I/O TTa   TIM14_CH1,   ADC_IN9"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "28",
+      "name": "PB2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB2",
+      "cite": {
+        "page": 27,
+        "quote": "28 20 -   -   PB2   I/O FT   (4)   -   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "29",
+      "name": "PB10",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB10 / I2C SCL",
+      "cite": {
+        "page": 27,
+        "quote": "29 21 -   -   PB10   I/O FT   (3)   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "30",
+      "name": "PB11",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB11 / I2C SDA",
+      "cite": {
+        "page": 27,
+        "quote": "30 22 -   -   PB11   I/O FT   I2C2_SDA(3),   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "31",
+      "name": "VSS",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 27,
+        "quote": "31 23 16 -   VSS   S   Ground"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "32",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Digital power supply",
+      "cite": {
+        "page": 27,
+        "quote": "32 24 17 16   VDD   S   Digital power supply"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "33",
+      "name": "PB12",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB12 / SPI NSS",
+      "cite": {
+        "page": 27,
+        "quote": "33 25 -   -   PB12   I/O FT   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "34",
+      "name": "PB13",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB13 / SPI SCK",
+      "cite": {
+        "page": 28,
+        "quote": "34 26 -   -   PB13   I/O FT   SPI2_SCK(3),   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "35",
+      "name": "PB14",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB14 / SPI MISO",
+      "cite": {
+        "page": 28,
+        "quote": "35 27 -   -   PB14   I/O FT   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "36",
+      "name": "PB15",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB15 / SPI MOSI / RTC_REFIN",
+      "cite": {
+        "page": 28,
+        "quote": "36 28 -   -   PB15   I/O FT   TIM1_CH3N,   RTC_REFIN"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "37",
+      "name": "PC6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PC6 / TIM3_CH1",
+      "cite": {
+        "page": 28,
+        "quote": "37 -   -   -   PC6   I/O FT   TIM3_CH1   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "38",
+      "name": "PC7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PC7 / TIM3_CH2",
+      "cite": {
+        "page": 28,
+        "quote": "38 -   -   -   PC7   I/O FT   TIM3_CH2   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "39",
+      "name": "PC8",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PC8 / TIM3_CH3",
+      "cite": {
+        "page": 28,
+        "quote": "39 -   -   -   PC8   I/O FT   TIM3_CH3   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "40",
+      "name": "PC9",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PC9 / TIM3_CH4",
+      "cite": {
+        "page": 28,
+        "quote": "40 -   -   -   PC9   I/O FT   TIM3_CH4   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "41",
+      "name": "PA8",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA8 / MCO / TIM1_CH1",
+      "cite": {
+        "page": 28,
+        "quote": "41 29 18 -   PA8   I/O FT   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "42",
+      "name": "PA9",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA9 / USART1_TX",
+      "cite": {
+        "page": 28,
+        "quote": "42 30 19 17   PA9   I/O FT   (3)   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "43",
+      "name": "PA10",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA10 / USART1_RX",
+      "cite": {
+        "page": 28,
+        "quote": "43 31 20 18   PA10   I/O FT   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "44",
+      "name": "PA11",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA11 / USART1_CTS / TIM1_CH4",
+      "cite": {
+        "page": 28,
+        "quote": "44 32 21 -   PA11   I/O FT   TIM1_CH4,   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "45",
+      "name": "PA12",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA12 / USART1_RTS / TIM1_ETR",
+      "cite": {
+        "page": 28,
+        "quote": "45 33 22 -   PA12   I/O FT   TIM1_ETR,   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "46",
+      "name": "PA13",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA13 / SWDIO",
+      "cite": {
+        "page": 28,
+        "quote": "46 34 23 19   I/O FT   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "47",
+      "name": "PF6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PF6 / I2C SCL",
+      "cite": {
+        "page": 28,
+        "quote": "47 35 -   -   PF6   I/O FT   (3)   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "48",
+      "name": "PF7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PF7 / I2C SDA",
+      "cite": {
+        "page": 29,
+        "quote": "48 36 -   -   PF7   I/O FT   (3)   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "49",
+      "name": "PA14",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA14 / SWCLK",
+      "cite": {
+        "page": 29,
+        "quote": "49 37 24 20   I/O FT   USART2_TX ,   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "50",
+      "name": "PA15",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA15 / SPI1_NSS",
+      "cite": {
+        "page": 29,
+        "quote": "50 38 25 -   PA15   I/O FT   (3)   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "51",
+      "name": "PC10",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PC10",
+      "cite": {
+        "page": 29,
+        "quote": "51 -   -   -   PC10   I/O FT   -   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "52",
+      "name": "PC11",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PC11",
+      "cite": {
+        "page": 29,
+        "quote": "52 -   -   -   PC11   I/O FT   -   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "53",
+      "name": "PC12",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PC12",
+      "cite": {
+        "page": 29,
+        "quote": "53 -   -   -   PC12   I/O FT   -   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "54",
+      "name": "PD2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PD2 / TIM3_ETR",
+      "cite": {
+        "page": 29,
+        "quote": "54 -   -   -   PD2   I/O FT   TIM3_ETR   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "55",
+      "name": "PB3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB3 / SPI1_SCK",
+      "cite": {
+        "page": 29,
+        "quote": "55 39 26 -   PB3   I/O FT   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "56",
+      "name": "PB4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB4 / SPI1_MISO",
+      "cite": {
+        "page": 29,
+        "quote": "56 40 27 -   PB4   I/O FT   TIM3_CH1,   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "57",
+      "name": "PB5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB5 / SPI1_MOSI",
+      "cite": {
+        "page": 29,
+        "quote": "57 41 28 -   PB5   I/O FT   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "58",
+      "name": "PB6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB6 / I2C1_SCL / USART1_TX",
+      "cite": {
+        "page": 29,
+        "quote": "58 42 29 -   PB6   I/O FTf   USART1_TX,   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "59",
+      "name": "PB7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB7 / I2C1_SDA / USART1_RX",
+      "cite": {
+        "page": 29,
+        "quote": "59 43 30 -   PB7   I/O FTf   USART1_RX,   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "60",
+      "name": "BOOT0",
+      "role": "signal",
+      "type": "input",
+      "function": "Boot memory selection",
+      "cite": {
+        "page": 29,
+        "quote": "60 44 31 1   BOOT0   I   B   Boot memory selection"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "61",
+      "name": "PB8",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB8 / I2C1_SCL",
+      "cite": {
+        "page": 29,
+        "quote": "61 45 -   -   PB8   I/O FTf   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "62",
+      "name": "PB9",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB9 / I2C1_SDA",
+      "cite": {
+        "page": 29,
+        "quote": "62 46 -   -   PB9   I/O FTf   -"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "63",
+      "name": "VSS",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 30,
+        "quote": "63 47 32 15   VSS   S   Ground"
+      }
+    },
+    {
+      "package": "LQFP64",
+      "number": "64",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Digital power supply",
+      "cite": {
+        "page": 30,
+        "quote": "64 48 1 16   VDD   S   Digital power supply"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "1",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Complementary power supply",
+      "cite": {
+        "page": 26,
+        "quote": "1 1 -   -   VDD   S   Complementary power supply"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "2",
+      "name": "PC13",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PC13 / RTC / WKUP2",
+      "cite": {
+        "page": 26,
+        "quote": "2 2 -   -   PC13   I/O TC   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "3",
+      "name": "PC14/OSC32_IN",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PC14 / LSE oscillator input",
+      "cite": {
+        "page": 26,
+        "quote": "3 3 -   -   I/O TC   -   OSC32_IN"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "4",
+      "name": "PC15/OSC32_OUT",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PC15 / LSE oscillator output",
+      "cite": {
+        "page": 26,
+        "quote": "4 4 -   -   I/O TC   -   OSC32_OUT"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "5",
+      "name": "PF0/OSC_IN",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PF0 / HSE oscillator input",
+      "cite": {
+        "page": 26,
+        "quote": "5 5 2 2   I/O FT   -   OSC_IN"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "6",
+      "name": "PF1/OSC_OUT",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PF1 / HSE oscillator output",
+      "cite": {
+        "page": 26,
+        "quote": "6 6 3 3   I/O FT   -   OSC_OUT"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "7",
+      "name": "NRST",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Device reset (active low)",
+      "cite": {
+        "page": 26,
+        "quote": "7 7 4 4   NRST   I/O RST"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "8",
+      "name": "VSSA",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Analog ground",
+      "cite": {
+        "page": 26,
+        "quote": "12 8 -   -   VSSA   S   Analog ground"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "9",
+      "name": "VDDA",
+      "role": "power",
+      "type": "power_in",
+      "function": "Analog power supply",
+      "cite": {
+        "page": 26,
+        "quote": "13 9 5 5   VDDA   S   Analog power supply"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "10",
+      "name": "PA0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA0 / ADC_IN0",
+      "cite": {
+        "page": 26,
+        "quote": "14 10 6 6   PA0   I/O TTa   (3)   RTC_TAMP2,"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "11",
+      "name": "PA1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA1 / ADC_IN1",
+      "cite": {
+        "page": 26,
+        "quote": "15 11 7 7   PA1   I/O TTa   USART2_RTS(3),   ADC_IN1"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "12",
+      "name": "PA2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA2 / ADC_IN2",
+      "cite": {
+        "page": 26,
+        "quote": "16 12 8 8   PA2   I/O TTa   USART2_TX(3),   ADC_IN2"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "13",
+      "name": "PA3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA3 / ADC_IN3",
+      "cite": {
+        "page": 26,
+        "quote": "17 13 9 9   PA3   I/O TTa   USART2_RX(3),   ADC_IN3"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "14",
+      "name": "PA4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA4 / ADC_IN4",
+      "cite": {
+        "page": 27,
+        "quote": "20 14 10 10   PA4   I/O TTa   (3)   ADC_IN4"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "15",
+      "name": "PA5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA5 / ADC_IN5",
+      "cite": {
+        "page": 27,
+        "quote": "21 15 11 11   PA5   I/O TTa   SPI1_SCK   ADC_IN5"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "16",
+      "name": "PA6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA6 / ADC_IN6",
+      "cite": {
+        "page": 27,
+        "quote": "22 16 12 12   PA6   I/O TTa   TIM1_BKIN,   ADC_IN6"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "17",
+      "name": "PA7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA7 / ADC_IN7",
+      "cite": {
+        "page": 27,
+        "quote": "23 17 13 13   PA7   I/O TTa   ADC_IN7"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "18",
+      "name": "PB0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB0 / ADC_IN8",
+      "cite": {
+        "page": 27,
+        "quote": "26 18 14 -   PB0   I/O TTa   TIM1_CH2N,   ADC_IN8"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "19",
+      "name": "PB1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB1 / ADC_IN9",
+      "cite": {
+        "page": 27,
+        "quote": "27 19 15 14   PB1   I/O TTa   TIM14_CH1,   ADC_IN9"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "20",
+      "name": "PB2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB2",
+      "cite": {
+        "page": 27,
+        "quote": "28 20 -   -   PB2   I/O FT   (4)   -   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "21",
+      "name": "PB10",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB10 / I2C SCL",
+      "cite": {
+        "page": 27,
+        "quote": "29 21 -   -   PB10   I/O FT   (3)   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "22",
+      "name": "PB11",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB11 / I2C SDA",
+      "cite": {
+        "page": 27,
+        "quote": "30 22 -   -   PB11   I/O FT   I2C2_SDA(3),   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "23",
+      "name": "VSS",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 27,
+        "quote": "31 23 16 -   VSS   S   Ground"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "24",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Digital power supply",
+      "cite": {
+        "page": 27,
+        "quote": "32 24 17 16   VDD   S   Digital power supply"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "25",
+      "name": "PB12",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB12",
+      "cite": {
+        "page": 27,
+        "quote": "33 25 -   -   PB12   I/O FT   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "26",
+      "name": "PB13",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB13",
+      "cite": {
+        "page": 28,
+        "quote": "34 26 -   -   PB13   I/O FT   SPI2_SCK(3),   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "27",
+      "name": "PB14",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB14",
+      "cite": {
+        "page": 28,
+        "quote": "35 27 -   -   PB14   I/O FT   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "28",
+      "name": "PB15",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB15 / RTC_REFIN",
+      "cite": {
+        "page": 28,
+        "quote": "36 28 -   -   PB15   I/O FT   TIM1_CH3N,   RTC_REFIN"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "29",
+      "name": "PA8",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA8 / MCO",
+      "cite": {
+        "page": 28,
+        "quote": "41 29 18 -   PA8   I/O FT   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "30",
+      "name": "PA9",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA9 / USART1_TX",
+      "cite": {
+        "page": 28,
+        "quote": "42 30 19 17   PA9   I/O FT   (3)   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "31",
+      "name": "PA10",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA10 / USART1_RX",
+      "cite": {
+        "page": 28,
+        "quote": "43 31 20 18   PA10   I/O FT   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "32",
+      "name": "PA11",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA11",
+      "cite": {
+        "page": 28,
+        "quote": "44 32 21 -   PA11   I/O FT   TIM1_CH4,   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "33",
+      "name": "PA12",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA12",
+      "cite": {
+        "page": 28,
+        "quote": "45 33 22 -   PA12   I/O FT   TIM1_ETR,   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "34",
+      "name": "PA13",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA13 / SWDIO",
+      "cite": {
+        "page": 28,
+        "quote": "46 34 23 19   I/O FT   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "35",
+      "name": "PF6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PF6",
+      "cite": {
+        "page": 28,
+        "quote": "47 35 -   -   PF6   I/O FT   (3)   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "36",
+      "name": "PF7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PF7",
+      "cite": {
+        "page": 29,
+        "quote": "48 36 -   -   PF7   I/O FT   (3)   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "37",
+      "name": "PA14",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA14 / SWCLK",
+      "cite": {
+        "page": 29,
+        "quote": "49 37 24 20   I/O FT   USART2_TX ,   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "38",
+      "name": "PA15",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA15",
+      "cite": {
+        "page": 29,
+        "quote": "50 38 25 -   PA15   I/O FT   (3)   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "39",
+      "name": "PB3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB3",
+      "cite": {
+        "page": 29,
+        "quote": "55 39 26 -   PB3   I/O FT   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "40",
+      "name": "PB4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB4",
+      "cite": {
+        "page": 29,
+        "quote": "56 40 27 -   PB4   I/O FT   TIM3_CH1,   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "41",
+      "name": "PB5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB5",
+      "cite": {
+        "page": 29,
+        "quote": "57 41 28 -   PB5   I/O FT   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "42",
+      "name": "PB6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB6 / I2C1_SCL",
+      "cite": {
+        "page": 29,
+        "quote": "58 42 29 -   PB6   I/O FTf   USART1_TX,   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "43",
+      "name": "PB7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB7 / I2C1_SDA",
+      "cite": {
+        "page": 29,
+        "quote": "59 43 30 -   PB7   I/O FTf   USART1_RX,   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "44",
+      "name": "BOOT0",
+      "role": "signal",
+      "type": "input",
+      "function": "Boot memory selection",
+      "cite": {
+        "page": 29,
+        "quote": "60 44 31 1   BOOT0   I   B   Boot memory selection"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "45",
+      "name": "PB8",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB8",
+      "cite": {
+        "page": 29,
+        "quote": "61 45 -   -   PB8   I/O FTf   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "46",
+      "name": "PB9",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB9",
+      "cite": {
+        "page": 29,
+        "quote": "62 46 -   -   PB9   I/O FTf   -"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "47",
+      "name": "VSS",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 30,
+        "quote": "63 47 32 15   VSS   S   Ground"
+      }
+    },
+    {
+      "package": "LQFP48",
+      "number": "48",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Digital power supply",
+      "cite": {
+        "page": 30,
+        "quote": "64 48 1 16   VDD   S   Digital power supply"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "1",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Digital power supply",
+      "cite": {
+        "page": 30,
+        "quote": "64 48 1 16   VDD   S   Digital power supply"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "2",
+      "name": "PF0/OSC_IN",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PF0 / HSE oscillator input",
+      "cite": {
+        "page": 26,
+        "quote": "5 5 2 2   I/O FT   -   OSC_IN"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "3",
+      "name": "PF1/OSC_OUT",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PF1 / HSE oscillator output",
+      "cite": {
+        "page": 26,
+        "quote": "6 6 3 3   I/O FT   -   OSC_OUT"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "4",
+      "name": "NRST",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Device reset (active low)",
+      "cite": {
+        "page": 26,
+        "quote": "7 7 4 4   NRST   I/O RST"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "5",
+      "name": "VDDA",
+      "role": "power",
+      "type": "power_in",
+      "function": "Analog power supply",
+      "cite": {
+        "page": 26,
+        "quote": "13 9 5 5   VDDA   S   Analog power supply"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "6",
+      "name": "PA0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA0 / ADC_IN0",
+      "cite": {
+        "page": 26,
+        "quote": "14 10 6 6   PA0   I/O TTa   (3)   RTC_TAMP2,"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "7",
+      "name": "PA1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA1 / ADC_IN1",
+      "cite": {
+        "page": 26,
+        "quote": "15 11 7 7   PA1   I/O TTa   USART2_RTS(3),   ADC_IN1"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "8",
+      "name": "PA2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA2 / ADC_IN2",
+      "cite": {
+        "page": 26,
+        "quote": "16 12 8 8   PA2   I/O TTa   USART2_TX(3),   ADC_IN2"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "9",
+      "name": "PA3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA3 / ADC_IN3",
+      "cite": {
+        "page": 26,
+        "quote": "17 13 9 9   PA3   I/O TTa   USART2_RX(3),   ADC_IN3"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "10",
+      "name": "PA4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA4 / ADC_IN4",
+      "cite": {
+        "page": 27,
+        "quote": "20 14 10 10   PA4   I/O TTa   (3)   ADC_IN4"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "11",
+      "name": "PA5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA5 / ADC_IN5",
+      "cite": {
+        "page": 27,
+        "quote": "21 15 11 11   PA5   I/O TTa   SPI1_SCK   ADC_IN5"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "12",
+      "name": "PA6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA6 / ADC_IN6",
+      "cite": {
+        "page": 27,
+        "quote": "22 16 12 12   PA6   I/O TTa   TIM1_BKIN,   ADC_IN6"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "13",
+      "name": "PA7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA7 / ADC_IN7",
+      "cite": {
+        "page": 27,
+        "quote": "23 17 13 13   PA7   I/O TTa   ADC_IN7"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "14",
+      "name": "PB0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB0 / ADC_IN8",
+      "cite": {
+        "page": 27,
+        "quote": "26 18 14 -   PB0   I/O TTa   TIM1_CH2N,   ADC_IN8"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "15",
+      "name": "PB1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB1 / ADC_IN9",
+      "cite": {
+        "page": 27,
+        "quote": "27 19 15 14   PB1   I/O TTa   TIM14_CH1,   ADC_IN9"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "16",
+      "name": "VSS",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 27,
+        "quote": "31 23 16 -   VSS   S   Ground"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "17",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Digital power supply",
+      "cite": {
+        "page": 27,
+        "quote": "32 24 17 16   VDD   S   Digital power supply"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "18",
+      "name": "PA8",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA8 / MCO",
+      "cite": {
+        "page": 28,
+        "quote": "41 29 18 -   PA8   I/O FT   -"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "19",
+      "name": "PA9",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA9 / USART1_TX",
+      "cite": {
+        "page": 28,
+        "quote": "42 30 19 17   PA9   I/O FT   (3)   -"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "20",
+      "name": "PA10",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA10 / USART1_RX",
+      "cite": {
+        "page": 28,
+        "quote": "43 31 20 18   PA10   I/O FT   -"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "21",
+      "name": "PA11",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA11",
+      "cite": {
+        "page": 28,
+        "quote": "44 32 21 -   PA11   I/O FT   TIM1_CH4,   -"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "22",
+      "name": "PA12",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA12",
+      "cite": {
+        "page": 28,
+        "quote": "45 33 22 -   PA12   I/O FT   TIM1_ETR,   -"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "23",
+      "name": "PA13",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA13 / SWDIO",
+      "cite": {
+        "page": 28,
+        "quote": "46 34 23 19   I/O FT   -"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "24",
+      "name": "PA14",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA14 / SWCLK",
+      "cite": {
+        "page": 29,
+        "quote": "49 37 24 20   I/O FT   USART2_TX ,   -"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "25",
+      "name": "PA15",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PA15",
+      "cite": {
+        "page": 29,
+        "quote": "50 38 25 -   PA15   I/O FT   (3)   -"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "26",
+      "name": "PB3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB3",
+      "cite": {
+        "page": 29,
+        "quote": "55 39 26 -   PB3   I/O FT   -"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "27",
+      "name": "PB4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB4",
+      "cite": {
+        "page": 29,
+        "quote": "56 40 27 -   PB4   I/O FT   TIM3_CH1,   -"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "28",
+      "name": "PB5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB5",
+      "cite": {
+        "page": 29,
+        "quote": "57 41 28 -   PB5   I/O FT   -"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "29",
+      "name": "PB6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB6 / I2C1_SCL",
+      "cite": {
+        "page": 29,
+        "quote": "58 42 29 -   PB6   I/O FTf   USART1_TX,   -"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "30",
+      "name": "PB7",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "GPIO PB7 / I2C1_SDA",
+      "cite": {
+        "page": 29,
+        "quote": "59 43 30 -   PB7   I/O FTf   USART1_RX,   -"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "31",
+      "name": "BOOT0",
+      "role": "signal",
+      "type": "input",
+      "function": "Boot memory selection",
+      "cite": {
+        "page": 29,
+        "quote": "60 44 31 1   BOOT0   I   B   Boot memory selection"
+      }
+    },
+    {
+      "package": "LQFP32",
+      "number": "32",
+      "name": "VSS",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 30,
+        "quote": "63 47 32 15   VSS   S   Ground"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "External main supply voltage (VDD–VSS, including VDDA and VDD)",
+      "pins": "VDD, VDDA",
+      "min": -0.3,
+      "max": 4,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 38,
+        "quote": "VDD–VSS   –0.3   4.0   V"
+      }
+    },
+    {
+      "parameter": "Allowed voltage difference VDD–VDDA for VDD > VDDA",
+      "pins": "VDD, VDDA",
+      "min": null,
+      "max": 0.4,
+      "unit": "V",
+      "conditions": "VDD > VDDA",
+      "cite": {
+        "page": 38,
+        "quote": "VDD–VDDA Allowed voltage difference for VDD > VDDA   -   0.4   V"
+      }
+    },
+    {
+      "parameter": "Input voltage on FT and FTf pins",
+      "pins": "FT, FTf I/Os",
+      "min": -0.3,
+      "max": null,
+      "unit": "V",
+      "conditions": "Min VSS − 0.3 V; max VDD + 4.0 V (relative to VDD)",
+      "cite": {
+        "page": 38,
+        "quote": "Input voltage on FT and FTf pins"
+      }
+    },
+    {
+      "parameter": "Input voltage on TTa pins",
+      "pins": "TTa I/Os",
+      "min": -0.3,
+      "max": 4,
+      "unit": "V",
+      "conditions": "Min VSS − 0.3 V",
+      "cite": {
+        "page": 38,
+        "quote": "Input voltage on TTa pins"
+      }
+    },
+    {
+      "parameter": "Input voltage on any other pin",
+      "pins": "",
+      "min": -0.3,
+      "max": 4,
+      "unit": "V",
+      "conditions": "Min VSS − 0.3 V",
+      "cite": {
+        "page": 38,
+        "quote": "Input voltage on any other pin"
+      }
+    },
+    {
+      "parameter": "Variations between different VDD power pins",
+      "pins": "VDD",
+      "min": null,
+      "max": 50,
+      "unit": "mV",
+      "conditions": "",
+      "cite": {
+        "page": 38,
+        "quote": "|VDDx| Variations between different VDD power pins   -   50   mV"
+      }
+    },
+    {
+      "parameter": "Variations between all the different ground pins",
+      "pins": "VSS, VSSA",
+      "min": null,
+      "max": 50,
+      "unit": "mV",
+      "conditions": "",
+      "cite": {
+        "page": 38,
+        "quote": "Variations between all the different ground"
+      }
+    },
+    {
+      "parameter": "Electrostatic discharge voltage (human body model)",
+      "pins": "",
+      "min": null,
+      "max": 2000,
+      "unit": "V",
+      "conditions": "TA = +25 °C, JESD22-A114, class 2",
+      "cite": {
+        "page": 56,
+        "quote": "VESD(HBM)    2   2000"
+      }
+    },
+    {
+      "parameter": "Electrostatic discharge voltage (charge device model)",
+      "pins": "",
+      "min": null,
+      "max": 500,
+      "unit": "V",
+      "conditions": "TA = +25 °C, JESD22-C101, class II",
+      "cite": {
+        "page": 56,
+        "quote": "VESD(CDM)    II   500"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VDD",
+      "min": 2.4,
+      "max": 3.6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 10,
+        "quote": "Operating voltage   2.4 to 3.6 V"
+      }
+    },
+    {
+      "parameter": "Analog supply voltage",
+      "pins": "VDDA",
+      "min": 2.4,
+      "max": 3.6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 1,
+        "quote": "Separate analog supply from 2.4 up to"
+      }
+    },
+    {
+      "parameter": "Ambient operating temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 10,
+        "quote": "Ambient operating temperature: -40 °C to 85 °C"
+      }
+    },
+    {
+      "parameter": "CPU frequency",
+      "pins": "",
+      "min": null,
+      "max": 48,
+      "unit": "MHz",
+      "conditions": "",
+      "cite": {
+        "page": 10,
+        "quote": "Max. CPU frequency   48 MHz"
+      }
+    }
+  ],
+  "notes": [
+    "All main power (VDD, VDDA) and ground (VSS, VSSA) pins must always be connected to the external power supply, in the permitted range.",
+    "VDD may exceed VDDA by at most 0.4 V.",
+    "TSSOP20 and LQFP32 have no separate VSSA pin; VSS is the only ground.",
+    "After reset PA13/PA14 are set to SWDIO/SWCLK, with the internal pull-up on SWDIO and the internal pull-down on SWCLK turned on.",
+    "Unless a note says otherwise, all I/Os are floating inputs during and after reset.",
+    "PC13–PC15 (LQFP48/64) are supplied through the power switch, which sinks only 3 mA. In output mode keep them at 2 MHz or less with 30 pF load or less, and never use them as current sources (e.g. to drive an LED).",
+    "On LQFP32, treat PB2 and PB8 as unconnected pins: hardware does not force them to a defined level.",
+    "PA0–PA7 and PB0/PB1 are TTa (3.3 V tolerant, connected to the ADC), not 5 V tolerant. FT/FTf pins are 5 V tolerant.",
+    "The total current sourced or sunk by the I/Os, plus the MCU Run current, must not exceed the IVDD/IVSS absolute maximum ratings.",
+    "On STM32F030F4 the USART bootloader runs on PA14/PA15 or PA9/PA10. On TSSOP20 only PA9/PA10 are both bonded out."
+  ],
+  "source": {
+    "sha256": "2cb57cb91b7694e1e0f76b6847aaf4fb3205e7903aa044886d0b3ff7265c8519",
+    "pages": 88,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/f6a02cf57a5841a5b72f3eaa84b79677.pdf?productCode=C32908",
+    "lcsc": "C32908",
+    "supplierPackage": "TSSOP-20",
+    "supplierManufacturer": "ST"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 181,
+      "verified": 181,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 25,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 23,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 24,
+          "status": "exact"
+        },
+        {
+          "at": "packages[3]",
+          "page": 24,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[27]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[28]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[29]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[30]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[31]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[32]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[33]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[34]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[35]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[36]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[37]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[38]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[39]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[40]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[41]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[42]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[43]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[44]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[45]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[46]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[47]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[48]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[49]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[50]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[51]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[52]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[53]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[54]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[55]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[56]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[57]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[58]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[59]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[60]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[61]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[62]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[63]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[64]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[65]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[66]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[67]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[68]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[69]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[70]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[71]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[72]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[73]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[74]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[75]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[76]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[77]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[78]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[79]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[80]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[81]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[82]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "pins[83]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "pins[84]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[85]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[86]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[87]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[88]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[89]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[90]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[91]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[92]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[93]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[94]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[95]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[96]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[97]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[98]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[99]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[100]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[101]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[102]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[103]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[104]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[105]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[106]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[107]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[108]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[109]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[110]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[111]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[112]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[113]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[114]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[115]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[116]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[117]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[118]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[119]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[120]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[121]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[122]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[123]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[124]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[125]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[126]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[127]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[128]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[129]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[130]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "pins[131]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "pins[132]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "pins[133]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[134]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[135]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[136]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[137]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[138]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[139]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[140]",
+          "page": 26,
+          "status": "exact"
+        },
+        {
+          "at": "pins[141]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[142]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[143]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[144]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[145]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[146]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[147]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[148]",
+          "page": 27,
+          "status": "exact"
+        },
+        {
+          "at": "pins[149]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[150]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[151]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[152]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[153]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[154]",
+          "page": 28,
+          "status": "exact"
+        },
+        {
+          "at": "pins[155]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[156]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[157]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[158]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[159]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[160]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[161]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[162]",
+          "page": 29,
+          "status": "exact"
+        },
+        {
+          "at": "pins[163]",
+          "page": 30,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 38,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 38,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 38,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 38,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 38,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 38,
+          "status": "fuzzy"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 38,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 56,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 56,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 10,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 10,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 10,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-14T20:08:51.575Z"
+}
