@@ -11,6 +11,7 @@ import { makeProvider, type Provider, type ProviderName } from './extract/index.
 import { ASK_SYSTEM, EXTRACT_SYSTEM, extractUserPrompt } from './extract/prompt.js';
 import { verifyExtraction } from './verify/index.js';
 import { checkCitation } from './verify/citations.js';
+import { compareFootprint, loadFootprint } from './verify/footprint.js';
 import { compareWithSymbol, loadSymbol, namesAgree, type KicadSymbol } from './verify/kicad.js';
 import { expandNumbers, parsePackage } from './verify/package.js';
 
@@ -185,6 +186,17 @@ export async function checkSymbol(input: string, symbolRef: string, opts: Option
     symbol: { name: sym.name, pins: distinct, ...(sym.footprint ? { footprint: sym.footprint } : {}) },
     findings,
   };
+}
+
+export interface FootprintCheck { ok: boolean; part: string; package: string | undefined; footprint: { name: string; pads: number }; findings: Finding[] }
+
+/** Does a KiCad footprint have exactly the pads the datasheet's package has? `ref` is "Library:Footprint" or a .kicad_mod path. */
+export async function checkFootprint(input: string, ref: string, opts: Options & { package?: string } = {}): Promise<FootprintCheck> {
+  const rec = await getPart(input, opts);
+  const fp = await loadFootprint(ref, opts.cacheDir ?? cacheRoot());
+  const pkg = pickPackage(rec, opts.package, fp.pads.length);
+  const findings = compareFootprint(pinsOf(rec, pkg), fp);
+  return { ok: !findings.some((f) => f.severity === 'error'), part: rec.mpn, package: pkg, footprint: { name: fp.name, pads: fp.pads.length }, findings };
 }
 
 export type CompareVerdict = 'drop-in' | 'pin-compatible' | 'not-compatible';

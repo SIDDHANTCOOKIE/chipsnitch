@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 import { parseArgs } from 'node:util';
 import path from 'node:path';
-import { ask, checkSymbol, compare, exportDatasheet, fetchDatasheet, getPart, pickPackage, type Options } from './pipeline.js';
+import { ask, checkFootprint, checkSymbol, compare, exportDatasheet, fetchDatasheet, getPart, pickPackage, type Options } from './pipeline.js';
 import { toCopperheadPinout } from './export/copperhead.js';
 import { answerToMarkdown, availabilityToMarkdown, comparisonToMarkdown, partToMarkdown, symbolCheckToMarkdown } from './export/markdown.js';
 import { availability } from './sourcing.js';
@@ -20,6 +20,8 @@ Usage:
   chipsnitch ask <part> "<question>"     answer from the datasheet, with page quotes
   chipsnitch check-symbol <part> <sym>   compare a KiCad symbol with the real pinout
                                        <sym> = Library:Symbol | file.kicad_sym[:Symbol]
+  chipsnitch check-footprint <part> <fp>  do a KiCad footprint's pads match the datasheet's pins?
+                                       <fp> = Library:Footprint | file.kicad_mod
   chipsnitch compare <partA> <partB>     is B a drop-in replacement for A?
   chipsnitch stock <part>                stock, price breaks, lifecycle, alternates (no model)
   chipsnitch swap <part> [--max 5]       find a replacement: LCSC's alternates, each checked pin by pin
@@ -103,6 +105,13 @@ async function main(argv: string[]): Promise<number> {
       need(2, 'check-symbol <part> <Library:Symbol | file.kicad_sym[:Symbol]>');
       const r = await checkSymbol(args[0]!, args[1]!, { ...opts, ...(values.package ? { package: values.package } : {}) });
       print(symbolCheckToMarkdown(r), r);
+      return r.ok ? 0 : 1;
+    }
+    case 'check-footprint': {
+      need(2, 'check-footprint <part> <Library:Footprint | file.kicad_mod>');
+      const r = await checkFootprint(args[0]!, args[1]!, { ...opts, ...(values.package ? { package: values.package } : {}) });
+      const md = [`## ${r.part} (${r.package ?? '?'}) vs ${r.footprint.name}: ${r.ok ? 'pads match' : 'MISMATCH'}`, '', ...(r.findings.length ? r.findings.map((f) => `- ${f.severity === 'error' ? '✗' : '!'} ${f.code}: ${f.message}`) : ['Every datasheet pin has a pad, and every pad is a datasheet pin.']), '', 'Checks pad numbers only, not pad size, pitch or position.'].join('\n');
+      print(md, r);
       return r.ok ? 0 : 1;
     }
     case 'compare': {

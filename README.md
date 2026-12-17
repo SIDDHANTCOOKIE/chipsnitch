@@ -92,7 +92,7 @@ chipsnitch text <part> --pages 3,4                # datasheet text with page mar
 ```
 claude mcp add chipsnitch -- chipsnitch mcp
 ```
-It exposes six tools: `get_part`, `ask_datasheet`, `check_symbol`, `compare_parts`, `part_availability`, and `datasheet_text`. The last two need no model.
+It exposes seven tools: `get_part`, `ask_datasheet`, `check_symbol`, `compare_parts`, `find_replacements`, `part_availability`, and `datasheet_text`. The last two need no model.
 
 **Library**
 ```ts

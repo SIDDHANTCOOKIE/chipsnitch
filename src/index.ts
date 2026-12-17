@@ -1,6 +1,6 @@
 export * from './schema.js';
-export { getPart, ask, checkSymbol, compare, fetchDatasheet, exportDatasheet, pickPackage, pinsOf } from './pipeline.js';
-export type { Options, Prepared, SymbolCheck, Comparison, CompareVerdict } from './pipeline.js';
+export { getPart, ask, checkSymbol, checkFootprint, compare, fetchDatasheet, exportDatasheet, pickPackage, pinsOf } from './pipeline.js';
+export type { Options, Prepared, SymbolCheck, FootprintCheck, Comparison, CompareVerdict } from './pipeline.js';
 export { resolvePart, ResolveError } from './resolve.js';
 export { verifyExtraction } from './verify/index.js';
 export { checkCitation, matchOnPage } from './verify/citations.js';
@@ -18,3 +18,4 @@ export type { SwapResult, SwapCandidate } from './swap.js';
 export { cacheRoot } from './cache.js';
 export { checkBom, parseBom, bomToMarkdown } from './bom.js';
 export type { BomReport, BomLine } from './bom.js';
+export { readFootprint, loadFootprint, compareFootprint } from './verify/footprint.js';
