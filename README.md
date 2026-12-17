@@ -68,10 +68,10 @@ Of the 4 parts that didn't run, 3 are datasheets LCSC serves as scans (there's n
 
 ## Use it
 
-Install from GitHub; npm publishing is coming:
 ```
-npm i -g github:SIDDHANTCOOKIE/chipsnitch
+npm i -g chipsnitch
 ```
+Or run it without installing: `npx chipsnitch get TPS5430DDAR`.
 
 **CLI**
 ```
