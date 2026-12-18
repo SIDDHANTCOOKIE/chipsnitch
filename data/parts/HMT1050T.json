@@ -1,0 +1,538 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "GATEMODE",
+  "mpn": "HMT1050T",
+  "description": "Low-power ISO 11898 high-speed CAN bus transceiver (up to 1 Mbps) with silent mode, TXD dominant time-out, VCC/2 reference output and ±50 V bus-fault protection.",
+  "packages": [
+    {
+      "name": "8-Pin SOIC",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "8-Pin SOIC"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "8-Pin SOIC",
+      "number": "1",
+      "name": "TXD",
+      "role": "signal",
+      "type": "input",
+      "function": "CAN transmit data input (LOW dominant, HIGH recessive)",
+      "cite": {
+        "page": 2,
+        "quote": "TXD   1   I   CAN transmit data input (LOW for dominant and HIGH for recessive bus states)"
+      }
+    },
+    {
+      "package": "8-Pin SOIC",
+      "number": "2",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Device ground",
+      "cite": {
+        "page": 2,
+        "quote": "GND   2   GND   Device ground"
+      }
+    },
+    {
+      "package": "8-Pin SOIC",
+      "number": "3",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Transceiver 5-V supply",
+      "cite": {
+        "page": 2,
+        "quote": "VCC   3   Supply   Transceiver 5-V supply"
+      }
+    },
+    {
+      "package": "8-Pin SOIC",
+      "number": "4",
+      "name": "RXD",
+      "role": "signal",
+      "type": "output",
+      "function": "CAN receive data output (LOW dominant, HIGH recessive)",
+      "cite": {
+        "page": 2,
+        "quote": "RXD   4   O   CAN receive data output (LOW for dominant and HIGH for recessive bus states)"
+      }
+    },
+    {
+      "package": "8-Pin SOIC",
+      "number": "5",
+      "name": "Vref",
+      "role": "signal",
+      "type": "output",
+      "function": "Reference output voltage (VCC/2)",
+      "cite": {
+        "page": 2,
+        "quote": "Vref   5   O   Reference output voltage"
+      }
+    },
+    {
+      "package": "8-Pin SOIC",
+      "number": "6",
+      "name": "CANL",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Low level CAN bus line",
+      "cite": {
+        "page": 2,
+        "quote": "CANL   6   I/O   Low level CAN bus line"
+      }
+    },
+    {
+      "package": "8-Pin SOIC",
+      "number": "7",
+      "name": "CANH",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "High level CAN bus line",
+      "cite": {
+        "page": 2,
+        "quote": "CANH   7   I/O   High level CAN bus line"
+      }
+    },
+    {
+      "package": "8-Pin SOIC",
+      "number": "8",
+      "name": "S",
+      "role": "signal",
+      "type": "input",
+      "function": "Mode select: LOW = high-speed (normal) mode, HIGH = listen-only silent mode",
+      "cite": {
+        "page": 2,
+        "quote": "S   8   I"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": -0.3,
+      "max": 7,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "VCC   Supply Voltage   -0.3   7   V"
+      }
+    },
+    {
+      "parameter": "Voltage at any bus terminal",
+      "pins": "CANH, CANL, Vref",
+      "min": -50,
+      "max": 50,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "Voltage at any bus terminal (CANH, CANL, Vref)   -50   50   V"
+      }
+    },
+    {
+      "parameter": "Voltage input, transient pulse",
+      "pins": "CANH, CANL",
+      "min": -200,
+      "max": 200,
+      "unit": "V",
+      "conditions": "ISO 7637 test pulses 1, 2, 3a, 3b, 5, 6, 7",
+      "cite": {
+        "page": 2,
+        "quote": "Voltage input, transient pulse(2)(CANH, CANL)   -200   200   V"
+      }
+    },
+    {
+      "parameter": "Voltage input range",
+      "pins": "TXD, S",
+      "min": -0.5,
+      "max": 6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "VI   Voltage input range (TXD, S)   -0.5   6   V"
+      }
+    },
+    {
+      "parameter": "Junction temperature",
+      "pins": "",
+      "min": -55,
+      "max": 170,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "TJ   Junction temperature   -55   170   °C"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "Tstg   Storage temperature   -40   125   °C"
+      }
+    },
+    {
+      "parameter": "ESD, human body model",
+      "pins": "All pins",
+      "min": -8000,
+      "max": 8000,
+      "unit": "V",
+      "conditions": "HBM per ANSI/ESDA/JEDEC JS-001",
+      "cite": {
+        "page": 3,
+        "quote": "Human body model (HBM), per   All pins   ±8000"
+      }
+    },
+    {
+      "parameter": "ESD, human body model",
+      "pins": "CANH, CANL",
+      "min": -12000,
+      "max": 12000,
+      "unit": "V",
+      "conditions": "HBM, bus terminals vs GND",
+      "cite": {
+        "page": 3,
+        "quote": "Bus terminals vs GND ±12000"
+      }
+    },
+    {
+      "parameter": "ESD, charged-device model",
+      "pins": "",
+      "min": -2000,
+      "max": 2000,
+      "unit": "V",
+      "conditions": "CDM per JESD22-C101",
+      "cite": {
+        "page": 3,
+        "quote": "Charged-device model (CDM), per JEDEC specification JESD22-C101   ±2000"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": 4.5,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "VCC   Supply voltage   4.5   5.5   V"
+      }
+    },
+    {
+      "parameter": "Voltage at any bus terminal (separately or common mode)",
+      "pins": "CANH, CANL",
+      "min": -24,
+      "max": 24,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "VIor VIC   Voltage at any bus terminal (separately or common mode)   -24   24   V"
+      }
+    },
+    {
+      "parameter": "High-level input voltage",
+      "pins": "TXD, S",
+      "min": 2,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VCC",
+      "cite": {
+        "page": 3,
+        "quote": "VIH   High-level input voltage   2.0   VCC   V"
+      }
+    },
+    {
+      "parameter": "Low-level input voltage",
+      "pins": "TXD, S",
+      "min": 0,
+      "max": 0.8,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "VIL   Low-level input voltage   0   0.8   V"
+      }
+    },
+    {
+      "parameter": "Differential input voltage",
+      "pins": "CANH, CANL",
+      "min": -7,
+      "max": 7,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "VID   Differential input voltage   -7   7   V"
+      }
+    },
+    {
+      "parameter": "High-level output current",
+      "pins": "CANH, CANL",
+      "min": -70,
+      "max": null,
+      "unit": "mA",
+      "conditions": "Driver",
+      "cite": {
+        "page": 3,
+        "quote": "Driver   -70"
+      }
+    },
+    {
+      "parameter": "High-level output current",
+      "pins": "RXD",
+      "min": -6,
+      "max": null,
+      "unit": "mA",
+      "conditions": "Receiver",
+      "cite": {
+        "page": 3,
+        "quote": "Receiver   -6"
+      }
+    },
+    {
+      "parameter": "Low-level output current",
+      "pins": "CANH, CANL",
+      "min": null,
+      "max": 70,
+      "unit": "mA",
+      "conditions": "Driver",
+      "cite": {
+        "page": 3,
+        "quote": "Driver   70"
+      }
+    },
+    {
+      "parameter": "Low-level output current",
+      "pins": "RXD",
+      "min": null,
+      "max": 6,
+      "unit": "mA",
+      "conditions": "Receiver",
+      "cite": {
+        "page": 3,
+        "quote": "Receiver   6"
+      }
+    },
+    {
+      "parameter": "Junction temperature",
+      "pins": "",
+      "min": -40,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "1-Mbps signaling rate with RL = 54 Ω",
+      "cite": {
+        "page": 3,
+        "quote": "TJ   -40   150   °C"
+      }
+    },
+    {
+      "parameter": "Signaling rate",
+      "pins": "",
+      "min": 20,
+      "max": null,
+      "unit": "kbps",
+      "conditions": "minimum signaling rate",
+      "cite": {
+        "page": 3,
+        "quote": "Signaling Rate   20   kbps"
+      }
+    }
+  ],
+  "notes": [
+    "The datasheet only gives a pinout for an '8-Pin SOIC'. The ordered SOP-8 (HMT1050T) is assumed to use this pinout; the datasheet has no ordering table to confirm it.",
+    "S pin (8): LOW (or open) = normal mode; HIGH = silent/listen-only mode with the driver off. If only normal mode is used, tie S to GND through a pulldown.",
+    "VREF (pin 5) outputs VCC/2 and should go to the center tap of a split termination. Leave it floating if unused.",
+    "If an open-drain host drives TXD, add an external 1 kΩ–10 kΩ pullup on TXD.",
+    "The internal pullup/pulldown bias is weak. Use external 1 kΩ–10 kΩ pullup/pulldown resistors to hold pin states against noise during transients.",
+    "TXD dominant time-out turns the driver off if TXD stays low longer than the time-out (300–700 µs).",
+    "Thermal shutdown turns the driver off when the junction nears 190°C. Characterized for -40°C to 125°C operation.",
+    "Place bypass and bulk capacitors close to VCC. Use at least two vias for VCC and GND. Put external TVS protection at the bus connector.",
+    "Terminate the bus at both ends with 120 Ω, or with split termination (2 × 60 Ω and a capacitor to GND)."
+  ],
+  "source": {
+    "sha256": "10b965c5300692f2ce2e94cae7e7bc45bbb0816e61eab2e02a34557f144a2057",
+    "pages": 14,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/9e4b61ca2c20d7e53c35df7fd4f2ed69.pdf?productCode=C20415566",
+    "lcsc": "C20415566",
+    "supplierPackage": "SOP-8",
+    "supplierManufacturer": "GATEMODE"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 29,
+      "verified": 29,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[7]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[8]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[9]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[10]",
+          "page": 3,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T22:36:05.713Z"
+}

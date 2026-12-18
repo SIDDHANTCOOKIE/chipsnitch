@@ -1,0 +1,628 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "XTX Technology Inc.",
+  "mpn": "XT25F32FSSIGU",
+  "description": "32M-bit (4M-byte) 3.3V Standard/Dual/Quad SPI serial NOR flash with 4KB/32KB/64KB sector/block erase, up to 133MHz.",
+  "packages": [
+    {
+      "name": "SOP8 208mil",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 5,
+        "quote": "XT25F32FSSIGU   SOP8 208mil   Tube"
+      }
+    },
+    {
+      "name": "SOP8 150mil",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 5,
+        "quote": "XT25F32FSOIGU   SOP8 150mil   Tube"
+      }
+    },
+    {
+      "name": "DFN8 2x3x0.4mm",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 5,
+        "quote": "XT25F32FDTIGT   DFN8 2x3x0.4mm   Tape & Reel"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOP8 208mil",
+      "number": "1",
+      "name": "CS#",
+      "role": "signal",
+      "type": "input",
+      "function": "Chip Select Input",
+      "cite": {
+        "page": 7,
+        "quote": "CS#   I   Chip Select Input"
+      }
+    },
+    {
+      "package": "SOP8 208mil",
+      "number": "2",
+      "name": "SO(IO1)",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Data Output (Data Input Output 1)",
+      "cite": {
+        "page": 7,
+        "quote": "SO (IO1)   I/O   Data Output (Data Input Output 1)"
+      }
+    },
+    {
+      "package": "SOP8 208mil",
+      "number": "3",
+      "name": "WP#(IO2)",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Write Protect Input (Data Input Output 2)",
+      "cite": {
+        "page": 7,
+        "quote": "WP# (IO2)   I/O   Write Protect Input (Data Input Output 2)"
+      }
+    },
+    {
+      "package": "SOP8 208mil",
+      "number": "4",
+      "name": "VSS",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 7,
+        "quote": "VSS   Ground"
+      }
+    },
+    {
+      "package": "SOP8 208mil",
+      "number": "5",
+      "name": "SI(IO0)",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Data Input (Data Input Output 0)",
+      "cite": {
+        "page": 7,
+        "quote": "SI (IO0)   I/O   Data Input (Data Input Output 0)"
+      }
+    },
+    {
+      "package": "SOP8 208mil",
+      "number": "6",
+      "name": "SCLK",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial Clock Input",
+      "cite": {
+        "page": 7,
+        "quote": "SCLK   I   Serial Clock Input"
+      }
+    },
+    {
+      "package": "SOP8 208mil",
+      "number": "7",
+      "name": "HOLD#(IO3)",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Hold Input (Data Input Output 3)",
+      "cite": {
+        "page": 7,
+        "quote": "HOLD# (IO3)   I/O   Hold Input (Data Input Output 3)"
+      }
+    },
+    {
+      "package": "SOP8 208mil",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power Supply",
+      "cite": {
+        "page": 7,
+        "quote": "VCC   Power Supply"
+      }
+    },
+    {
+      "package": "SOP8 150mil",
+      "number": "1",
+      "name": "CS#",
+      "role": "signal",
+      "type": "input",
+      "function": "Chip Select Input",
+      "cite": {
+        "page": 7,
+        "quote": "CS#   I   Chip Select Input"
+      }
+    },
+    {
+      "package": "SOP8 150mil",
+      "number": "2",
+      "name": "SO(IO1)",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Data Output (Data Input Output 1)",
+      "cite": {
+        "page": 7,
+        "quote": "SO (IO1)   I/O   Data Output (Data Input Output 1)"
+      }
+    },
+    {
+      "package": "SOP8 150mil",
+      "number": "3",
+      "name": "WP#(IO2)",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Write Protect Input (Data Input Output 2)",
+      "cite": {
+        "page": 7,
+        "quote": "WP# (IO2)   I/O   Write Protect Input (Data Input Output 2)"
+      }
+    },
+    {
+      "package": "SOP8 150mil",
+      "number": "4",
+      "name": "VSS",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 7,
+        "quote": "VSS   Ground"
+      }
+    },
+    {
+      "package": "SOP8 150mil",
+      "number": "5",
+      "name": "SI(IO0)",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Data Input (Data Input Output 0)",
+      "cite": {
+        "page": 7,
+        "quote": "SI (IO0)   I/O   Data Input (Data Input Output 0)"
+      }
+    },
+    {
+      "package": "SOP8 150mil",
+      "number": "6",
+      "name": "SCLK",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial Clock Input",
+      "cite": {
+        "page": 7,
+        "quote": "SCLK   I   Serial Clock Input"
+      }
+    },
+    {
+      "package": "SOP8 150mil",
+      "number": "7",
+      "name": "HOLD#(IO3)",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Hold Input (Data Input Output 3)",
+      "cite": {
+        "page": 7,
+        "quote": "HOLD# (IO3)   I/O   Hold Input (Data Input Output 3)"
+      }
+    },
+    {
+      "package": "SOP8 150mil",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power Supply",
+      "cite": {
+        "page": 7,
+        "quote": "VCC   Power Supply"
+      }
+    },
+    {
+      "package": "DFN8 2x3x0.4mm",
+      "number": "1",
+      "name": "CS#",
+      "role": "signal",
+      "type": "input",
+      "function": "Chip Select Input",
+      "cite": {
+        "page": 7,
+        "quote": "CS#   I   Chip Select Input"
+      }
+    },
+    {
+      "package": "DFN8 2x3x0.4mm",
+      "number": "2",
+      "name": "SO(IO1)",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Data Output (Data Input Output 1)",
+      "cite": {
+        "page": 7,
+        "quote": "SO (IO1)   I/O   Data Output (Data Input Output 1)"
+      }
+    },
+    {
+      "package": "DFN8 2x3x0.4mm",
+      "number": "3",
+      "name": "WP#(IO2)",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Write Protect Input (Data Input Output 2)",
+      "cite": {
+        "page": 7,
+        "quote": "WP# (IO2)   I/O   Write Protect Input (Data Input Output 2)"
+      }
+    },
+    {
+      "package": "DFN8 2x3x0.4mm",
+      "number": "4",
+      "name": "VSS",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 7,
+        "quote": "VSS   Ground"
+      }
+    },
+    {
+      "package": "DFN8 2x3x0.4mm",
+      "number": "5",
+      "name": "SI(IO0)",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Data Input (Data Input Output 0)",
+      "cite": {
+        "page": 7,
+        "quote": "SI (IO0)   I/O   Data Input (Data Input Output 0)"
+      }
+    },
+    {
+      "package": "DFN8 2x3x0.4mm",
+      "number": "6",
+      "name": "SCLK",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial Clock Input",
+      "cite": {
+        "page": 7,
+        "quote": "SCLK   I   Serial Clock Input"
+      }
+    },
+    {
+      "package": "DFN8 2x3x0.4mm",
+      "number": "7",
+      "name": "HOLD#(IO3)",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Hold Input (Data Input Output 3)",
+      "cite": {
+        "page": 7,
+        "quote": "HOLD# (IO3)   I/O   Hold Input (Data Input Output 3)"
+      }
+    },
+    {
+      "package": "DFN8 2x3x0.4mm",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power Supply",
+      "cite": {
+        "page": 7,
+        "quote": "VCC   Power Supply"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Ambient operating temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 44,
+        "quote": "Ambient Operating Temperature   -40 to 85   °C"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 44,
+        "quote": "StorageTemperature   -65 to 150   °C"
+      }
+    },
+    {
+      "parameter": "Output short circuit current",
+      "pins": "",
+      "min": null,
+      "max": 200,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 44,
+        "quote": "Output Short Circuit Current   200   mA"
+      }
+    },
+    {
+      "parameter": "Applied input/output voltage",
+      "pins": "",
+      "min": -0.5,
+      "max": 4,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 44,
+        "quote": "Applied Input/Output Voltage   -0.5 to 4.0   V"
+      }
+    },
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": -0.5,
+      "max": 4,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 44,
+        "quote": "VCC   -0.5 to 4.0   V"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": 2.7,
+      "max": 3.6,
+      "unit": "V",
+      "conditions": "Single power supply",
+      "cite": {
+        "page": 2,
+        "quote": "2.7~3.6V"
+      }
+    },
+    {
+      "parameter": "Operating temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "Industrial level",
+      "cite": {
+        "page": 2,
+        "quote": "Industrial Level Temperature. (-40℃ to"
+      }
+    }
+  ],
+  "notes": [
+    "Quad SPI commands require the non-volatile Quad Enable bit (QE) in Status Register to be set; WP# and HOLD# then act as IO2/IO3.",
+    "WP# low prevents writing the status register (hardware protection).",
+    "HOLD# low pauses serial communication (CS# must stay low); if CS# goes high during HOLD the internal logic resets.",
+    "Supports SPI mode 0 and mode 3; JEDEC 252 reset signaling protocol on CS#/SI supported."
+  ],
+  "source": {
+    "sha256": "cb75d976d76393caa68b119e437f3d290a9f5a75efa1bf5f93517019ff6bb216",
+    "pages": 53,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/cfad304536bef6e425d114bf6f9460e3.pdf?productCode=C5144837",
+    "lcsc": "C5144837",
+    "supplierPackage": "SOP-8-208mil",
+    "supplierManufacturer": "XTX"
+  },
+  "verification": {
+    "confidence": 0.91,
+    "citations": {
+      "total": 34,
+      "verified": 34,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 44,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 44,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 44,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 44,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 44,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 2,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "pin-number-unproven",
+        "message": "SOP8 208mil: the quotes for pins 1, 2, 3, 4, 5, 6, 7, 8 don't tie the name to the pin number (likely read from a pinout drawing); check the datasheet figure"
+      },
+      {
+        "severity": "warning",
+        "code": "pin-number-unproven",
+        "message": "SOP8 150mil: the quotes for pins 1, 2, 3, 4, 5, 6, 7, 8 don't tie the name to the pin number (likely read from a pinout drawing); check the datasheet figure"
+      },
+      {
+        "severity": "warning",
+        "code": "pin-number-unproven",
+        "message": "DFN8 2x3x0.4mm: the quotes for pins 1, 2, 3, 4, 5, 6, 7, 8 don't tie the name to the pin number (likely read from a pinout drawing); check the datasheet figure"
+      }
+    ]
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T22:37:38.886Z"
+}

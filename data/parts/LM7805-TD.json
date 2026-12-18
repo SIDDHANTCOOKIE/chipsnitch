@@ -1,0 +1,146 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "TDSEMIC",
+  "mpn": "LM7805-TD",
+  "description": "Three-terminal positive linear voltage regulator, 5 V output, up to 1.5 A, in a TO-220-3L package.",
+  "packages": [
+    {
+      "name": "TO-220-3L",
+      "pin_count": 3,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "TO-220-3L Plastic-Encapsulate Voltage Regulators"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "TO-220-3L",
+      "number": "1",
+      "name": "IN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Unregulated input voltage",
+      "cite": {
+        "page": 2,
+        "quote": "1.IN 0 4"
+      }
+    },
+    {
+      "package": "TO-220-3L",
+      "number": "2",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "2GND \\"
+      }
+    },
+    {
+      "package": "TO-220-3L",
+      "number": "3",
+      "name": "OUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulated 5 V output",
+      "cite": {
+        "page": 2,
+        "quote": "TYPICAL APPLICATION Vi 1 3 Vo"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Operating junction temperature",
+      "pins": "",
+      "min": 0,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "Operating Junction Temperature Range 0~+150"
+      }
+    }
+  ],
+  "operating": [],
+  "notes": [
+    "Typical application uses Ci = 0.33 µF on the input and Co = 0.1 µF on the output (test conditions are Vi=10V, Io=500mA, Ci=0.33µF, Co=0.1µF).",
+    "Maximum output current is 1.5 A. Continuous total dissipation is given as 1.5 W and 15 W at 25°C; the OCR is garbled, so check which conditions (free air or case) apply to each figure.",
+    "The OCR text of the electrical characteristics table is badly garbled. Check output voltage tolerance, dropout and the other limits against the original PDF before using them.",
+    "The pin 3 name 'OUT' is read from a garbled pinout label ('SOUT AN'); the typical application circuit (Vi 1, 3 Vo) supports it."
+  ],
+  "source": {
+    "sha256": "bc0d981ccc3f6d42d2f977c28dbe833840f45a42b1bd78c108426109496b4d04",
+    "pages": 3,
+    "textSource": "ocr",
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/ddd60416ae6c1b6475190a7fba2fd6aa.pdf?productCode=C42421989",
+    "lcsc": "C42421989",
+    "supplierPackage": "TO-220-3L",
+    "supplierManufacturer": "TDSEMIC"
+  },
+  "verification": {
+    "confidence": 0.91,
+    "citations": {
+      "total": 5,
+      "verified": 5,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 2,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "ocr-text",
+        "message": "the datasheet is a scan: its text was read with OCR, so a quote can match a misread. Check pin numbers against the PDF."
+      },
+      {
+        "severity": "warning",
+        "code": "pin-number-unproven",
+        "message": "TO-220-3L: the quotes for pins 2, 3 don't tie the name to the pin number (likely read from a pinout drawing); check the datasheet figure"
+      },
+      {
+        "severity": "warning",
+        "code": "package-count",
+        "message": "package \"TO-220-3L\" reads as 220 pins but is declared with 3"
+      },
+      {
+        "severity": "warning",
+        "code": "supplier-package",
+        "message": "supplier lists TO-220-3L (220 pins), but no extracted package has 220 pins"
+      }
+    ]
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T22:27:59.895Z"
+}

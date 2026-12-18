@@ -1,0 +1,525 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "WCH (Nanjing Qinheng Microelectronics)",
+  "mpn": "CH343G",
+  "description": "Full-speed USB to high-speed asynchronous serial UART bridge (50bps–6Mbps) with MODEM signals, built-in clock and 3.3V regulator, and an independent 1.8V–5V I/O supply.",
+  "packages": [
+    {
+      "name": "SOP16",
+      "pin_count": 16,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "SOP16   3.9mm   150mil 1.27mm 50mil   标准的 16 脚贴片   CH343G"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOP16",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Common ground, connect to USB bus ground",
+      "cite": {
+        "page": 2,
+        "quote": "2,0   1   1   3,0   GND   电源   公共接地端，需要连接 USB 总线的地线"
+      }
+    },
+    {
+      "package": "SOP16",
+      "number": "2",
+      "name": "TXD",
+      "role": "signal",
+      "type": "output",
+      "function": "UART serial data output, idle high",
+      "cite": {
+        "page": 2,
+        "quote": "4   2   2   8   TXD   输出   串口的串行数据输出，空闲态为高电平"
+      }
+    },
+    {
+      "package": "SOP16",
+      "number": "3",
+      "name": "RXD",
+      "role": "signal",
+      "type": "input",
+      "function": "UART serial data input, internal pull-up",
+      "cite": {
+        "page": 2,
+        "quote": "5   3   3   9   RXD   输入   串口的串行数据输入，内置上拉电阻"
+      }
+    },
+    {
+      "package": "SOP16",
+      "number": "4",
+      "name": "V3",
+      "role": "power",
+      "type": "power_out",
+      "function": "Internal 3.3V regulator output / core and USB supply; tie to VDD5 when VDD5 < 3.6V, else decouple",
+      "cite": {
+        "page": 2,
+        "quote": "6   4   4   10   V3   电源 当 VDD5 电压小于 3.6V 时连接 VDD5 输入外部电源，"
+      }
+    },
+    {
+      "package": "SOP16",
+      "number": "5",
+      "name": "UD+",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "USB D+, connect directly to USB bus, no series resistor",
+      "cite": {
+        "page": 2,
+        "quote": "7   5   5   1   UD+ USB 信号 直接连到 USB 总线的 D+数据线，不能额外串接电阻"
+      }
+    },
+    {
+      "package": "SOP16",
+      "number": "6",
+      "name": "UD-",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "USB D-, connect directly to USB bus, no series resistor",
+      "cite": {
+        "page": 2,
+        "quote": "8   6   6   2   UD- USB 信号 直接连到 USB 总线的 D-数据线，不能额外串接电阻"
+      }
+    },
+    {
+      "package": "SOP16",
+      "number": "7",
+      "name": "VBUS",
+      "role": "signal",
+      "type": "input",
+      "function": "USB VBUS status detect input, internal pull-down",
+      "cite": {
+        "page": 2,
+        "quote": "9   7   -   -   VBUS   输入   USB 总线的 VBUS 状态检测输入，内置下拉电阻"
+      }
+    },
+    {
+      "package": "SOP16",
+      "number": "8",
+      "name": "ACT#",
+      "role": "signal",
+      "type": "output",
+      "function": "USB configured status output, active low, inactive in suspend",
+      "cite": {
+        "page": 2,
+        "quote": "10   8   -   -   ACT#   输出   USB 配置完成状态输出，低电平有效，挂起时无效"
+      }
+    },
+    {
+      "package": "SOP16",
+      "number": "9",
+      "name": "DCD",
+      "role": "signal",
+      "type": "input",
+      "function": "MODEM input, data carrier detect, active low",
+      "cite": {
+        "page": 2,
+        "quote": "11   9   12   -   DCD   输入   MODEM 联络输入信号，载波检测，低有效"
+      }
+    },
+    {
+      "package": "SOP16",
+      "number": "10",
+      "name": "DTR/TNOW",
+      "role": "signal",
+      "type": "output",
+      "function": "MODEM output DTR (active low); becomes TNOW (transmit-in-progress, active high) if external pull-down detected at power-up",
+      "cite": {
+        "page": 2,
+        "quote": "12   10   -   -   输出   上电期间如果检测到外接了下拉电阻则切换为"
+      }
+    },
+    {
+      "package": "SOP16",
+      "number": "11",
+      "name": "RTS",
+      "role": "signal",
+      "type": "output",
+      "function": "MODEM output, request to send, active low",
+      "cite": {
+        "page": 2,
+        "quote": "13   11   14   5   RTS   输出   MODEM 联络输出信号，请求发送，低有效"
+      }
+    },
+    {
+      "package": "SOP16",
+      "number": "12",
+      "name": "DSR",
+      "role": "signal",
+      "type": "input",
+      "function": "MODEM input, data set ready, active low",
+      "cite": {
+        "page": 2,
+        "quote": "14   12   10   -   DSR   输入   MODEM 联络输入信号，数据装置就绪，低有效"
+      }
+    },
+    {
+      "package": "SOP16",
+      "number": "13",
+      "name": "CTS",
+      "role": "signal",
+      "type": "input",
+      "function": "MODEM input, clear to send, active low",
+      "cite": {
+        "page": 2,
+        "quote": "15   13   9   -   CTS   输入   MODEM 联络输入信号，清除发送，低有效"
+      }
+    },
+    {
+      "package": "SOP16",
+      "number": "14",
+      "name": "RI",
+      "role": "signal",
+      "type": "input",
+      "function": "MODEM input, ring indicator, active low",
+      "cite": {
+        "page": 2,
+        "quote": "16   14   11   -   RI   输入   MODEM 联络输入信号，振铃指示，低有效"
+      }
+    },
+    {
+      "package": "SOP16",
+      "number": "15",
+      "name": "VIO",
+      "role": "power",
+      "type": "power_in",
+      "function": "I/O port supply input, needs decoupling capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "1   15   -   7   VIO   电源   I/O 端口电源输入端，需要外接退耦电容"
+      }
+    },
+    {
+      "package": "SOP16",
+      "number": "16",
+      "name": "VDD5",
+      "role": "power",
+      "type": "power_in",
+      "function": "Regulator positive supply input, needs decoupling capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "3   16   16   4   VDD5   电源"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Operating ambient temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "℃",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "TA   工作时的环境温度   -40   85   ℃"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -55,
+      "max": 125,
+      "unit": "℃",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "TS   储存时的环境温度   -55   125   ℃"
+      }
+    },
+    {
+      "parameter": "USB-side supply voltage",
+      "pins": "VDD5",
+      "min": -0.5,
+      "max": 6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "VDD5   USB 端电源电压（VDD5 引脚供电，GND 引脚接地）   -0.5   6.0   V"
+      }
+    },
+    {
+      "parameter": "UART I/O supply voltage",
+      "pins": "VIO",
+      "min": -0.5,
+      "max": 6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "VIO   串口 I/O 电源电压（VIO 引脚供电，GND 引脚接地）   -0.5   6.0   V"
+      }
+    },
+    {
+      "parameter": "VBUS pin voltage",
+      "pins": "VBUS",
+      "min": -0.5,
+      "max": 6.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "VVBUS   VBUS 引脚上的电压   -0.5   6.5   V"
+      }
+    },
+    {
+      "parameter": "USB signal pin voltage",
+      "pins": "UD+, UD-",
+      "min": -0.5,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = V3+0.5",
+      "cite": {
+        "page": 5,
+        "quote": "VUSB   USB 信号引脚上的电压   -0.5   V3+0.5   V"
+      }
+    },
+    {
+      "parameter": "UART and other pin voltage",
+      "pins": "",
+      "min": -0.5,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VIO+0.5",
+      "cite": {
+        "page": 5,
+        "quote": "VUART   串口及其它引脚上的电压   -0.5   VIO+0.5   V"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "USB-side supply voltage",
+      "pins": "VDD5",
+      "min": 4,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "V3 not connected to VDD5, V3 with capacitor; typ 5",
+      "cite": {
+        "page": 5,
+        "quote": "USB 端 V3 引脚不连 VDD5，V3 接电容   4.0   5   5.5"
+      }
+    },
+    {
+      "parameter": "USB-side supply voltage",
+      "pins": "VDD5, V3",
+      "min": 3,
+      "max": 3.6,
+      "unit": "V",
+      "conditions": "V3 connected to VDD5; typ 3.3",
+      "cite": {
+        "page": 5,
+        "quote": "电源电压 V3 引脚连接 VDD5，VDD5=V3   3.0   3.3   3.6"
+      }
+    },
+    {
+      "parameter": "I/O supply voltage",
+      "pins": "VIO",
+      "min": 1.7,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "typ 5",
+      "cite": {
+        "page": 5,
+        "quote": "VIO   串口及其它 I/O 的 VIO 电源电压   1.7   5   5.5   V"
+      }
+    },
+    {
+      "parameter": "Internal regulator external load capability",
+      "pins": "V3",
+      "min": null,
+      "max": 10,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "ILDO   内部电源调节器对外负载能力   10   mA"
+      }
+    }
+  ],
+  "notes": [
+    "UD+ and UD- must connect directly to the USB bus; do not put series resistors on them (USB pull-up is internal).",
+    "V3 needs a ~0.1uF decoupling capacitor. With 5V supply, VDD5 gets 5V and V3 only has the capacitor; with 3.3V or lower (<3.6V), tie V3 to VDD5 and keep the V3 capacitor.",
+    "VIO (1.8V–5V) powers the UART I/O and should share the MCU's supply; UD+/UD-/VBUS are powered from V3, not VIO.",
+    "VBUS should connect to USB bus power; if USB power is lost, the chip shuts down USB and suspends. A 5.5V overvoltage protector on VBUS is recommended, or a larger C8 (10uF).",
+    "A 4.7kΩ (3–8kΩ) pull-down on DTR at power-up/reset puts the UART in half-duplex mode and turns DTR into TNOW (for RS485 direction control).",
+    "Clock and power-on reset are built in, so no external crystal is needed.",
+    "Place the decoupling capacitors close to the pins, and route D+/D- as a parallel pair with ground on both sides."
+  ],
+  "source": {
+    "sha256": "656a3a7bd49d78a412744b91b269e4908b51ee1c0e7a27ca1cff76c8ace65196",
+    "pages": 8,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/60ab625effae247ff0bd8e1f7ad25257.pdf?productCode=C2844153",
+    "lcsc": "C2844153",
+    "supplierPackage": "SOP-16",
+    "supplierManufacturer": "WCH"
+  },
+  "verification": {
+    "confidence": 0.97,
+    "citations": {
+      "total": 28,
+      "verified": 28,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 5,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "pin-number-unproven",
+        "message": "SOP16: the quotes for pin 10 don't tie the name to the pin number (likely read from a pinout drawing); check the datasheet figure"
+      }
+    ]
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T22:29:17.502Z"
+}

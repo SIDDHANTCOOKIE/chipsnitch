@@ -1,0 +1,969 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Shanghai Lewa Microelectronics (上海乐瓦微电子科技有限公司)",
+  "mpn": "LW5933N23C",
+  "description": "LW59XX series ultra-low IQ (0.65μA typ) 7V, 400mA CMOS LDO regulator with fixed output voltage (LW5933 = 3.3V), enable pin, current limit, short-circuit and thermal protection, and fast output discharge.",
+  "packages": [
+    {
+      "name": "SOT23",
+      "pin_count": 3,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "The LW59XX is available in SOT23, SOT23-3L,"
+      }
+    },
+    {
+      "name": "SOT23-3L",
+      "pin_count": 3,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "The LW59XX is available in SOT23, SOT23-3L,"
+      }
+    },
+    {
+      "name": "SOT-323",
+      "pin_count": 3,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "SOT23-5L, SOT-323, SOT-353, DFN1x1-4L and"
+      }
+    },
+    {
+      "name": "SOT23-5L",
+      "pin_count": 5,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "SOT23-5L, SOT-323, SOT-353, DFN1x1-4L and"
+      }
+    },
+    {
+      "name": "SOT-353",
+      "pin_count": 5,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "SOT23-5L, SOT-323, SOT-353, DFN1x1-4L and"
+      }
+    },
+    {
+      "name": "DFN1x1-4L",
+      "pin_count": 4,
+      "exposed_pad": true,
+      "cite": {
+        "page": 1,
+        "quote": "SOT23-5L, SOT-323, SOT-353, DFN1x1-4L and"
+      }
+    },
+    {
+      "name": "SOT89-3L",
+      "pin_count": 3,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "SOT89-3L packages."
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOT23",
+      "number": "3",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input supply pin; bypass to ground with ceramic capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "3   1   4   2、TAB   VIN   Recommended Operating Conditions table"
+      }
+    },
+    {
+      "package": "SOT23",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground pin",
+      "cite": {
+        "page": 2,
+        "quote": "1   2   2   1   GND   Ground pin."
+      }
+    },
+    {
+      "package": "SOT23",
+      "number": "2",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulated output voltage; connect low-ESR capacitor to GND",
+      "cite": {
+        "page": 2,
+        "quote": "2   5   1   3   VOUT value or larger capacitor from OUT to GND."
+      }
+    },
+    {
+      "package": "SOT23-3L",
+      "number": "3",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input supply pin; bypass to ground with ceramic capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "3   1   4   2、TAB   VIN   Recommended Operating Conditions table"
+      }
+    },
+    {
+      "package": "SOT23-3L",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground pin",
+      "cite": {
+        "page": 2,
+        "quote": "1   2   2   1   GND   Ground pin."
+      }
+    },
+    {
+      "package": "SOT23-3L",
+      "number": "2",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulated output voltage; connect low-ESR capacitor to GND",
+      "cite": {
+        "page": 2,
+        "quote": "2   5   1   3   VOUT value or larger capacitor from OUT to GND."
+      }
+    },
+    {
+      "package": "SOT-323",
+      "number": "3",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input supply pin; bypass to ground with ceramic capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "3   1   4   2、TAB   VIN   Recommended Operating Conditions table"
+      }
+    },
+    {
+      "package": "SOT-323",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground pin",
+      "cite": {
+        "page": 2,
+        "quote": "1   2   2   1   GND   Ground pin."
+      }
+    },
+    {
+      "package": "SOT-323",
+      "number": "2",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulated output voltage; connect low-ESR capacitor to GND",
+      "cite": {
+        "page": 2,
+        "quote": "2   5   1   3   VOUT value or larger capacitor from OUT to GND."
+      }
+    },
+    {
+      "package": "SOT23-5L",
+      "number": "1",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input supply pin; bypass to ground with ceramic capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "3   1   4   2、TAB   VIN   Recommended Operating Conditions table"
+      }
+    },
+    {
+      "package": "SOT23-5L",
+      "number": "2",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground pin",
+      "cite": {
+        "page": 2,
+        "quote": "1   2   2   1   GND   Ground pin."
+      }
+    },
+    {
+      "package": "SOT23-5L",
+      "number": "3",
+      "name": "EN",
+      "role": "signal",
+      "type": "input",
+      "function": "Enable; high turns regulator on, low puts LDO in shutdown; must not float",
+      "cite": {
+        "page": 2,
+        "quote": "--   3   3   --   EN   VEN(LO) to put the low-dropout regulator"
+      }
+    },
+    {
+      "package": "SOT23-5L",
+      "number": "4",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection; ground for better thermal performance",
+      "cite": {
+        "page": 2,
+        "quote": "--   4   --   --   NC   better thermal performance."
+      }
+    },
+    {
+      "package": "SOT23-5L",
+      "number": "5",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulated output voltage; connect low-ESR capacitor to GND",
+      "cite": {
+        "page": 2,
+        "quote": "2   5   1   3   VOUT value or larger capacitor from OUT to GND."
+      }
+    },
+    {
+      "package": "SOT-353",
+      "number": "1",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input supply pin; bypass to ground with ceramic capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "3   1   4   2、TAB   VIN   Recommended Operating Conditions table"
+      }
+    },
+    {
+      "package": "SOT-353",
+      "number": "2",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground pin",
+      "cite": {
+        "page": 2,
+        "quote": "1   2   2   1   GND   Ground pin."
+      }
+    },
+    {
+      "package": "SOT-353",
+      "number": "3",
+      "name": "EN",
+      "role": "signal",
+      "type": "input",
+      "function": "Enable; high turns regulator on, low puts LDO in shutdown; must not float",
+      "cite": {
+        "page": 2,
+        "quote": "--   3   3   --   EN   VEN(LO) to put the low-dropout regulator"
+      }
+    },
+    {
+      "package": "SOT-353",
+      "number": "4",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection; ground for better thermal performance",
+      "cite": {
+        "page": 2,
+        "quote": "--   4   --   --   NC   better thermal performance."
+      }
+    },
+    {
+      "package": "SOT-353",
+      "number": "5",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulated output voltage; connect low-ESR capacitor to GND",
+      "cite": {
+        "page": 2,
+        "quote": "2   5   1   3   VOUT value or larger capacitor from OUT to GND."
+      }
+    },
+    {
+      "package": "DFN1x1-4L",
+      "number": "4",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input supply pin; bypass to ground with ceramic capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "3   1   4   2、TAB   VIN   Recommended Operating Conditions table"
+      }
+    },
+    {
+      "package": "DFN1x1-4L",
+      "number": "2",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground pin",
+      "cite": {
+        "page": 2,
+        "quote": "1   2   2   1   GND   Ground pin."
+      }
+    },
+    {
+      "package": "DFN1x1-4L",
+      "number": "3",
+      "name": "EN",
+      "role": "signal",
+      "type": "input",
+      "function": "Enable; high turns regulator on, low puts LDO in shutdown; must not float",
+      "cite": {
+        "page": 2,
+        "quote": "--   3   3   --   EN   VEN(LO) to put the low-dropout regulator"
+      }
+    },
+    {
+      "package": "DFN1x1-4L",
+      "number": "1",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulated output voltage; connect low-ESR capacitor to GND",
+      "cite": {
+        "page": 2,
+        "quote": "2   5   1   3   VOUT value or larger capacitor from OUT to GND."
+      }
+    },
+    {
+      "package": "DFN1x1-4L",
+      "number": "EP",
+      "name": "Thermal Pad",
+      "role": "gnd",
+      "type": "passive",
+      "function": "Thermal pad, electrically connected to GND; connect to GND plane",
+      "cite": {
+        "page": 2,
+        "quote": "The thermal pad is electrically connected to"
+      }
+    },
+    {
+      "package": "SOT89-3L",
+      "number": "2",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input supply pin; bypass to ground with ceramic capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "3   1   4   2、TAB   VIN   Recommended Operating Conditions table"
+      }
+    },
+    {
+      "package": "SOT89-3L",
+      "number": "TAB",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Tab, connected to VIN",
+      "cite": {
+        "page": 2,
+        "quote": "3   1   4   2、TAB   VIN   Recommended Operating Conditions table"
+      }
+    },
+    {
+      "package": "SOT89-3L",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground pin",
+      "cite": {
+        "page": 2,
+        "quote": "1   2   2   1   GND   Ground pin."
+      }
+    },
+    {
+      "package": "SOT89-3L",
+      "number": "3",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulated output voltage; connect low-ESR capacitor to GND",
+      "cite": {
+        "page": 2,
+        "quote": "2   5   1   3   VOUT value or larger capacitor from OUT to GND."
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply Voltage",
+      "pins": "VIN",
+      "min": -0.3,
+      "max": 9,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "VIN   Supply Voltage   -0.3~9.0   V"
+      }
+    },
+    {
+      "parameter": "EN Pin Voltage",
+      "pins": "EN",
+      "min": -0.3,
+      "max": 9,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "VEN   EN Pin Voltage   -0.3~9.0   V"
+      }
+    },
+    {
+      "parameter": "VOUT pin Voltage",
+      "pins": "VOUT",
+      "min": -0.3,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VIN+0.3",
+      "cite": {
+        "page": 4,
+        "quote": "VOUT VOUT pin Voltage   -0.3~ (VIN+0.3)   V"
+      }
+    },
+    {
+      "parameter": "ESD Susceptibility, HBM",
+      "pins": "",
+      "min": -4000,
+      "max": 4000,
+      "unit": "V",
+      "conditions": "per ANSI/ESDA/JEDEC JS-001",
+      "cite": {
+        "page": 4,
+        "quote": "V(ESD) ESD Susceptibility, HBM(2)   ±4000   V"
+      }
+    },
+    {
+      "parameter": "Junction-to-ambient Thermal Resistance",
+      "pins": "",
+      "min": null,
+      "max": 363,
+      "unit": "℃/W",
+      "conditions": "SOT23",
+      "cite": {
+        "page": 4,
+        "quote": "SOT23   363"
+      }
+    },
+    {
+      "parameter": "Junction-to-ambient Thermal Resistance",
+      "pins": "",
+      "min": null,
+      "max": 400,
+      "unit": "℃/W",
+      "conditions": "SOT-323",
+      "cite": {
+        "page": 4,
+        "quote": "SOT-323   400"
+      }
+    },
+    {
+      "parameter": "Junction-to-ambient Thermal Resistance",
+      "pins": "",
+      "min": null,
+      "max": 395,
+      "unit": "℃/W",
+      "conditions": "SOT-353",
+      "cite": {
+        "page": 4,
+        "quote": "SOT-353   395"
+      }
+    },
+    {
+      "parameter": "Junction-to-ambient Thermal Resistance",
+      "pins": "",
+      "min": null,
+      "max": 330,
+      "unit": "℃/W",
+      "conditions": "SOT23-3L",
+      "cite": {
+        "page": 4,
+        "quote": "R   Junction-to-ambient Thermal Resistance(3) SOT23-3L   330   ℃/W"
+      }
+    },
+    {
+      "parameter": "Junction-to-ambient Thermal Resistance",
+      "pins": "",
+      "min": null,
+      "max": 325,
+      "unit": "℃/W",
+      "conditions": "SOT23-5L",
+      "cite": {
+        "page": 4,
+        "quote": "SOT23-5L   325"
+      }
+    },
+    {
+      "parameter": "Junction-to-ambient Thermal Resistance",
+      "pins": "",
+      "min": null,
+      "max": 320,
+      "unit": "℃/W",
+      "conditions": "DFN1x1-4L",
+      "cite": {
+        "page": 4,
+        "quote": "DFN1x1-4L   320"
+      }
+    },
+    {
+      "parameter": "Junction-to-ambient Thermal Resistance",
+      "pins": "",
+      "min": null,
+      "max": 125,
+      "unit": "℃/W",
+      "conditions": "SOT89-3L",
+      "cite": {
+        "page": 4,
+        "quote": "SOT89-3L   125"
+      }
+    },
+    {
+      "parameter": "Junction Temperature Range",
+      "pins": "",
+      "min": -40,
+      "max": 150,
+      "unit": "℃",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "TJ   Junction Temperature Range   -40~150   ℃"
+      }
+    },
+    {
+      "parameter": "Storage Temperature Range",
+      "pins": "",
+      "min": -40,
+      "max": 150,
+      "unit": "℃",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "TSTG Storage Temperature Range   -40~150   ℃"
+      }
+    },
+    {
+      "parameter": "Lead Temperature (Soldering)",
+      "pins": "",
+      "min": null,
+      "max": 260,
+      "unit": "℃",
+      "conditions": "10s",
+      "cite": {
+        "page": 4,
+        "quote": "TSOLDER Lead Temperature (Soldering)   260℃, 10s"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "VIN Supply Voltage",
+      "pins": "VIN",
+      "min": 1.6,
+      "max": 7,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "VIN   VIN Supply Voltage   1.6~7.0   V"
+      }
+    },
+    {
+      "parameter": "EN Pin Voltage",
+      "pins": "EN",
+      "min": 0,
+      "max": 7,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "VEN   EN Pin Voltage   0~7.0   V"
+      }
+    },
+    {
+      "parameter": "VOUT Pin Voltage",
+      "pins": "VOUT",
+      "min": 0.8,
+      "max": 5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "VOUT   VOUT Pin Voltage   0.8~5.0   V"
+      }
+    },
+    {
+      "parameter": "Output Current",
+      "pins": "VOUT",
+      "min": 0,
+      "max": 400,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "IOUT   Output Current   0~400   mA"
+      }
+    },
+    {
+      "parameter": "Junction Temperature Range",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "℃",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "TJ   Junction Temperature Range   -40~125   ℃"
+      }
+    }
+  ],
+  "notes": [
+    "The 3-pin SOT23 package has no EN pin; EN exists only on the SOT23-5L, SOT-353 and DFN1x1-4L packages.",
+    "EN must NOT be left floating.",
+    "DFN1x1-4L thermal pad is electrically connected to GND; connect it to the GND plane.",
+    "SOT89-3L tab is connected to VIN (pin 2), not GND.",
+    "SOT23-5L/SOT-353 pin 4 (NC) has no internal connection; ground it for better thermal performance.",
+    "Stable with 1μF output capacitor; use low-ESR ceramic capacitors on IN and OUT placed close to the device.",
+    "Internal pulldown discharges OUT when the regulator is in shutdown."
+  ],
+  "source": {
+    "sha256": "6a58aaa00eb6e0e24a531ec45b5d57647b630522d33e98008522bfb9354f5c84",
+    "pages": 25,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/6c433a7071be8d8ab1517b79504c8dbb.pdf?productCode=C20630462",
+    "lcsc": "C20630462",
+    "supplierPackage": "SOT-23",
+    "supplierManufacturer": "Lewa Micro"
+  },
+  "verification": {
+    "confidence": 0.85,
+    "citations": {
+      "total": 54,
+      "verified": 54,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[3]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[4]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[5]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[6]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[27]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[10]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[11]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[12]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[13]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[4]",
+          "page": 4,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "package-count",
+        "message": "package \"SOT23-3L\" reads as 23 pins but is declared with 3"
+      },
+      {
+        "severity": "warning",
+        "code": "package-count",
+        "message": "package \"SOT23-5L\" reads as 23 pins but is declared with 5"
+      },
+      {
+        "severity": "warning",
+        "code": "package-count",
+        "message": "package \"DFN1x1-4L\" reads as 1 pins but is declared with 4"
+      },
+      {
+        "severity": "warning",
+        "code": "pin-count",
+        "message": "SOT89-3L: 4 pins listed, package has 3"
+      },
+      {
+        "severity": "warning",
+        "code": "package-count",
+        "message": "package \"SOT89-3L\" reads as 89 pins but is declared with 3"
+      }
+    ]
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T22:27:09.886Z"
+}

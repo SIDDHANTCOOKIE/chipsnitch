@@ -1,0 +1,812 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Shanghai Fudan Microelectronics Group Co., Ltd",
+  "mpn": "FM24C02F-SO-T-G",
+  "description": "FM24C02F/04F/08F 2-wire (I2C-compatible) serial EEPROM, 2K/4K/8K bits (256/512/1024 x 8), with 128-bit unique ID and 16-byte security sector, 1.7V to 5.5V, 400 kHz/1 MHz.",
+  "packages": [
+    {
+      "name": "SOP8",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "SOP8, TSSOP8, TSOT23-5L and TDFN8 Packages"
+      }
+    },
+    {
+      "name": "PDIP8",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "PDIP8 (RoHS Compliant)"
+      }
+    },
+    {
+      "name": "TSSOP8",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "400 kHz and 1MHz Compatibility   TSSOP8"
+      }
+    },
+    {
+      "name": "TDFN8 (2x3mm)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "TDFN8 (2x3mm)"
+      }
+    },
+    {
+      "name": "TSOT23-5L",
+      "pin_count": 5,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "128-Bit Unique ID for each device   TSOT23-5L"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOP8",
+      "number": "1",
+      "name": "A0",
+      "role": "signal",
+      "type": "input",
+      "function": "Device address input (no connect on FM24C04F/08F)",
+      "cite": {
+        "page": 3,
+        "quote": "A0   1   8   VCC"
+      }
+    },
+    {
+      "package": "SOP8",
+      "number": "2",
+      "name": "A1",
+      "role": "signal",
+      "type": "input",
+      "function": "Device address input (no connect on FM24C08F)",
+      "cite": {
+        "page": 3,
+        "quote": "A1   2   7   WP"
+      }
+    },
+    {
+      "package": "SOP8",
+      "number": "3",
+      "name": "A2",
+      "role": "signal",
+      "type": "input",
+      "function": "Device address input",
+      "cite": {
+        "page": 3,
+        "quote": "A2   3   6   SCL"
+      }
+    },
+    {
+      "package": "SOP8",
+      "number": "4",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "GND   4   5   SDA"
+      }
+    },
+    {
+      "package": "SOP8",
+      "number": "5",
+      "name": "SDA",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data input/output, open-drain",
+      "cite": {
+        "page": 3,
+        "quote": "GND   4   5   SDA"
+      }
+    },
+    {
+      "package": "SOP8",
+      "number": "6",
+      "name": "SCL",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial clock input",
+      "cite": {
+        "page": 3,
+        "quote": "A2   3   6   SCL"
+      }
+    },
+    {
+      "package": "SOP8",
+      "number": "7",
+      "name": "WP",
+      "role": "signal",
+      "type": "input",
+      "function": "Write protect (VCC = protected, GND/open = normal)",
+      "cite": {
+        "page": 3,
+        "quote": "A1   2   7   WP"
+      }
+    },
+    {
+      "package": "SOP8",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power supply",
+      "cite": {
+        "page": 3,
+        "quote": "A0   1   8   VCC"
+      }
+    },
+    {
+      "package": "PDIP8",
+      "number": "1",
+      "name": "A0",
+      "role": "signal",
+      "type": "input",
+      "function": "Device address input (no connect on FM24C04F/08F)",
+      "cite": {
+        "page": 3,
+        "quote": "A0   1   8   VCC"
+      }
+    },
+    {
+      "package": "PDIP8",
+      "number": "2",
+      "name": "A1",
+      "role": "signal",
+      "type": "input",
+      "function": "Device address input (no connect on FM24C08F)",
+      "cite": {
+        "page": 3,
+        "quote": "A1   2   7   WP"
+      }
+    },
+    {
+      "package": "PDIP8",
+      "number": "3",
+      "name": "A2",
+      "role": "signal",
+      "type": "input",
+      "function": "Device address input",
+      "cite": {
+        "page": 3,
+        "quote": "A2   3   6   SCL"
+      }
+    },
+    {
+      "package": "PDIP8",
+      "number": "4",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "GND   4   5   SDA"
+      }
+    },
+    {
+      "package": "PDIP8",
+      "number": "5",
+      "name": "SDA",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data input/output, open-drain",
+      "cite": {
+        "page": 3,
+        "quote": "GND   4   5   SDA"
+      }
+    },
+    {
+      "package": "PDIP8",
+      "number": "6",
+      "name": "SCL",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial clock input",
+      "cite": {
+        "page": 3,
+        "quote": "A2   3   6   SCL"
+      }
+    },
+    {
+      "package": "PDIP8",
+      "number": "7",
+      "name": "WP",
+      "role": "signal",
+      "type": "input",
+      "function": "Write protect",
+      "cite": {
+        "page": 3,
+        "quote": "A1   2   7   WP"
+      }
+    },
+    {
+      "package": "PDIP8",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power supply",
+      "cite": {
+        "page": 3,
+        "quote": "A0   1   8   VCC"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "1",
+      "name": "A0",
+      "role": "signal",
+      "type": "input",
+      "function": "Device address input (no connect on FM24C04F/08F)",
+      "cite": {
+        "page": 3,
+        "quote": "A0   1   8   VCC"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "2",
+      "name": "A1",
+      "role": "signal",
+      "type": "input",
+      "function": "Device address input (no connect on FM24C08F)",
+      "cite": {
+        "page": 3,
+        "quote": "A1   2   7   WP"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "3",
+      "name": "A2",
+      "role": "signal",
+      "type": "input",
+      "function": "Device address input",
+      "cite": {
+        "page": 3,
+        "quote": "A2   3   6   SCL"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "4",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "GND   4   5   SDA"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "5",
+      "name": "SDA",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data input/output, open-drain",
+      "cite": {
+        "page": 3,
+        "quote": "GND   4   5   SDA"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "6",
+      "name": "SCL",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial clock input",
+      "cite": {
+        "page": 3,
+        "quote": "A2   3   6   SCL"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "7",
+      "name": "WP",
+      "role": "signal",
+      "type": "input",
+      "function": "Write protect",
+      "cite": {
+        "page": 3,
+        "quote": "A1   2   7   WP"
+      }
+    },
+    {
+      "package": "TSSOP8",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power supply",
+      "cite": {
+        "page": 3,
+        "quote": "A0   1   8   VCC"
+      }
+    },
+    {
+      "package": "TDFN8 (2x3mm)",
+      "number": "1",
+      "name": "A0",
+      "role": "signal",
+      "type": "input",
+      "function": "Device address input (no connect on FM24C04F/08F)",
+      "cite": {
+        "page": 3,
+        "quote": "A0 1   8 VCC"
+      }
+    },
+    {
+      "package": "TDFN8 (2x3mm)",
+      "number": "2",
+      "name": "A1",
+      "role": "signal",
+      "type": "input",
+      "function": "Device address input (no connect on FM24C08F)",
+      "cite": {
+        "page": 3,
+        "quote": "A1 2   7"
+      }
+    },
+    {
+      "package": "TDFN8 (2x3mm)",
+      "number": "3",
+      "name": "A2",
+      "role": "signal",
+      "type": "input",
+      "function": "Device address input",
+      "cite": {
+        "page": 3,
+        "quote": "A2 3   6 SCL"
+      }
+    },
+    {
+      "package": "TDFN8 (2x3mm)",
+      "number": "4",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "GND 4   5 SDA"
+      }
+    },
+    {
+      "package": "TDFN8 (2x3mm)",
+      "number": "5",
+      "name": "SDA",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data input/output, open-drain",
+      "cite": {
+        "page": 3,
+        "quote": "GND 4   5 SDA"
+      }
+    },
+    {
+      "package": "TDFN8 (2x3mm)",
+      "number": "6",
+      "name": "SCL",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial clock input",
+      "cite": {
+        "page": 3,
+        "quote": "A2 3   6 SCL"
+      }
+    },
+    {
+      "package": "TDFN8 (2x3mm)",
+      "number": "7",
+      "name": "WP",
+      "role": "signal",
+      "type": "input",
+      "function": "Write protect",
+      "cite": {
+        "page": 3,
+        "quote": "A1 2   7"
+      }
+    },
+    {
+      "package": "TDFN8 (2x3mm)",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power supply",
+      "cite": {
+        "page": 3,
+        "quote": "A0 1   8 VCC"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Operating temperature",
+      "pins": "",
+      "min": -55,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Operating Temperature   -55°C to +125°C"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Storage Temperature   -65°C to +150°C"
+      }
+    },
+    {
+      "parameter": "Voltage on any pin with respect to ground",
+      "pins": "",
+      "min": -0.5,
+      "max": 7,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "-0.5V to +7.0V"
+      }
+    },
+    {
+      "parameter": "Maximum operating voltage",
+      "pins": "VCC",
+      "min": null,
+      "max": 6.25,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Maximum Operating Voltage   6.25V"
+      }
+    },
+    {
+      "parameter": "DC output current",
+      "pins": "",
+      "min": null,
+      "max": 5,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "DC Output Current   5.0 mA"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": 1.7,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 7,
+        "quote": "VCC   Supply Voltage   1.7   5.5   V"
+      }
+    },
+    {
+      "parameter": "Operating temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "-40°C to +85°C   GND"
+      }
+    },
+    {
+      "parameter": "SCL clock frequency",
+      "pins": "SCL",
+      "min": null,
+      "max": 400,
+      "unit": "kHz",
+      "conditions": "400 kHz AC characteristics",
+      "cite": {
+        "page": 7,
+        "quote": "fBSCLB   Clock Frequency, SCL   400   kHz"
+      }
+    },
+    {
+      "parameter": "SCL clock frequency",
+      "pins": "SCL",
+      "min": null,
+      "max": 1,
+      "unit": "MHz",
+      "conditions": "1 MHz AC characteristics",
+      "cite": {
+        "page": 8,
+        "quote": "fBSCLB   Clock Frequency, SCL   1   MHz"
+      }
+    }
+  ],
+  "notes": [
+    "SDA is open-drain and is normally pulled high with an external device (pull-up required).",
+    "WP: connect to VCC to enable write protection; connect to GND or leave open when write protect is not used.",
+    "WP must stay stable from start condition until stop (protect) or until end of internal write cycle tWR=5ms (non-protect); changes during this time make written data not guaranteed.",
+    "FM24C04F: A0 is no connect; FM24C08F: A0 and A1 are no connects. FM24C02F uses A2/A1/A0 for addressing (up to eight devices per bus).",
+    "VCC must rise monotonically without ringback; tINIT 1 ms min from power-on to first command.",
+    "TSOT23-5L pin names (SCL, WP, GND, SDA, Vcc) are shown but pin numbers are not given in the extracted text; pins omitted for that package."
+  ],
+  "source": {
+    "sha256": "80f7683bd08164204d304dfc23586483b9bc818bc1d0b833c158287f626d0469",
+    "pages": 32,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/4c2c6fe11558f3a4abf9e81d4269eb28.pdf?productCode=C19626881",
+    "lcsc": "C19626881",
+    "supplierPackage": "SOP-8",
+    "supplierManufacturer": "FUDAN MICRO"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 46,
+      "verified": 46,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "packages[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "packages[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[27]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[28]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[29]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[30]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[31]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 8,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T22:38:35.960Z"
+}

@@ -1,0 +1,402 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Xinluda",
+  "mpn": "XL2551",
+  "description": "High-speed, fault-tolerant ISO-11898 CAN transceiver, up to 1 Mb/s, with slope control, standby mode, TXD permanent-dominant detection and thermal shutdown, in an 8-pin package.",
+  "packages": [
+    {
+      "name": "SOP-8",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "TXD 1   8   RS"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOP-8",
+      "number": "1",
+      "name": "TXD",
+      "role": "signal",
+      "type": "input",
+      "function": "Transmit data input (TTL-compatible, internal ~25k pull-up to VDD)",
+      "cite": {
+        "page": 2,
+        "quote": "1   TXD   Transmit Data Input"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "2",
+      "name": "VSS",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "2   VSS   Ground"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "3",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 2,
+        "quote": "3   VDD   Supply Voltage"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "4",
+      "name": "RXD",
+      "role": "signal",
+      "type": "output",
+      "function": "Receive data output (CMOS)",
+      "cite": {
+        "page": 2,
+        "quote": "4   RXD   Receive Data Output"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "5",
+      "name": "VREF",
+      "role": "signal",
+      "type": "output",
+      "function": "Reference output voltage (VDD/2)",
+      "cite": {
+        "page": 2,
+        "quote": "5   VREF   Reference Output Voltage"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "6",
+      "name": "CANL",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "CAN low-level voltage I/O",
+      "cite": {
+        "page": 2,
+        "quote": "6   CANL   CAN Low-Level Voltage I/O"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "7",
+      "name": "CANH",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "CAN high-level voltage I/O",
+      "cite": {
+        "page": 2,
+        "quote": "7   CANH   CAN High-Level Voltage I/O"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "8",
+      "name": "RS",
+      "role": "signal",
+      "type": "input",
+      "function": "Slope-control / mode select input (high-speed, slope-control, standby)",
+      "cite": {
+        "page": 2,
+        "quote": "8   RS   Slope-Control Input"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage range",
+      "pins": "VDD",
+      "min": null,
+      "max": 7,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "VDD   Supply voltage range   -   7   V"
+      }
+    },
+    {
+      "parameter": "DC voltage at TXD, RXD, VREF and VS",
+      "pins": "TXD, RXD, VREF, RS",
+      "min": null,
+      "max": null,
+      "unit": "V",
+      "conditions": "Max printed as VDD+0.3 V; min printed garbled",
+      "cite": {
+        "page": 4,
+        "quote": "VD1   DC Voltage at TXD, RXD, VREF and VS   V   VDD+ 0.3   V"
+      }
+    },
+    {
+      "parameter": "DC voltage at CANH, CANL",
+      "pins": "CANH, CANL",
+      "min": -35,
+      "max": 35,
+      "unit": "V",
+      "conditions": "Short-circuit applied when TXD is High and Low",
+      "cite": {
+        "page": 4,
+        "quote": "VD2   DC Voltage at CANH, CANL (Note 1)   -35   + 35   V"
+      }
+    },
+    {
+      "parameter": "Transient voltage on pins 6 and 7",
+      "pins": "CANH, CANL",
+      "min": -250,
+      "max": 250,
+      "unit": "mA",
+      "conditions": "ISO-7637; max printed as \"- 250\" and unit printed as mA (likely V) — verify",
+      "cite": {
+        "page": 4,
+        "quote": "VT   Transient Voltage on Pins 6 and 7 (Note 2)   -250   - 250   mA"
+      }
+    },
+    {
+      "parameter": "Storage temperature range",
+      "pins": "",
+      "min": -50,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Tstg   Storage temperature range   -50   +125   °C"
+      }
+    },
+    {
+      "parameter": "Operating ambient temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Toat   Operating ambient temperature   -40   +85   °C"
+      }
+    },
+    {
+      "parameter": "Virtual junction temperature",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "IEC 60747-1",
+      "cite": {
+        "page": 4,
+        "quote": "TVJ   Virtual Junction Temperature, (Note 3)   -40   +125   °C"
+      }
+    },
+    {
+      "parameter": "Soldering temperature of leads",
+      "pins": "",
+      "min": null,
+      "max": 300,
+      "unit": "°C",
+      "conditions": "10 seconds",
+      "cite": {
+        "page": 4,
+        "quote": "Tstl   Soldering temperature of leads (10 seconds)   -   +300   °C"
+      }
+    },
+    {
+      "parameter": "ESD protection on CANH and CANL pins",
+      "pins": "CANH, CANL",
+      "min": null,
+      "max": 4,
+      "unit": "kV",
+      "conditions": "Human Body Model",
+      "cite": {
+        "page": 4,
+        "quote": "VESD1   ESD protection on CANH and CANL pins (Note 4)   -   4   kV"
+      }
+    },
+    {
+      "parameter": "ESD protection on all other pins",
+      "pins": "TXD, VSS, VDD, RXD, VREF, RS",
+      "min": null,
+      "max": 4,
+      "unit": "kV",
+      "conditions": "Human Body Model",
+      "cite": {
+        "page": 4,
+        "quote": "VESD2   ESD protection on all other pins (Note 4)   -   4   kV"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VDD",
+      "min": 4.5,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "Electrical characteristics test conditions (no separate recommended operating table)",
+      "cite": {
+        "page": 5,
+        "quote": "TAMB = -40°C to +85°C VDD = 4.5V to 5.5V"
+      }
+    },
+    {
+      "parameter": "Ambient temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "Electrical characteristics test conditions (no separate recommended operating table)",
+      "cite": {
+        "page": 5,
+        "quote": "TAMB = -40°C to +85°C VDD = 4.5V to 5.5V"
+      }
+    }
+  ],
+  "notes": [
+    "The datasheet does not name the package; it shows only an 8-pin top-view pinout. SOP-8 is the package you specified.",
+    "The datasheet has no recommended operating conditions table. The operating values given here are the test conditions from the electrical characteristics tables.",
+    "RS pin selects the mode: tie to VSS for High-Speed, connect a resistor to ground for Slope-Control (0.4–0.6 VDD), drive above 0.75 VDD for Standby.",
+    "TXD has an internal pull-up resistor (nominal 25 kΩ to VDD); floating TXD = recessive.",
+    "If TXD is Low when VDD reaches VPORH, CANH/CANL stay high-impedance until TXD is driven High.",
+    "CANH/CANL drivers are disabled if TXD is held Low for more than 1.25 ms (min), which limits the bit time to 62.5 µs at most (16 kb/s minimum).",
+    "Thermal shutdown disables the output drivers at a nominal junction temperature of 165°C.",
+    "Abs-max transient rating for pins 6/7 is printed garbled ('-250 - 250 mA'); verify with the manufacturer.",
+    "Test circuit uses a 0.1 µF decoupling capacitor on VDD."
+  ],
+  "source": {
+    "sha256": "aa32f34ca6ab18bc4d3b597ad1ff63506e2bbcd80cb334f7a54773bba5233450",
+    "pages": 16,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/38e32b019ded03bc7a3961f7038854b6.pdf?productCode=C556273",
+    "lcsc": "C556273",
+    "supplierPackage": "SOP-8",
+    "supplierManufacturer": "XINLUDA"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 21,
+      "verified": 21,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 5,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T22:35:42.954Z"
+}

@@ -1,0 +1,404 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Diodes Incorporated",
+  "mpn": "ZLDO1117QK33TC",
+  "description": "Automotive-compliant (AEC-Q100 Grade 2) 1A low-dropout positive linear regulator, fixed 3.3V output variant in TO252 (DPAK), from the ZLDO1117Q family that also includes adjustable and other fixed outputs.",
+  "packages": [
+    {
+      "name": "TO252 (DPAK)",
+      "pin_count": 3,
+      "exposed_pad": true,
+      "cite": {
+        "page": 1,
+        "quote": "TO252 (DPAK)"
+      }
+    },
+    {
+      "name": "SOT223",
+      "pin_count": 3,
+      "exposed_pad": true,
+      "cite": {
+        "page": 1,
+        "quote": "SOT223"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "TO252 (DPAK)",
+      "number": "1",
+      "name": "ADJ/GND",
+      "role": "gnd",
+      "type": "input",
+      "function": "Adjust input for the resistor divider (ADJ version); ground for fixed-output versions such as -33",
+      "cite": {
+        "page": 2,
+        "quote": "ADJ/GND   I   1"
+      }
+    },
+    {
+      "package": "TO252 (DPAK)",
+      "number": "2",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulator output; needs at least 4.7µF to ground (0.05Ω ≤ ESR ≤ 0.5Ω)",
+      "cite": {
+        "page": 2,
+        "quote": "VOUT   O   2"
+      }
+    },
+    {
+      "package": "TO252 (DPAK)",
+      "number": "3",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Regulator input supply",
+      "cite": {
+        "page": 2,
+        "quote": "VIN   I   3"
+      }
+    },
+    {
+      "package": "TO252 (DPAK)",
+      "number": "EP",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Tab, internally connected to VOUT",
+      "cite": {
+        "page": 1,
+        "quote": "Tab is VOUT"
+      }
+    },
+    {
+      "package": "SOT223",
+      "number": "1",
+      "name": "ADJ/GND",
+      "role": "gnd",
+      "type": "input",
+      "function": "Adjust input for the resistor divider (ADJ version); ground for fixed-output versions",
+      "cite": {
+        "page": 2,
+        "quote": "ADJ/GND   I   1"
+      }
+    },
+    {
+      "package": "SOT223",
+      "number": "2",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulator output; needs at least 4.7µF to ground (0.05Ω ≤ ESR ≤ 0.5Ω)",
+      "cite": {
+        "page": 2,
+        "quote": "VOUT   O   2"
+      }
+    },
+    {
+      "package": "SOT223",
+      "number": "3",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Regulator input supply",
+      "cite": {
+        "page": 2,
+        "quote": "VIN   I   3"
+      }
+    },
+    {
+      "package": "SOT223",
+      "number": "EP",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Tab, internally connected to VOUT",
+      "cite": {
+        "page": 1,
+        "quote": "Tab is VOUT"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Input supply voltage (relative to ground)",
+      "pins": "VIN",
+      "min": -0.03,
+      "max": 18,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "VIN   Input Supply Voltage (Relative to Ground)   -0.03 to +18   V"
+      }
+    },
+    {
+      "parameter": "Junction temperature",
+      "pins": "",
+      "min": null,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "TJ   Junction Temperature   +150   °C"
+      }
+    },
+    {
+      "parameter": "Power dissipation",
+      "pins": "",
+      "min": null,
+      "max": null,
+      "unit": "",
+      "conditions": "See SOA curve",
+      "cite": {
+        "page": 2,
+        "quote": "—   Power Dissipation   See SOA Curve   —"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "TST   Storage Temperature   -65 to +150   °C"
+      }
+    },
+    {
+      "parameter": "ESD, Human Body Model",
+      "pins": "",
+      "min": null,
+      "max": 4000,
+      "unit": "V",
+      "conditions": "HBM",
+      "cite": {
+        "page": 2,
+        "quote": "HBM   Human Body Model   4000   V"
+      }
+    },
+    {
+      "parameter": "ESD, Machine Model",
+      "pins": "",
+      "min": null,
+      "max": 400,
+      "unit": "V",
+      "conditions": "MM",
+      "cite": {
+        "page": 2,
+        "quote": "MM   Machine Model   400   V"
+      }
+    },
+    {
+      "parameter": "ESD, Charged Device Model",
+      "pins": "",
+      "min": null,
+      "max": 1000,
+      "unit": "V",
+      "conditions": "CDM",
+      "cite": {
+        "page": 2,
+        "quote": "CDM   Charged Device Model   1000   V"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Input voltage",
+      "pins": "VIN",
+      "min": 2.7,
+      "max": 18,
+      "unit": "V",
+      "conditions": "VIN must be 1.5V above VOUT to stay out of dropout (Note 5)",
+      "cite": {
+        "page": 3,
+        "quote": "VIN   Input Voltage   2.7 (Note 5)   18   V"
+      }
+    },
+    {
+      "parameter": "Output current",
+      "pins": "VOUT",
+      "min": 0.01,
+      "max": 1,
+      "unit": "A",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "IO   Output Current   0.01   1   A"
+      }
+    },
+    {
+      "parameter": "Operating junction temperature",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "TJ   Operating Junction Temperature Range (Notes 6, 7)   -40   +125   °C"
+      }
+    },
+    {
+      "parameter": "Operating ambient temperature",
+      "pins": "",
+      "min": -40,
+      "max": 105,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "TA   Operating Ambient Temperature Range (Notes 7, 8)   -40   +105   °C"
+      }
+    }
+  ],
+  "notes": [
+    "The tab is internally VOUT, not ground. Connect the tab pad to the VOUT net.",
+    "Pin 1 (ADJ/GND) is ground on fixed-output versions such as ZLDO1117QK33TC. On the adjustable version it sets the output through a resistor divider.",
+    "An output capacitor of at least 4.7µF from VOUT to ground is required for stability (0.05Ω ≤ ESR ≤ 0.5Ω). Use X7R ceramic, 4.7µF tantalum or 47µF aluminum electrolytic, and avoid Y5V dielectrics.",
+    "VIN must be 1.5V above the output voltage to avoid dropout. The pin table says it must always be 1.3V above VOUT.",
+    "A minimum load current is needed to stay in regulation (up to 5mA for the ADJ and -12 versions).",
+    "An external diode is recommended to protect the regulator if the input is shorted to GND instantaneously.",
+    "Do not exceed a junction temperature of +125°C in continuous operation. Thermal shutdown starts at about +150°C.",
+    "Thermal resistance θJA is 73°C/W for TO252 (DPAK) and 107°C/W for SOT223. Heat is removed through PCB copper on the tab."
+  ],
+  "source": {
+    "sha256": "52a05840bdb17cd6f4d40225a47c0941229f194bc476ea334403ed6286367264",
+    "pages": 14,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/9cdbc56dac8f6ced940bb57c5b4a0200.pdf?productCode=C5295913",
+    "lcsc": "C5295913",
+    "supplierPackage": "TO-252",
+    "supplierManufacturer": "DIODES"
+  },
+  "verification": {
+    "confidence": 0.97,
+    "citations": {
+      "total": 21,
+      "verified": 21,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 3,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "package-count",
+        "message": "package \"TO252 (DPAK)\" reads as 252 pins but is declared with 3"
+      }
+    ]
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T22:28:32.767Z"
+}

@@ -1,0 +1,713 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "onsemi",
+  "mpn": "LM358ADR2G",
+  "description": "Single-supply dual operational amplifier (LM358A grade) that runs from 3.0 V to 32 V, with an input common-mode range that extends to ground/VEE. This part comes in an SOIC-8 package.",
+  "packages": [
+    {
+      "name": "SOIC-8 (D suffix, Case 751)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 10,
+        "quote": "LM358EDR2G   SOIC−8   2500 / Tape & Reel"
+      }
+    },
+    {
+      "name": "PDIP-8 (N suffix, Case 626)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 10,
+        "quote": "LM358NG   PDIP−8   50 Units / Rail"
+      }
+    },
+    {
+      "name": "Micro8 (DMR2 suffix, Case 846A)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 10,
+        "quote": "LM358DMR2G   Micro8   4000 / Tape & Reel"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOIC-8 (D suffix, Case 751)",
+      "number": "1",
+      "name": "Output A",
+      "role": "signal",
+      "type": "output",
+      "function": "Amplifier A output",
+      "cite": {
+        "page": 1,
+        "quote": "Output A 1"
+      }
+    },
+    {
+      "package": "SOIC-8 (D suffix, Case 751)",
+      "number": "2",
+      "name": "Inputs A -",
+      "role": "signal",
+      "type": "input",
+      "function": "Amplifier A inverting input",
+      "cite": {
+        "page": 1,
+        "quote": "2 −   7 Output B"
+      }
+    },
+    {
+      "package": "SOIC-8 (D suffix, Case 751)",
+      "number": "3",
+      "name": "Inputs A +",
+      "role": "signal",
+      "type": "input",
+      "function": "Amplifier A non-inverting input",
+      "cite": {
+        "page": 1,
+        "quote": "Inputs A"
+      }
+    },
+    {
+      "package": "SOIC-8 (D suffix, Case 751)",
+      "number": "4",
+      "name": "VEE/Gnd",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Negative supply or ground",
+      "cite": {
+        "page": 1,
+        "quote": "VEE/Gnd 4"
+      }
+    },
+    {
+      "package": "SOIC-8 (D suffix, Case 751)",
+      "number": "5",
+      "name": "Inputs B +",
+      "role": "signal",
+      "type": "input",
+      "function": "Amplifier B non-inverting input",
+      "cite": {
+        "page": 1,
+        "quote": "VEE/Gnd 4   + 5"
+      }
+    },
+    {
+      "package": "SOIC-8 (D suffix, Case 751)",
+      "number": "6",
+      "name": "Inputs B -",
+      "role": "signal",
+      "type": "input",
+      "function": "Amplifier B inverting input",
+      "cite": {
+        "page": 1,
+        "quote": "Inputs B"
+      }
+    },
+    {
+      "package": "SOIC-8 (D suffix, Case 751)",
+      "number": "7",
+      "name": "Output B",
+      "role": "signal",
+      "type": "output",
+      "function": "Amplifier B output",
+      "cite": {
+        "page": 1,
+        "quote": "7 Output B"
+      }
+    },
+    {
+      "package": "SOIC-8 (D suffix, Case 751)",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Positive supply",
+      "cite": {
+        "page": 1,
+        "quote": "Output A 1   8"
+      }
+    },
+    {
+      "package": "PDIP-8 (N suffix, Case 626)",
+      "number": "1",
+      "name": "Output A",
+      "role": "signal",
+      "type": "output",
+      "function": "Amplifier A output",
+      "cite": {
+        "page": 1,
+        "quote": "Output A 1"
+      }
+    },
+    {
+      "package": "PDIP-8 (N suffix, Case 626)",
+      "number": "2",
+      "name": "Inputs A -",
+      "role": "signal",
+      "type": "input",
+      "function": "Amplifier A inverting input",
+      "cite": {
+        "page": 1,
+        "quote": "2 −   7 Output B"
+      }
+    },
+    {
+      "package": "PDIP-8 (N suffix, Case 626)",
+      "number": "3",
+      "name": "Inputs A +",
+      "role": "signal",
+      "type": "input",
+      "function": "Amplifier A non-inverting input",
+      "cite": {
+        "page": 1,
+        "quote": "Inputs A"
+      }
+    },
+    {
+      "package": "PDIP-8 (N suffix, Case 626)",
+      "number": "4",
+      "name": "VEE/Gnd",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Negative supply or ground",
+      "cite": {
+        "page": 1,
+        "quote": "VEE/Gnd 4"
+      }
+    },
+    {
+      "package": "PDIP-8 (N suffix, Case 626)",
+      "number": "5",
+      "name": "Inputs B +",
+      "role": "signal",
+      "type": "input",
+      "function": "Amplifier B non-inverting input",
+      "cite": {
+        "page": 1,
+        "quote": "VEE/Gnd 4   + 5"
+      }
+    },
+    {
+      "package": "PDIP-8 (N suffix, Case 626)",
+      "number": "6",
+      "name": "Inputs B -",
+      "role": "signal",
+      "type": "input",
+      "function": "Amplifier B inverting input",
+      "cite": {
+        "page": 1,
+        "quote": "Inputs B"
+      }
+    },
+    {
+      "package": "PDIP-8 (N suffix, Case 626)",
+      "number": "7",
+      "name": "Output B",
+      "role": "signal",
+      "type": "output",
+      "function": "Amplifier B output",
+      "cite": {
+        "page": 1,
+        "quote": "7 Output B"
+      }
+    },
+    {
+      "package": "PDIP-8 (N suffix, Case 626)",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Positive supply",
+      "cite": {
+        "page": 1,
+        "quote": "Output A 1   8"
+      }
+    },
+    {
+      "package": "Micro8 (DMR2 suffix, Case 846A)",
+      "number": "1",
+      "name": "Output A",
+      "role": "signal",
+      "type": "output",
+      "function": "Amplifier A output",
+      "cite": {
+        "page": 1,
+        "quote": "Output A 1"
+      }
+    },
+    {
+      "package": "Micro8 (DMR2 suffix, Case 846A)",
+      "number": "2",
+      "name": "Inputs A -",
+      "role": "signal",
+      "type": "input",
+      "function": "Amplifier A inverting input",
+      "cite": {
+        "page": 1,
+        "quote": "2 −   7 Output B"
+      }
+    },
+    {
+      "package": "Micro8 (DMR2 suffix, Case 846A)",
+      "number": "3",
+      "name": "Inputs A +",
+      "role": "signal",
+      "type": "input",
+      "function": "Amplifier A non-inverting input",
+      "cite": {
+        "page": 1,
+        "quote": "Inputs A"
+      }
+    },
+    {
+      "package": "Micro8 (DMR2 suffix, Case 846A)",
+      "number": "4",
+      "name": "VEE/Gnd",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Negative supply or ground",
+      "cite": {
+        "page": 1,
+        "quote": "VEE/Gnd 4"
+      }
+    },
+    {
+      "package": "Micro8 (DMR2 suffix, Case 846A)",
+      "number": "5",
+      "name": "Inputs B +",
+      "role": "signal",
+      "type": "input",
+      "function": "Amplifier B non-inverting input",
+      "cite": {
+        "page": 1,
+        "quote": "VEE/Gnd 4   + 5"
+      }
+    },
+    {
+      "package": "Micro8 (DMR2 suffix, Case 846A)",
+      "number": "6",
+      "name": "Inputs B -",
+      "role": "signal",
+      "type": "input",
+      "function": "Amplifier B inverting input",
+      "cite": {
+        "page": 1,
+        "quote": "Inputs B"
+      }
+    },
+    {
+      "package": "Micro8 (DMR2 suffix, Case 846A)",
+      "number": "7",
+      "name": "Output B",
+      "role": "signal",
+      "type": "output",
+      "function": "Amplifier B output",
+      "cite": {
+        "page": 1,
+        "quote": "7 Output B"
+      }
+    },
+    {
+      "package": "Micro8 (DMR2 suffix, Case 846A)",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Positive supply",
+      "cite": {
+        "page": 1,
+        "quote": "Output A 1   8"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Power supply voltage, single supply",
+      "pins": "VCC",
+      "min": null,
+      "max": 32,
+      "unit": "V",
+      "conditions": "Single supply",
+      "cite": {
+        "page": 3,
+        "quote": "Single Supply   VCC   32"
+      }
+    },
+    {
+      "parameter": "Power supply voltage, split supplies",
+      "pins": "VCC, VEE",
+      "min": -16,
+      "max": 16,
+      "unit": "V",
+      "conditions": "Split supplies",
+      "cite": {
+        "page": 3,
+        "quote": "Split Supplies   VCC, VEE   ±16"
+      }
+    },
+    {
+      "parameter": "Input differential voltage range",
+      "pins": "",
+      "min": -32,
+      "max": 32,
+      "unit": "V",
+      "conditions": "Split power supplies",
+      "cite": {
+        "page": 3,
+        "quote": "VIDR   ±32   Vdc"
+      }
+    },
+    {
+      "parameter": "Input common mode voltage range",
+      "pins": "",
+      "min": -0.3,
+      "max": 32,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "VICR   −0.3 to 32   Vdc"
+      }
+    },
+    {
+      "parameter": "Junction temperature",
+      "pins": "",
+      "min": null,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Junction Temperature   TJ   150   °C"
+      }
+    },
+    {
+      "parameter": "Thermal resistance, junction-to-air",
+      "pins": "",
+      "min": null,
+      "max": 212,
+      "unit": "°C/W",
+      "conditions": "SOIC-8 Case 751, 1 oz copper, minimum pad",
+      "cite": {
+        "page": 3,
+        "quote": "Case 751   212"
+      }
+    },
+    {
+      "parameter": "Thermal resistance, junction-to-air",
+      "pins": "",
+      "min": null,
+      "max": 161,
+      "unit": "°C/W",
+      "conditions": "PDIP-8 Case 626",
+      "cite": {
+        "page": 3,
+        "quote": "Case 626   161"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Storage Temperature Range   Tstg   −65 to +150   °C"
+      }
+    },
+    {
+      "parameter": "Operating ambient temperature",
+      "pins": "",
+      "min": 0,
+      "max": 70,
+      "unit": "°C",
+      "conditions": "LM358, LM358A, LM358E",
+      "cite": {
+        "page": 3,
+        "quote": "LM358, LM358A, LM358E   0 to +70"
+      }
+    },
+    {
+      "parameter": "ESD protection (HBM)",
+      "pins": "",
+      "min": null,
+      "max": 2000,
+      "unit": "V",
+      "conditions": "All other devices (includes LM358A); MM 200 V",
+      "cite": {
+        "page": 3,
+        "quote": "All Other Devices   2000   200   V"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage, single supply",
+      "pins": "VCC",
+      "min": 3,
+      "max": 32,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 1,
+        "quote": "Single Supply Operation: 3.0 V to 32 V"
+      }
+    },
+    {
+      "parameter": "Operating ambient temperature",
+      "pins": "",
+      "min": 0,
+      "max": 70,
+      "unit": "°C",
+      "conditions": "LM358A",
+      "cite": {
+        "page": 3,
+        "quote": "LM358, LM358A, LM358E   0 to +70"
+      }
+    }
+  ],
+  "notes": [
+    "Do not let either input go more than 0.3 V below VEE/Gnd. The upper end of the common-mode range is VCC − 1.7 V.",
+    "Shorting the output to VCC can cause excessive heating and destroy the part. Shorting all amplifiers at the same time can cause destructive dissipation.",
+    "The datasheet has no separate recommended operating conditions table. The supply range comes from the Features list and the temperature range from the Maximum Ratings table.",
+    "LM358DR2G (not the A grade) has lower ESD ratings: 250 V HBM and 100 V MM."
+  ],
+  "source": {
+    "sha256": "3a1bc4722a28615c5677e6f6501fb01adc749e164c62a45cce274560ae70e006",
+    "pages": 14,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/264cbda70c6747a3aaff263e867903aa.pdf?productCode=C84725",
+    "lcsc": "C84725",
+    "supplierPackage": "SOIC-8",
+    "supplierManufacturer": "onsemi"
+  },
+  "verification": {
+    "confidence": 0.91,
+    "citations": {
+      "total": 39,
+      "verified": 39,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 10,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 10,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 10,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 3,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "pin-number-unproven",
+        "message": "SOIC-8 (D suffix, Case 751): the quotes for pins 2, 3, 6, 8 don't tie the name to the pin number (likely read from a pinout drawing); check the datasheet figure"
+      },
+      {
+        "severity": "warning",
+        "code": "pin-number-unproven",
+        "message": "PDIP-8 (N suffix, Case 626): the quotes for pins 2, 3, 6, 8 don't tie the name to the pin number (likely read from a pinout drawing); check the datasheet figure"
+      },
+      {
+        "severity": "warning",
+        "code": "pin-number-unproven",
+        "message": "Micro8 (DMR2 suffix, Case 846A): the quotes for pins 2, 3, 6, 8 don't tie the name to the pin number (likely read from a pinout drawing); check the datasheet figure"
+      }
+    ]
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T22:25:21.055Z"
+}

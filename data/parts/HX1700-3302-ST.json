@@ -1,0 +1,330 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "珠海海芯电子有限公司 (Zhuhai Haixin Electronics)",
+  "mpn": "HX1700-3302-ST",
+  "description": "Low-quiescent-current (1.6 μA typ) CMOS LDO regulator, 2.3V–6.0V input, up to 250 mA output, with short-circuit and overtemperature protection.",
+  "packages": [
+    {
+      "name": "SOT-23",
+      "pin_count": 3,
+      "exposed_pad": false,
+      "cite": {
+        "page": 9,
+        "quote": "SOT-23"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOT-23",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground Terminal",
+      "cite": {
+        "page": 9,
+        "quote": "1   GND   Ground Terminal"
+      }
+    },
+    {
+      "package": "SOT-23",
+      "number": "2",
+      "name": "VOUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulated Voltage Output",
+      "cite": {
+        "page": 9,
+        "quote": "2   VOUT   Regulated Voltage Output"
+      }
+    },
+    {
+      "package": "SOT-23",
+      "number": "3",
+      "name": "VIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Unregulated Supply Voltage",
+      "cite": {
+        "page": 9,
+        "quote": "3   VIN   Unregulated Supply Voltage"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VIN",
+      "min": null,
+      "max": 6.5,
+      "unit": "V",
+      "conditions": "VDD",
+      "cite": {
+        "page": 2,
+        "quote": ".........+6.5V"
+      }
+    },
+    {
+      "parameter": "Voltage on all inputs and outputs",
+      "pins": "",
+      "min": -0.3,
+      "max": 0.3,
+      "unit": "V",
+      "conditions": "(VSS - 0.3V) to (VIN + 0.3V); min relative to VSS, max relative to VIN",
+      "cite": {
+        "page": 2,
+        "quote": "(VSS - 0.3V) to (VIN+ 0.3V)"
+      }
+    },
+    {
+      "parameter": "Peak output current",
+      "pins": "VOUT",
+      "min": null,
+      "max": null,
+      "unit": "mA",
+      "conditions": "Internally limited",
+      "cite": {
+        "page": 2,
+        "quote": "Peak Output Current"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "Storage Temperature -65°C to +150°C"
+      }
+    },
+    {
+      "parameter": "Maximum junction temperature",
+      "pins": "",
+      "min": null,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "Maximum Junction Temperature 150°C"
+      }
+    },
+    {
+      "parameter": "Operating junction temperature",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "Operating Junction Temperature -40°C to +125°C"
+      }
+    },
+    {
+      "parameter": "ESD protection (HBM)",
+      "pins": "all",
+      "min": 4000,
+      "max": null,
+      "unit": "V",
+      "conditions": "Human body model",
+      "cite": {
+        "page": 2,
+        "quote": "ESD protection on all pins (HBM;MM) ≥ 4 kV; ≥ 400V"
+      }
+    },
+    {
+      "parameter": "ESD protection (MM)",
+      "pins": "all",
+      "min": 400,
+      "max": null,
+      "unit": "V",
+      "conditions": "Machine model",
+      "cite": {
+        "page": 2,
+        "quote": "ESD protection on all pins (HBM;MM) ≥ 4 kV; ≥ 400V"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Input operating voltage",
+      "pins": "VIN",
+      "min": 2.3,
+      "max": 6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "Input Operating   VIN   2.3   —   6.0   V"
+      }
+    },
+    {
+      "parameter": "Output current",
+      "pins": "VOUT",
+      "min": null,
+      "max": 250,
+      "unit": "mA",
+      "conditions": "For VR ≥ 2.5V",
+      "cite": {
+        "page": 2,
+        "quote": "Current   200   —   —"
+      }
+    },
+    {
+      "parameter": "Output current",
+      "pins": "VOUT",
+      "min": null,
+      "max": 200,
+      "unit": "mA",
+      "conditions": "For VR < 2.5V",
+      "cite": {
+        "page": 2,
+        "quote": "Current   200   —   —"
+      }
+    },
+    {
+      "parameter": "Operating temperature range (junction)",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "TJ",
+      "cite": {
+        "page": 3,
+        "quote": "Operating Temperature Range   TJ   -40   +125   °C"
+      }
+    },
+    {
+      "parameter": "Specified temperature range (ambient)",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "TA",
+      "cite": {
+        "page": 3,
+        "quote": "Specified Temperature Range   TA   -40   +125   °C"
+      }
+    }
+  ],
+  "notes": [
+    "Output capacitor of at least 1 μF (ceramic X7R OK) required for stability up to 250 mA; place it as close as possible to the VOUT pin.",
+    "VIN requires low source impedance; about 1 μF input capacitance generally ensures stability.",
+    "GND is the regulation reference: connect it to the negative terminals of the input and output capacitors and minimize voltage drop between GND and the load's negative side.",
+    "Max continuous junction temperature is +125°C; SOT-23 θJA is 212 °C/W (JESD51-7 4-layer board), so check power dissipation (VIN-VOUT)×IOUT.",
+    "Overcurrent protection temporarily disables the pass transistor and retries; thermal shutdown is typically at 140°C."
+  ],
+  "source": {
+    "sha256": "483ba533d687a81dba7fa2b3f45baaa612515b7d4de0e95e9a1ae3fbc25b1a74",
+    "pages": 13,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/3ab32c272802e67b60d7a2c32a777903.pdf?productCode=C41399172",
+    "lcsc": "C41399172",
+    "supplierPackage": "SOT-23",
+    "supplierManufacturer": "ZHHXDZ"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 17,
+      "verified": 17,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[4]",
+          "page": 3,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T22:26:30.567Z"
+}

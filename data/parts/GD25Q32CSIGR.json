@@ -1,0 +1,892 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "GigaDevice",
+  "mpn": "GD25Q32CSIGR",
+  "description": "GD25Q32C 32M-bit (4M-byte) 3.3V serial NOR flash with Standard, Dual and Quad SPI interface, up to 120MHz clock, 2.7-3.6V supply.",
+  "packages": [
+    {
+      "name": "8-LEAD SOP/VSOP/DIP",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 5,
+        "quote": "8–LEAD SOP/VSOP/DIP"
+      }
+    },
+    {
+      "name": "8-LEAD WSON/USON",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 5,
+        "quote": "8–LEAD WSON/USON"
+      }
+    },
+    {
+      "name": "24-BALL TFBGA (6x4 ball array)",
+      "pin_count": 24,
+      "exposed_pad": false,
+      "cite": {
+        "page": 5,
+        "quote": "24-BALL TFBGA   24-BALL TFBGA"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "8-LEAD SOP/VSOP/DIP",
+      "number": "1",
+      "name": "CS#",
+      "role": "signal",
+      "type": "input",
+      "function": "Chip Select Input",
+      "cite": {
+        "page": 5,
+        "quote": "CS#   1   8   VCC"
+      }
+    },
+    {
+      "package": "8-LEAD SOP/VSOP/DIP",
+      "number": "2",
+      "name": "SO (IO1)",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Data Output (Data Input Output 1)",
+      "cite": {
+        "page": 5,
+        "quote": "SO   2   7   HOLD#"
+      }
+    },
+    {
+      "package": "8-LEAD SOP/VSOP/DIP",
+      "number": "3",
+      "name": "WP# (IO2)",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Write Protect Input (Data Input Output 2)",
+      "cite": {
+        "page": 5,
+        "quote": "WP#   3   6   SCLK"
+      }
+    },
+    {
+      "package": "8-LEAD SOP/VSOP/DIP",
+      "number": "4",
+      "name": "VSS",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 5,
+        "quote": "VSS   4   5   SI"
+      }
+    },
+    {
+      "package": "8-LEAD SOP/VSOP/DIP",
+      "number": "5",
+      "name": "SI (IO0)",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Data Input (Data Input Output 0)",
+      "cite": {
+        "page": 5,
+        "quote": "VSS   4   5   SI"
+      }
+    },
+    {
+      "package": "8-LEAD SOP/VSOP/DIP",
+      "number": "6",
+      "name": "SCLK",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial Clock Input",
+      "cite": {
+        "page": 5,
+        "quote": "WP#   3   6   SCLK"
+      }
+    },
+    {
+      "package": "8-LEAD SOP/VSOP/DIP",
+      "number": "7",
+      "name": "HOLD# (IO3)",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Hold Input (Data Input Output 3)",
+      "cite": {
+        "page": 5,
+        "quote": "SO   2   7   HOLD#"
+      }
+    },
+    {
+      "package": "8-LEAD SOP/VSOP/DIP",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power Supply",
+      "cite": {
+        "page": 5,
+        "quote": "CS#   1   8   VCC"
+      }
+    },
+    {
+      "package": "8-LEAD WSON/USON",
+      "number": "1",
+      "name": "CS#",
+      "role": "signal",
+      "type": "input",
+      "function": "Chip Select Input",
+      "cite": {
+        "page": 5,
+        "quote": "CS# 1   8 VCC"
+      }
+    },
+    {
+      "package": "8-LEAD WSON/USON",
+      "number": "2",
+      "name": "SO (IO1)",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Data Output (Data Input Output 1)",
+      "cite": {
+        "page": 5,
+        "quote": "SO 2   7 HOLD#"
+      }
+    },
+    {
+      "package": "8-LEAD WSON/USON",
+      "number": "3",
+      "name": "WP# (IO2)",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Write Protect Input (Data Input Output 2)",
+      "cite": {
+        "page": 5,
+        "quote": "WP# 3   6 SCLK"
+      }
+    },
+    {
+      "package": "8-LEAD WSON/USON",
+      "number": "4",
+      "name": "VSS",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 5,
+        "quote": "VSS 4   5 SI"
+      }
+    },
+    {
+      "package": "8-LEAD WSON/USON",
+      "number": "5",
+      "name": "SI (IO0)",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Data Input (Data Input Output 0)",
+      "cite": {
+        "page": 5,
+        "quote": "VSS 4   5 SI"
+      }
+    },
+    {
+      "package": "8-LEAD WSON/USON",
+      "number": "6",
+      "name": "SCLK",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial Clock Input",
+      "cite": {
+        "page": 5,
+        "quote": "WP# 3   6 SCLK"
+      }
+    },
+    {
+      "package": "8-LEAD WSON/USON",
+      "number": "7",
+      "name": "HOLD# (IO3)",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Hold Input (Data Input Output 3)",
+      "cite": {
+        "page": 5,
+        "quote": "SO 2   7 HOLD#"
+      }
+    },
+    {
+      "package": "8-LEAD WSON/USON",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power Supply",
+      "cite": {
+        "page": 5,
+        "quote": "CS# 1   8 VCC"
+      }
+    },
+    {
+      "package": "24-BALL TFBGA (6x4 ball array)",
+      "number": "A1",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connect",
+      "cite": {
+        "page": 5,
+        "quote": "NC NC NC NC NC NC"
+      }
+    },
+    {
+      "package": "24-BALL TFBGA (6x4 ball array)",
+      "number": "B1",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connect",
+      "cite": {
+        "page": 5,
+        "quote": "NC NC NC NC NC NC"
+      }
+    },
+    {
+      "package": "24-BALL TFBGA (6x4 ball array)",
+      "number": "C1",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connect",
+      "cite": {
+        "page": 5,
+        "quote": "NC NC NC NC NC NC"
+      }
+    },
+    {
+      "package": "24-BALL TFBGA (6x4 ball array)",
+      "number": "D1",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connect",
+      "cite": {
+        "page": 5,
+        "quote": "NC NC NC NC NC NC"
+      }
+    },
+    {
+      "package": "24-BALL TFBGA (6x4 ball array)",
+      "number": "E1",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connect",
+      "cite": {
+        "page": 5,
+        "quote": "NC NC NC NC NC NC"
+      }
+    },
+    {
+      "package": "24-BALL TFBGA (6x4 ball array)",
+      "number": "F1",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connect",
+      "cite": {
+        "page": 5,
+        "quote": "NC NC NC NC NC NC"
+      }
+    },
+    {
+      "package": "24-BALL TFBGA (6x4 ball array)",
+      "number": "A2",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connect",
+      "cite": {
+        "page": 5,
+        "quote": "NC SCLK CS# SO NC NC   2"
+      }
+    },
+    {
+      "package": "24-BALL TFBGA (6x4 ball array)",
+      "number": "B2",
+      "name": "SCLK",
+      "role": "signal",
+      "type": "input",
+      "function": "Serial Clock Input",
+      "cite": {
+        "page": 5,
+        "quote": "NC SCLK CS# SO NC NC   2"
+      }
+    },
+    {
+      "package": "24-BALL TFBGA (6x4 ball array)",
+      "number": "C2",
+      "name": "CS#",
+      "role": "signal",
+      "type": "input",
+      "function": "Chip Select Input",
+      "cite": {
+        "page": 5,
+        "quote": "NC SCLK CS# SO NC NC   2"
+      }
+    },
+    {
+      "package": "24-BALL TFBGA (6x4 ball array)",
+      "number": "D2",
+      "name": "SO (IO1)",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Data Output (Data Input Output 1)",
+      "cite": {
+        "page": 5,
+        "quote": "NC SCLK CS# SO NC NC   2"
+      }
+    },
+    {
+      "package": "24-BALL TFBGA (6x4 ball array)",
+      "number": "E2",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connect",
+      "cite": {
+        "page": 5,
+        "quote": "NC SCLK CS# SO NC NC   2"
+      }
+    },
+    {
+      "package": "24-BALL TFBGA (6x4 ball array)",
+      "number": "F2",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connect",
+      "cite": {
+        "page": 5,
+        "quote": "NC SCLK CS# SO NC NC   2"
+      }
+    },
+    {
+      "package": "24-BALL TFBGA (6x4 ball array)",
+      "number": "A3",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connect",
+      "cite": {
+        "page": 5,
+        "quote": "NC VSS NC SI NC NC   3"
+      }
+    },
+    {
+      "package": "24-BALL TFBGA (6x4 ball array)",
+      "number": "B3",
+      "name": "VSS",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 5,
+        "quote": "NC VSS NC SI NC NC   3"
+      }
+    },
+    {
+      "package": "24-BALL TFBGA (6x4 ball array)",
+      "number": "C3",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connect",
+      "cite": {
+        "page": 5,
+        "quote": "NC VSS NC SI NC NC   3"
+      }
+    },
+    {
+      "package": "24-BALL TFBGA (6x4 ball array)",
+      "number": "D3",
+      "name": "SI (IO0)",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Data Input (Data Input Output 0)",
+      "cite": {
+        "page": 5,
+        "quote": "NC VSS NC SI NC NC   3"
+      }
+    },
+    {
+      "package": "24-BALL TFBGA (6x4 ball array)",
+      "number": "E3",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connect",
+      "cite": {
+        "page": 5,
+        "quote": "NC VSS NC SI NC NC   3"
+      }
+    },
+    {
+      "package": "24-BALL TFBGA (6x4 ball array)",
+      "number": "F3",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connect",
+      "cite": {
+        "page": 5,
+        "quote": "NC VSS NC SI NC NC   3"
+      }
+    },
+    {
+      "package": "24-BALL TFBGA (6x4 ball array)",
+      "number": "A4",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connect",
+      "cite": {
+        "page": 5,
+        "quote": "NC VCC WP# HOLD# NC NC   4"
+      }
+    },
+    {
+      "package": "24-BALL TFBGA (6x4 ball array)",
+      "number": "B4",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Power Supply",
+      "cite": {
+        "page": 5,
+        "quote": "NC VCC WP# HOLD# NC NC   4"
+      }
+    },
+    {
+      "package": "24-BALL TFBGA (6x4 ball array)",
+      "number": "C4",
+      "name": "WP# (IO2)",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Write Protect Input (Data Input Output 2)",
+      "cite": {
+        "page": 5,
+        "quote": "NC VCC WP# HOLD# NC NC   4"
+      }
+    },
+    {
+      "package": "24-BALL TFBGA (6x4 ball array)",
+      "number": "D4",
+      "name": "HOLD# (IO3)",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Hold Input (Data Input Output 3)",
+      "cite": {
+        "page": 5,
+        "quote": "NC VCC WP# HOLD# NC NC   4"
+      }
+    },
+    {
+      "package": "24-BALL TFBGA (6x4 ball array)",
+      "number": "E4",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connect",
+      "cite": {
+        "page": 5,
+        "quote": "NC VCC WP# HOLD# NC NC   4"
+      }
+    },
+    {
+      "package": "24-BALL TFBGA (6x4 ball array)",
+      "number": "F4",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connect",
+      "cite": {
+        "page": 5,
+        "quote": "NC VCC WP# HOLD# NC NC   4"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Ambient operating temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 46,
+        "quote": "Ambient Operating Temperature   -40 to 85   ℃"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 46,
+        "quote": "Storage Temperature   -65 to 150   ℃"
+      }
+    },
+    {
+      "parameter": "Output short circuit current",
+      "pins": "",
+      "min": null,
+      "max": 200,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 46,
+        "quote": "Output Short Circuit Current   200   mA"
+      }
+    },
+    {
+      "parameter": "Applied input/output voltage",
+      "pins": "",
+      "min": -0.6,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VCC+0.4 V",
+      "cite": {
+        "page": 46,
+        "quote": "Applied Input / Output Voltage   -0.6 to VCC+0.4   V"
+      }
+    },
+    {
+      "parameter": "Transient input/output voltage",
+      "pins": "",
+      "min": -2,
+      "max": null,
+      "unit": "V",
+      "conditions": "overshoot; max = VCC+2.0 V",
+      "cite": {
+        "page": 46,
+        "quote": "Transient Input / Output Voltage(note: overshoot)   -2.0 to VCC+2.0   V"
+      }
+    },
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": -0.6,
+      "max": 4,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 46,
+        "quote": "VCC   -0.6 to 4.0   V"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": 2.7,
+      "max": 3.6,
+      "unit": "V",
+      "conditions": "Full voltage range",
+      "cite": {
+        "page": 4,
+        "quote": "-Full voltage range:2.7~3.6V"
+      }
+    }
+  ],
+  "notes": [
+    "CS# must be driven high when the chip is not selected; do not leave CS# floating at any time after power-on.",
+    "Never set the QE bit to 1 during standard or Dual SPI operation if WP# or HOLD# is tied directly to the supply or to ground.",
+    "The HOLD# function works only when QE=0. When QE=1, HOLD# becomes the IO3 data pin and WP# becomes IO2. Quad SPI commands require QE=1.",
+    "Power-up: wait tVSL (min 5 ms) after VCC reaches VCC(min) before driving CS# low. The write inhibit voltage VWI is 2.1 to 2.5 V.",
+    "The 24-ball TFBGA (5x5 ball array) is left out: the extracted ball map cannot show which of the 25 positions is unpopulated.",
+    "The datasheet has no separate recommended operating conditions table. The VCC range comes from the features list."
+  ],
+  "source": {
+    "sha256": "0d8e1516de769ea88f3561ecbbf67884e93a68722f62093a8955cd97ecb66a0d",
+    "pages": 62,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/bd0c029ebce7e5eb866480e487bf3052.pdf?productCode=C318845",
+    "lcsc": "C318845",
+    "supplierPackage": "SOIC-8-208mil",
+    "supplierManufacturer": "GigaDevice Semicon Beijing"
+  },
+  "verification": {
+    "confidence": 0.97,
+    "citations": {
+      "total": 50,
+      "verified": 50,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[27]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[28]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[29]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[30]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[31]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[32]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[33]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[34]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[35]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[36]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[37]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[38]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[39]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 46,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 46,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 46,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 46,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 46,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 46,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 4,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "pin-number-unproven",
+        "message": "24-BALL TFBGA (6x4 ball array): the quotes for pins A1, B1, C1, D1, E1, F1, A2, B2, C2, D2, E2, F2, A3, B3, C3, D3, E3, F3, A4, B4, C4, D4, E4, F4 don't tie the name to the pin number (likely read from a pinout drawing); check the datasheet figure"
+      }
+    ]
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T22:37:48.982Z"
+}

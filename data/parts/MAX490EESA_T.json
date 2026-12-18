@@ -1,0 +1,466 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Maxim Integrated Products",
+  "mpn": "MAX490EESA+T",
+  "description": "±15kV ESD-protected, low-power, full-duplex RS-485/RS-422 transceiver (MAX490E, 2.5Mbps, single +5V supply) in an 8-pin SO package.",
+  "packages": [
+    {
+      "name": "8-Pin SO",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "8-Pin SO (derate 5.88mW/°C above +70°C).................471mW"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "8-Pin SO",
+      "number": "1",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Positive supply, 4.75V to 5.25V",
+      "cite": {
+        "page": 7,
+        "quote": "8   1   14   VCC   Positive Supply: 4.75V ≤ VCC ≤ 5.25V"
+      }
+    },
+    {
+      "package": "8-Pin SO",
+      "number": "2",
+      "name": "RO",
+      "role": "signal",
+      "type": "output",
+      "function": "Receiver output: high if A > B by 200mV, low if A < B by 200mV",
+      "cite": {
+        "page": 7,
+        "quote": "1   2   2   RO"
+      }
+    },
+    {
+      "package": "8-Pin SO",
+      "number": "3",
+      "name": "DI",
+      "role": "signal",
+      "type": "input",
+      "function": "Driver input: low forces Y low and Z high; high forces Y high and Z low",
+      "cite": {
+        "page": 7,
+        "quote": "4   3   5   DI   put Z high. Similarly, a high on DI forces output Y high"
+      }
+    },
+    {
+      "package": "8-Pin SO",
+      "number": "4",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 7,
+        "quote": "5   4   6, 7   GND   Ground"
+      }
+    },
+    {
+      "package": "8-Pin SO",
+      "number": "5",
+      "name": "Y",
+      "role": "signal",
+      "type": "output",
+      "function": "Noninverting driver output",
+      "cite": {
+        "page": 7,
+        "quote": "—   5   9   Y   Noninverting Driver Output"
+      }
+    },
+    {
+      "package": "8-Pin SO",
+      "number": "6",
+      "name": "Z",
+      "role": "signal",
+      "type": "output",
+      "function": "Inverting driver output",
+      "cite": {
+        "page": 7,
+        "quote": "—   6   10   Z   Inverting Driver Output"
+      }
+    },
+    {
+      "package": "8-Pin SO",
+      "number": "7",
+      "name": "B",
+      "role": "signal",
+      "type": "input",
+      "function": "Inverting receiver input",
+      "cite": {
+        "page": 7,
+        "quote": "—   7   11   B   Inverting Receiver Input"
+      }
+    },
+    {
+      "package": "8-Pin SO",
+      "number": "8",
+      "name": "A",
+      "role": "signal",
+      "type": "input",
+      "function": "Noninverting receiver input",
+      "cite": {
+        "page": 7,
+        "quote": "—   8   12   A   Noninverting Receiver Input"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": null,
+      "max": 12,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "Supply Voltage (VCC) .............................................................12V"
+      }
+    },
+    {
+      "parameter": "Control input voltage",
+      "pins": "RE, DE",
+      "min": -0.5,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VCC + 0.5V (not present on MAX490E)",
+      "cite": {
+        "page": 2,
+        "quote": "Control Input Voltage (RE, DE)...................-0.5V to (VCC + 0.5V)"
+      }
+    },
+    {
+      "parameter": "Driver input voltage",
+      "pins": "DI",
+      "min": -0.5,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VCC + 0.5V",
+      "cite": {
+        "page": 2,
+        "quote": "Driver Input Voltage (DI).............................-0.5V to (VCC + 0.5V)"
+      }
+    },
+    {
+      "parameter": "Driver output voltage",
+      "pins": "Y, Z",
+      "min": -8,
+      "max": 12.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "Driver Output Voltage (Y, Z; A, B) ..........................-8V to +12.5V"
+      }
+    },
+    {
+      "parameter": "Receiver input voltage",
+      "pins": "A, B",
+      "min": -8,
+      "max": 12.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "Receiver Input Voltage (A, B).................................-8V to +12.5V"
+      }
+    },
+    {
+      "parameter": "Receiver output voltage",
+      "pins": "RO",
+      "min": -0.5,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VCC + 0.5V",
+      "cite": {
+        "page": 2,
+        "quote": "Receiver Output Voltage (RO)....................-0.5V to (VCC + 0.5V)"
+      }
+    },
+    {
+      "parameter": "Continuous power dissipation",
+      "pins": "",
+      "min": null,
+      "max": 727,
+      "unit": "mW",
+      "conditions": "8-pin plastic DIP, TA = +70°C, derate 9.09mW/°C above +70°C",
+      "cite": {
+        "page": 2,
+        "quote": "8-Pin Plastic DIP (derate 9.09mW/°C above +70°C) ....727mW"
+      }
+    },
+    {
+      "parameter": "Continuous power dissipation",
+      "pins": "",
+      "min": null,
+      "max": 471,
+      "unit": "mW",
+      "conditions": "8-pin SO, TA = +70°C, derate 5.88mW/°C above +70°C",
+      "cite": {
+        "page": 2,
+        "quote": "8-Pin SO (derate 5.88mW/°C above +70°C).................471mW"
+      }
+    },
+    {
+      "parameter": "Continuous power dissipation",
+      "pins": "",
+      "min": null,
+      "max": 800,
+      "unit": "mW",
+      "conditions": "14-pin plastic DIP, derate 10.00mW/°C above +70°C",
+      "cite": {
+        "page": 2,
+        "quote": "14-Pin Plastic DIP (derate 10.00mW/°C above +70°C) ..800mW"
+      }
+    },
+    {
+      "parameter": "Continuous power dissipation",
+      "pins": "",
+      "min": null,
+      "max": 667,
+      "unit": "mW",
+      "conditions": "14-pin SO, derate 8.33mW/°C above +70°C",
+      "cite": {
+        "page": 2,
+        "quote": "14-Pin SO (derate 8.33mW/°C above +70°C)...............667mW"
+      }
+    },
+    {
+      "parameter": "Operating temperature",
+      "pins": "",
+      "min": 0,
+      "max": 70,
+      "unit": "°C",
+      "conditions": "C grade (MAX4_ _C_ _)",
+      "cite": {
+        "page": 2,
+        "quote": "MAX4_ _C_ _/MAX1487EC_ A .............................0°C to +70°C"
+      }
+    },
+    {
+      "parameter": "Operating temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "E grade (MAX4_ _E_ _), applies to MAX490EESA",
+      "cite": {
+        "page": 2,
+        "quote": "MAX4_ _E_ _/MAX1487EE_ A...........................-40°C to +85°C"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 160,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "Storage Temperature Range .............................-65°C to +160°C"
+      }
+    },
+    {
+      "parameter": "Lead temperature",
+      "pins": "",
+      "min": null,
+      "max": 300,
+      "unit": "°C",
+      "conditions": "soldering, 10sec",
+      "cite": {
+        "page": 2,
+        "quote": "Lead Temperature (soldering, 10sec) .............................+300°C"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": 4.75,
+      "max": 5.25,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 7,
+        "quote": "8   1   14   VCC   Positive Supply: 4.75V ≤ VCC ≤ 5.25V"
+      }
+    },
+    {
+      "parameter": "Operating temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "E grade",
+      "cite": {
+        "page": 2,
+        "quote": "MAX4_ _E_ _/MAX1487EE_ A...........................-40°C to +85°C"
+      }
+    }
+  ],
+  "notes": [
+    "MAX490E is full-duplex: driver outputs Y/Z and receiver inputs A/B are separate pins; it has no DE/RE enable pins and cannot be shut down.",
+    "Typical operating circuit shows a 0.1μF bypass capacitor on VCC and termination resistors Rt across A-B and Y-Z.",
+    "Receiver fail-safe: RO is guaranteed logic high when the receiver inputs are open circuit.",
+    "MAX490E driver slew rate is not limited (up to 2.5Mbps); standard 12kΩ (1 unit load) receiver input impedance.",
+    "Drivers are short-circuit current limited and protected by thermal shutdown, which puts the outputs in high impedance."
+  ],
+  "source": {
+    "sha256": "ed04e40e3b3271b11d0ed336467b295e4d7fa209559dfc1aac877b47abd9defc",
+    "pages": 16,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/c35a6921becc495db95302f6769b4906.pdf?productCode=C18742",
+    "lcsc": "C18742",
+    "supplierPackage": "SOIC-8",
+    "supplierManufacturer": "MAXIM"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 25,
+      "verified": 25,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[10]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[11]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[12]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[13]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 2,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T22:34:26.691Z"
+}

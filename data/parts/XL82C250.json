@@ -1,0 +1,617 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Xinluda",
+  "mpn": "XL82C250",
+  "description": "ISO 11898 CAN controller interface (transceiver) chip, up to 1 Mbps, with slope control and low-current Standby mode; XL82C250 in SOP8, XD82C250 in DIP8.",
+  "packages": [
+    {
+      "name": "SOP8",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "Package option: XL82C250 (SOP8), XD82C250 (DIP8)"
+      }
+    },
+    {
+      "name": "DIP8",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "Package option: XL82C250 (SOP8), XD82C250 (DIP8)"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOP8",
+      "number": "1",
+      "name": "TXD",
+      "role": "signal",
+      "type": "input",
+      "function": "Transmit data input",
+      "cite": {
+        "page": 2,
+        "quote": "TXD   1   transmit data input"
+      }
+    },
+    {
+      "package": "SOP8",
+      "number": "2",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "GND   2   ground"
+      }
+    },
+    {
+      "package": "SOP8",
+      "number": "3",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 2,
+        "quote": "VCC   3   supply voltage"
+      }
+    },
+    {
+      "package": "SOP8",
+      "number": "4",
+      "name": "RXD",
+      "role": "signal",
+      "type": "output",
+      "function": "Receive data output",
+      "cite": {
+        "page": 2,
+        "quote": "RXD   4   receive data output"
+      }
+    },
+    {
+      "package": "SOP8",
+      "number": "5",
+      "name": "Vref",
+      "role": "signal",
+      "type": "output",
+      "function": "Reference voltage output",
+      "cite": {
+        "page": 2,
+        "quote": "Vref   5   reference voltage output"
+      }
+    },
+    {
+      "package": "SOP8",
+      "number": "6",
+      "name": "CANL",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "LOW-level CAN voltage input/output",
+      "cite": {
+        "page": 2,
+        "quote": "CANL   6   LOW-level CAN voltage input/output"
+      }
+    },
+    {
+      "package": "SOP8",
+      "number": "7",
+      "name": "CANH",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "HIGH-level CAN voltage input/output",
+      "cite": {
+        "page": 2,
+        "quote": "CANH   7   HIGH-level CAN voltage input/output"
+      }
+    },
+    {
+      "package": "SOP8",
+      "number": "8",
+      "name": "Rs",
+      "role": "signal",
+      "type": "input",
+      "function": "Slope resistor input / mode select (High-speed, Slope control, Standby)",
+      "cite": {
+        "page": 2,
+        "quote": "Rs   8   slope resistor input"
+      }
+    },
+    {
+      "package": "DIP8",
+      "number": "1",
+      "name": "TXD",
+      "role": "signal",
+      "type": "input",
+      "function": "Transmit data input",
+      "cite": {
+        "page": 2,
+        "quote": "TXD   1   transmit data input"
+      }
+    },
+    {
+      "package": "DIP8",
+      "number": "2",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "GND   2   ground"
+      }
+    },
+    {
+      "package": "DIP8",
+      "number": "3",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 2,
+        "quote": "VCC   3   supply voltage"
+      }
+    },
+    {
+      "package": "DIP8",
+      "number": "4",
+      "name": "RXD",
+      "role": "signal",
+      "type": "output",
+      "function": "Receive data output",
+      "cite": {
+        "page": 2,
+        "quote": "RXD   4   receive data output"
+      }
+    },
+    {
+      "package": "DIP8",
+      "number": "5",
+      "name": "Vref",
+      "role": "signal",
+      "type": "output",
+      "function": "Reference voltage output",
+      "cite": {
+        "page": 2,
+        "quote": "Vref   5   reference voltage output"
+      }
+    },
+    {
+      "package": "DIP8",
+      "number": "6",
+      "name": "CANL",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "LOW-level CAN voltage input/output",
+      "cite": {
+        "page": 2,
+        "quote": "CANL   6   LOW-level CAN voltage input/output"
+      }
+    },
+    {
+      "package": "DIP8",
+      "number": "7",
+      "name": "CANH",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "HIGH-level CAN voltage input/output",
+      "cite": {
+        "page": 2,
+        "quote": "CANH   7   HIGH-level CAN voltage input/output"
+      }
+    },
+    {
+      "package": "DIP8",
+      "number": "8",
+      "name": "Rs",
+      "role": "signal",
+      "type": "input",
+      "function": "Slope resistor input / mode select (High-speed, Slope control, Standby)",
+      "cite": {
+        "page": 2,
+        "quote": "Rs   8   slope resistor input"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": -0.3,
+      "max": 7,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "VCC   supply voltage   - 0.3   +7.0   V"
+      }
+    },
+    {
+      "parameter": "DC voltage at pins 1, 4, 5 and 8",
+      "pins": "TXD, RXD, Vref, Rs",
+      "min": -0.3,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VCC + 0.3 V",
+      "cite": {
+        "page": 5,
+        "quote": "Vn   DC voltage at pins 1, 4, 5 and 8   - 0.3 VCC + 0.3 V"
+      }
+    },
+    {
+      "parameter": "DC voltage at pin 6 and 7",
+      "pins": "CANL, CANH",
+      "min": -8,
+      "max": 18,
+      "unit": "V",
+      "conditions": "0 V < VCC < 5.5 V; no time limit",
+      "cite": {
+        "page": 5,
+        "quote": "V6,7   DC voltage at pin 6 and 7   0 V < VCC < 5.5 V; no time limit   -8   +18   V"
+      }
+    },
+    {
+      "parameter": "Transient voltage at pins 6 and 7",
+      "pins": "CANL, CANH",
+      "min": -150,
+      "max": 100,
+      "unit": "V",
+      "conditions": "see Figure 6-6",
+      "cite": {
+        "page": 5,
+        "quote": "Vtrt   transient voltage at pins 6 and 7   see Figure 6-6   - 150   +100   V"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -50,
+      "max": 150,
+      "unit": "℃",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "Tstg   storage temperature   - 50   +150   ℃"
+      }
+    },
+    {
+      "parameter": "Ambient temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "℃",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "Tamb   ambient temperature   - 40   +85   ℃"
+      }
+    },
+    {
+      "parameter": "Virtual junction temperature",
+      "pins": "",
+      "min": -40,
+      "max": 150,
+      "unit": "℃",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "Tvj   virtual junction temperature   [2]   - 40   +150   ℃"
+      }
+    },
+    {
+      "parameter": "Electrostatic discharge voltage",
+      "pins": "",
+      "min": -2000,
+      "max": 2000,
+      "unit": "V",
+      "conditions": "Human body model; C = 100 pF; R = 1500 Ω",
+      "cite": {
+        "page": 5,
+        "quote": "[3]   - 2000 +2000   V"
+      }
+    },
+    {
+      "parameter": "Electrostatic discharge voltage",
+      "pins": "",
+      "min": -150,
+      "max": 150,
+      "unit": "V",
+      "conditions": "Machine model; C = 200 pF; R = 25 Ω",
+      "cite": {
+        "page": 5,
+        "quote": "[4]   - 150   +150   V"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": 4.5,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "VCC   supply voltage   4.5   5.5   V"
+      }
+    },
+    {
+      "parameter": "Supply current",
+      "pins": "VCC",
+      "min": null,
+      "max": 210,
+      "unit": "μA",
+      "conditions": "Standby mode",
+      "cite": {
+        "page": 5,
+        "quote": "ICC   supply current   Standby mode   -   210   μA"
+      }
+    },
+    {
+      "parameter": "Maximum transmission speed",
+      "pins": "",
+      "min": null,
+      "max": 1,
+      "unit": "MBd",
+      "conditions": "non-return-to-zero",
+      "cite": {
+        "page": 5,
+        "quote": "1/tbit   maximum transmission speed   non-return-to-zero   -   1   MBd"
+      }
+    },
+    {
+      "parameter": "CANH, CANL input/output voltage",
+      "pins": "CANH, CANL",
+      "min": -8,
+      "max": 18,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "VCAN   CANH, CANL input/output voltage   -8   +18   V"
+      }
+    },
+    {
+      "parameter": "Differential bus voltage",
+      "pins": "CANH, CANL",
+      "min": 1.5,
+      "max": 3,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "Vdiff   differential bus voltage   1.5   3.0   V"
+      }
+    },
+    {
+      "parameter": "Propagation delay",
+      "pins": "",
+      "min": null,
+      "max": 60,
+      "unit": "ns",
+      "conditions": "High-speed mode",
+      "cite": {
+        "page": 5,
+        "quote": "tPD   propagation delay   High-speed mode   -   60   ns"
+      }
+    },
+    {
+      "parameter": "Ambient temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "Tamb   ambient temperature   -40   +85   C"
+      }
+    }
+  ],
+  "notes": [
+    "Pin 8 (Rs) selects mode: connect to ground for High-speed (VRs < 0.3VCC), resistor to ground for Slope control (slope proportional to current out of pin 8), HIGH level (VRs > 0.75VCC) for low-current Standby.",
+    "In Standby the transmitter is off; dominant bits pull RXD LOW and the microcontroller must switch back to normal via pin 8; the first message may be lost at higher bit rates.",
+    "TXD HIGH or floating gives recessive bus state.",
+    "High-speed mode: a shielded cable is recommended to avoid RFI problems.",
+    "Thermal protection reduces transmitter current limit above approx. 150 °C junction temperature.",
+    "Absolute max voltages referenced to pin 2 (GND); Rth(j-a) typ 165 K/W in free air."
+  ],
+  "source": {
+    "sha256": "39f6253c66282c1b86d91ba65c7c57b7b985f3f6f619e882edee3b9460cd7c22",
+    "pages": 11,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/454707e741fc7ad475ec283742d62b25.pdf?productCode=C20069081",
+    "lcsc": "C20069081",
+    "supplierPackage": "SOP-8",
+    "supplierManufacturer": "XINLUDA"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 34,
+      "verified": 34,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[4]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[5]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[6]",
+          "page": 5,
+          "status": "fuzzy"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T22:35:27.939Z"
+}

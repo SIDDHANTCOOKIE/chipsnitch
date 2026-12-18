@@ -1,0 +1,634 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "HGSEMI",
+  "mpn": "LM555M/TR",
+  "description": "General-purpose single bipolar 555 timer for monostable and astable operation; the output can source or sink up to 200 mA.",
+  "packages": [
+    {
+      "name": "SO8",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "(Plastic micropackage)"
+      }
+    },
+    {
+      "name": "DIP8",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "(Plastic package)"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SO8",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 1,
+        "quote": "1 - GND"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "2",
+      "name": "Trigger",
+      "role": "signal",
+      "type": "input",
+      "function": "Trigger input; starts timing cycle on falling edge below 1/3 VCC",
+      "cite": {
+        "page": 1,
+        "quote": "2 - Trigger"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "3",
+      "name": "Output",
+      "role": "signal",
+      "type": "output",
+      "function": "Timer output; sources/sinks up to 200 mA",
+      "cite": {
+        "page": 1,
+        "quote": "3 - Output"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "4",
+      "name": "Reset",
+      "role": "signal",
+      "type": "input",
+      "function": "Active-low reset; tie high when unused",
+      "cite": {
+        "page": 1,
+        "quote": "4 - Reset"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "5",
+      "name": "Control voltage",
+      "role": "signal",
+      "type": "analog",
+      "function": "Control voltage (2/3 VCC threshold reference); typically decoupled with 0.01 µF",
+      "cite": {
+        "page": 1,
+        "quote": "5 - Control voltage"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "6",
+      "name": "Threshold",
+      "role": "signal",
+      "type": "input",
+      "function": "Threshold comparator input; resets flip-flop at 2/3 VCC",
+      "cite": {
+        "page": 1,
+        "quote": "6 - Threshold"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "7",
+      "name": "Discharge",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Discharge transistor for timing capacitor",
+      "cite": {
+        "page": 1,
+        "quote": "7 - Discharge"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 1,
+        "quote": "8 - VCC"
+      }
+    },
+    {
+      "package": "DIP8",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 1,
+        "quote": "1 - GND"
+      }
+    },
+    {
+      "package": "DIP8",
+      "number": "2",
+      "name": "Trigger",
+      "role": "signal",
+      "type": "input",
+      "function": "Trigger input; starts timing cycle on falling edge below 1/3 VCC",
+      "cite": {
+        "page": 1,
+        "quote": "2 - Trigger"
+      }
+    },
+    {
+      "package": "DIP8",
+      "number": "3",
+      "name": "Output",
+      "role": "signal",
+      "type": "output",
+      "function": "Timer output; sources/sinks up to 200 mA",
+      "cite": {
+        "page": 1,
+        "quote": "3 - Output"
+      }
+    },
+    {
+      "package": "DIP8",
+      "number": "4",
+      "name": "Reset",
+      "role": "signal",
+      "type": "input",
+      "function": "Active-low reset; tie high when unused",
+      "cite": {
+        "page": 1,
+        "quote": "4 - Reset"
+      }
+    },
+    {
+      "package": "DIP8",
+      "number": "5",
+      "name": "Control voltage",
+      "role": "signal",
+      "type": "analog",
+      "function": "Control voltage (2/3 VCC threshold reference); typically decoupled with 0.01 µF",
+      "cite": {
+        "page": 1,
+        "quote": "5 - Control voltage"
+      }
+    },
+    {
+      "package": "DIP8",
+      "number": "6",
+      "name": "Threshold",
+      "role": "signal",
+      "type": "input",
+      "function": "Threshold comparator input; resets flip-flop at 2/3 VCC",
+      "cite": {
+        "page": 1,
+        "quote": "6 - Threshold"
+      }
+    },
+    {
+      "package": "DIP8",
+      "number": "7",
+      "name": "Discharge",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Discharge transistor for timing capacitor",
+      "cite": {
+        "page": 1,
+        "quote": "7 - Discharge"
+      }
+    },
+    {
+      "package": "DIP8",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 1,
+        "quote": "8 - VCC"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": null,
+      "max": 18,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "VCC   Supply voltage   18   V"
+      }
+    },
+    {
+      "parameter": "Output current (sink & source)",
+      "pins": "Output",
+      "min": -225,
+      "max": 225,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "IOUT   Output current (sink & source)   ±225   mA"
+      }
+    },
+    {
+      "parameter": "Thermal resistance junction to ambient",
+      "pins": "",
+      "min": null,
+      "max": 85,
+      "unit": "°C/W",
+      "conditions": "DIP8, typical",
+      "cite": {
+        "page": 3,
+        "quote": "Rthja   DIP8   85   °C/W"
+      }
+    },
+    {
+      "parameter": "Thermal resistance junction to ambient",
+      "pins": "",
+      "min": null,
+      "max": 125,
+      "unit": "°C/W",
+      "conditions": "SO-8, typical",
+      "cite": {
+        "page": 3,
+        "quote": "SO-8   125"
+      }
+    },
+    {
+      "parameter": "Thermal resistance junction to case",
+      "pins": "",
+      "min": null,
+      "max": 41,
+      "unit": "°C/W",
+      "conditions": "DIP8, typical",
+      "cite": {
+        "page": 3,
+        "quote": "Rthjc   DIP8   41   °C/W"
+      }
+    },
+    {
+      "parameter": "Thermal resistance junction to case",
+      "pins": "",
+      "min": null,
+      "max": 40,
+      "unit": "°C/W",
+      "conditions": "SO-8, typical",
+      "cite": {
+        "page": 3,
+        "quote": "SO-8   40"
+      }
+    },
+    {
+      "parameter": "ESD human body model (HBM)",
+      "pins": "",
+      "min": null,
+      "max": 1000,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Human body model (HBM)(2)   1000"
+      }
+    },
+    {
+      "parameter": "ESD machine model (MM)",
+      "pins": "",
+      "min": null,
+      "max": 100,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "ESD   Machine model (MM)(3)   100   V"
+      }
+    },
+    {
+      "parameter": "ESD charged device model (CDM)",
+      "pins": "",
+      "min": null,
+      "max": 1500,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Charged device model (CDM)(4)   1500"
+      }
+    },
+    {
+      "parameter": "Latch-up immunity",
+      "pins": "",
+      "min": null,
+      "max": 200,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Latch-up immunity   200   mA"
+      }
+    },
+    {
+      "parameter": "Lead temperature",
+      "pins": "",
+      "min": null,
+      "max": 260,
+      "unit": "°C",
+      "conditions": "soldering 10 seconds",
+      "cite": {
+        "page": 3,
+        "quote": "TLEAD   Lead temperature (soldering 10 seconds)   260   °C"
+      }
+    },
+    {
+      "parameter": "Junction temperature",
+      "pins": "",
+      "min": null,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Tj   Junction temperature   150   °C"
+      }
+    },
+    {
+      "parameter": "Storage temperature range",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Tstg   Storage temperature range   -65 to 150   °C"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": 4.5,
+      "max": 16,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "VCC   LM555   4.5 to 16   V"
+      }
+    },
+    {
+      "parameter": "Maximum input voltage",
+      "pins": "Threshold, Trigger, Control voltage, Reset",
+      "min": null,
+      "max": null,
+      "unit": "V",
+      "conditions": "Maximum = VCC",
+      "cite": {
+        "page": 3,
+        "quote": "Maximum input voltage   VCC   V"
+      }
+    },
+    {
+      "parameter": "Output current (sink and source)",
+      "pins": "Output",
+      "min": -200,
+      "max": 200,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "IOUT   Output current (sink and source)   ±200   mA"
+      }
+    },
+    {
+      "parameter": "Operating free air temperature range",
+      "pins": "",
+      "min": 0,
+      "max": 70,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "T   0 to 70   °C"
+      }
+    }
+  ],
+  "notes": [
+    "When Reset (pin 4) is not used, tie it high so the timer cannot be triggered by accident.",
+    "Inputs (Threshold, Trigger, Control voltage, Reset) must not exceed VCC.",
+    "Maximum total RA + RB is 20 MΩ at 15 V and 3.5 MΩ at 5 V, because of the threshold current.",
+    "Pin  7 (Discharge) needs no current protection as long as the package dissipation rating is not exceeded.",
+    "In the typical circuits, Control voltage (pin 5) is decoupled to GND with 0.01 µF.",
+    "Short circuits can cause excessive heating."
+  ],
+  "source": {
+    "sha256": "cb7e362f10f402a6ccac52b6ce6614f3efe9f438876b3bea582c69515f32be1f",
+    "pages": 14,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/5bc5b5cba4e13310ffe18ce475c9de8e.pdf?productCode=C356723",
+    "lcsc": "C356723",
+    "supplierPackage": "SOP-8",
+    "supplierManufacturer": "HGSEMI"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 35,
+      "verified": 35,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[10]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[11]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[12]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 3,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T22:23:57.824Z"
+}

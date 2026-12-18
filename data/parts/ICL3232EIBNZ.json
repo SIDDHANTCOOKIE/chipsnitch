@@ -1,0 +1,601 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Renesas (Intersil)",
+  "mpn": "ICL3232EIBNZ",
+  "description": "±15kV ESD protected, +3V to +5.5V, 250kbps RS-232 transceiver with 2 drivers and 2 receivers and an on-chip charge pump (ICL3232E, 16 Ld narrow SOIC, -40 to +85°C).",
+  "packages": [
+    {
+      "name": "16 Ld SOIC (M16.15)",
+      "pin_count": 16,
+      "exposed_pad": false,
+      "cite": {
+        "page": 8,
+        "quote": "ICL3232EIBNZ   3232EIBNZ   -40 to +85   -   16 Ld SOIC   M16.15"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "16 Ld SOIC (M16.15)",
+      "number": "1",
+      "name": "C1+",
+      "role": "signal",
+      "type": "passive",
+      "function": "Positive terminal of the voltage doubler charge-pump capacitor",
+      "cite": {
+        "page": 9,
+        "quote": "C1+ 1   16 VCC"
+      }
+    },
+    {
+      "package": "16 Ld SOIC (M16.15)",
+      "number": "2",
+      "name": "V+",
+      "role": "power",
+      "type": "power_out",
+      "function": "Internally generated positive transmitter supply (+5.5V); place a capacitor here",
+      "cite": {
+        "page": 9,
+        "quote": "V+ 2   15 GND"
+      }
+    },
+    {
+      "package": "16 Ld SOIC (M16.15)",
+      "number": "3",
+      "name": "C1-",
+      "role": "signal",
+      "type": "passive",
+      "function": "Negative terminal of the voltage doubler charge-pump capacitor",
+      "cite": {
+        "page": 9,
+        "quote": "C1- 3   14 T1OUT"
+      }
+    },
+    {
+      "package": "16 Ld SOIC (M16.15)",
+      "number": "4",
+      "name": "C2+",
+      "role": "signal",
+      "type": "passive",
+      "function": "Positive terminal of the voltage inverter charge-pump capacitor",
+      "cite": {
+        "page": 9,
+        "quote": "C2+ 4   13 R1IN"
+      }
+    },
+    {
+      "package": "16 Ld SOIC (M16.15)",
+      "number": "5",
+      "name": "C2-",
+      "role": "signal",
+      "type": "passive",
+      "function": "Negative terminal of the voltage inverter charge-pump capacitor",
+      "cite": {
+        "page": 9,
+        "quote": "C2- 5   12 R1OUT"
+      }
+    },
+    {
+      "package": "16 Ld SOIC (M16.15)",
+      "number": "6",
+      "name": "V-",
+      "role": "power",
+      "type": "power_out",
+      "function": "Internally generated negative transmitter supply (-5.5V); place a capacitor here",
+      "cite": {
+        "page": 9,
+        "quote": "V- 6   11 T1IN"
+      }
+    },
+    {
+      "package": "16 Ld SOIC (M16.15)",
+      "number": "7",
+      "name": "T2OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "±15kV ESD protected RS-232 transmitter 2 output",
+      "cite": {
+        "page": 9,
+        "quote": "T2OUT 7   10 T2IN"
+      }
+    },
+    {
+      "package": "16 Ld SOIC (M16.15)",
+      "number": "8",
+      "name": "R2IN",
+      "role": "signal",
+      "type": "input",
+      "function": "±15kV ESD protected RS-232 receiver 2 input (5kΩ internal termination)",
+      "cite": {
+        "page": 9,
+        "quote": "R2IN 8   9 R2OUT"
+      }
+    },
+    {
+      "package": "16 Ld SOIC (M16.15)",
+      "number": "9",
+      "name": "R2OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "TTL/CMOS level receiver 2 output",
+      "cite": {
+        "page": 9,
+        "quote": "R2IN 8   9 R2OUT"
+      }
+    },
+    {
+      "package": "16 Ld SOIC (M16.15)",
+      "number": "10",
+      "name": "T2IN",
+      "role": "signal",
+      "type": "input",
+      "function": "TTL/CMOS compatible transmitter 2 input",
+      "cite": {
+        "page": 9,
+        "quote": "T2OUT 7   10 T2IN"
+      }
+    },
+    {
+      "package": "16 Ld SOIC (M16.15)",
+      "number": "11",
+      "name": "T1IN",
+      "role": "signal",
+      "type": "input",
+      "function": "TTL/CMOS compatible transmitter 1 input",
+      "cite": {
+        "page": 9,
+        "quote": "V- 6   11 T1IN"
+      }
+    },
+    {
+      "package": "16 Ld SOIC (M16.15)",
+      "number": "12",
+      "name": "R1OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "TTL/CMOS level receiver 1 output",
+      "cite": {
+        "page": 9,
+        "quote": "C2- 5   12 R1OUT"
+      }
+    },
+    {
+      "package": "16 Ld SOIC (M16.15)",
+      "number": "13",
+      "name": "R1IN",
+      "role": "signal",
+      "type": "input",
+      "function": "±15kV ESD protected RS-232 receiver 1 input (5kΩ internal termination)",
+      "cite": {
+        "page": 9,
+        "quote": "C2+ 4   13 R1IN"
+      }
+    },
+    {
+      "package": "16 Ld SOIC (M16.15)",
+      "number": "14",
+      "name": "T1OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "±15kV ESD protected RS-232 transmitter 1 output",
+      "cite": {
+        "page": 9,
+        "quote": "C1- 3   14 T1OUT"
+      }
+    },
+    {
+      "package": "16 Ld SOIC (M16.15)",
+      "number": "15",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground connection",
+      "cite": {
+        "page": 9,
+        "quote": "V+ 2   15 GND"
+      }
+    },
+    {
+      "package": "16 Ld SOIC (M16.15)",
+      "number": "16",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "System power supply input (3.0V to 5.5V)",
+      "cite": {
+        "page": 9,
+        "quote": "C1+ 1   16 VCC"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "VCC to GND",
+      "pins": "VCC",
+      "min": -0.3,
+      "max": 6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 11,
+        "quote": "VCC to GND   -0.3   6   V"
+      }
+    },
+    {
+      "parameter": "V+ to GND",
+      "pins": "V+",
+      "min": -0.3,
+      "max": 7,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 11,
+        "quote": "V+ to GND   -0.3   7   V"
+      }
+    },
+    {
+      "parameter": "V- to GND",
+      "pins": "V-",
+      "min": -7,
+      "max": 0.3,
+      "unit": "V",
+      "conditions": "Printed as +0.3 / -7",
+      "cite": {
+        "page": 11,
+        "quote": "V- to GND   +0.3   -7   V"
+      }
+    },
+    {
+      "parameter": "V+ to V-",
+      "pins": "V+, V-",
+      "min": null,
+      "max": 14,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 11,
+        "quote": "V+ to V-   14   V"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "TIN, FORCEOFF, FORCEON, EN, SHDN",
+      "min": -0.3,
+      "max": 6,
+      "unit": "V",
+      "conditions": "Only TIN exists on ICL3232E",
+      "cite": {
+        "page": 11,
+        "quote": "TIN, FORCEOFF, FORCEON, EN, SHDN   -0.3   6   V"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "RIN",
+      "min": -28,
+      "max": 28,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 11,
+        "quote": "RIN   ±28   V"
+      }
+    },
+    {
+      "parameter": "Output voltage",
+      "pins": "TOUT",
+      "min": -13.2,
+      "max": 13.2,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 11,
+        "quote": "TOUT   ±13.2   V"
+      }
+    },
+    {
+      "parameter": "Output voltage",
+      "pins": "ROUT, INVALID",
+      "min": -0.3,
+      "max": null,
+      "unit": "V",
+      "conditions": "Max VCC + 0.3V",
+      "cite": {
+        "page": 11,
+        "quote": "ROUT, INVALID   -0.3   VCC + 0.3   V"
+      }
+    },
+    {
+      "parameter": "Short-circuit duration",
+      "pins": "TOUT",
+      "min": null,
+      "max": null,
+      "unit": "",
+      "conditions": "Continuous",
+      "cite": {
+        "page": 11,
+        "quote": "TOUT   Continuous"
+      }
+    },
+    {
+      "parameter": "Maximum junction temperature",
+      "pins": "",
+      "min": null,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "Plastic package",
+      "cite": {
+        "page": 11,
+        "quote": "Maximum Junction Temperature (Plastic Package)   +150   °C"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 11,
+        "quote": "Maximum Storage Temperature Range   -65   +150   °C"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Temperature range",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "ICL32xxEIX (applies to ICL3232EIBNZ)",
+      "cite": {
+        "page": 12,
+        "quote": "ICL32xxEIX   -40   +85   °C"
+      }
+    },
+    {
+      "parameter": "Temperature range",
+      "pins": "",
+      "min": 0,
+      "max": 70,
+      "unit": "°C",
+      "conditions": "ICL32xxECX",
+      "cite": {
+        "page": 12,
+        "quote": "ICL32xxECX   0°   +70   °C"
+      }
+    },
+    {
+      "parameter": "Temperature range",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "ICL32xxEFX",
+      "cite": {
+        "page": 12,
+        "quote": "ICL32xxEFX   -40°   +125   °C"
+      }
+    },
+    {
+      "parameter": "Supply voltage (VCC)",
+      "pins": "VCC",
+      "min": 3.3,
+      "max": 5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 12,
+        "quote": "Supply Voltage (VCC)   3.3   5   V"
+      }
+    },
+    {
+      "parameter": "Rx input voltage",
+      "pins": "RIN",
+      "min": -15,
+      "max": 15,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 12,
+        "quote": "Rx Input Voltage   -15   +15   V"
+      }
+    }
+  ],
+  "notes": [
+    "Charge pump needs four external 0.1μF capacitors (C1 between C1+ and C1-, C2 between C2+ and C2-, C3 on V+, C4 on V-) at VCC = 3.3V; add a 0.1μF VCC bypass capacitor.",
+    "The negative terminal of C3 (V+ capacitor) can be connected to either VCC or GND.",
+    "ICL3232E has no power-down or receiver-enable pins (no SHDN, EN, FORCEON, FORCEOFF, or INVALID).",
+    "Recommended VCC is 3.3V to 5V; the pin description gives the supply input range as 3.0V to 5.5V."
+  ],
+  "source": {
+    "sha256": "d263fc23b7ec803034fb5e4723795dd0d4cec6fa693e34da378e7d5bc1f34a88",
+    "pages": 39,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/e7a88454940f15acc12760648a966d71.pdf?productCode=C1544921",
+    "lcsc": "C1544921",
+    "supplierPackage": "SOIC-16",
+    "supplierManufacturer": "RENESAS"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 33,
+      "verified": 33,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[10]",
+          "page": 11,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 12,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 12,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 12,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 12,
+          "status": "exact"
+        },
+        {
+          "at": "operating[4]",
+          "page": 12,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T22:32:57.461Z"
+}

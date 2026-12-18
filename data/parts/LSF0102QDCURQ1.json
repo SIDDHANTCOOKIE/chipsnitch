@@ -1,0 +1,439 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Texas Instruments",
+  "mpn": "LSF0102QDCURQ1",
+  "description": "Automotive (AEC-Q100) 2-channel auto-bidirectional multi-voltage level translator with no direction pin, 5 V tolerant I/O, in an 8-pin VSSOP (DCU) package.",
+  "packages": [
+    {
+      "name": "VSSOP-8 (DCU)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "LSF0102-Q1 DCU Package, 8-Pin VSSOP (Top View)"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "VSSOP-8 (DCU)",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "GND   1   —   Ground"
+      }
+    },
+    {
+      "package": "VSSOP-8 (DCU)",
+      "number": "2",
+      "name": "Vref_A",
+      "role": "power",
+      "type": "power_in",
+      "function": "A side reference supply voltage",
+      "cite": {
+        "page": 3,
+        "quote": "A side reference supply voltage; see 节 9 for setup and supply voltage"
+      }
+    },
+    {
+      "package": "VSSOP-8 (DCU)",
+      "number": "3",
+      "name": "A1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Input/Output A port for Channel 1",
+      "cite": {
+        "page": 3,
+        "quote": "Input/Output A port for Channel 1"
+      }
+    },
+    {
+      "package": "VSSOP-8 (DCU)",
+      "number": "4",
+      "name": "A2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Input/Output A port for Channel 2",
+      "cite": {
+        "page": 3,
+        "quote": "Input/Output A port for Channel 2"
+      }
+    },
+    {
+      "package": "VSSOP-8 (DCU)",
+      "number": "5",
+      "name": "B2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Input/Output B port for Channel 2",
+      "cite": {
+        "page": 3,
+        "quote": "Input/Output B port for Channel 2"
+      }
+    },
+    {
+      "package": "VSSOP-8 (DCU)",
+      "number": "6",
+      "name": "B1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Input/Output B port for Channel 1",
+      "cite": {
+        "page": 3,
+        "quote": "Input/Output B port for Channel 1"
+      }
+    },
+    {
+      "package": "VSSOP-8 (DCU)",
+      "number": "7",
+      "name": "Vref_B",
+      "role": "power",
+      "type": "power_in",
+      "function": "B side reference supply voltage; connect to supply through 200 kΩ",
+      "cite": {
+        "page": 3,
+        "quote": "B side reference supply voltage. Must be connected to supply through 200"
+      }
+    },
+    {
+      "package": "VSSOP-8 (DCU)",
+      "number": "8",
+      "name": "EN",
+      "role": "signal",
+      "type": "input",
+      "function": "I/O enable input; tie directly to Vref_B to enable, pull LOW to disable all I/O",
+      "cite": {
+        "page": 3,
+        "quote": "I/O enable input; see 图 9-1 for typical setup. Should be tied directly to"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Input voltage",
+      "pins": "",
+      "min": -0.5,
+      "max": 7,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Input voltage(2), V   –0.5   7   V"
+      }
+    },
+    {
+      "parameter": "Input/output voltage",
+      "pins": "A1, A2, B1, B2",
+      "min": -0.5,
+      "max": 7,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Input/output voltage(2), V   –0.5   7   V"
+      }
+    },
+    {
+      "parameter": "Continuous channel current",
+      "pins": "",
+      "min": null,
+      "max": 128,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Continuous channel current   128   mA"
+      }
+    },
+    {
+      "parameter": "Input clamp current, IIK",
+      "pins": "",
+      "min": -50,
+      "max": null,
+      "unit": "mA",
+      "conditions": "VI < 0",
+      "cite": {
+        "page": 4,
+        "quote": "Input clamp current, IIK   VI < 0   –50   mA"
+      }
+    },
+    {
+      "parameter": "Storage temperature, Tstg",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Storage temperature range, Tstg   –65   150   °C"
+      }
+    },
+    {
+      "parameter": "Operating junction temperature, TJ",
+      "pins": "",
+      "min": null,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Operating junction temperature, TJ   150   °C"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Input/output voltage VI/O",
+      "pins": "A1, A2, B1, B2",
+      "min": null,
+      "max": 5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "VI/O   Input/output voltage   5   V"
+      }
+    },
+    {
+      "parameter": "Reference voltage",
+      "pins": "Vref_A, Vref_B, EN",
+      "min": null,
+      "max": 5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Vref_A/B/EN   Reference voltage   5   V"
+      }
+    },
+    {
+      "parameter": "Pass transistor current IPASS",
+      "pins": "",
+      "min": null,
+      "max": 64,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "IPASS   Pass transistor current   64   mA"
+      }
+    },
+    {
+      "parameter": "Operating free-air temperature TA",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "TA   Operating free-air temperature   –40   125   °C"
+      }
+    },
+    {
+      "parameter": "Reference voltage (A)",
+      "pins": "Vref_A",
+      "min": 0.95,
+      "max": 4.5,
+      "unit": "V",
+      "conditions": "Table 10-1 Recommended Operating Voltages",
+      "cite": {
+        "page": 12,
+        "quote": "Vref_A(1)   reference voltage (A)   0.95   4.5   V"
+      }
+    },
+    {
+      "parameter": "Reference voltage (B)",
+      "pins": "Vref_B",
+      "min": null,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "Table 10-1; min = Vref_A + 0.8 V",
+      "cite": {
+        "page": 12,
+        "quote": "Vref_B   reference voltage (B)   Vref_A + 0.8   5.5   V"
+      }
+    },
+    {
+      "parameter": "Input voltage on EN pin",
+      "pins": "EN",
+      "min": null,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "Table 10-1; min = Vref_A + 0.8 V",
+      "cite": {
+        "page": 12,
+        "quote": "VI(EN)   input voltage on EN pin   Vref_A + 0.8   5.5   V"
+      }
+    },
+    {
+      "parameter": "Pull-up supply voltage Vpu",
+      "pins": "",
+      "min": 0,
+      "max": null,
+      "unit": "V",
+      "conditions": "Table 10-1; max = Vref_B",
+      "cite": {
+        "page": 12,
+        "quote": "Vpu   pull-up supply voltage   0   Vref_B   V"
+      }
+    }
+  ],
+  "notes": [
+    "EN should be tied directly to Vref_B to enable, or pulled LOW to disable all I/O pins (Hi-Z).",
+    "Vref_B must be connected to the supply through a 200 kΩ pull-up resistor so Vref_B can regulate the EN input; a filter capacitor on Vref_B is recommended.",
+    "To ensure the high-impedance state during power-up or power-down, EN must be LOW.",
+    "Vref_A is required to be the lowest voltage level across all inputs and outputs; Vref_B and VI(EN) recommended ≥1.0 V higher than Vref_A for best signal integrity.",
+    "Pull-up resistors are required on I/O lines; size them to limit pass-transistor current to <15 mA: Rpu = (Vpu – 0.35 V) / 0.015 A.",
+    "No power sequencing requirements."
+  ],
+  "source": {
+    "sha256": "7ef54fd92142b5d6608c81fb3313d5b012b1953b44dffaae33b23f5573a0ddd3",
+    "pages": 20,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/bb50c3456630597b47bcb664411b9cec.pdf?productCode=C2677438",
+    "lcsc": "C2677438",
+    "supplierPackage": "VSSOP-8-0.5mm",
+    "supplierManufacturer": "TI"
+  },
+  "verification": {
+    "confidence": 0.97,
+    "citations": {
+      "total": 23,
+      "verified": 23,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[4]",
+          "page": 12,
+          "status": "exact"
+        },
+        {
+          "at": "operating[5]",
+          "page": 12,
+          "status": "exact"
+        },
+        {
+          "at": "operating[6]",
+          "page": 12,
+          "status": "exact"
+        },
+        {
+          "at": "operating[7]",
+          "page": 12,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "pin-number-unproven",
+        "message": "VSSOP-8 (DCU): the quotes for pins 2, 7, 8 don't tie the name to the pin number (likely read from a pinout drawing); check the datasheet figure"
+      }
+    ]
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T22:23:50.363Z"
+}

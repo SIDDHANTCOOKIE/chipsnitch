@@ -1,0 +1,1156 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Huaguan Semiconductor",
+  "mpn": "SP3232EIM/TR",
+  "description": "Dual-driver/dual-receiver RS-232 transceiver with an internal charge pump that runs from a single 3.3V to 5.5V supply, rated for 120Kbps and ±15kV IEC61000-4-2 air-discharge ESD.",
+  "packages": [
+    {
+      "name": "SOP-16",
+      "pin_count": 16,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "SP3232EIM/TR   SOP-16   SP3232EI   REEL   2500pcs/reel"
+      }
+    },
+    {
+      "name": "DIP-16",
+      "pin_count": 16,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "SP3232EIN   DIP-16   SP3232EI   TUBE   1000pcs/box"
+      }
+    },
+    {
+      "name": "TSSOP-16",
+      "pin_count": 16,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "SP3232EIMT/TR   TSSOP-16   3232EI   REEL   2500pcs/reel"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOP-16",
+      "number": "1",
+      "name": "C1+",
+      "role": "signal",
+      "type": "passive",
+      "function": "Positive terminal for the first charge pump capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "1   C1+   Positive Terminal for the first Charge Pump Capacitor"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "2",
+      "name": "V+",
+      "role": "power",
+      "type": "power_out",
+      "function": "Doubled voltage terminal (charge pump output)",
+      "cite": {
+        "page": 2,
+        "quote": "2   V+   Doubled Voltage Terminal"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "3",
+      "name": "C1-",
+      "role": "signal",
+      "type": "passive",
+      "function": "Negative terminal for the first charge pump capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "3   C1-   Negative Terminal for the first Charge Pump Capacitor"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "4",
+      "name": "C2+",
+      "role": "signal",
+      "type": "passive",
+      "function": "Positive terminal for the second charge pump capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "4   C2+   Positive Terminal for the second Charge Pump Capacitor"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "5",
+      "name": "C2-",
+      "role": "signal",
+      "type": "passive",
+      "function": "Negative terminal for the second charge pump capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "5   C2-   Negative Terminal for the second Charge Pump Capacitor"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "6",
+      "name": "V-",
+      "role": "power",
+      "type": "power_out",
+      "function": "Inverted voltage terminal (charge pump output)",
+      "cite": {
+        "page": 2,
+        "quote": "6   V-   Inverted Voltage Terminal"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "7",
+      "name": "T2OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Second transmitter RS-232 output",
+      "cite": {
+        "page": 2,
+        "quote": "7   T2OUT   Second Transmitter Output Voltage"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "8",
+      "name": "R2IN",
+      "role": "signal",
+      "type": "input",
+      "function": "Second receiver RS-232 input",
+      "cite": {
+        "page": 2,
+        "quote": "8   R2IN   Second Receiver Input Voltage"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "9",
+      "name": "R2OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Second receiver logic output",
+      "cite": {
+        "page": 2,
+        "quote": "9   R2OUT   Second Receiver Output Voltage"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "10",
+      "name": "T2IN",
+      "role": "signal",
+      "type": "input",
+      "function": "Second transmitter logic input",
+      "cite": {
+        "page": 2,
+        "quote": "10   T2IN   Second Transmitter Input Voltage"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "11",
+      "name": "T1IN",
+      "role": "signal",
+      "type": "input",
+      "function": "First transmitter logic input",
+      "cite": {
+        "page": 2,
+        "quote": "11   T1IN   First Transmitter Input Voltage"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "12",
+      "name": "R1OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "First receiver logic output",
+      "cite": {
+        "page": 2,
+        "quote": "12   R1OUT   First Receiver Output Voltage"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "13",
+      "name": "R1IN",
+      "role": "signal",
+      "type": "input",
+      "function": "First receiver RS-232 input",
+      "cite": {
+        "page": 2,
+        "quote": "13   R1IN   First Receiver Input Voltage"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "14",
+      "name": "T1OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "First transmitter RS-232 output",
+      "cite": {
+        "page": 2,
+        "quote": "14   T1OUT   First Transmitter Output Voltage"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "15",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "15   GND   Ground"
+      }
+    },
+    {
+      "package": "SOP-16",
+      "number": "16",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 2,
+        "quote": "16   VCC   Supply Voltage"
+      }
+    },
+    {
+      "package": "DIP-16",
+      "number": "1",
+      "name": "C1+",
+      "role": "signal",
+      "type": "passive",
+      "function": "Positive terminal for the first charge pump capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "1   C1+   Positive Terminal for the first Charge Pump Capacitor"
+      }
+    },
+    {
+      "package": "DIP-16",
+      "number": "2",
+      "name": "V+",
+      "role": "power",
+      "type": "power_out",
+      "function": "Doubled voltage terminal (charge pump output)",
+      "cite": {
+        "page": 2,
+        "quote": "2   V+   Doubled Voltage Terminal"
+      }
+    },
+    {
+      "package": "DIP-16",
+      "number": "3",
+      "name": "C1-",
+      "role": "signal",
+      "type": "passive",
+      "function": "Negative terminal for the first charge pump capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "3   C1-   Negative Terminal for the first Charge Pump Capacitor"
+      }
+    },
+    {
+      "package": "DIP-16",
+      "number": "4",
+      "name": "C2+",
+      "role": "signal",
+      "type": "passive",
+      "function": "Positive terminal for the second charge pump capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "4   C2+   Positive Terminal for the second Charge Pump Capacitor"
+      }
+    },
+    {
+      "package": "DIP-16",
+      "number": "5",
+      "name": "C2-",
+      "role": "signal",
+      "type": "passive",
+      "function": "Negative terminal for the second charge pump capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "5   C2-   Negative Terminal for the second Charge Pump Capacitor"
+      }
+    },
+    {
+      "package": "DIP-16",
+      "number": "6",
+      "name": "V-",
+      "role": "power",
+      "type": "power_out",
+      "function": "Inverted voltage terminal (charge pump output)",
+      "cite": {
+        "page": 2,
+        "quote": "6   V-   Inverted Voltage Terminal"
+      }
+    },
+    {
+      "package": "DIP-16",
+      "number": "7",
+      "name": "T2OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Second transmitter RS-232 output",
+      "cite": {
+        "page": 2,
+        "quote": "7   T2OUT   Second Transmitter Output Voltage"
+      }
+    },
+    {
+      "package": "DIP-16",
+      "number": "8",
+      "name": "R2IN",
+      "role": "signal",
+      "type": "input",
+      "function": "Second receiver RS-232 input",
+      "cite": {
+        "page": 2,
+        "quote": "8   R2IN   Second Receiver Input Voltage"
+      }
+    },
+    {
+      "package": "DIP-16",
+      "number": "9",
+      "name": "R2OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Second receiver logic output",
+      "cite": {
+        "page": 2,
+        "quote": "9   R2OUT   Second Receiver Output Voltage"
+      }
+    },
+    {
+      "package": "DIP-16",
+      "number": "10",
+      "name": "T2IN",
+      "role": "signal",
+      "type": "input",
+      "function": "Second transmitter logic input",
+      "cite": {
+        "page": 2,
+        "quote": "10   T2IN   Second Transmitter Input Voltage"
+      }
+    },
+    {
+      "package": "DIP-16",
+      "number": "11",
+      "name": "T1IN",
+      "role": "signal",
+      "type": "input",
+      "function": "First transmitter logic input",
+      "cite": {
+        "page": 2,
+        "quote": "11   T1IN   First Transmitter Input Voltage"
+      }
+    },
+    {
+      "package": "DIP-16",
+      "number": "12",
+      "name": "R1OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "First receiver logic output",
+      "cite": {
+        "page": 2,
+        "quote": "12   R1OUT   First Receiver Output Voltage"
+      }
+    },
+    {
+      "package": "DIP-16",
+      "number": "13",
+      "name": "R1IN",
+      "role": "signal",
+      "type": "input",
+      "function": "First receiver RS-232 input",
+      "cite": {
+        "page": 2,
+        "quote": "13   R1IN   First Receiver Input Voltage"
+      }
+    },
+    {
+      "package": "DIP-16",
+      "number": "14",
+      "name": "T1OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "First transmitter RS-232 output",
+      "cite": {
+        "page": 2,
+        "quote": "14   T1OUT   First Transmitter Output Voltage"
+      }
+    },
+    {
+      "package": "DIP-16",
+      "number": "15",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "15   GND   Ground"
+      }
+    },
+    {
+      "package": "DIP-16",
+      "number": "16",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 2,
+        "quote": "16   VCC   Supply Voltage"
+      }
+    },
+    {
+      "package": "TSSOP-16",
+      "number": "1",
+      "name": "C1+",
+      "role": "signal",
+      "type": "passive",
+      "function": "Positive terminal for the first charge pump capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "1   C1+   Positive Terminal for the first Charge Pump Capacitor"
+      }
+    },
+    {
+      "package": "TSSOP-16",
+      "number": "2",
+      "name": "V+",
+      "role": "power",
+      "type": "power_out",
+      "function": "Doubled voltage terminal (charge pump output)",
+      "cite": {
+        "page": 2,
+        "quote": "2   V+   Doubled Voltage Terminal"
+      }
+    },
+    {
+      "package": "TSSOP-16",
+      "number": "3",
+      "name": "C1-",
+      "role": "signal",
+      "type": "passive",
+      "function": "Negative terminal for the first charge pump capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "3   C1-   Negative Terminal for the first Charge Pump Capacitor"
+      }
+    },
+    {
+      "package": "TSSOP-16",
+      "number": "4",
+      "name": "C2+",
+      "role": "signal",
+      "type": "passive",
+      "function": "Positive terminal for the second charge pump capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "4   C2+   Positive Terminal for the second Charge Pump Capacitor"
+      }
+    },
+    {
+      "package": "TSSOP-16",
+      "number": "5",
+      "name": "C2-",
+      "role": "signal",
+      "type": "passive",
+      "function": "Negative terminal for the second charge pump capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "5   C2-   Negative Terminal for the second Charge Pump Capacitor"
+      }
+    },
+    {
+      "package": "TSSOP-16",
+      "number": "6",
+      "name": "V-",
+      "role": "power",
+      "type": "power_out",
+      "function": "Inverted voltage terminal (charge pump output)",
+      "cite": {
+        "page": 2,
+        "quote": "6   V-   Inverted Voltage Terminal"
+      }
+    },
+    {
+      "package": "TSSOP-16",
+      "number": "7",
+      "name": "T2OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Second transmitter RS-232 output",
+      "cite": {
+        "page": 2,
+        "quote": "7   T2OUT   Second Transmitter Output Voltage"
+      }
+    },
+    {
+      "package": "TSSOP-16",
+      "number": "8",
+      "name": "R2IN",
+      "role": "signal",
+      "type": "input",
+      "function": "Second receiver RS-232 input",
+      "cite": {
+        "page": 2,
+        "quote": "8   R2IN   Second Receiver Input Voltage"
+      }
+    },
+    {
+      "package": "TSSOP-16",
+      "number": "9",
+      "name": "R2OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Second receiver logic output",
+      "cite": {
+        "page": 2,
+        "quote": "9   R2OUT   Second Receiver Output Voltage"
+      }
+    },
+    {
+      "package": "TSSOP-16",
+      "number": "10",
+      "name": "T2IN",
+      "role": "signal",
+      "type": "input",
+      "function": "Second transmitter logic input",
+      "cite": {
+        "page": 2,
+        "quote": "10   T2IN   Second Transmitter Input Voltage"
+      }
+    },
+    {
+      "package": "TSSOP-16",
+      "number": "11",
+      "name": "T1IN",
+      "role": "signal",
+      "type": "input",
+      "function": "First transmitter logic input",
+      "cite": {
+        "page": 2,
+        "quote": "11   T1IN   First Transmitter Input Voltage"
+      }
+    },
+    {
+      "package": "TSSOP-16",
+      "number": "12",
+      "name": "R1OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "First receiver logic output",
+      "cite": {
+        "page": 2,
+        "quote": "12   R1OUT   First Receiver Output Voltage"
+      }
+    },
+    {
+      "package": "TSSOP-16",
+      "number": "13",
+      "name": "R1IN",
+      "role": "signal",
+      "type": "input",
+      "function": "First receiver RS-232 input",
+      "cite": {
+        "page": 2,
+        "quote": "13   R1IN   First Receiver Input Voltage"
+      }
+    },
+    {
+      "package": "TSSOP-16",
+      "number": "14",
+      "name": "T1OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "First transmitter RS-232 output",
+      "cite": {
+        "page": 2,
+        "quote": "14   T1OUT   First Transmitter Output Voltage"
+      }
+    },
+    {
+      "package": "TSSOP-16",
+      "number": "15",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 2,
+        "quote": "15   GND   Ground"
+      }
+    },
+    {
+      "package": "TSSOP-16",
+      "number": "16",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 2,
+        "quote": "16   VCC   Supply Voltage"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": -0.3,
+      "max": 6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "VCC   Supply Voltage   -0.3 to 6   V"
+      }
+    },
+    {
+      "parameter": "Doubled voltage terminal",
+      "pins": "V+",
+      "min": null,
+      "max": 7,
+      "unit": "V",
+      "conditions": "Min is (VCC - 0.3) V",
+      "cite": {
+        "page": 3,
+        "quote": "V+   Doubled Voltage Terminal   (VCC - 0.3) to 7   V"
+      }
+    },
+    {
+      "parameter": "Inverted voltage terminal",
+      "pins": "V-",
+      "min": -7,
+      "max": 0.3,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "V-   Inverted Voltage Terminal   0.3 to -7   V"
+      }
+    },
+    {
+      "parameter": "V+ + |V-|",
+      "pins": "V+, V-",
+      "min": null,
+      "max": 13,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "V+ + |V-|   13   V"
+      }
+    },
+    {
+      "parameter": "Transmitter input voltage range",
+      "pins": "T1IN, T2IN",
+      "min": -0.3,
+      "max": 6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "TIN   Transmitter Input Voltage Range   -0.3 to 6   V"
+      }
+    },
+    {
+      "parameter": "Receiver input voltage range",
+      "pins": "R1IN, R2IN",
+      "min": -25,
+      "max": 25,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "RIN   Receiver Input Voltage Range   ± 25   V"
+      }
+    },
+    {
+      "parameter": "Transmitter output voltage range",
+      "pins": "T1OUT, T2OUT",
+      "min": -13.2,
+      "max": 13.2,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "TOUT   Transmitter Output Voltage Range   ± 13.2   V"
+      }
+    },
+    {
+      "parameter": "Receiver output voltage range",
+      "pins": "R1OUT, R2OUT",
+      "min": -0.3,
+      "max": null,
+      "unit": "V",
+      "conditions": "Max is (VCC + 0.3) V",
+      "cite": {
+        "page": 3,
+        "quote": "ROUT   Receiver Output Voltage Range   -0.3 to (VCC + 0.3)   V"
+      }
+    },
+    {
+      "parameter": "Operating temperature",
+      "pins": "",
+      "min": 0,
+      "max": 70,
+      "unit": "°C",
+      "conditions": "SP3232EC",
+      "cite": {
+        "page": 3,
+        "quote": "SP3232EC   0 to 70   °C"
+      }
+    },
+    {
+      "parameter": "Operating temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "SP3232EI",
+      "cite": {
+        "page": 3,
+        "quote": "SP3232EI   -40 to 85   °C"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -60,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Ts   Storage Temperature   -60 to 150   °C"
+      }
+    },
+    {
+      "parameter": "Lead temperature",
+      "pins": "",
+      "min": null,
+      "max": 260,
+      "unit": "°C",
+      "conditions": "Soldering, 10 seconds",
+      "cite": {
+        "page": 3,
+        "quote": "TL   Lead Temperature (Soldering, 10 seconds)   260   °C"
+      }
+    },
+    {
+      "parameter": "Transmitter output short to GND time",
+      "pins": "T1OUT, T2OUT",
+      "min": null,
+      "max": null,
+      "unit": "",
+      "conditions": "Continuous",
+      "cite": {
+        "page": 3,
+        "quote": "tSHORT   Transmitter Output Short to GND Time   Continuous"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Operating temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "SP3232EI (ordered part SP3232EIM/TR)",
+      "cite": {
+        "page": 3,
+        "quote": "SP3232EI   -40 to 85   °C"
+      }
+    },
+    {
+      "parameter": "Receiver input voltage operating range",
+      "pins": "R1IN, R2IN",
+      "min": -25,
+      "max": 25,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "VRIN   -25   25   V"
+      }
+    }
+  ],
+  "notes": [
+    "V+ and V- can each reach a magnitude of up to 7V, but their combined magnitude must not exceed 13V.",
+    "The charge pump needs external capacitors C1 to C4. The description specifies four 0.1 µF capacitors for operation from a 3.3V supply. The application table lists 1.0 µF for C1 to C4 and the bypass capacitor at VCC = 3.0 to 5.5V.",
+    "The datasheet has no recommended operating conditions table. The electrical characteristics are specified at VCC = 3.3V to 5.5V.",
+    "The DIP-16, SOP-16 and TSSOP-16 packages share the same pinout."
+  ],
+  "source": {
+    "sha256": "78c3ba6cd9f3020e4eb2574b9060253d94fbb2e417f4d03264f49f8bff62547e",
+    "pages": 12,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/215ee205c577572558010470afe4254f.pdf?productCode=C519088",
+    "lcsc": "C519088",
+    "supplierPackage": "SOP-16",
+    "supplierManufacturer": "HGSEMI"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 66,
+      "verified": 66,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[27]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[28]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[29]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[30]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[31]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[32]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[33]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[34]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[35]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[36]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[37]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[38]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[39]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[40]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[41]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[42]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[43]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[44]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[45]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[46]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[47]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[10]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[11]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[12]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 4,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T22:33:53.506Z"
+}

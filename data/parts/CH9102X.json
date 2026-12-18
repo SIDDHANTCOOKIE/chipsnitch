@@ -1,0 +1,1197 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "WCH (Nanjing Qinheng Microelectronics)",
+  "mpn": "CH9102X",
+  "description": "USB full-speed to asynchronous serial UART bridge with MODEM handshake signals, built-in clock and power-on reset. The CH9102X comes in QFN28 (5x5 mm) and the CH9102F in QFN24.",
+  "packages": [
+    {
+      "name": "QFN28X5",
+      "pin_count": 28,
+      "exposed_pad": true,
+      "cite": {
+        "page": 2,
+        "quote": "QFN28X5   5*5mm   0.5mm 19.7mil   四边无引线 28 脚   CH9102X"
+      }
+    },
+    {
+      "name": "QFN24",
+      "pin_count": 24,
+      "exposed_pad": true,
+      "cite": {
+        "page": 2,
+        "quote": "QFN24   4*4mm   0.5mm 19.7mil   四边无引线 24 脚   CH9102F"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "QFN28X5",
+      "number": "1",
+      "name": "DCD",
+      "role": "signal",
+      "type": "input",
+      "function": "MODEM input, data carrier detect, active low",
+      "cite": {
+        "page": 2,
+        "quote": "24   1   DCD   I   MODEM 联络输入信号，载波检测，低有效。"
+      }
+    },
+    {
+      "package": "QFN28X5",
+      "number": "2",
+      "name": "RI",
+      "role": "signal",
+      "type": "input",
+      "function": "MODEM input, ring indicator, active low",
+      "cite": {
+        "page": 2,
+        "quote": "1   2   RI   I   MODEM 联络输入信号，振铃指示，低有效。"
+      }
+    },
+    {
+      "package": "QFN28X5",
+      "number": "3",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Common ground, connect to USB bus ground",
+      "cite": {
+        "page": 2,
+        "quote": "2,0   3,0   GND   P   公共接地端，需要连接 USB 总线的地线。"
+      }
+    },
+    {
+      "package": "QFN28X5",
+      "number": "4",
+      "name": "UD+",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "USB D+, connect directly to bus with no series resistor",
+      "cite": {
+        "page": 2,
+        "quote": "3   4   UD+   USB   直接连到 USB 总线的 D+数据线，不能额外串接电阻。"
+      }
+    },
+    {
+      "package": "QFN28X5",
+      "number": "5",
+      "name": "UD-",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "USB D-, connect directly to bus with no series resistor",
+      "cite": {
+        "page": 2,
+        "quote": "4   5   UD-   USB   直接连到 USB 总线的 D-数据线，不能额外串接电阻。"
+      }
+    },
+    {
+      "package": "QFN28X5",
+      "number": "6",
+      "name": "V3",
+      "role": "power",
+      "type": "power_out",
+      "function": "Internal 3.3V regulator output / core and USB supply input; decouple, or tie to VDD5 when VDD5 < 3.6V",
+      "cite": {
+        "page": 2,
+        "quote": "6   6,22   V3   P   当 VDD5 电压小于 3.6V 时连接 VDD5 输入外部电源，"
+      }
+    },
+    {
+      "package": "QFN28X5",
+      "number": "7",
+      "name": "VDD5",
+      "role": "power",
+      "type": "power_in",
+      "function": "Regulator positive supply input, needs decoupling capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "7   7   VDD5   P   电源调节器正电源输入端，需要外接退耦电容。"
+      }
+    },
+    {
+      "package": "QFN28X5",
+      "number": "8",
+      "name": "VBUS",
+      "role": "signal",
+      "type": "input",
+      "function": "USB VBUS detect input, internal pull-down",
+      "cite": {
+        "page": 2,
+        "quote": "8   8   VBUS   I   USB 总线的 VBUS 状态检测输入，内置下拉电阻。"
+      }
+    },
+    {
+      "package": "QFN28X5",
+      "number": "9",
+      "name": "RST",
+      "role": "signal",
+      "type": "input",
+      "function": "External reset input, active low, internal pull-up",
+      "cite": {
+        "page": 2,
+        "quote": "9   9   RST   I   外部复位输入端，低电平有效，内置上拉电阻。"
+      }
+    },
+    {
+      "package": "QFN28X5",
+      "number": "10",
+      "name": "ACT#",
+      "role": "signal",
+      "type": "output",
+      "function": "USB configured status output, active low",
+      "cite": {
+        "page": 3,
+        "quote": "10   10   ACT#   O   USB 配置完成状态输出，低电平有效，挂起时无效。"
+      }
+    },
+    {
+      "package": "QFN28X5",
+      "number": "11",
+      "name": "SUSPEND#",
+      "role": "signal",
+      "type": "output",
+      "function": "USB suspend status output, active low",
+      "cite": {
+        "page": 2,
+        "quote": "15   11   SUSPEND#   O   USB 挂起状态输出，低电平有效，正常工作状态输出"
+      }
+    },
+    {
+      "package": "QFN28X5",
+      "number": "12",
+      "name": "SUSPEND",
+      "role": "signal",
+      "type": "output",
+      "function": "USB suspend status output, active high",
+      "cite": {
+        "page": 3,
+        "quote": "17   12   SUSPEND   O"
+      }
+    },
+    {
+      "package": "QFN28X5",
+      "number": "13",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Do not connect, must be left floating",
+      "cite": {
+        "page": 3,
+        "quote": "无   13,14,15   NC   NC   禁止连接，必须悬空。"
+      }
+    },
+    {
+      "package": "QFN28X5",
+      "number": "14",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Do not connect, must be left floating",
+      "cite": {
+        "page": 3,
+        "quote": "无   13,14,15   NC   NC   禁止连接，必须悬空。"
+      }
+    },
+    {
+      "package": "QFN28X5",
+      "number": "15",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Do not connect, must be left floating",
+      "cite": {
+        "page": 3,
+        "quote": "无   13,14,15   NC   NC   禁止连接，必须悬空。"
+      }
+    },
+    {
+      "package": "QFN28X5",
+      "number": "16",
+      "name": "WAKEUP/GPIO3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "USB wake-up input (active low, pull-up) / GPIO3",
+      "cite": {
+        "page": 3,
+        "quote": "11   16   I/O"
+      }
+    },
+    {
+      "package": "QFN28X5",
+      "number": "17",
+      "name": "TNOW/GPIO2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "UART transmit-in-progress indicator (RS485 direction) / GPIO2",
+      "cite": {
+        "page": 3,
+        "quote": "12   17   I/O"
+      }
+    },
+    {
+      "package": "QFN28X5",
+      "number": "18",
+      "name": "RXS/GPIO1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "RXD receive status output / GPIO1",
+      "cite": {
+        "page": 3,
+        "quote": "13   18   I/O"
+      }
+    },
+    {
+      "package": "QFN28X5",
+      "number": "19",
+      "name": "TXS/GPIO0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "TXD transmit status output / GPIO0",
+      "cite": {
+        "page": 3,
+        "quote": "14   19   I/O"
+      }
+    },
+    {
+      "package": "QFN28X5",
+      "number": "20",
+      "name": "GPIO6",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "General-purpose GPIO6",
+      "cite": {
+        "page": 3,
+        "quote": "无   20   GPIO6   I/O 通用 GPIO6，可由驱动控制输入或输出。"
+      }
+    },
+    {
+      "package": "QFN28X5",
+      "number": "21",
+      "name": "GPIO5",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "General-purpose GPIO5",
+      "cite": {
+        "page": 3,
+        "quote": "无   21   GPIO5   I/O 通用 GPIO5，可由驱动控制输入或输出。"
+      }
+    },
+    {
+      "package": "QFN28X5",
+      "number": "22",
+      "name": "V3",
+      "role": "power",
+      "type": "power_out",
+      "function": "Internal 3.3V regulator output / core and USB supply input (second V3 pin)",
+      "cite": {
+        "page": 2,
+        "quote": "6   6,22   V3   P   当 VDD5 电压小于 3.6V 时连接 VDD5 输入外部电源，"
+      }
+    },
+    {
+      "package": "QFN28X5",
+      "number": "23",
+      "name": "CTS",
+      "role": "signal",
+      "type": "input",
+      "function": "MODEM input, clear to send, active low",
+      "cite": {
+        "page": 2,
+        "quote": "18   23   CTS   I   MODEM 联络输入信号，清除发送，低有效。"
+      }
+    },
+    {
+      "package": "QFN28X5",
+      "number": "24",
+      "name": "RTS",
+      "role": "signal",
+      "type": "output",
+      "function": "MODEM output, request to send, active low; external pull-down at power-up disables EEPROM config",
+      "cite": {
+        "page": 2,
+        "quote": "19   24   RTS   O   上电期间如果RTS引脚检测到外接了下拉电阻则禁用"
+      }
+    },
+    {
+      "package": "QFN28X5",
+      "number": "25",
+      "name": "RXD",
+      "role": "signal",
+      "type": "input",
+      "function": "UART serial data input, internal pull-up",
+      "cite": {
+        "page": 2,
+        "quote": "20   25   RXD   I   串口的串行数据输入，内置上拉电阻。"
+      }
+    },
+    {
+      "package": "QFN28X5",
+      "number": "26",
+      "name": "TXD",
+      "role": "signal",
+      "type": "output",
+      "function": "UART serial data output, idles high",
+      "cite": {
+        "page": 2,
+        "quote": "21   26   TXD   O   串口的串行数据输出，空闲态为高电平。"
+      }
+    },
+    {
+      "package": "QFN28X5",
+      "number": "27",
+      "name": "DSR",
+      "role": "signal",
+      "type": "input",
+      "function": "MODEM input, data set ready, active low",
+      "cite": {
+        "page": 2,
+        "quote": "22   27   DSR   I   MODEM 联络输入信号，数据装置就绪，低有效。"
+      }
+    },
+    {
+      "package": "QFN28X5",
+      "number": "28",
+      "name": "DTR",
+      "role": "signal",
+      "type": "output",
+      "function": "MODEM output, data terminal ready, active low",
+      "cite": {
+        "page": 2,
+        "quote": "23   28   DTR   O   MODEM 联络输出信号，数据终端就绪，低有效。"
+      }
+    },
+    {
+      "package": "QFN28X5",
+      "number": "EP",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Bottom pad pin 0 GND; connection optional but recommended",
+      "cite": {
+        "page": 2,
+        "quote": "2,0   3,0   GND   P   公共接地端，需要连接 USB 总线的地线。"
+      }
+    },
+    {
+      "package": "QFN24",
+      "number": "1",
+      "name": "RI",
+      "role": "signal",
+      "type": "input",
+      "function": "MODEM input, ring indicator, active low",
+      "cite": {
+        "page": 2,
+        "quote": "1   2   RI   I   MODEM 联络输入信号，振铃指示，低有效。"
+      }
+    },
+    {
+      "package": "QFN24",
+      "number": "2",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Common ground, connect to USB bus ground",
+      "cite": {
+        "page": 2,
+        "quote": "2,0   3,0   GND   P   公共接地端，需要连接 USB 总线的地线。"
+      }
+    },
+    {
+      "package": "QFN24",
+      "number": "3",
+      "name": "UD+",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "USB D+, connect directly to bus with no series resistor",
+      "cite": {
+        "page": 2,
+        "quote": "3   4   UD+   USB   直接连到 USB 总线的 D+数据线，不能额外串接电阻。"
+      }
+    },
+    {
+      "package": "QFN24",
+      "number": "4",
+      "name": "UD-",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "USB D-, connect directly to bus with no series resistor",
+      "cite": {
+        "page": 2,
+        "quote": "4   5   UD-   USB   直接连到 USB 总线的 D-数据线，不能额外串接电阻。"
+      }
+    },
+    {
+      "package": "QFN24",
+      "number": "5",
+      "name": "VIO",
+      "role": "power",
+      "type": "power_in",
+      "function": "I/O supply input, needs decoupling capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "5   内接 V3   VIO   P   I/O 端口电源输入端，需要外接退耦电容。"
+      }
+    },
+    {
+      "package": "QFN24",
+      "number": "6",
+      "name": "V3",
+      "role": "power",
+      "type": "power_out",
+      "function": "Internal 3.3V regulator output / core and USB supply input; decouple, or tie to VDD5 when VDD5 < 3.6V",
+      "cite": {
+        "page": 2,
+        "quote": "6   6,22   V3   P   当 VDD5 电压小于 3.6V 时连接 VDD5 输入外部电源，"
+      }
+    },
+    {
+      "package": "QFN24",
+      "number": "7",
+      "name": "VDD5",
+      "role": "power",
+      "type": "power_in",
+      "function": "Regulator positive supply input, needs decoupling capacitor",
+      "cite": {
+        "page": 2,
+        "quote": "7   7   VDD5   P   电源调节器正电源输入端，需要外接退耦电容。"
+      }
+    },
+    {
+      "package": "QFN24",
+      "number": "8",
+      "name": "VBUS",
+      "role": "signal",
+      "type": "input",
+      "function": "USB VBUS detect input, internal pull-down",
+      "cite": {
+        "page": 2,
+        "quote": "8   8   VBUS   I   USB 总线的 VBUS 状态检测输入，内置下拉电阻。"
+      }
+    },
+    {
+      "package": "QFN24",
+      "number": "9",
+      "name": "RST",
+      "role": "signal",
+      "type": "input",
+      "function": "External reset input, active low, internal pull-up",
+      "cite": {
+        "page": 2,
+        "quote": "9   9   RST   I   外部复位输入端，低电平有效，内置上拉电阻。"
+      }
+    },
+    {
+      "package": "QFN24",
+      "number": "10",
+      "name": "ACT#",
+      "role": "signal",
+      "type": "output",
+      "function": "USB configured status output, active low",
+      "cite": {
+        "page": 3,
+        "quote": "10   10   ACT#   O   USB 配置完成状态输出，低电平有效，挂起时无效。"
+      }
+    },
+    {
+      "package": "QFN24",
+      "number": "11",
+      "name": "WAKEUP/GPIO3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "USB wake-up input (active low, pull-up) / GPIO3",
+      "cite": {
+        "page": 3,
+        "quote": "11   16   I/O"
+      }
+    },
+    {
+      "package": "QFN24",
+      "number": "12",
+      "name": "TNOW/GPIO2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "UART transmit-in-progress indicator (RS485 direction) / GPIO2",
+      "cite": {
+        "page": 3,
+        "quote": "12   17   I/O"
+      }
+    },
+    {
+      "package": "QFN24",
+      "number": "13",
+      "name": "RXS/GPIO1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "RXD receive status output / GPIO1",
+      "cite": {
+        "page": 3,
+        "quote": "13   18   I/O"
+      }
+    },
+    {
+      "package": "QFN24",
+      "number": "14",
+      "name": "TXS/GPIO0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "TXD transmit status output / GPIO0",
+      "cite": {
+        "page": 3,
+        "quote": "14   19   I/O"
+      }
+    },
+    {
+      "package": "QFN24",
+      "number": "15",
+      "name": "SUSPEND#",
+      "role": "signal",
+      "type": "output",
+      "function": "USB suspend status output, active low",
+      "cite": {
+        "page": 2,
+        "quote": "15   11   SUSPEND#   O   USB 挂起状态输出，低电平有效，正常工作状态输出"
+      }
+    },
+    {
+      "package": "QFN24",
+      "number": "16",
+      "name": "GPIO4",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "General-purpose GPIO4",
+      "cite": {
+        "page": 3,
+        "quote": "16   无   GPIO4   I/O 通用 GPIO4，可由驱动控制输入或输出。"
+      }
+    },
+    {
+      "package": "QFN24",
+      "number": "17",
+      "name": "SUSPEND",
+      "role": "signal",
+      "type": "output",
+      "function": "USB suspend status output, active high",
+      "cite": {
+        "page": 3,
+        "quote": "17   12   SUSPEND   O"
+      }
+    },
+    {
+      "package": "QFN24",
+      "number": "18",
+      "name": "CTS",
+      "role": "signal",
+      "type": "input",
+      "function": "MODEM input, clear to send, active low",
+      "cite": {
+        "page": 2,
+        "quote": "18   23   CTS   I   MODEM 联络输入信号，清除发送，低有效。"
+      }
+    },
+    {
+      "package": "QFN24",
+      "number": "19",
+      "name": "RTS",
+      "role": "signal",
+      "type": "output",
+      "function": "MODEM output, request to send, active low; external pull-down at power-up disables EEPROM config",
+      "cite": {
+        "page": 2,
+        "quote": "19   24   RTS   O   上电期间如果RTS引脚检测到外接了下拉电阻则禁用"
+      }
+    },
+    {
+      "package": "QFN24",
+      "number": "20",
+      "name": "RXD",
+      "role": "signal",
+      "type": "input",
+      "function": "UART serial data input, internal pull-up",
+      "cite": {
+        "page": 2,
+        "quote": "20   25   RXD   I   串口的串行数据输入，内置上拉电阻。"
+      }
+    },
+    {
+      "package": "QFN24",
+      "number": "21",
+      "name": "TXD",
+      "role": "signal",
+      "type": "output",
+      "function": "UART serial data output, idles high",
+      "cite": {
+        "page": 2,
+        "quote": "21   26   TXD   O   串口的串行数据输出，空闲态为高电平。"
+      }
+    },
+    {
+      "package": "QFN24",
+      "number": "22",
+      "name": "DSR",
+      "role": "signal",
+      "type": "input",
+      "function": "MODEM input, data set ready, active low",
+      "cite": {
+        "page": 2,
+        "quote": "22   27   DSR   I   MODEM 联络输入信号，数据装置就绪，低有效。"
+      }
+    },
+    {
+      "package": "QFN24",
+      "number": "23",
+      "name": "DTR",
+      "role": "signal",
+      "type": "output",
+      "function": "MODEM output, data terminal ready, active low",
+      "cite": {
+        "page": 2,
+        "quote": "23   28   DTR   O   MODEM 联络输出信号，数据终端就绪，低有效。"
+      }
+    },
+    {
+      "package": "QFN24",
+      "number": "24",
+      "name": "DCD",
+      "role": "signal",
+      "type": "input",
+      "function": "MODEM input, data carrier detect, active low",
+      "cite": {
+        "page": 2,
+        "quote": "24   1   DCD   I   MODEM 联络输入信号，载波检测，低有效。"
+      }
+    },
+    {
+      "package": "QFN24",
+      "number": "EP",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Bottom pad pin 0 GND; connection optional but recommended",
+      "cite": {
+        "page": 2,
+        "quote": "2,0   3,0   GND   P   公共接地端，需要连接 USB 总线的地线。"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Operating ambient temperature (TA)",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "℃",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "TA   工作时的环境温度   -40   85   ℃"
+      }
+    },
+    {
+      "parameter": "Storage temperature (TS)",
+      "pins": "",
+      "min": -55,
+      "max": 125,
+      "unit": "℃",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "TS   储存时的环境温度   -55   125   ℃"
+      }
+    },
+    {
+      "parameter": "USB-side supply voltage",
+      "pins": "VDD5",
+      "min": -0.5,
+      "max": 6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "VDD5   USB 端电源电压（VDD5 引脚供电，GND 引脚接地）   -0.5   6.0   V"
+      }
+    },
+    {
+      "parameter": "UART I/O supply voltage",
+      "pins": "VIO",
+      "min": -0.5,
+      "max": 6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "VIO   串口 I/O 电源电压（VIO 引脚供电，GND 引脚接地）   -0.5   6.0   V"
+      }
+    },
+    {
+      "parameter": "Voltage on VBUS pin",
+      "pins": "VBUS",
+      "min": -0.5,
+      "max": 6.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "VVBUS   VBUS 引脚上的电压   -0.5   6.5   V"
+      }
+    },
+    {
+      "parameter": "Voltage on USB signal pins",
+      "pins": "UD+, UD-",
+      "min": -0.5,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = V3+0.5",
+      "cite": {
+        "page": 6,
+        "quote": "VUSB   USB 信号引脚上的电压   -0.5   V3+0.5   V"
+      }
+    },
+    {
+      "parameter": "Voltage on UART and other pins",
+      "pins": "",
+      "min": -0.5,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VIO+0.5",
+      "cite": {
+        "page": 6,
+        "quote": "VUART   串口及其它引脚上的电压   -0.5   VIO+0.5   V"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "USB-side supply voltage",
+      "pins": "VDD5",
+      "min": 4,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "V3 not connected to VDD5, V3 has capacitor; typ 5",
+      "cite": {
+        "page": 6,
+        "quote": "USB 端 V3 引脚不连 VDD5，V3 接电容   4.0   5   5.5"
+      }
+    },
+    {
+      "parameter": "USB-side supply voltage",
+      "pins": "VDD5, V3",
+      "min": 3,
+      "max": 3.6,
+      "unit": "V",
+      "conditions": "V3 connected to VDD5 (VDD5=V3); typ 3.3",
+      "cite": {
+        "page": 6,
+        "quote": "电源电压 V3 引脚连接 VDD5，VDD5=V3   3.0   3.3   3.6"
+      }
+    },
+    {
+      "parameter": "I/O supply voltage",
+      "pins": "VIO",
+      "min": 1.7,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "typ 5; CH9102F only (CH9102X VIO tied internally to V3)",
+      "cite": {
+        "page": 6,
+        "quote": "VIO   串口及其它 I/O 的 VIO 电源电压   1.7   5   5.5   V"
+      }
+    },
+    {
+      "parameter": "Internal regulator external load capability",
+      "pins": "V3",
+      "min": null,
+      "max": 10,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 6,
+        "quote": "ILDO   内部电源调节器对外负载能力   10   mA"
+      }
+    }
+  ],
+  "notes": [
+    "The bottom pad (pin 0, GND) is optional but recommended; the other GND pins must be connected.",
+    "On the CH9102X, VIO is shorted internally to V3, so the UART I/O works at 3.3 V signal levels only.",
+    "UD+ and UD- must connect directly to the USB bus with no series resistors. The USB pull-up is built in.",
+    "V3 needs a decoupling capacitor of about 0.1 uF. If VDD5 is below 3.6 V, tie V3 to VDD5 and still fit the V3 decoupling capacitor.",
+    "QFN28 pins 13, 14 and 15 are NC: do not connect them; leave them floating.",
+    "An external pull-down on RTS at power-up disables the parameters stored in the internal EEPROM, and the chip uses its built-in defaults.",
+    "Connect VBUS to the USB bus power. When USB power is lost, the chip shuts down USB and suspends.",
+    "No external crystal is needed because the clock is built in. There is also an internal power-on reset plus a low-voltage reset on V3 (about 2.7 V) and VIO (about 1.0 V).",
+    "Place the decoupling capacitors close to their pins. Route D+ and D- as a close parallel pair with ground on both sides."
+  ],
+  "source": {
+    "sha256": "c337562ce55612f13a961f4e92a23a87814a928d40cfaf0a7c4d04214967c92b",
+    "pages": 9,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/f55392464765af6a493e3d4f966c474e.pdf?productCode=C5187522",
+    "lcsc": "C5187522",
+    "supplierPackage": "QFN-28(5x5)",
+    "supplierManufacturer": "WCH"
+  },
+  "verification": {
+    "confidence": 0.91,
+    "citations": {
+      "total": 67,
+      "verified": 67,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[27]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[28]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[29]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[30]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[31]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[32]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[33]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[34]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[35]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[36]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[37]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[38]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[39]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[40]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[41]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[42]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[43]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[44]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[45]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[46]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[47]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[48]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[49]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[50]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[51]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[52]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[53]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 6,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "pin-number-unproven",
+        "message": "QFN28X5: the quotes for pins 16, 17, 18, 19 don't tie the name to the pin number (likely read from a pinout drawing); check the datasheet figure"
+      },
+      {
+        "severity": "warning",
+        "code": "package-count",
+        "message": "package \"QFN28X5\" reads as 5 pins but is declared with 28"
+      },
+      {
+        "severity": "warning",
+        "code": "pin-number-unproven",
+        "message": "QFN24: the quotes for pins 11, 12, 13, 14 don't tie the name to the pin number (likely read from a pinout drawing); check the datasheet figure"
+      }
+    ]
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T22:30:07.539Z"
+}

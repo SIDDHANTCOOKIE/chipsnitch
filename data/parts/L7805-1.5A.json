@@ -1,0 +1,203 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "TDSEMIC",
+  "mpn": "L7805",
+  "description": "Three-terminal positive linear voltage regulator, 5 V fixed output, 1.5 A maximum output current, in a TO-220-3L package.",
+  "packages": [
+    {
+      "name": "TO-220-3L",
+      "pin_count": 3,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "TO-220-3L Plastic-Encapsulate Voltage Regulators"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "TO-220-3L",
+      "number": "1",
+      "name": "IN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Unregulated input voltage",
+      "cite": {
+        "page": 1,
+        "quote": "1.IN"
+      }
+    },
+    {
+      "package": "TO-220-3L",
+      "number": "2",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 1,
+        "quote": "2.GND"
+      }
+    },
+    {
+      "package": "TO-220-3L",
+      "number": "3",
+      "name": "OUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulated 5 V output",
+      "cite": {
+        "page": 1,
+        "quote": "3.OUT"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Input voltage",
+      "pins": "IN",
+      "min": null,
+      "max": 35,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 1,
+        "quote": "Input Voltage   V i   35   V"
+      }
+    },
+    {
+      "parameter": "Thermal resistance, junction to ambient",
+      "pins": "",
+      "min": null,
+      "max": 83.3,
+      "unit": "℃/W",
+      "conditions": "",
+      "cite": {
+        "page": 1,
+        "quote": "Thermal Resistance from Junction to Ambient   RθJA   83.3   ℃/W"
+      }
+    },
+    {
+      "parameter": "Thermal resistance, junction to case",
+      "pins": "",
+      "min": null,
+      "max": 8.3,
+      "unit": "℃/W",
+      "conditions": "",
+      "cite": {
+        "page": 1,
+        "quote": "Thermal Resistance from Junction to Case   RθJC   8.3   ℃/W"
+      }
+    },
+    {
+      "parameter": "Operating junction temperature",
+      "pins": "",
+      "min": 0,
+      "max": 150,
+      "unit": "℃",
+      "conditions": "",
+      "cite": {
+        "page": 1,
+        "quote": "Operating Junction Temperature Range   TOPR   0~+150   ℃"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -55,
+      "max": 150,
+      "unit": "℃",
+      "conditions": "",
+      "cite": {
+        "page": 1,
+        "quote": "Storage Temperature Range   TSTG   -55~+150   ℃"
+      }
+    }
+  ],
+  "operating": [],
+  "notes": [
+    "The typical application uses Ci = 0.33 µF on the input and Co = 0.1 µF on the output; these are also the test conditions for the electrical characteristics.",
+    "Dropout voltage is typically 2 V at Io = 1 A. Line and load regulation are specified for 7 V ≤ Vi ≤ 20 V (Vi up to 25 V for line regulation).",
+    "Continuous total dissipation is 1.5 W at Ta = 25 ℃ (no heatsink) and 15 W at Tc = 25 ℃.",
+    "The datasheet has no recommended operating conditions table."
+  ],
+  "source": {
+    "sha256": "a56b769fbcbc03f2c9cd805eab7b1f4c15dbdc647edc7323466997051608d1dc",
+    "pages": 2,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/2bcf85467b97b857829800bacb9ee20e.pdf?productCode=C25503858",
+    "lcsc": "C25503858",
+    "supplierPackage": "TO-220-3L",
+    "supplierManufacturer": "TDSEMIC"
+  },
+  "verification": {
+    "confidence": 0.94,
+    "citations": {
+      "total": 9,
+      "verified": 9,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 1,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "package-count",
+        "message": "package \"TO-220-3L\" reads as 220 pins but is declared with 3"
+      },
+      {
+        "severity": "warning",
+        "code": "supplier-package",
+        "message": "supplier lists TO-220-3L (220 pins), but no extracted package has 220 pins"
+      }
+    ]
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T22:27:27.566Z"
+}

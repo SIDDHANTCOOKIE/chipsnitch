@@ -1,0 +1,1149 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "HGSEMI (华冠半导体)",
+  "mpn": "LM358AM/TR",
+  "description": "Dual low-power, internally compensated operational amplifier (LM258A/LM358A) for single 3V–36V or dual ±18V supplies, 1.2MHz unity-gain bandwidth.",
+  "packages": [
+    {
+      "name": "SOP-8",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "LM358AM/TR   SOP-8   LM358A   编带   2500 只/盘"
+      }
+    },
+    {
+      "name": "DIP-8",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "LM358AN   DIP-8   LM358A   管装   2000 只/盒"
+      }
+    },
+    {
+      "name": "MSOP-8",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "LM358AMM/TR   MSOP-8   LM358A   编带   3000 只/盘"
+      }
+    },
+    {
+      "name": "DFN-8 2*2",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "LM358ADQ2/TR   DFN-8 2*2   LM358A   编带   5000 只/盘*"
+      }
+    },
+    {
+      "name": "DFN-8 3*3",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "LM358ADQ3/TR   DFN-8 3*3   LM358A   编带   5000 只/盘"
+      }
+    },
+    {
+      "name": "SOT-23-8",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "LM358AM8/TR   SOT-23-8   LM358A   编带   3000 只/盘"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOP-8",
+      "number": "1",
+      "name": "1OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Op amp 1 output",
+      "cite": {
+        "page": 2,
+        "quote": "1   4   1OUT   第 1 路运放输出"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "2",
+      "name": "1IN-",
+      "role": "signal",
+      "type": "input",
+      "function": "Op amp 1 inverting input",
+      "cite": {
+        "page": 2,
+        "quote": "2   3   1IN-   第 1 路运放反相输入"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "3",
+      "name": "1IN+",
+      "role": "signal",
+      "type": "input",
+      "function": "Op amp 1 non-inverting input",
+      "cite": {
+        "page": 2,
+        "quote": "3   2   1IN+   第 1 路运放正相输入"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "4",
+      "name": "VEE",
+      "role": "power",
+      "type": "power_in",
+      "function": "Negative supply (GND in single-supply use)",
+      "cite": {
+        "page": 2,
+        "quote": "4   1   VEE   负电源"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "5",
+      "name": "2IN+",
+      "role": "signal",
+      "type": "input",
+      "function": "Op amp 2 non-inverting input",
+      "cite": {
+        "page": 2,
+        "quote": "5   8   2IN+   第 2 路运放正相输入"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "6",
+      "name": "2IN-",
+      "role": "signal",
+      "type": "input",
+      "function": "Op amp 2 inverting input",
+      "cite": {
+        "page": 2,
+        "quote": "6   7   2IN-   第 2 路运放反相输入"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "7",
+      "name": "2OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Op amp 2 output",
+      "cite": {
+        "page": 2,
+        "quote": "7   6   2OUT   第 2 路运放输出"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Positive supply",
+      "cite": {
+        "page": 2,
+        "quote": "8   5   VCC   正电源"
+      }
+    },
+    {
+      "package": "DIP-8",
+      "number": "1",
+      "name": "1OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Op amp 1 output",
+      "cite": {
+        "page": 2,
+        "quote": "1   4   1OUT   第 1 路运放输出"
+      }
+    },
+    {
+      "package": "DIP-8",
+      "number": "2",
+      "name": "1IN-",
+      "role": "signal",
+      "type": "input",
+      "function": "Op amp 1 inverting input",
+      "cite": {
+        "page": 2,
+        "quote": "2   3   1IN-   第 1 路运放反相输入"
+      }
+    },
+    {
+      "package": "DIP-8",
+      "number": "3",
+      "name": "1IN+",
+      "role": "signal",
+      "type": "input",
+      "function": "Op amp 1 non-inverting input",
+      "cite": {
+        "page": 2,
+        "quote": "3   2   1IN+   第 1 路运放正相输入"
+      }
+    },
+    {
+      "package": "DIP-8",
+      "number": "4",
+      "name": "VEE",
+      "role": "power",
+      "type": "power_in",
+      "function": "Negative supply (GND in single-supply use)",
+      "cite": {
+        "page": 2,
+        "quote": "4   1   VEE   负电源"
+      }
+    },
+    {
+      "package": "DIP-8",
+      "number": "5",
+      "name": "2IN+",
+      "role": "signal",
+      "type": "input",
+      "function": "Op amp 2 non-inverting input",
+      "cite": {
+        "page": 2,
+        "quote": "5   8   2IN+   第 2 路运放正相输入"
+      }
+    },
+    {
+      "package": "DIP-8",
+      "number": "6",
+      "name": "2IN-",
+      "role": "signal",
+      "type": "input",
+      "function": "Op amp 2 inverting input",
+      "cite": {
+        "page": 2,
+        "quote": "6   7   2IN-   第 2 路运放反相输入"
+      }
+    },
+    {
+      "package": "DIP-8",
+      "number": "7",
+      "name": "2OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Op amp 2 output",
+      "cite": {
+        "page": 2,
+        "quote": "7   6   2OUT   第 2 路运放输出"
+      }
+    },
+    {
+      "package": "DIP-8",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Positive supply",
+      "cite": {
+        "page": 2,
+        "quote": "8   5   VCC   正电源"
+      }
+    },
+    {
+      "package": "MSOP-8",
+      "number": "1",
+      "name": "1OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Op amp 1 output",
+      "cite": {
+        "page": 2,
+        "quote": "1   4   1OUT   第 1 路运放输出"
+      }
+    },
+    {
+      "package": "MSOP-8",
+      "number": "2",
+      "name": "1IN-",
+      "role": "signal",
+      "type": "input",
+      "function": "Op amp 1 inverting input",
+      "cite": {
+        "page": 2,
+        "quote": "2   3   1IN-   第 1 路运放反相输入"
+      }
+    },
+    {
+      "package": "MSOP-8",
+      "number": "3",
+      "name": "1IN+",
+      "role": "signal",
+      "type": "input",
+      "function": "Op amp 1 non-inverting input",
+      "cite": {
+        "page": 2,
+        "quote": "3   2   1IN+   第 1 路运放正相输入"
+      }
+    },
+    {
+      "package": "MSOP-8",
+      "number": "4",
+      "name": "VEE",
+      "role": "power",
+      "type": "power_in",
+      "function": "Negative supply (GND in single-supply use)",
+      "cite": {
+        "page": 2,
+        "quote": "4   1   VEE   负电源"
+      }
+    },
+    {
+      "package": "MSOP-8",
+      "number": "5",
+      "name": "2IN+",
+      "role": "signal",
+      "type": "input",
+      "function": "Op amp 2 non-inverting input",
+      "cite": {
+        "page": 2,
+        "quote": "5   8   2IN+   第 2 路运放正相输入"
+      }
+    },
+    {
+      "package": "MSOP-8",
+      "number": "6",
+      "name": "2IN-",
+      "role": "signal",
+      "type": "input",
+      "function": "Op amp 2 inverting input",
+      "cite": {
+        "page": 2,
+        "quote": "6   7   2IN-   第 2 路运放反相输入"
+      }
+    },
+    {
+      "package": "MSOP-8",
+      "number": "7",
+      "name": "2OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Op amp 2 output",
+      "cite": {
+        "page": 2,
+        "quote": "7   6   2OUT   第 2 路运放输出"
+      }
+    },
+    {
+      "package": "MSOP-8",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Positive supply",
+      "cite": {
+        "page": 2,
+        "quote": "8   5   VCC   正电源"
+      }
+    },
+    {
+      "package": "DFN-8 2*2",
+      "number": "1",
+      "name": "1OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Op amp 1 output",
+      "cite": {
+        "page": 2,
+        "quote": "1   4   1OUT   第 1 路运放输出"
+      }
+    },
+    {
+      "package": "DFN-8 2*2",
+      "number": "2",
+      "name": "1IN-",
+      "role": "signal",
+      "type": "input",
+      "function": "Op amp 1 inverting input",
+      "cite": {
+        "page": 2,
+        "quote": "2   3   1IN-   第 1 路运放反相输入"
+      }
+    },
+    {
+      "package": "DFN-8 2*2",
+      "number": "3",
+      "name": "1IN+",
+      "role": "signal",
+      "type": "input",
+      "function": "Op amp 1 non-inverting input",
+      "cite": {
+        "page": 2,
+        "quote": "3   2   1IN+   第 1 路运放正相输入"
+      }
+    },
+    {
+      "package": "DFN-8 2*2",
+      "number": "4",
+      "name": "VEE",
+      "role": "power",
+      "type": "power_in",
+      "function": "Negative supply (GND in single-supply use)",
+      "cite": {
+        "page": 2,
+        "quote": "4   1   VEE   负电源"
+      }
+    },
+    {
+      "package": "DFN-8 2*2",
+      "number": "5",
+      "name": "2IN+",
+      "role": "signal",
+      "type": "input",
+      "function": "Op amp 2 non-inverting input",
+      "cite": {
+        "page": 2,
+        "quote": "5   8   2IN+   第 2 路运放正相输入"
+      }
+    },
+    {
+      "package": "DFN-8 2*2",
+      "number": "6",
+      "name": "2IN-",
+      "role": "signal",
+      "type": "input",
+      "function": "Op amp 2 inverting input",
+      "cite": {
+        "page": 2,
+        "quote": "6   7   2IN-   第 2 路运放反相输入"
+      }
+    },
+    {
+      "package": "DFN-8 2*2",
+      "number": "7",
+      "name": "2OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Op amp 2 output",
+      "cite": {
+        "page": 2,
+        "quote": "7   6   2OUT   第 2 路运放输出"
+      }
+    },
+    {
+      "package": "DFN-8 2*2",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Positive supply",
+      "cite": {
+        "page": 2,
+        "quote": "8   5   VCC   正电源"
+      }
+    },
+    {
+      "package": "DFN-8 3*3",
+      "number": "1",
+      "name": "1OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Op amp 1 output",
+      "cite": {
+        "page": 2,
+        "quote": "1   4   1OUT   第 1 路运放输出"
+      }
+    },
+    {
+      "package": "DFN-8 3*3",
+      "number": "2",
+      "name": "1IN-",
+      "role": "signal",
+      "type": "input",
+      "function": "Op amp 1 inverting input",
+      "cite": {
+        "page": 2,
+        "quote": "2   3   1IN-   第 1 路运放反相输入"
+      }
+    },
+    {
+      "package": "DFN-8 3*3",
+      "number": "3",
+      "name": "1IN+",
+      "role": "signal",
+      "type": "input",
+      "function": "Op amp 1 non-inverting input",
+      "cite": {
+        "page": 2,
+        "quote": "3   2   1IN+   第 1 路运放正相输入"
+      }
+    },
+    {
+      "package": "DFN-8 3*3",
+      "number": "4",
+      "name": "VEE",
+      "role": "power",
+      "type": "power_in",
+      "function": "Negative supply (GND in single-supply use)",
+      "cite": {
+        "page": 2,
+        "quote": "4   1   VEE   负电源"
+      }
+    },
+    {
+      "package": "DFN-8 3*3",
+      "number": "5",
+      "name": "2IN+",
+      "role": "signal",
+      "type": "input",
+      "function": "Op amp 2 non-inverting input",
+      "cite": {
+        "page": 2,
+        "quote": "5   8   2IN+   第 2 路运放正相输入"
+      }
+    },
+    {
+      "package": "DFN-8 3*3",
+      "number": "6",
+      "name": "2IN-",
+      "role": "signal",
+      "type": "input",
+      "function": "Op amp 2 inverting input",
+      "cite": {
+        "page": 2,
+        "quote": "6   7   2IN-   第 2 路运放反相输入"
+      }
+    },
+    {
+      "package": "DFN-8 3*3",
+      "number": "7",
+      "name": "2OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Op amp 2 output",
+      "cite": {
+        "page": 2,
+        "quote": "7   6   2OUT   第 2 路运放输出"
+      }
+    },
+    {
+      "package": "DFN-8 3*3",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Positive supply",
+      "cite": {
+        "page": 2,
+        "quote": "8   5   VCC   正电源"
+      }
+    },
+    {
+      "package": "SOT-23-8",
+      "number": "4",
+      "name": "1OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Op amp 1 output",
+      "cite": {
+        "page": 2,
+        "quote": "1   4   1OUT   第 1 路运放输出"
+      }
+    },
+    {
+      "package": "SOT-23-8",
+      "number": "3",
+      "name": "1IN-",
+      "role": "signal",
+      "type": "input",
+      "function": "Op amp 1 inverting input",
+      "cite": {
+        "page": 2,
+        "quote": "2   3   1IN-   第 1 路运放反相输入"
+      }
+    },
+    {
+      "package": "SOT-23-8",
+      "number": "2",
+      "name": "1IN+",
+      "role": "signal",
+      "type": "input",
+      "function": "Op amp 1 non-inverting input",
+      "cite": {
+        "page": 2,
+        "quote": "3   2   1IN+   第 1 路运放正相输入"
+      }
+    },
+    {
+      "package": "SOT-23-8",
+      "number": "1",
+      "name": "VEE",
+      "role": "power",
+      "type": "power_in",
+      "function": "Negative supply (GND in single-supply use)",
+      "cite": {
+        "page": 2,
+        "quote": "4   1   VEE   负电源"
+      }
+    },
+    {
+      "package": "SOT-23-8",
+      "number": "8",
+      "name": "2IN+",
+      "role": "signal",
+      "type": "input",
+      "function": "Op amp 2 non-inverting input",
+      "cite": {
+        "page": 2,
+        "quote": "5   8   2IN+   第 2 路运放正相输入"
+      }
+    },
+    {
+      "package": "SOT-23-8",
+      "number": "7",
+      "name": "2IN-",
+      "role": "signal",
+      "type": "input",
+      "function": "Op amp 2 inverting input",
+      "cite": {
+        "page": 2,
+        "quote": "6   7   2IN-   第 2 路运放反相输入"
+      }
+    },
+    {
+      "package": "SOT-23-8",
+      "number": "6",
+      "name": "2OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "Op amp 2 output",
+      "cite": {
+        "page": 2,
+        "quote": "7   6   2OUT   第 2 路运放输出"
+      }
+    },
+    {
+      "package": "SOT-23-8",
+      "number": "5",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Positive supply",
+      "cite": {
+        "page": 2,
+        "quote": "8   5   VCC   正电源"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Single supply voltage",
+      "pins": "VCC",
+      "min": null,
+      "max": 36,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "单电源供电电压   Vcc   36   V"
+      }
+    },
+    {
+      "parameter": "Dual supply voltage",
+      "pins": "VCC, VEE",
+      "min": -18,
+      "max": 18,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "双电源供电电压   Vs   ±18   V"
+      }
+    },
+    {
+      "parameter": "Differential input voltage",
+      "pins": "IN+, IN-",
+      "min": -36,
+      "max": 36,
+      "unit": "V",
+      "conditions": "IN+ relative to IN-",
+      "cite": {
+        "page": 2,
+        "quote": "差分输入电压   ±36   V"
+      }
+    },
+    {
+      "parameter": "Common-mode input voltage",
+      "pins": "IN+, IN-",
+      "min": -0.3,
+      "max": 36,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "共模输入电压   VICR   -0.3～36V   V"
+      }
+    },
+    {
+      "parameter": "Output short-circuit duration",
+      "pins": "1OUT, 2OUT",
+      "min": null,
+      "max": null,
+      "unit": "",
+      "conditions": "Continuous",
+      "cite": {
+        "page": 2,
+        "quote": "输出短路时间   tsc   连续"
+      }
+    },
+    {
+      "parameter": "Power dissipation",
+      "pins": "",
+      "min": null,
+      "max": 400,
+      "unit": "mW",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "耗散功率   PD   400   mW"
+      }
+    },
+    {
+      "parameter": "Operating temperature",
+      "pins": "",
+      "min": 0,
+      "max": 70,
+      "unit": "℃",
+      "conditions": "LM358A",
+      "cite": {
+        "page": 2,
+        "quote": "工作温度 LM358A   TA   0-70   ℃"
+      }
+    },
+    {
+      "parameter": "Operating temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "℃",
+      "conditions": "LM258A",
+      "cite": {
+        "page": 2,
+        "quote": "工作温度 LM258A   TA   -40~+85   ℃"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "℃",
+      "conditions": "",
+      "cite": {
+        "page": 2,
+        "quote": "储存温度   TS   -65-150   ℃"
+      }
+    },
+    {
+      "parameter": "Soldering temperature",
+      "pins": "",
+      "min": null,
+      "max": 260,
+      "unit": "℃",
+      "conditions": "10s",
+      "cite": {
+        "page": 2,
+        "quote": "焊接温度 ,10s   TW   260   ℃"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Single supply operating voltage",
+      "pins": "VCC",
+      "min": 3,
+      "max": 36,
+      "unit": "V",
+      "conditions": "VEE=0V(GND)",
+      "cite": {
+        "page": 3,
+        "quote": "单电源工作电压   VCC   VEE=0V(GND)   3   -   36   V"
+      }
+    },
+    {
+      "parameter": "Dual supply operating voltage",
+      "pins": "VCC, VEE",
+      "min": -18,
+      "max": 18,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "双电源工作电压   VS   VCC,VEE   -18   -   +18   V"
+      }
+    }
+  ],
+  "notes": [
+    "Common-mode input range is VEE to VCC-1.5V (VCC=5V to 36V); inputs within 1.5V of VCC are outside the linear range.",
+    "LM358A is rated 0 to 70℃; LM258A is rated -40 to +85℃.",
+    "In single-supply use VEE (pin 4 on SOP-8) is connected to GND.",
+    "Choose a supply voltage wider than the required input and output signal range.",
+    "SOT-23-8 pin numbering is different from the SOP-8/DIP-8/MSOP/DFN numbering (e.g. VEE is pin 1, VCC is pin 5).",
+    "The datasheet does not describe an exposed pad for the DFN packages."
+  ],
+  "source": {
+    "sha256": "a3989a7f4b246f96514f52a8c8da652d93320700c9452722b3c8c4f1dc195d6a",
+    "pages": 9,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/6f3afb8a68e67837cb8db1b2815c3d98.pdf?productCode=C2683129",
+    "lcsc": "C2683129",
+    "supplierPackage": "SOP-8",
+    "supplierManufacturer": "HGSEMI"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 66,
+      "verified": 66,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[3]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[4]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[5]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[27]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[28]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[29]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[30]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[31]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[32]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[33]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[34]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[35]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[36]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[37]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[38]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[39]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[40]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[41]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[42]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[43]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[44]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[45]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[46]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[47]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 3,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T22:26:15.891Z"
+}

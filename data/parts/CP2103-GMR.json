@@ -1,0 +1,730 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Silicon Laboratories",
+  "mpn": "CP2103-GM",
+  "description": "Single-chip USB 2.0 full-speed to UART bridge with integrated transceiver, oscillator, 1024-byte EEPROM, 3.3 V regulator and four GPIOs in a 5x5 mm QFN-28.",
+  "packages": [
+    {
+      "name": "QFN-28",
+      "pin_count": 28,
+      "exposed_pad": true,
+      "cite": {
+        "page": 1,
+        "quote": "Lead free 28-pin QFN (5x5 mm)"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "QFN-28",
+      "number": "1",
+      "name": "RI",
+      "role": "signal",
+      "type": "input",
+      "function": "Ring Indicator control input (active low)",
+      "cite": {
+        "page": 8,
+        "quote": "RI   1*   D In   Ring Indicator control input (active low)"
+      }
+    },
+    {
+      "package": "QFN-28",
+      "number": "2",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground; must be tied to ground",
+      "cite": {
+        "page": 8,
+        "quote": "GND   2   Ground. Must be tied to ground."
+      }
+    },
+    {
+      "package": "QFN-28",
+      "number": "3",
+      "name": "D+",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "USB D+",
+      "cite": {
+        "page": 8,
+        "quote": "D+   3   D I/O   USB D+"
+      }
+    },
+    {
+      "package": "QFN-28",
+      "number": "4",
+      "name": "D–",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "USB D–",
+      "cite": {
+        "page": 8,
+        "quote": "D–   4   D I/O   USB D–"
+      }
+    },
+    {
+      "package": "QFN-28",
+      "number": "5",
+      "name": "VIO",
+      "role": "power",
+      "type": "power_in",
+      "function": "1.8 V to VDD I/O supply voltage input",
+      "cite": {
+        "page": 8,
+        "quote": "VIO   5   Power In 1.8 V to VDD I/O Supply Voltage Input."
+      }
+    },
+    {
+      "package": "QFN-28",
+      "number": "6",
+      "name": "VDD",
+      "role": "power",
+      "type": "power_in",
+      "function": "3.0–3.6 V supply input, or 3.3 V regulator output",
+      "cite": {
+        "page": 8,
+        "quote": "VDD   6   Power In 3.0–3.6 V Power Supply Voltage Input."
+      }
+    },
+    {
+      "package": "QFN-28",
+      "number": "7",
+      "name": "REGIN",
+      "role": "power",
+      "type": "power_in",
+      "function": "5 V input to on-chip voltage regulator",
+      "cite": {
+        "page": 8,
+        "quote": "REGIN   7   Power In 5 V Regulator Input. This pin is the input to the on-chip voltage regu-"
+      }
+    },
+    {
+      "package": "QFN-28",
+      "number": "8",
+      "name": "VBUS",
+      "role": "signal",
+      "type": "input",
+      "function": "VBUS sense input; connect to USB VBUS",
+      "cite": {
+        "page": 8,
+        "quote": "VBUS   8   D In   VBUS Sense Input. This pin should be connected to the VBUS signal"
+      }
+    },
+    {
+      "package": "QFN-28",
+      "number": "9",
+      "name": "RST",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Device reset; open-drain POR output, drive low ≥15 µs to reset",
+      "cite": {
+        "page": 8,
+        "quote": "RST   9   D I/O   Device Reset. Open-drain output of internal POR or VDD monitor. An"
+      }
+    },
+    {
+      "package": "QFN-28",
+      "number": "10",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connect; leave unconnected or tie to VDD",
+      "cite": {
+        "page": 8,
+        "quote": "NC   10, 13–15,   These pins should be left unconnected or tied to VDD."
+      }
+    },
+    {
+      "package": "QFN-28",
+      "number": "11",
+      "name": "SUSPEND",
+      "role": "signal",
+      "type": "output",
+      "function": "Active-low suspend output (/SUSPEND): driven low in USB suspend",
+      "cite": {
+        "page": 8,
+        "quote": "SUSPEND   11*   D Out This pin is driven low when the CP2103 enters the USB suspend"
+      }
+    },
+    {
+      "package": "QFN-28",
+      "number": "12",
+      "name": "SUSPEND",
+      "role": "signal",
+      "type": "output",
+      "function": "Driven high when entering USB suspend",
+      "cite": {
+        "page": 8,
+        "quote": "SUSPEND   12*   D Out This pin is driven high when the CP2103 enters the USB suspend"
+      }
+    },
+    {
+      "package": "QFN-28",
+      "number": "13",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connect; leave unconnected or tie to VDD",
+      "cite": {
+        "page": 8,
+        "quote": "NC   10, 13–15,   These pins should be left unconnected or tied to VDD."
+      }
+    },
+    {
+      "package": "QFN-28",
+      "number": "14",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connect; leave unconnected or tie to VDD",
+      "cite": {
+        "page": 8,
+        "quote": "NC   10, 13–15,   These pins should be left unconnected or tied to VDD."
+      }
+    },
+    {
+      "package": "QFN-28",
+      "number": "15",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connect; leave unconnected or tie to VDD",
+      "cite": {
+        "page": 8,
+        "quote": "NC   10, 13–15,   These pins should be left unconnected or tied to VDD."
+      }
+    },
+    {
+      "package": "QFN-28",
+      "number": "16",
+      "name": "GPIO.3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User-configurable input or output",
+      "cite": {
+        "page": 8,
+        "quote": "GPIO.3   16   D I/O   User-configurable input or output."
+      }
+    },
+    {
+      "package": "QFN-28",
+      "number": "17",
+      "name": "GPIO.2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User-configurable input or output",
+      "cite": {
+        "page": 8,
+        "quote": "GPIO.2   17   D I/O   User-configurable input or output."
+      }
+    },
+    {
+      "package": "QFN-28",
+      "number": "18",
+      "name": "GPIO.1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User-configurable input or output",
+      "cite": {
+        "page": 8,
+        "quote": "GPIO.1   18   D I/O   User-configurable input or output."
+      }
+    },
+    {
+      "package": "QFN-28",
+      "number": "19",
+      "name": "GPIO.0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "User-configurable input or output",
+      "cite": {
+        "page": 8,
+        "quote": "GPIO.0   19   D I/O   User-configurable input or output."
+      }
+    },
+    {
+      "package": "QFN-28",
+      "number": "20",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connect; leave unconnected or tie to VDD",
+      "cite": {
+        "page": 8,
+        "quote": "NC   10, 13–15,   These pins should be left unconnected or tied to VDD."
+      }
+    },
+    {
+      "package": "QFN-28",
+      "number": "21",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connect; leave unconnected or tie to VDD",
+      "cite": {
+        "page": 8,
+        "quote": "NC   10, 13–15,   These pins should be left unconnected or tied to VDD."
+      }
+    },
+    {
+      "package": "QFN-28",
+      "number": "22",
+      "name": "CTS",
+      "role": "signal",
+      "type": "input",
+      "function": "Clear To Send control input (active low)",
+      "cite": {
+        "page": 8,
+        "quote": "CTS   22*   D In   Clear To Send control input (active low)"
+      }
+    },
+    {
+      "package": "QFN-28",
+      "number": "23",
+      "name": "RTS",
+      "role": "signal",
+      "type": "output",
+      "function": "Ready to Send control output (active low)",
+      "cite": {
+        "page": 8,
+        "quote": "RTS   23*   D Out Ready to Send control output (active low)"
+      }
+    },
+    {
+      "package": "QFN-28",
+      "number": "24",
+      "name": "RXD",
+      "role": "signal",
+      "type": "input",
+      "function": "Asynchronous data input (UART receive)",
+      "cite": {
+        "page": 8,
+        "quote": "RXD   24   D In   Asynchronous data input (UART Receive)"
+      }
+    },
+    {
+      "package": "QFN-28",
+      "number": "25",
+      "name": "TXD",
+      "role": "signal",
+      "type": "output",
+      "function": "Asynchronous data output (UART transmit)",
+      "cite": {
+        "page": 8,
+        "quote": "TXD   25   D Out Asynchronous data output (UART Transmit)"
+      }
+    },
+    {
+      "package": "QFN-28",
+      "number": "26",
+      "name": "DSR",
+      "role": "signal",
+      "type": "input",
+      "function": "Data Set Ready control input (active low)",
+      "cite": {
+        "page": 8,
+        "quote": "DSR   26*   D in   Data Set Ready control input (active low)"
+      }
+    },
+    {
+      "package": "QFN-28",
+      "number": "27",
+      "name": "DTR",
+      "role": "signal",
+      "type": "output",
+      "function": "Data Terminal Ready control output (active low)",
+      "cite": {
+        "page": 8,
+        "quote": "DTR   27*   D Out Data Terminal Ready control output (active low)"
+      }
+    },
+    {
+      "package": "QFN-28",
+      "number": "28",
+      "name": "DCD",
+      "role": "signal",
+      "type": "input",
+      "function": "Data Carrier Detect control input (active low)",
+      "cite": {
+        "page": 8,
+        "quote": "DCD   28*   D In   Data Carrier Detect control input (active low)"
+      }
+    },
+    {
+      "package": "QFN-28",
+      "number": "EP",
+      "name": "SGND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Exposed pad ground; must be tied to ground",
+      "cite": {
+        "page": 8,
+        "quote": "SGND   Ground. Must be tied to ground."
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Ambient temperature under bias",
+      "pins": "",
+      "min": -55,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "Ambient Temperature under bias   –55   —   125   °C"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "Storage Temperature   –65   —   150   °C"
+      }
+    },
+    {
+      "parameter": "Voltage on any I/O pin or RST with respect to GND",
+      "pins": "I/O, RST",
+      "min": -0.3,
+      "max": 5.8,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "Voltage on any I/O Pin or RST with respect to GND   –0.3   —   5.8   V"
+      }
+    },
+    {
+      "parameter": "Voltage on VDD or VIO with respect to GND",
+      "pins": "VDD, VIO",
+      "min": -0.3,
+      "max": 4.2,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "Voltage on VDD or VIO with respect to GND   –0.3   —   4.2   V"
+      }
+    },
+    {
+      "parameter": "Maximum total current through VDD, VIO, and GND",
+      "pins": "VDD, VIO, GND",
+      "min": null,
+      "max": 500,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "Maximum Total Current through VDD, VIO, and GND   —   —   500   mA"
+      }
+    },
+    {
+      "parameter": "Maximum output current sunk by RST or any I/O pin",
+      "pins": "RST, I/O",
+      "min": null,
+      "max": 100,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "Maximum Output Current sunk by RST or any I/O pin   —   —   100   mA"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage (VDD)",
+      "pins": "VDD",
+      "min": 3,
+      "max": 3.6,
+      "unit": "V",
+      "conditions": "typ 3.3 V",
+      "cite": {
+        "page": 5,
+        "quote": "Supply Voltage (VDD)   3.0   3.3   3.6   V"
+      }
+    },
+    {
+      "parameter": "Supply voltage (VIO)",
+      "pins": "VIO",
+      "min": 1.8,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VDD; typ 3.3 V",
+      "cite": {
+        "page": 5,
+        "quote": "Supply Voltage (VIO)   1.8   3.3   VDD   V"
+      }
+    },
+    {
+      "parameter": "Specified operating temperature range",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 5,
+        "quote": "Specified Operating Temperature Range   –40   —   +85   °C"
+      }
+    },
+    {
+      "parameter": "Regulator input voltage range",
+      "pins": "REGIN",
+      "min": 4,
+      "max": 5.25,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 7,
+        "quote": "Input Voltage Range   4.0   —   5.25   V"
+      }
+    }
+  ],
+  "notes": [
+    "Exposed pad (SGND) and GND pin 2 must be tied to ground.",
+    "VDD is a 3.0–3.6 V supply input when self-powered, or the 3.3 V regulator output when powered via REGIN (bus-powered 4.0–5.25 V); maximum regulator supply current is 100 mA.",
+    "VBUS should connect to USB VBUS; a 5 V signal indicates USB connection.",
+    "NC pins 10, 13–15, 20–21 should be left unconnected or tied to VDD.",
+    "Pin 11 is the active-low SUSPEND (overbar lost in text extraction); pin 12 is active-high SUSPEND.",
+    "RST is open-drain; external reset requires driving low for at least 15 µs.",
+    "Modem/handshake pins (RI, CTS, RTS, DSR, DTR, DCD) and SUSPEND pins can be left unconnected when not used.",
+    "VIO sets I/O levels (1.8 V to VDD); I/O up to 5 V possible using external pull-ups in open-drain mode."
+  ],
+  "source": {
+    "sha256": "1b1ae8e977966c3319a3f6dbf5f522e8453d042de90cb6c369e8a54c0fb26f77",
+    "pages": 20,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/1cfe3afc2e6a0f46f7ed178f6503b4e7.pdf?productCode=C779276",
+    "lcsc": "C779276",
+    "supplierPackage": "QFN-28-EP(5x5)",
+    "supplierManufacturer": "SILICON LABS"
+  },
+  "verification": {
+    "confidence": 0.97,
+    "citations": {
+      "total": 40,
+      "verified": 40,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[27]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "pins[28]",
+          "page": 8,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 7,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "pin-number-unproven",
+        "message": "QFN-28: the quotes for pins 14, 20, 21 don't tie the name to the pin number (likely read from a pinout drawing); check the datasheet figure"
+      }
+    ]
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T22:30:02.495Z"
+}

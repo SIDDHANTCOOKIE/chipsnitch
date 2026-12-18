@@ -1,0 +1,664 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Texas Instruments",
+  "mpn": "LM555CM/NOPB",
+  "description": "LM555 timer for generating accurate time delays or oscillation (astable and monostable), with an output that can source or sink 200 mA.",
+  "packages": [
+    {
+      "name": "SOIC (8)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "SOIC (8)   4.90 mm × 3.91 mm"
+      }
+    },
+    {
+      "name": "PDIP (8)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "LM555   PDIP (8)   9.81 mm × 6.35 mm"
+      }
+    },
+    {
+      "name": "VSSOP (8)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "VSSOP (8)   3.00 mm × 3.00 mm"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOIC (8)",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground reference voltage",
+      "cite": {
+        "page": 3,
+        "quote": "1   GND   O   Ground reference voltage"
+      }
+    },
+    {
+      "package": "SOIC (8)",
+      "number": "2",
+      "name": "Trigger",
+      "role": "signal",
+      "type": "input",
+      "function": "Trigger input; sets the flip-flop when it falls below 1/3 VCC",
+      "cite": {
+        "page": 3,
+        "quote": "Trigger   Responsible for transition of the flip-flop from set to reset."
+      }
+    },
+    {
+      "package": "SOIC (8)",
+      "number": "3",
+      "name": "Output",
+      "role": "signal",
+      "type": "output",
+      "function": "Output driven waveform",
+      "cite": {
+        "page": 3,
+        "quote": "3   Output   O   Output driven waveform"
+      }
+    },
+    {
+      "package": "SOIC (8)",
+      "number": "4",
+      "name": "Reset",
+      "role": "signal",
+      "type": "input",
+      "function": "Active-low reset; tie to VCC if not used",
+      "cite": {
+        "page": 3,
+        "quote": "Reset   Negative pulse applied to this pin to disable or reset the timer."
+      }
+    },
+    {
+      "package": "SOIC (8)",
+      "number": "5",
+      "name": "Control Voltage",
+      "role": "signal",
+      "type": "input",
+      "function": "Controls the threshold and trigger levels; can modulate the output",
+      "cite": {
+        "page": 3,
+        "quote": "Control   Controls the threshold and trigger levels."
+      }
+    },
+    {
+      "package": "SOIC (8)",
+      "number": "6",
+      "name": "Threshold",
+      "role": "signal",
+      "type": "input",
+      "function": "Compares the pin voltage with 2/3 VCC to reset the flip-flop",
+      "cite": {
+        "page": 3,
+        "quote": "Threshold   Compares the voltage applied to the terminal"
+      }
+    },
+    {
+      "package": "SOIC (8)",
+      "number": "7",
+      "name": "Discharge",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Open-collector output that discharges the timing capacitor",
+      "cite": {
+        "page": 3,
+        "quote": "Discharge   Open collector output which discharges a capacitor"
+      }
+    },
+    {
+      "package": "SOIC (8)",
+      "number": "8",
+      "name": "V+",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage with respect to GND",
+      "cite": {
+        "page": 3,
+        "quote": "8   V+   I   Supply voltage with respect to GND"
+      }
+    },
+    {
+      "package": "PDIP (8)",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground reference voltage",
+      "cite": {
+        "page": 3,
+        "quote": "1   GND   O   Ground reference voltage"
+      }
+    },
+    {
+      "package": "PDIP (8)",
+      "number": "2",
+      "name": "Trigger",
+      "role": "signal",
+      "type": "input",
+      "function": "Trigger input; sets the flip-flop when it falls below 1/3 VCC",
+      "cite": {
+        "page": 3,
+        "quote": "Trigger   Responsible for transition of the flip-flop from set to reset."
+      }
+    },
+    {
+      "package": "PDIP (8)",
+      "number": "3",
+      "name": "Output",
+      "role": "signal",
+      "type": "output",
+      "function": "Output driven waveform",
+      "cite": {
+        "page": 3,
+        "quote": "3   Output   O   Output driven waveform"
+      }
+    },
+    {
+      "package": "PDIP (8)",
+      "number": "4",
+      "name": "Reset",
+      "role": "signal",
+      "type": "input",
+      "function": "Active-low reset; tie to VCC if not used",
+      "cite": {
+        "page": 3,
+        "quote": "Reset   Negative pulse applied to this pin to disable or reset the timer."
+      }
+    },
+    {
+      "package": "PDIP (8)",
+      "number": "5",
+      "name": "Control Voltage",
+      "role": "signal",
+      "type": "input",
+      "function": "Controls the threshold and trigger levels; can modulate the output",
+      "cite": {
+        "page": 3,
+        "quote": "Control   Controls the threshold and trigger levels."
+      }
+    },
+    {
+      "package": "PDIP (8)",
+      "number": "6",
+      "name": "Threshold",
+      "role": "signal",
+      "type": "input",
+      "function": "Compares the pin voltage with 2/3 VCC to reset the flip-flop",
+      "cite": {
+        "page": 3,
+        "quote": "Threshold   Compares the voltage applied to the terminal"
+      }
+    },
+    {
+      "package": "PDIP (8)",
+      "number": "7",
+      "name": "Discharge",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Open-collector output that discharges the timing capacitor",
+      "cite": {
+        "page": 3,
+        "quote": "Discharge   Open collector output which discharges a capacitor"
+      }
+    },
+    {
+      "package": "PDIP (8)",
+      "number": "8",
+      "name": "V+",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage with respect to GND",
+      "cite": {
+        "page": 3,
+        "quote": "8   V+   I   Supply voltage with respect to GND"
+      }
+    },
+    {
+      "package": "VSSOP (8)",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground reference voltage",
+      "cite": {
+        "page": 3,
+        "quote": "1   GND   O   Ground reference voltage"
+      }
+    },
+    {
+      "package": "VSSOP (8)",
+      "number": "2",
+      "name": "Trigger",
+      "role": "signal",
+      "type": "input",
+      "function": "Trigger input; sets the flip-flop when it falls below 1/3 VCC",
+      "cite": {
+        "page": 3,
+        "quote": "Trigger   Responsible for transition of the flip-flop from set to reset."
+      }
+    },
+    {
+      "package": "VSSOP (8)",
+      "number": "3",
+      "name": "Output",
+      "role": "signal",
+      "type": "output",
+      "function": "Output driven waveform",
+      "cite": {
+        "page": 3,
+        "quote": "3   Output   O   Output driven waveform"
+      }
+    },
+    {
+      "package": "VSSOP (8)",
+      "number": "4",
+      "name": "Reset",
+      "role": "signal",
+      "type": "input",
+      "function": "Active-low reset; tie to VCC if not used",
+      "cite": {
+        "page": 3,
+        "quote": "Reset   Negative pulse applied to this pin to disable or reset the timer."
+      }
+    },
+    {
+      "package": "VSSOP (8)",
+      "number": "5",
+      "name": "Control Voltage",
+      "role": "signal",
+      "type": "input",
+      "function": "Controls the threshold and trigger levels; can modulate the output",
+      "cite": {
+        "page": 3,
+        "quote": "Control   Controls the threshold and trigger levels."
+      }
+    },
+    {
+      "package": "VSSOP (8)",
+      "number": "6",
+      "name": "Threshold",
+      "role": "signal",
+      "type": "input",
+      "function": "Compares the pin voltage with 2/3 VCC to reset the flip-flop",
+      "cite": {
+        "page": 3,
+        "quote": "Threshold   Compares the voltage applied to the terminal"
+      }
+    },
+    {
+      "package": "VSSOP (8)",
+      "number": "7",
+      "name": "Discharge",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Open-collector output that discharges the timing capacitor",
+      "cite": {
+        "page": 3,
+        "quote": "Discharge   Open collector output which discharges a capacitor"
+      }
+    },
+    {
+      "package": "VSSOP (8)",
+      "number": "8",
+      "name": "V+",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage with respect to GND",
+      "cite": {
+        "page": 3,
+        "quote": "8   V+   I   Supply voltage with respect to GND"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Power dissipation",
+      "pins": "",
+      "min": null,
+      "max": 1180,
+      "unit": "mW",
+      "conditions": "LM555CM (SOIC), LM555CN (PDIP); derate above 25°C",
+      "cite": {
+        "page": 4,
+        "quote": "LM555CM, LM555CN(4)   1180   mW"
+      }
+    },
+    {
+      "parameter": "Power dissipation",
+      "pins": "",
+      "min": null,
+      "max": 613,
+      "unit": "mW",
+      "conditions": "LM555CMM (VSSOP); derate above 25°C",
+      "cite": {
+        "page": 4,
+        "quote": "LM555CMM   613   mW"
+      }
+    },
+    {
+      "parameter": "Soldering temperature",
+      "pins": "",
+      "min": null,
+      "max": 260,
+      "unit": "°C",
+      "conditions": "PDIP package, soldering, 10 seconds",
+      "cite": {
+        "page": 4,
+        "quote": "PDIP Package   Soldering (10 Seconds)   260   °C"
+      }
+    },
+    {
+      "parameter": "Soldering temperature",
+      "pins": "",
+      "min": null,
+      "max": 215,
+      "unit": "°C",
+      "conditions": "SOIC and VSSOP, vapor phase, 60 seconds",
+      "cite": {
+        "page": 4,
+        "quote": "Small Outline Packages (SOIC and Vapor Phase (60 Seconds)   215   °C"
+      }
+    },
+    {
+      "parameter": "Soldering temperature",
+      "pins": "",
+      "min": null,
+      "max": 220,
+      "unit": "°C",
+      "conditions": "SOIC and VSSOP, infrared, 15 seconds",
+      "cite": {
+        "page": 4,
+        "quote": "VSSOP)   Infrared (15 Seconds)   220   °C"
+      }
+    },
+    {
+      "parameter": "Storage temperature, Tstg",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Storage temperature, Tstg   –65   150   °C"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "V+",
+      "min": null,
+      "max": 18,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Supply Voltage   18   V"
+      }
+    },
+    {
+      "parameter": "Ambient temperature, TA",
+      "pins": "",
+      "min": 0,
+      "max": 70,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Temperature, TA   0   70   °C"
+      }
+    },
+    {
+      "parameter": "Operating junction temperature, TJ",
+      "pins": "",
+      "min": null,
+      "max": 70,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Operating junction temperature, TJ   70   °C"
+      }
+    }
+  ],
+  "notes": [
+    "Reset (pin 4): when not used for reset, connect it to VCC to avoid false triggering.",
+    "Pin types follow pin function rather than the I/O column: the table marks GND as 'O', V+ as 'I' and Discharge (an open-collector output) as 'I'.",
+    "Power dissipation must be derated above 25°C, based on a 150°C max junction temperature and RθJA of 106°C/W (PDIP), 170°C/W (SOIC-8) or 204°C/W (VSSOP).",
+    "The electrical characteristics table gives a supply voltage range of 4.5 V to 16 V. The recommended operating conditions give an 18 V maximum.",
+    "The maximum total timing resistance (RA + RB) is 20 MΩ for 15 V operation.",
+    "ESD rating is ±500 V HBM (SOIC package)."
+  ],
+  "source": {
+    "sha256": "7532ce3336abea9e341ea8a297c8e31718dc3d0e275365a91d5e63917ba43a63",
+    "pages": 28,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/6995254e72f3d44ff990482922fffc6a.pdf?productCode=C1520196",
+    "lcsc": "C1520196",
+    "supplierPackage": "SOIC-8",
+    "supplierManufacturer": "TI"
+  },
+  "verification": {
+    "confidence": 0.91,
+    "citations": {
+      "total": 36,
+      "verified": 36,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 4,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "pin-number-unproven",
+        "message": "SOIC (8): the quotes for pins 2, 4, 5, 6, 7 don't tie the name to the pin number (likely read from a pinout drawing); check the datasheet figure"
+      },
+      {
+        "severity": "warning",
+        "code": "pin-number-unproven",
+        "message": "PDIP (8): the quotes for pins 2, 4, 5, 6, 7 don't tie the name to the pin number (likely read from a pinout drawing); check the datasheet figure"
+      },
+      {
+        "severity": "warning",
+        "code": "pin-number-unproven",
+        "message": "VSSOP (8): the quotes for pins 2, 4, 5, 6, 7 don't tie the name to the pin number (likely read from a pinout drawing); check the datasheet figure"
+      }
+    ]
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T22:24:37.868Z"
+}

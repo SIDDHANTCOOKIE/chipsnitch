@@ -1,0 +1,468 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Texas Instruments",
+  "mpn": "SN65HVDA540QDR",
+  "description": "Automotive-qualified 5-V ISO 11898 CAN transceiver with I/O level shifting (VIO 3 V to 5.25 V) and low-power standby mode, in SOIC-8.",
+  "packages": [
+    {
+      "name": "D (SOIC-8)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "D (SOIC-8) PACKAGE"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "D (SOIC-8)",
+      "number": "1",
+      "name": "TXD",
+      "role": "signal",
+      "type": "input",
+      "function": "CAN transmit data input (low for dominant, high for recessive)",
+      "cite": {
+        "page": 3,
+        "quote": "TXD   1   I   CAN transmit data input"
+      }
+    },
+    {
+      "package": "D (SOIC-8)",
+      "number": "2",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground connection",
+      "cite": {
+        "page": 3,
+        "quote": "GND   2   GND   Ground connection"
+      }
+    },
+    {
+      "package": "D (SOIC-8)",
+      "number": "3",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Transceiver 5-V supply voltage",
+      "cite": {
+        "page": 3,
+        "quote": "VCC   3   Supply   Transceiver 5-V supply voltage"
+      }
+    },
+    {
+      "package": "D (SOIC-8)",
+      "number": "4",
+      "name": "RXD",
+      "role": "signal",
+      "type": "output",
+      "function": "CAN receive data output (low in dominant, high in recessive bus state)",
+      "cite": {
+        "page": 3,
+        "quote": "RXD   4   O   CAN receive data output"
+      }
+    },
+    {
+      "package": "D (SOIC-8)",
+      "number": "5",
+      "name": "VIO",
+      "role": "power",
+      "type": "power_in",
+      "function": "Transceiver logic-level supply voltage",
+      "cite": {
+        "page": 3,
+        "quote": "VIO   5   Supply   Transceiver logic-level supply voltage"
+      }
+    },
+    {
+      "package": "D (SOIC-8)",
+      "number": "6",
+      "name": "CANL",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Low-level CAN bus line",
+      "cite": {
+        "page": 3,
+        "quote": "CANL   6   I/O   Low-level CAN bus line"
+      }
+    },
+    {
+      "package": "D (SOIC-8)",
+      "number": "7",
+      "name": "CANH",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "High-level CAN bus line",
+      "cite": {
+        "page": 3,
+        "quote": "CANH   7   I/O   High-level CAN bus line"
+      }
+    },
+    {
+      "package": "D (SOIC-8)",
+      "number": "8",
+      "name": "STB",
+      "role": "signal",
+      "type": "input",
+      "function": "Standby mode select pin (active high)",
+      "cite": {
+        "page": 3,
+        "quote": "STB   8   I   Standby mode select pin (active high)"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage range",
+      "pins": "VCC",
+      "min": -0.3,
+      "max": 6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "1.1 VCC   Supply voltage range   –0.3 V to 6 V"
+      }
+    },
+    {
+      "parameter": "I/O supply voltage range",
+      "pins": "VIO",
+      "min": -0.3,
+      "max": 6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "1.2 VIO   I/O supply voltage range   –0.3 V to 6 V"
+      }
+    },
+    {
+      "parameter": "Voltage range at bus terminals",
+      "pins": "CANH, CANL",
+      "min": -27,
+      "max": 40,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Voltage range at bus terminals (CANH, CANL)   –27 V to 40 V"
+      }
+    },
+    {
+      "parameter": "Receiver output current",
+      "pins": "RXD",
+      "min": null,
+      "max": 20,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "1.4 IO   Receiver output current   20 mA"
+      }
+    },
+    {
+      "parameter": "Voltage input range",
+      "pins": "TXD, STB",
+      "min": -0.3,
+      "max": 6,
+      "unit": "V",
+      "conditions": "and VI ≤ VIO + 0.3 V",
+      "cite": {
+        "page": 3,
+        "quote": "1.5 VI   Voltage input range (TXD, STB)   –0.3 V to 6 V and VI ≤ VIO + 0.3 V"
+      }
+    },
+    {
+      "parameter": "Operating virtual-junction temperature range",
+      "pins": "",
+      "min": -40,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "1.6 TJ   Operating virtual-junction temperature range   –40°C to 150°C"
+      }
+    },
+    {
+      "parameter": "Lead temperature",
+      "pins": "",
+      "min": null,
+      "max": 260,
+      "unit": "°C",
+      "conditions": "soldering, 10 seconds",
+      "cite": {
+        "page": 3,
+        "quote": "1.7 TLEAD Lead temperature (soldering, 10 seconds)   260°C"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": 4.75,
+      "max": 5.25,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "3.1 VCC   Supply voltage   4.75   5.25   V"
+      }
+    },
+    {
+      "parameter": "I/O supply voltage",
+      "pins": "VIO",
+      "min": 3,
+      "max": 5.25,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "3.2 VIO   I/O supply voltage   3   5.25   V"
+      }
+    },
+    {
+      "parameter": "Voltage at any bus terminal (separately or common mode)",
+      "pins": "CANH, CANL",
+      "min": -12,
+      "max": 12,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Voltage at any bus terminal (separately or common mode)   –12   12   V"
+      }
+    },
+    {
+      "parameter": "High-level input voltage",
+      "pins": "TXD, STB",
+      "min": null,
+      "max": null,
+      "unit": "V",
+      "conditions": "min 0.7 × VIO, max VIO",
+      "cite": {
+        "page": 4,
+        "quote": "3.4 VIH   High-level input voltage   TXD, STB   0.7 × VIO   VIO   V"
+      }
+    },
+    {
+      "parameter": "Low-level input voltage",
+      "pins": "TXD, STB",
+      "min": 0,
+      "max": null,
+      "unit": "V",
+      "conditions": "max 0.3 × VIO",
+      "cite": {
+        "page": 4,
+        "quote": "3.5 VIL   Low-level input voltage   TXD, STB   0   0.3 × VIO   V"
+      }
+    },
+    {
+      "parameter": "Differential input voltage, bus",
+      "pins": "CANH, CANL",
+      "min": -6,
+      "max": 6,
+      "unit": "V",
+      "conditions": "Between CANH and CANL",
+      "cite": {
+        "page": 4,
+        "quote": "3.6 VID   Differential input voltage, bus   Between CANH and CANL   –6   6   V"
+      }
+    },
+    {
+      "parameter": "High-level output current",
+      "pins": "RXD",
+      "min": -2,
+      "max": null,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "3.7 IOH   High-level output current   RXD   –2   mA"
+      }
+    },
+    {
+      "parameter": "Low-level output current",
+      "pins": "RXD",
+      "min": null,
+      "max": 2,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "3.8 IOL   Low-level output current   RXD   2 mA"
+      }
+    },
+    {
+      "parameter": "Operating ambient free-air temperature",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "See Thermal Characteristics table",
+      "cite": {
+        "page": 4,
+        "quote": "3.9 TA   Operating ambient free-air temperature See Thermal Characteristics table   -40   125   °C"
+      }
+    }
+  ],
+  "notes": [
+    "TXD and STB input voltage must not exceed VIO + 0.3 V (absolute maximum).",
+    "STB high or open puts the device in standby mode (driver recessive); STB low selects normal mode.",
+    "TXD open results in recessive bus state.",
+    "SN65HVDA540 has no wake-up receiver: RXD is always high (recessive) in standby mode.",
+    "Undervoltage on VCC or VIO forces standby mode; if VIO is undervoltage, RXD is 3-stated.",
+    "VCC may be switched off during standby, but the controller must turn it back on to resume high-speed operation.",
+    "Dominant time-out (300-700 µs) disables the driver if TXD is held low too long; the next rising edge on TXD resets it."
+  ],
+  "source": {
+    "sha256": "58bb239a3cd1e0adc87508b9c27e4be43e2157418f85a143f2644aba8b0a570a",
+    "pages": 21,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/6f0eec033b215682e7dfe38e73dd6bc7.pdf?productCode=C2671440",
+    "lcsc": "C2671440",
+    "supplierPackage": "SOIC-8",
+    "supplierManufacturer": "TI"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 25,
+      "verified": 25,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[4]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[5]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[6]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[7]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[8]",
+          "page": 4,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T22:37:01.199Z"
+}

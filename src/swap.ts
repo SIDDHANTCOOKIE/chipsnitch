@@ -70,7 +70,9 @@ export async function swap(part: string, opts: Options & { max?: number; jobs?: 
         const c = await compare(part, alt.lcsc, opts);
         out.push({ ...base, verdict: c.verdict, findings: c.findings.filter((f) => f.severity !== 'info') });
       } catch (e) {
-        out.push({ ...base, verdict: 'unreadable', findings: [], error: (e as Error).message.split('\n')[0] });
+        const msg = (e as Error).message.split('\n')[0]!;
+        const noModel = /credentials|API key|claude CLI|not logged in|ENOENT/i.test(msg);
+        out.push({ ...base, verdict: 'unreadable', findings: [], error: noModel ? 'not checked yet: reading a new datasheet needs a model (set ANTHROPIC_API_KEY or log in to Claude Code)' : msg });
       }
     }
   }));

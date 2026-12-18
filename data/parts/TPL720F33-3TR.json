@@ -1,0 +1,560 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "3PEAK",
+  "mpn": "TPL720F33-3TR",
+  "description": "The TPL720 series are 400 mA CMOS LDO regulators with a typical quiescent current of 1.4 μA and fixed outputs from 1 V to 3.6 V. The TPL720F33-3TR is the 3.3 V version in a SOT23-3 package.",
+  "packages": [
+    {
+      "name": "SOT23-3",
+      "pin_count": 3,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "TPL720F33-3TR   SOT23-3"
+      }
+    },
+    {
+      "name": "SOT23-5",
+      "pin_count": 5,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "TPL720F33-5TR   SOT23-5"
+      }
+    },
+    {
+      "name": "SOT89-3",
+      "pin_count": 3,
+      "exposed_pad": false,
+      "cite": {
+        "page": 2,
+        "quote": "TPL720F33-89TR   SOT89-3"
+      }
+    },
+    {
+      "name": "1×1 DFN-4",
+      "pin_count": 4,
+      "exposed_pad": true,
+      "cite": {
+        "page": 2,
+        "quote": "TPL720F33-FR   1×1 DFN-4"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOT23-3",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground reference pin; connect to PCB ground plane directly",
+      "cite": {
+        "page": 5,
+        "quote": "GND   1   2   1   2   − Ground reference pin. Connect GND pin to PCB ground plane directly."
+      }
+    },
+    {
+      "package": "SOT23-3",
+      "number": "2",
+      "name": "OUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulated output voltage; bypass to GND with 2.2 μF or greater",
+      "cite": {
+        "page": 5,
+        "quote": "OUT   2   5   3   1   O"
+      }
+    },
+    {
+      "package": "SOT23-3",
+      "number": "3",
+      "name": "IN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input voltage; bypass to GND with 1 μF or greater",
+      "cite": {
+        "page": 5,
+        "quote": "IN   3   1   2   4   I Input voltage pin. Bypass IN to GND with a 1 μF or greater capacitor."
+      }
+    },
+    {
+      "package": "SOT23-5",
+      "number": "1",
+      "name": "IN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input voltage; bypass to GND with 1 μF or greater",
+      "cite": {
+        "page": 5,
+        "quote": "IN   3   1   2   4   I Input voltage pin. Bypass IN to GND with a 1 μF or greater capacitor."
+      }
+    },
+    {
+      "package": "SOT23-5",
+      "number": "2",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground reference pin",
+      "cite": {
+        "page": 5,
+        "quote": "GND   1   2   1   2   − Ground reference pin. Connect GND pin to PCB ground plane directly."
+      }
+    },
+    {
+      "package": "SOT23-5",
+      "number": "3",
+      "name": "EN",
+      "role": "signal",
+      "type": "input",
+      "function": "Regulator enable, active high; tie to IN for automatic startup",
+      "cite": {
+        "page": 5,
+        "quote": "EN   −   3   −   3   I"
+      }
+    },
+    {
+      "package": "SOT23-5",
+      "number": "4",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connection",
+      "cite": {
+        "page": 5,
+        "quote": "NC   −   4   −   −   − No connection."
+      }
+    },
+    {
+      "package": "SOT23-5",
+      "number": "5",
+      "name": "OUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulated output voltage",
+      "cite": {
+        "page": 5,
+        "quote": "OUT   2   5   3   1   O"
+      }
+    },
+    {
+      "package": "SOT89-3",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground reference pin",
+      "cite": {
+        "page": 5,
+        "quote": "GND   1   2   1   2   − Ground reference pin. Connect GND pin to PCB ground plane directly."
+      }
+    },
+    {
+      "package": "SOT89-3",
+      "number": "2",
+      "name": "IN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input voltage",
+      "cite": {
+        "page": 5,
+        "quote": "IN   3   1   2   4   I Input voltage pin. Bypass IN to GND with a 1 μF or greater capacitor."
+      }
+    },
+    {
+      "package": "SOT89-3",
+      "number": "3",
+      "name": "OUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulated output voltage",
+      "cite": {
+        "page": 5,
+        "quote": "OUT   2   5   3   1   O"
+      }
+    },
+    {
+      "package": "1×1 DFN-4",
+      "number": "1",
+      "name": "OUT",
+      "role": "power",
+      "type": "power_out",
+      "function": "Regulated output voltage",
+      "cite": {
+        "page": 5,
+        "quote": "OUT   2   5   3   1   O"
+      }
+    },
+    {
+      "package": "1×1 DFN-4",
+      "number": "2",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground reference pin",
+      "cite": {
+        "page": 5,
+        "quote": "GND   1   2   1   2   − Ground reference pin. Connect GND pin to PCB ground plane directly."
+      }
+    },
+    {
+      "package": "1×1 DFN-4",
+      "number": "3",
+      "name": "EN",
+      "role": "signal",
+      "type": "input",
+      "function": "Regulator enable, active high",
+      "cite": {
+        "page": 5,
+        "quote": "EN   −   3   −   3   I"
+      }
+    },
+    {
+      "package": "1×1 DFN-4",
+      "number": "4",
+      "name": "IN",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input voltage",
+      "cite": {
+        "page": 5,
+        "quote": "IN   3   1   2   4   I Input voltage pin. Bypass IN to GND with a 1 μF or greater capacitor."
+      }
+    },
+    {
+      "package": "1×1 DFN-4",
+      "number": "EP",
+      "name": "Thermal Pad",
+      "role": "gnd",
+      "type": "passive",
+      "function": "Thermal pad; connect to PCB ground plane",
+      "cite": {
+        "page": 5,
+        "quote": "Note: Thermal pad must be connected to PCB ground plane to maximum the thermal performance."
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Input voltage",
+      "pins": "IN, EN",
+      "min": -0.3,
+      "max": 6.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 6,
+        "quote": "VIN, VEN   Input Voltage   −0.3   6.5   V"
+      }
+    },
+    {
+      "parameter": "Output voltage",
+      "pins": "OUT",
+      "min": -0.3,
+      "max": 6.5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 6,
+        "quote": "VOUT   Output Voltage   −0.3   6.5   V"
+      }
+    },
+    {
+      "parameter": "Junction temperature",
+      "pins": "",
+      "min": -40,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 6,
+        "quote": "TJ   Junction Temperature Range   −40   150   °C"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 6,
+        "quote": "TSTG   Storage Temperature Range   −65   150   °C"
+      }
+    },
+    {
+      "parameter": "Lead temperature",
+      "pins": "",
+      "min": null,
+      "max": 260,
+      "unit": "°C",
+      "conditions": "Soldering 10 sec",
+      "cite": {
+        "page": 6,
+        "quote": "TL   Lead Temperature (Soldering 10 sec)   260   °C"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Input voltage",
+      "pins": "IN",
+      "min": 2.4,
+      "max": 6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 6,
+        "quote": "VIN   Input Voltage   2.4   6   V"
+      }
+    },
+    {
+      "parameter": "Enable voltage",
+      "pins": "EN",
+      "min": 0,
+      "max": null,
+      "unit": "V",
+      "conditions": "Max = VIN",
+      "cite": {
+        "page": 6,
+        "quote": "VEN   Enable Voltage   0   VIN   V"
+      }
+    },
+    {
+      "parameter": "Output voltage",
+      "pins": "OUT",
+      "min": 0,
+      "max": 5,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 6,
+        "quote": "VOUT   Output Voltage   0   5   V"
+      }
+    },
+    {
+      "parameter": "Output current",
+      "pins": "OUT",
+      "min": 0,
+      "max": 400,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 6,
+        "quote": "IOUT   Output Current   0   400   mA"
+      }
+    },
+    {
+      "parameter": "Operating junction temperature",
+      "pins": "",
+      "min": -40,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 6,
+        "quote": "TJ   Operating Junction Temperature Range   −40   125   °C"
+      }
+    },
+    {
+      "parameter": "Operating ambient temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 6,
+        "quote": "TA   Operating Ambient Temperature Range   −40   85   °C"
+      }
+    }
+  ],
+  "notes": [
+    "The SOT23-3 package (TPL720F33-3TR) has no EN pin, so the regulator is always on. Its pinout is 1=GND, 2=OUT, 3=IN.",
+    "Output capacitor: the minimum effective capacitance is 2.2 μF. The datasheet recommends an X5R or X7R ceramic of 4.7 μF or more with low ESR, and says the part is stable from 2.2 μF to 10 μF.",
+    "Input capacitor: 1 μF or more with a 0.1 μF bypass in parallel. Place all capacitors as close to the pins as possible.",
+    "On the EN versions (SOT23-5 and DFN-4), EN is active high. Tie EN to IN for automatic startup.",
+    "The DFN-4 thermal pad must be connected to the PCB ground plane.",
+    "Undervoltage lockout (UVLO) holds the output off below 1.8 V on VIN, which is rising, with 200 mV hysteresis."
+  ],
+  "source": {
+    "sha256": "c65dff82814441be31971872dd8cc77239f94bdd039036c149007affaecc4b2e",
+    "pages": 18,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/d7b02437743f9c17106277085b113870.pdf?productCode=C2842389",
+    "lcsc": "C2842389",
+    "supplierPackage": "SOT-23-3",
+    "supplierManufacturer": "3PEAK"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 31,
+      "verified": 31,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "packages[3]",
+          "page": 2,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "operating[4]",
+          "page": 6,
+          "status": "exact"
+        },
+        {
+          "at": "operating[5]",
+          "page": 6,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T22:27:04.619Z"
+}

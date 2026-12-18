@@ -1,0 +1,1032 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Macronix",
+  "mpn": "MX25L3233F",
+  "description": "3V, 32M-bit serial NOR flash with single/dual/quad SPI (MXSMIO) interface, up to 133MHz.",
+  "packages": [
+    {
+      "name": "8-PIN SOP (150mil)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 7,
+        "quote": "8-PIN SOP (150mil)/8-PIN SOP (200mil)"
+      }
+    },
+    {
+      "name": "8-PIN SOP (200mil)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 7,
+        "quote": "8-PIN SOP (150mil)/8-PIN SOP (200mil)"
+      }
+    },
+    {
+      "name": "8-LAND USON (4x3mm)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 7,
+        "quote": "8-LAND USON (4x3mm)"
+      }
+    },
+    {
+      "name": "8-WSON (6x5mm)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 7,
+        "quote": "8-WSON (6x5mm)"
+      }
+    },
+    {
+      "name": "16-PIN SOP (300mil)",
+      "pin_count": 16,
+      "exposed_pad": false,
+      "cite": {
+        "page": 7,
+        "quote": "16-PIN SOP (300mil)"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "8-PIN SOP (150mil)",
+      "number": "1",
+      "name": "CS#",
+      "role": "signal",
+      "type": "input",
+      "function": "Chip Select (active low)",
+      "cite": {
+        "page": 7,
+        "quote": "CS# 1   8 VCC"
+      }
+    },
+    {
+      "package": "8-PIN SOP (150mil)",
+      "number": "2",
+      "name": "SO/SIO1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data output / SIO1 in 2x/4x I/O mode",
+      "cite": {
+        "page": 7,
+        "quote": "SO/SIO1 2   7 HOLD#/SIO3"
+      }
+    },
+    {
+      "package": "8-PIN SOP (150mil)",
+      "number": "3",
+      "name": "WP#/SIO2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Write protect (active low) / SIO2 in 4x I/O mode",
+      "cite": {
+        "page": 7,
+        "quote": "WP#/SIO2 3   6 SCLK"
+      }
+    },
+    {
+      "package": "8-PIN SOP (150mil)",
+      "number": "4",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 7,
+        "quote": "GND 4   5 SI/SIO0"
+      }
+    },
+    {
+      "package": "8-PIN SOP (150mil)",
+      "number": "5",
+      "name": "SI/SIO0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data input / SIO0 in 2x/4x I/O mode",
+      "cite": {
+        "page": 7,
+        "quote": "GND 4   5 SI/SIO0"
+      }
+    },
+    {
+      "package": "8-PIN SOP (150mil)",
+      "number": "6",
+      "name": "SCLK",
+      "role": "signal",
+      "type": "input",
+      "function": "Clock input",
+      "cite": {
+        "page": 7,
+        "quote": "WP#/SIO2 3   6 SCLK"
+      }
+    },
+    {
+      "package": "8-PIN SOP (150mil)",
+      "number": "7",
+      "name": "HOLD#/SIO3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Hold (pause device) / SIO3 in 4x I/O mode",
+      "cite": {
+        "page": 7,
+        "quote": "SO/SIO1 2   7 HOLD#/SIO3"
+      }
+    },
+    {
+      "package": "8-PIN SOP (150mil)",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "+3.0V power supply",
+      "cite": {
+        "page": 7,
+        "quote": "CS# 1   8 VCC"
+      }
+    },
+    {
+      "package": "8-PIN SOP (200mil)",
+      "number": "1",
+      "name": "CS#",
+      "role": "signal",
+      "type": "input",
+      "function": "Chip Select (active low)",
+      "cite": {
+        "page": 7,
+        "quote": "CS# 1   8 VCC"
+      }
+    },
+    {
+      "package": "8-PIN SOP (200mil)",
+      "number": "2",
+      "name": "SO/SIO1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data output / SIO1 in 2x/4x I/O mode",
+      "cite": {
+        "page": 7,
+        "quote": "SO/SIO1 2   7 HOLD#/SIO3"
+      }
+    },
+    {
+      "package": "8-PIN SOP (200mil)",
+      "number": "3",
+      "name": "WP#/SIO2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Write protect (active low) / SIO2 in 4x I/O mode",
+      "cite": {
+        "page": 7,
+        "quote": "WP#/SIO2 3   6 SCLK"
+      }
+    },
+    {
+      "package": "8-PIN SOP (200mil)",
+      "number": "4",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 7,
+        "quote": "GND 4   5 SI/SIO0"
+      }
+    },
+    {
+      "package": "8-PIN SOP (200mil)",
+      "number": "5",
+      "name": "SI/SIO0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data input / SIO0 in 2x/4x I/O mode",
+      "cite": {
+        "page": 7,
+        "quote": "GND 4   5 SI/SIO0"
+      }
+    },
+    {
+      "package": "8-PIN SOP (200mil)",
+      "number": "6",
+      "name": "SCLK",
+      "role": "signal",
+      "type": "input",
+      "function": "Clock input",
+      "cite": {
+        "page": 7,
+        "quote": "WP#/SIO2 3   6 SCLK"
+      }
+    },
+    {
+      "package": "8-PIN SOP (200mil)",
+      "number": "7",
+      "name": "HOLD#/SIO3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Hold (pause device) / SIO3 in 4x I/O mode",
+      "cite": {
+        "page": 7,
+        "quote": "SO/SIO1 2   7 HOLD#/SIO3"
+      }
+    },
+    {
+      "package": "8-PIN SOP (200mil)",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "+3.0V power supply",
+      "cite": {
+        "page": 7,
+        "quote": "CS# 1   8 VCC"
+      }
+    },
+    {
+      "package": "8-LAND USON (4x3mm)",
+      "number": "1",
+      "name": "CS#",
+      "role": "signal",
+      "type": "input",
+      "function": "Chip Select (active low)",
+      "cite": {
+        "page": 7,
+        "quote": "CS# 1   8 VCC"
+      }
+    },
+    {
+      "package": "8-LAND USON (4x3mm)",
+      "number": "2",
+      "name": "SO/SIO1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data output / SIO1 in 2x/4x I/O mode",
+      "cite": {
+        "page": 7,
+        "quote": "SO/SIO1 2   7 HOLD#/SIO3"
+      }
+    },
+    {
+      "package": "8-LAND USON (4x3mm)",
+      "number": "3",
+      "name": "WP#/SIO2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Write protect (active low) / SIO2 in 4x I/O mode",
+      "cite": {
+        "page": 7,
+        "quote": "WP#/SIO2 3   6 SCLK"
+      }
+    },
+    {
+      "package": "8-LAND USON (4x3mm)",
+      "number": "4",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 7,
+        "quote": "GND 4   5 SI/SIO0"
+      }
+    },
+    {
+      "package": "8-LAND USON (4x3mm)",
+      "number": "5",
+      "name": "SI/SIO0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data input / SIO0 in 2x/4x I/O mode",
+      "cite": {
+        "page": 7,
+        "quote": "GND 4   5 SI/SIO0"
+      }
+    },
+    {
+      "package": "8-LAND USON (4x3mm)",
+      "number": "6",
+      "name": "SCLK",
+      "role": "signal",
+      "type": "input",
+      "function": "Clock input",
+      "cite": {
+        "page": 7,
+        "quote": "WP#/SIO2 3   6 SCLK"
+      }
+    },
+    {
+      "package": "8-LAND USON (4x3mm)",
+      "number": "7",
+      "name": "HOLD#/SIO3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Hold (pause device) / SIO3 in 4x I/O mode",
+      "cite": {
+        "page": 7,
+        "quote": "SO/SIO1 2   7 HOLD#/SIO3"
+      }
+    },
+    {
+      "package": "8-LAND USON (4x3mm)",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "+3.0V power supply",
+      "cite": {
+        "page": 7,
+        "quote": "CS# 1   8 VCC"
+      }
+    },
+    {
+      "package": "8-WSON (6x5mm)",
+      "number": "1",
+      "name": "CS#",
+      "role": "signal",
+      "type": "input",
+      "function": "Chip Select (active low)",
+      "cite": {
+        "page": 7,
+        "quote": "CS# 1   8 VCC"
+      }
+    },
+    {
+      "package": "8-WSON (6x5mm)",
+      "number": "2",
+      "name": "SO/SIO1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data output / SIO1 in 2x/4x I/O mode",
+      "cite": {
+        "page": 7,
+        "quote": "SO/SIO1 2   7 HOLD#/SIO3"
+      }
+    },
+    {
+      "package": "8-WSON (6x5mm)",
+      "number": "3",
+      "name": "WP#/SIO2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Write protect (active low) / SIO2 in 4x I/O mode",
+      "cite": {
+        "page": 7,
+        "quote": "WP#/SIO2 3   6 SCLK"
+      }
+    },
+    {
+      "package": "8-WSON (6x5mm)",
+      "number": "4",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 7,
+        "quote": "GND 4   5 SI/SIO0"
+      }
+    },
+    {
+      "package": "8-WSON (6x5mm)",
+      "number": "5",
+      "name": "SI/SIO0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data input / SIO0 in 2x/4x I/O mode",
+      "cite": {
+        "page": 7,
+        "quote": "GND 4   5 SI/SIO0"
+      }
+    },
+    {
+      "package": "8-WSON (6x5mm)",
+      "number": "6",
+      "name": "SCLK",
+      "role": "signal",
+      "type": "input",
+      "function": "Clock input",
+      "cite": {
+        "page": 7,
+        "quote": "WP#/SIO2 3   6 SCLK"
+      }
+    },
+    {
+      "package": "8-WSON (6x5mm)",
+      "number": "7",
+      "name": "HOLD#/SIO3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Hold (pause device) / SIO3 in 4x I/O mode",
+      "cite": {
+        "page": 7,
+        "quote": "SO/SIO1 2   7 HOLD#/SIO3"
+      }
+    },
+    {
+      "package": "8-WSON (6x5mm)",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "+3.0V power supply",
+      "cite": {
+        "page": 7,
+        "quote": "CS# 1   8 VCC"
+      }
+    },
+    {
+      "package": "16-PIN SOP (300mil)",
+      "number": "1",
+      "name": "HOLD#/SIO3",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Hold (pause device) / SIO3 in 4x I/O mode",
+      "cite": {
+        "page": 7,
+        "quote": "HOLD#/SIO3 1   16 SCLK"
+      }
+    },
+    {
+      "package": "16-PIN SOP (300mil)",
+      "number": "2",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "+3.0V power supply",
+      "cite": {
+        "page": 7,
+        "quote": "VCC 2   15 SI/SIO0"
+      }
+    },
+    {
+      "package": "16-PIN SOP (300mil)",
+      "number": "3",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connection",
+      "cite": {
+        "page": 7,
+        "quote": "NC 3   14 NC"
+      }
+    },
+    {
+      "package": "16-PIN SOP (300mil)",
+      "number": "4",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connection",
+      "cite": {
+        "page": 7,
+        "quote": "NC 4   13 NC"
+      }
+    },
+    {
+      "package": "16-PIN SOP (300mil)",
+      "number": "5",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connection",
+      "cite": {
+        "page": 7,
+        "quote": "NC 5   12 NC"
+      }
+    },
+    {
+      "package": "16-PIN SOP (300mil)",
+      "number": "6",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connection",
+      "cite": {
+        "page": 7,
+        "quote": "NC 6   11 NC"
+      }
+    },
+    {
+      "package": "16-PIN SOP (300mil)",
+      "number": "7",
+      "name": "CS#",
+      "role": "signal",
+      "type": "input",
+      "function": "Chip Select (active low)",
+      "cite": {
+        "page": 7,
+        "quote": "CS# 7   10 GND"
+      }
+    },
+    {
+      "package": "16-PIN SOP (300mil)",
+      "number": "8",
+      "name": "SO/SIO1",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data output / SIO1 in 2x/4x I/O mode",
+      "cite": {
+        "page": 7,
+        "quote": "SO/SIO1 8   9 WP#/SIO2"
+      }
+    },
+    {
+      "package": "16-PIN SOP (300mil)",
+      "number": "9",
+      "name": "WP#/SIO2",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Write protect (active low) / SIO2 in 4x I/O mode",
+      "cite": {
+        "page": 7,
+        "quote": "SO/SIO1 8   9 WP#/SIO2"
+      }
+    },
+    {
+      "package": "16-PIN SOP (300mil)",
+      "number": "10",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 7,
+        "quote": "CS# 7   10 GND"
+      }
+    },
+    {
+      "package": "16-PIN SOP (300mil)",
+      "number": "11",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connection",
+      "cite": {
+        "page": 7,
+        "quote": "NC 6   11 NC"
+      }
+    },
+    {
+      "package": "16-PIN SOP (300mil)",
+      "number": "12",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connection",
+      "cite": {
+        "page": 7,
+        "quote": "NC 5   12 NC"
+      }
+    },
+    {
+      "package": "16-PIN SOP (300mil)",
+      "number": "13",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connection",
+      "cite": {
+        "page": 7,
+        "quote": "NC 4   13 NC"
+      }
+    },
+    {
+      "package": "16-PIN SOP (300mil)",
+      "number": "14",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No connection",
+      "cite": {
+        "page": 7,
+        "quote": "NC 3   14 NC"
+      }
+    },
+    {
+      "package": "16-PIN SOP (300mil)",
+      "number": "15",
+      "name": "SI/SIO0",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Serial data input / SIO0 in 2x/4x I/O mode",
+      "cite": {
+        "page": 7,
+        "quote": "VCC 2   15 SI/SIO0"
+      }
+    },
+    {
+      "package": "16-PIN SOP (300mil)",
+      "number": "16",
+      "name": "SCLK",
+      "role": "signal",
+      "type": "input",
+      "function": "Clock input",
+      "cite": {
+        "page": 7,
+        "quote": "HOLD#/SIO3 1   16 SCLK"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Ambient operating temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "Industrial grade",
+      "cite": {
+        "page": 65,
+        "quote": "Industrial grade   -40°C to 85°C"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 65,
+        "quote": "Storage Temperature   -65°C to 150°C"
+      }
+    },
+    {
+      "parameter": "Applied input voltage",
+      "pins": "",
+      "min": -0.5,
+      "max": 4.6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 65,
+        "quote": "Applied Input Voltage   -0.5V to 4.6V"
+      }
+    },
+    {
+      "parameter": "Applied output voltage",
+      "pins": "",
+      "min": -0.5,
+      "max": 4.6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 65,
+        "quote": "Applied Output Voltage   -0.5V to 4.6V"
+      }
+    },
+    {
+      "parameter": "VCC to ground potential",
+      "pins": "VCC",
+      "min": -0.5,
+      "max": 4.6,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 65,
+        "quote": "VCC to Ground Potential   -0.5V to 4.6V"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": 2.65,
+      "max": 3.6,
+      "unit": "V",
+      "conditions": "read, erase, and program operations",
+      "cite": {
+        "page": 5,
+        "quote": "VCC = 2.65 to 3.6V"
+      }
+    }
+  ],
+  "notes": [
+    "HOLD#/SIO3 and WP#/SIO2 have internal pull-ups only while not physically connected; the pull-up is disabled if the system has a physical connection to the pin.",
+    "When QE bit = 1 (quad mode), WP#/SIO2 and HOLD#/SIO3 act as SIO2/SIO3 and the hardware protection (HPM) and HOLD features are disabled; QE factory default is 0.",
+    "Hardware protection mode requires SRWD = 1 and WP#/SIO2 low.",
+    "During voltage transitions all pins may overshoot Vss to -2.0V and Vcc to +2.0V for periods up to 20ns.",
+    "Device enters standby when CS# is high and not in operation."
+  ],
+  "source": {
+    "sha256": "2d20cd46d0fd8a9b312d7d9e6a459b2cbb110796478a6b8db2efa6d1056891cc",
+    "pages": 84,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/b05f586d199884e75f5e0269129d8bec.pdf?productCode=C190802",
+    "lcsc": "C190802",
+    "supplierPackage": "SOP-8-208mil",
+    "supplierManufacturer": "MXIC"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 59,
+      "verified": 59,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "packages[3]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "packages[4]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[27]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[28]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[29]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[30]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[31]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[32]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[33]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[34]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[35]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[36]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[37]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[38]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[39]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[40]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[41]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[42]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[43]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[44]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[45]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[46]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "pins[47]",
+          "page": 7,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 65,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 65,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 65,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 65,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 65,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 5,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T22:38:36.684Z"
+}

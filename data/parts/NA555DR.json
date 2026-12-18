@@ -1,0 +1,1514 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "Texas Instruments",
+  "mpn": "NA555DR",
+  "description": "NA555 precision timer (xx555 family) for monostable or astable operation, with a TTL-compatible output that can sink or source up to 200 mA; supplied here in the SOIC-8 (D) package.",
+  "packages": [
+    {
+      "name": "SOIC (8)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "SOIC (8)   4.90 mm × 3.91 mm"
+      }
+    },
+    {
+      "name": "PDIP (8)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "PDIP (8)   9.81 mm × 6.35 mm"
+      }
+    },
+    {
+      "name": "SOP (8)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "SOP (8)   6.20 mm × 5.30 mm"
+      }
+    },
+    {
+      "name": "TSSOP (8)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 1,
+        "quote": "TSSOP (8)   3.00 mm × 4.40 mm"
+      }
+    },
+    {
+      "name": "JG (8)",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "SE555...D, JG, OR P PACKAGE"
+      }
+    },
+    {
+      "name": "FK (20)",
+      "pin_count": 20,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "SE555...FK PACKAGE"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOIC (8)",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "GND   1   2   –   Ground"
+      }
+    },
+    {
+      "package": "SOIC (8)",
+      "number": "2",
+      "name": "TRIG",
+      "role": "signal",
+      "type": "input",
+      "function": "Start of timing input; TRIG < 1/2 CONT sets output high and discharge open",
+      "cite": {
+        "page": 3,
+        "quote": "TRIG   2   5   I   Start of timing input."
+      }
+    },
+    {
+      "package": "SOIC (8)",
+      "number": "3",
+      "name": "OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "High current timer output signal",
+      "cite": {
+        "page": 3,
+        "quote": "OUT   3   7   O   High current timer output signal"
+      }
+    },
+    {
+      "package": "SOIC (8)",
+      "number": "4",
+      "name": "RESET",
+      "role": "signal",
+      "type": "input",
+      "function": "Active low reset input forces output and discharge low",
+      "cite": {
+        "page": 3,
+        "quote": "RESET   4   10   I   Active low reset input forces output and discharge low."
+      }
+    },
+    {
+      "package": "SOIC (8)",
+      "number": "5",
+      "name": "CONT",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Controls comparator thresholds, outputs 2/3 VCC, allows bypass capacitor connection",
+      "cite": {
+        "page": 3,
+        "quote": "CONT   5   12   I/O"
+      }
+    },
+    {
+      "package": "SOIC (8)",
+      "number": "6",
+      "name": "THRES",
+      "role": "signal",
+      "type": "input",
+      "function": "End of timing input; THRES > CONT sets output low and discharge low",
+      "cite": {
+        "page": 3,
+        "quote": "THRES   6   15   I   End of timing input."
+      }
+    },
+    {
+      "package": "SOIC (8)",
+      "number": "7",
+      "name": "DISCH",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Open collector output to discharge timing capacitor",
+      "cite": {
+        "page": 3,
+        "quote": "DISCH   7   17   O   Open collector output to discharge timing capacitor"
+      }
+    },
+    {
+      "package": "SOIC (8)",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input supply voltage",
+      "cite": {
+        "page": 3,
+        "quote": "VCC   8   20   –   Input supply voltage, 4.5 V to 16 V."
+      }
+    },
+    {
+      "package": "PDIP (8)",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "GND   1   2   –   Ground"
+      }
+    },
+    {
+      "package": "PDIP (8)",
+      "number": "2",
+      "name": "TRIG",
+      "role": "signal",
+      "type": "input",
+      "function": "Start of timing input",
+      "cite": {
+        "page": 3,
+        "quote": "TRIG   2   5   I   Start of timing input."
+      }
+    },
+    {
+      "package": "PDIP (8)",
+      "number": "3",
+      "name": "OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "High current timer output signal",
+      "cite": {
+        "page": 3,
+        "quote": "OUT   3   7   O   High current timer output signal"
+      }
+    },
+    {
+      "package": "PDIP (8)",
+      "number": "4",
+      "name": "RESET",
+      "role": "signal",
+      "type": "input",
+      "function": "Active low reset input",
+      "cite": {
+        "page": 3,
+        "quote": "RESET   4   10   I   Active low reset input forces output and discharge low."
+      }
+    },
+    {
+      "package": "PDIP (8)",
+      "number": "5",
+      "name": "CONT",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Control voltage / comparator thresholds",
+      "cite": {
+        "page": 3,
+        "quote": "CONT   5   12   I/O"
+      }
+    },
+    {
+      "package": "PDIP (8)",
+      "number": "6",
+      "name": "THRES",
+      "role": "signal",
+      "type": "input",
+      "function": "End of timing input",
+      "cite": {
+        "page": 3,
+        "quote": "THRES   6   15   I   End of timing input."
+      }
+    },
+    {
+      "package": "PDIP (8)",
+      "number": "7",
+      "name": "DISCH",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Open collector discharge output",
+      "cite": {
+        "page": 3,
+        "quote": "DISCH   7   17   O   Open collector output to discharge timing capacitor"
+      }
+    },
+    {
+      "package": "PDIP (8)",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input supply voltage",
+      "cite": {
+        "page": 3,
+        "quote": "VCC   8   20   –   Input supply voltage, 4.5 V to 16 V."
+      }
+    },
+    {
+      "package": "SOP (8)",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "GND   1   2   –   Ground"
+      }
+    },
+    {
+      "package": "SOP (8)",
+      "number": "2",
+      "name": "TRIG",
+      "role": "signal",
+      "type": "input",
+      "function": "Start of timing input",
+      "cite": {
+        "page": 3,
+        "quote": "TRIG   2   5   I   Start of timing input."
+      }
+    },
+    {
+      "package": "SOP (8)",
+      "number": "3",
+      "name": "OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "High current timer output signal",
+      "cite": {
+        "page": 3,
+        "quote": "OUT   3   7   O   High current timer output signal"
+      }
+    },
+    {
+      "package": "SOP (8)",
+      "number": "4",
+      "name": "RESET",
+      "role": "signal",
+      "type": "input",
+      "function": "Active low reset input",
+      "cite": {
+        "page": 3,
+        "quote": "RESET   4   10   I   Active low reset input forces output and discharge low."
+      }
+    },
+    {
+      "package": "SOP (8)",
+      "number": "5",
+      "name": "CONT",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Control voltage / comparator thresholds",
+      "cite": {
+        "page": 3,
+        "quote": "CONT   5   12   I/O"
+      }
+    },
+    {
+      "package": "SOP (8)",
+      "number": "6",
+      "name": "THRES",
+      "role": "signal",
+      "type": "input",
+      "function": "End of timing input",
+      "cite": {
+        "page": 3,
+        "quote": "THRES   6   15   I   End of timing input."
+      }
+    },
+    {
+      "package": "SOP (8)",
+      "number": "7",
+      "name": "DISCH",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Open collector discharge output",
+      "cite": {
+        "page": 3,
+        "quote": "DISCH   7   17   O   Open collector output to discharge timing capacitor"
+      }
+    },
+    {
+      "package": "SOP (8)",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input supply voltage",
+      "cite": {
+        "page": 3,
+        "quote": "VCC   8   20   –   Input supply voltage, 4.5 V to 16 V."
+      }
+    },
+    {
+      "package": "TSSOP (8)",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "GND   1   2   –   Ground"
+      }
+    },
+    {
+      "package": "TSSOP (8)",
+      "number": "2",
+      "name": "TRIG",
+      "role": "signal",
+      "type": "input",
+      "function": "Start of timing input",
+      "cite": {
+        "page": 3,
+        "quote": "TRIG   2   5   I   Start of timing input."
+      }
+    },
+    {
+      "package": "TSSOP (8)",
+      "number": "3",
+      "name": "OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "High current timer output signal",
+      "cite": {
+        "page": 3,
+        "quote": "OUT   3   7   O   High current timer output signal"
+      }
+    },
+    {
+      "package": "TSSOP (8)",
+      "number": "4",
+      "name": "RESET",
+      "role": "signal",
+      "type": "input",
+      "function": "Active low reset input",
+      "cite": {
+        "page": 3,
+        "quote": "RESET   4   10   I   Active low reset input forces output and discharge low."
+      }
+    },
+    {
+      "package": "TSSOP (8)",
+      "number": "5",
+      "name": "CONT",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Control voltage / comparator thresholds",
+      "cite": {
+        "page": 3,
+        "quote": "CONT   5   12   I/O"
+      }
+    },
+    {
+      "package": "TSSOP (8)",
+      "number": "6",
+      "name": "THRES",
+      "role": "signal",
+      "type": "input",
+      "function": "End of timing input",
+      "cite": {
+        "page": 3,
+        "quote": "THRES   6   15   I   End of timing input."
+      }
+    },
+    {
+      "package": "TSSOP (8)",
+      "number": "7",
+      "name": "DISCH",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Open collector discharge output",
+      "cite": {
+        "page": 3,
+        "quote": "DISCH   7   17   O   Open collector output to discharge timing capacitor"
+      }
+    },
+    {
+      "package": "TSSOP (8)",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input supply voltage",
+      "cite": {
+        "page": 3,
+        "quote": "VCC   8   20   –   Input supply voltage, 4.5 V to 16 V."
+      }
+    },
+    {
+      "package": "JG (8)",
+      "number": "1",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "GND   1   2   –   Ground"
+      }
+    },
+    {
+      "package": "JG (8)",
+      "number": "2",
+      "name": "TRIG",
+      "role": "signal",
+      "type": "input",
+      "function": "Start of timing input",
+      "cite": {
+        "page": 3,
+        "quote": "TRIG   2   5   I   Start of timing input."
+      }
+    },
+    {
+      "package": "JG (8)",
+      "number": "3",
+      "name": "OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "High current timer output signal",
+      "cite": {
+        "page": 3,
+        "quote": "OUT   3   7   O   High current timer output signal"
+      }
+    },
+    {
+      "package": "JG (8)",
+      "number": "4",
+      "name": "RESET",
+      "role": "signal",
+      "type": "input",
+      "function": "Active low reset input",
+      "cite": {
+        "page": 3,
+        "quote": "RESET   4   10   I   Active low reset input forces output and discharge low."
+      }
+    },
+    {
+      "package": "JG (8)",
+      "number": "5",
+      "name": "CONT",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Control voltage / comparator thresholds",
+      "cite": {
+        "page": 3,
+        "quote": "CONT   5   12   I/O"
+      }
+    },
+    {
+      "package": "JG (8)",
+      "number": "6",
+      "name": "THRES",
+      "role": "signal",
+      "type": "input",
+      "function": "End of timing input",
+      "cite": {
+        "page": 3,
+        "quote": "THRES   6   15   I   End of timing input."
+      }
+    },
+    {
+      "package": "JG (8)",
+      "number": "7",
+      "name": "DISCH",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Open collector discharge output",
+      "cite": {
+        "page": 3,
+        "quote": "DISCH   7   17   O   Open collector output to discharge timing capacitor"
+      }
+    },
+    {
+      "package": "JG (8)",
+      "number": "8",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input supply voltage",
+      "cite": {
+        "page": 3,
+        "quote": "VCC   8   20   –   Input supply voltage, 4.5 V to 16 V."
+      }
+    },
+    {
+      "package": "FK (20)",
+      "number": "1",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 3,
+        "quote": "NC   –   No internal connection"
+      }
+    },
+    {
+      "package": "FK (20)",
+      "number": "2",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground",
+      "cite": {
+        "page": 3,
+        "quote": "GND   1   2   –   Ground"
+      }
+    },
+    {
+      "package": "FK (20)",
+      "number": "3",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 3,
+        "quote": "NC   –   No internal connection"
+      }
+    },
+    {
+      "package": "FK (20)",
+      "number": "4",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 3,
+        "quote": "NC   –   No internal connection"
+      }
+    },
+    {
+      "package": "FK (20)",
+      "number": "5",
+      "name": "TRIG",
+      "role": "signal",
+      "type": "input",
+      "function": "Start of timing input",
+      "cite": {
+        "page": 3,
+        "quote": "TRIG   2   5   I   Start of timing input."
+      }
+    },
+    {
+      "package": "FK (20)",
+      "number": "6",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 3,
+        "quote": "NC   –   No internal connection"
+      }
+    },
+    {
+      "package": "FK (20)",
+      "number": "7",
+      "name": "OUT",
+      "role": "signal",
+      "type": "output",
+      "function": "High current timer output signal",
+      "cite": {
+        "page": 3,
+        "quote": "OUT   3   7   O   High current timer output signal"
+      }
+    },
+    {
+      "package": "FK (20)",
+      "number": "8",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 3,
+        "quote": "NC   –   No internal connection"
+      }
+    },
+    {
+      "package": "FK (20)",
+      "number": "9",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 3,
+        "quote": "NC   –   No internal connection"
+      }
+    },
+    {
+      "package": "FK (20)",
+      "number": "10",
+      "name": "RESET",
+      "role": "signal",
+      "type": "input",
+      "function": "Active low reset input",
+      "cite": {
+        "page": 3,
+        "quote": "RESET   4   10   I   Active low reset input forces output and discharge low."
+      }
+    },
+    {
+      "package": "FK (20)",
+      "number": "11",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 3,
+        "quote": "NC   –   No internal connection"
+      }
+    },
+    {
+      "package": "FK (20)",
+      "number": "12",
+      "name": "CONT",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "Control voltage / comparator thresholds",
+      "cite": {
+        "page": 3,
+        "quote": "CONT   5   12   I/O"
+      }
+    },
+    {
+      "package": "FK (20)",
+      "number": "13",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 3,
+        "quote": "NC   –   No internal connection"
+      }
+    },
+    {
+      "package": "FK (20)",
+      "number": "14",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 3,
+        "quote": "NC   –   No internal connection"
+      }
+    },
+    {
+      "package": "FK (20)",
+      "number": "15",
+      "name": "THRES",
+      "role": "signal",
+      "type": "input",
+      "function": "End of timing input",
+      "cite": {
+        "page": 3,
+        "quote": "THRES   6   15   I   End of timing input."
+      }
+    },
+    {
+      "package": "FK (20)",
+      "number": "16",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 3,
+        "quote": "NC   –   No internal connection"
+      }
+    },
+    {
+      "package": "FK (20)",
+      "number": "17",
+      "name": "DISCH",
+      "role": "signal",
+      "type": "open_drain",
+      "function": "Open collector discharge output",
+      "cite": {
+        "page": 3,
+        "quote": "DISCH   7   17   O   Open collector output to discharge timing capacitor"
+      }
+    },
+    {
+      "package": "FK (20)",
+      "number": "18",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 3,
+        "quote": "NC   –   No internal connection"
+      }
+    },
+    {
+      "package": "FK (20)",
+      "number": "19",
+      "name": "NC",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "No internal connection",
+      "cite": {
+        "page": 3,
+        "quote": "NC   –   No internal connection"
+      }
+    },
+    {
+      "package": "FK (20)",
+      "number": "20",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Input supply voltage",
+      "cite": {
+        "page": 3,
+        "quote": "VCC   8   20   –   Input supply voltage, 4.5 V to 16 V."
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": null,
+      "max": 18,
+      "unit": "V",
+      "conditions": "with respect to GND",
+      "cite": {
+        "page": 4,
+        "quote": "V   Supply voltage(2)   18   V"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "CONT, RESET, THRES, TRIG",
+      "min": null,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VCC",
+      "cite": {
+        "page": 4,
+        "quote": "VI   Input voltage   CONT, RESET, THRES, TRIG   VCC   V"
+      }
+    },
+    {
+      "parameter": "Output current",
+      "pins": "OUT",
+      "min": -225,
+      "max": 225,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "IO   Output current   ±225   mA"
+      }
+    },
+    {
+      "parameter": "Package thermal impedance θJA",
+      "pins": "",
+      "min": null,
+      "max": 97,
+      "unit": "°C/W",
+      "conditions": "D package",
+      "cite": {
+        "page": 4,
+        "quote": "D package   97"
+      }
+    },
+    {
+      "parameter": "Package thermal impedance θJA",
+      "pins": "",
+      "min": null,
+      "max": 85,
+      "unit": "°C/W",
+      "conditions": "P package",
+      "cite": {
+        "page": 4,
+        "quote": "P package   85"
+      }
+    },
+    {
+      "parameter": "Package thermal impedance θJA",
+      "pins": "",
+      "min": null,
+      "max": 95,
+      "unit": "°C/W",
+      "conditions": "PS package",
+      "cite": {
+        "page": 4,
+        "quote": "PS package   95"
+      }
+    },
+    {
+      "parameter": "Package thermal impedance θJA",
+      "pins": "",
+      "min": null,
+      "max": 149,
+      "unit": "°C/W",
+      "conditions": "PW package",
+      "cite": {
+        "page": 4,
+        "quote": "PW package   149"
+      }
+    },
+    {
+      "parameter": "Package thermal impedance θJC",
+      "pins": "",
+      "min": null,
+      "max": 5.61,
+      "unit": "°C/W",
+      "conditions": "FK package",
+      "cite": {
+        "page": 4,
+        "quote": "FK package   5.61"
+      }
+    },
+    {
+      "parameter": "Package thermal impedance θJC",
+      "pins": "",
+      "min": null,
+      "max": 14.5,
+      "unit": "°C/W",
+      "conditions": "JG package",
+      "cite": {
+        "page": 4,
+        "quote": "JG package   14.5"
+      }
+    },
+    {
+      "parameter": "Operating virtual junction temperature",
+      "pins": "",
+      "min": null,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "TJ   Operating virtual junction temperature   150   °C"
+      }
+    },
+    {
+      "parameter": "Case temperature for 60 s",
+      "pins": "",
+      "min": null,
+      "max": 260,
+      "unit": "°C",
+      "conditions": "FK package",
+      "cite": {
+        "page": 4,
+        "quote": "Case temperature for 60 s   FK package   260   °C"
+      }
+    },
+    {
+      "parameter": "Lead temperature 1,6 mm from case for 60 s",
+      "pins": "",
+      "min": null,
+      "max": 300,
+      "unit": "°C",
+      "conditions": "JG package",
+      "cite": {
+        "page": 4,
+        "quote": "Lead temperature 1,6 mm (1/16 in) from case for 60 s   JG package   300   °C"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "Tstg   Storage temperature range   –65   150   °C"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": 4.5,
+      "max": 16,
+      "unit": "V",
+      "conditions": "NA555, NE555, SA555",
+      "cite": {
+        "page": 4,
+        "quote": "NA555, NE555, SA555   4.5   16"
+      }
+    },
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": 4.5,
+      "max": 18,
+      "unit": "V",
+      "conditions": "SE555",
+      "cite": {
+        "page": 4,
+        "quote": "SE555   4.5   18"
+      }
+    },
+    {
+      "parameter": "Input voltage",
+      "pins": "CONT, RESET, THRES, TRIG",
+      "min": null,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VCC",
+      "cite": {
+        "page": 4,
+        "quote": "VI   Input voltage   CONT, RESET, THRES, and TRIG   VCC   V"
+      }
+    },
+    {
+      "parameter": "Output current",
+      "pins": "OUT",
+      "min": -200,
+      "max": 200,
+      "unit": "mA",
+      "conditions": "",
+      "cite": {
+        "page": 4,
+        "quote": "IO   Output current   ±200   mA"
+      }
+    },
+    {
+      "parameter": "Operating free-air temperature",
+      "pins": "",
+      "min": -40,
+      "max": 105,
+      "unit": "°C",
+      "conditions": "NA555",
+      "cite": {
+        "page": 4,
+        "quote": "NA555   –40   105"
+      }
+    },
+    {
+      "parameter": "Operating free-air temperature",
+      "pins": "",
+      "min": 0,
+      "max": 70,
+      "unit": "°C",
+      "conditions": "NE555",
+      "cite": {
+        "page": 4,
+        "quote": "NE555   0   70"
+      }
+    },
+    {
+      "parameter": "Operating free-air temperature",
+      "pins": "",
+      "min": -40,
+      "max": 85,
+      "unit": "°C",
+      "conditions": "SA555",
+      "cite": {
+        "page": 4,
+        "quote": "SA555   –40   85"
+      }
+    },
+    {
+      "parameter": "Operating free-air temperature",
+      "pins": "",
+      "min": -55,
+      "max": 125,
+      "unit": "°C",
+      "conditions": "SE555",
+      "cite": {
+        "page": 4,
+        "quote": "SE555   –55   125"
+      }
+    }
+  ],
+  "notes": [
+    "If RESET is not used, connect it to VCC to prevent false triggering (page 10).",
+    "Decoupling CONT to ground with a capacitor (e.g. 0.01 µF) can improve operation; evaluate per application (Figure 12, Note A).",
+    "DISCH is an open-collector output: when the output is low it gives a low-impedance path to ground.",
+    "Pins marked NC have no internal connection (FK package only).",
+    "NA555 comes in D (SOIC-8) or P (PDIP-8) packages; FK and JG pinouts apply to SE555 only.",
+    "RESET overrides TRIG, and TRIG overrides THRES.",
+    "THRES current limits the timing resistors: RA+RB max ≈3.4 MΩ at VCC=5 V and 10 MΩ at VCC=15 V.",
+    "Input voltage on CONT, RESET, THRES and TRIG must not exceed VCC."
+  ],
+  "source": {
+    "sha256": "382bf7c3def34d3f2f80ac06bf24937d24db204ab5bf2c2437ac2796b4a2dae2",
+    "pages": 36,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/9a88cb580e124fe391751cdbe78fe93b.pdf?productCode=C128415",
+    "lcsc": "C128415",
+    "supplierPackage": "SOIC-8",
+    "supplierManufacturer": "TI"
+  },
+  "verification": {
+    "confidence": 0.97,
+    "citations": {
+      "total": 87,
+      "verified": 87,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[2]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[3]",
+          "page": 1,
+          "status": "exact"
+        },
+        {
+          "at": "packages[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "packages[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[17]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[18]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[19]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[20]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[21]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[22]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[23]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[24]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[25]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[26]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[27]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[28]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[29]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[30]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[31]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[32]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[33]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[34]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[35]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[36]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[37]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[38]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[39]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[40]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[41]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[42]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[43]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[44]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[45]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[46]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[47]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[48]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[49]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[50]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[51]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[52]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[53]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[54]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[55]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[56]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[57]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[58]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[59]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[10]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[11]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[12]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[2]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[3]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[4]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[5]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[6]",
+          "page": 4,
+          "status": "exact"
+        },
+        {
+          "at": "operating[7]",
+          "page": 4,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "pin-number-unproven",
+        "message": "FK (20): the quotes for pins 1, 3, 4, 6, 8, 9, 11, 13, 14, 16, 18, 19 don't tie the name to the pin number (likely read from a pinout drawing); check the datasheet figure"
+      }
+    ]
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T22:25:00.029Z"
+}

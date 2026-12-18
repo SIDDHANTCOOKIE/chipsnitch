@@ -1,0 +1,274 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "XBLW (Xinbole)",
+  "mpn": "LM358BDTR",
+  "description": "Low-power dual operational amplifier with internal frequency compensation. It runs from a single 3 V to 32 V supply or from split ±1.5 V to ±16 V supplies.",
+  "packages": [
+    {
+      "name": "SOP-8",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 9,
+        "quote": "» SOP-8"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SOP-8",
+      "number": "1",
+      "name": "Out1",
+      "role": "signal",
+      "type": "output",
+      "function": "Amplifier 1 output",
+      "cite": {
+        "page": 3,
+        "quote": "outt [1] 8] veer"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "2",
+      "name": "In1-",
+      "role": "signal",
+      "type": "analog",
+      "function": "Amplifier 1 inverting input",
+      "cite": {
+        "page": 3,
+        "quote": "Int- i Out2"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "3",
+      "name": "In1+",
+      "role": "signal",
+      "type": "analog",
+      "function": "Amplifier 1 non-inverting input",
+      "cite": {
+        "page": 3,
+        "quote": "In1+ A In2-"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "4",
+      "name": "Vee",
+      "role": "power",
+      "type": "power_in",
+      "function": "Negative supply, or GND when running from a single supply",
+      "cite": {
+        "page": 3,
+        "quote": "Vee [4] 5] In2+"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "5",
+      "name": "In2+",
+      "role": "signal",
+      "type": "analog",
+      "function": "Amplifier 2 non-inverting input",
+      "cite": {
+        "page": 3,
+        "quote": "Vee [4] 5] In2+"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "6",
+      "name": "In2-",
+      "role": "signal",
+      "type": "analog",
+      "function": "Amplifier 2 inverting input",
+      "cite": {
+        "page": 3,
+        "quote": "In1+ A In2-"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "7",
+      "name": "Out2",
+      "role": "signal",
+      "type": "output",
+      "function": "Amplifier 2 output",
+      "cite": {
+        "page": 3,
+        "quote": "Int- i Out2"
+      }
+    },
+    {
+      "package": "SOP-8",
+      "number": "8",
+      "name": "Vcc",
+      "role": "power",
+      "type": "power_in",
+      "function": "Positive supply",
+      "cite": {
+        "page": 3,
+        "quote": "outt [1] 8] veer"
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Power supply voltage",
+      "pins": "Vcc",
+      "min": null,
+      "max": 32,
+      "unit": "V",
+      "conditions": "single supply (dual supply: ±16 V)",
+      "cite": {
+        "page": 3,
+        "quote": "Power Supply Voltages 32 or +16"
+      }
+    },
+    {
+      "parameter": "Input common mode voltage range",
+      "pins": "In1+, In1-, In2+, In2-",
+      "min": -0.3,
+      "max": null,
+      "unit": "V",
+      "conditions": "upper limit is VCC",
+      "cite": {
+        "page": 3,
+        "quote": "Input Common Mode Voltage Range -0.3 ~ VCC"
+      }
+    },
+    {
+      "parameter": "Storage temperature range",
+      "pins": "",
+      "min": -65,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 3,
+        "quote": "Storage Temperature Range -65 ~ 150"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Single supply voltage",
+      "pins": "Vcc",
+      "min": 3,
+      "max": 32,
+      "unit": "V",
+      "conditions": "from the Features list (the datasheet has no recommended operating conditions table)",
+      "cite": {
+        "page": 2,
+        "quote": "Single supply:3V to 32V"
+      }
+    }
+  ],
+  "notes": [
+    "The datasheet gives one generic 8-pin pinout that covers the DIP-8, MSOP-8, SOP-8 and TSSOP-8 packages.",
+    "In the absolute maximum ratings table, the values for input differential voltage, power dissipation, input current, junction temperature and operating temperature could not be read from the scanned text, so they are not listed here.",
+    "Output short circuit to ground (one amplifier) is rated as continuous at V=15V, TA=25°C.",
+    "The common-mode input range reaches the negative supply. At V+=30V it goes up to Vcc-1.5V.",
+    "Pin 4 (Vee) connects to GND when running from a single supply, or to the negative rail when running from split supplies."
+  ],
+  "source": {
+    "sha256": "29af799c592262c15bb8c2b6cf19fdbce8a36631df21bd50e0828d92ea7ba1f4",
+    "pages": 11,
+    "textSource": "ocr",
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/9a83e251ac9df84d57b5d8f1e38a41ab.pdf?productCode=C18723607",
+    "lcsc": "C18723607",
+    "supplierPackage": "SOP-8",
+    "supplierManufacturer": "XBLW"
+  },
+  "verification": {
+    "confidence": 0.97,
+    "citations": {
+      "total": 13,
+      "verified": 13,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 2,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "ocr-text",
+        "message": "the datasheet is a scan: its text was read with OCR, so a quote can match a misread. Check pin numbers against the PDF."
+      },
+      {
+        "severity": "warning",
+        "code": "pin-number-unproven",
+        "message": "SOP-8: the quotes for pins 1, 2, 3, 6, 7, 8 don't tie the name to the pin number (likely read from a pinout drawing); check the datasheet figure"
+      }
+    ]
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T22:26:00.739Z"
+}

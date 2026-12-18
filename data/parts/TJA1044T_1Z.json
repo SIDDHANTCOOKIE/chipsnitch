@@ -1,0 +1,668 @@
+{
+  "schema": "chipsnitch/part@1",
+  "manufacturer": "NXP Semiconductors",
+  "mpn": "TJA1044T",
+  "description": "High-speed CAN transceiver with a low-current Standby mode and bus wake-up, ISO 11898-2:2016 compliant. The TJA1044T variant is specified for up to 1 Mbit/s and has no VIO pin.",
+  "packages": [
+    {
+      "name": "SO8",
+      "pin_count": 8,
+      "exposed_pad": false,
+      "cite": {
+        "page": 3,
+        "quote": "plastic small outline package; 8 leads; body width 3.9 mm"
+      }
+    },
+    {
+      "name": "HVSON8",
+      "pin_count": 8,
+      "exposed_pad": true,
+      "cite": {
+        "page": 5,
+        "quote": "c. HVSON8   d. HVSON8 with VIO"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "package": "SO8",
+      "number": "1",
+      "name": "TXD",
+      "role": "signal",
+      "type": "input",
+      "function": "Transmit data input",
+      "cite": {
+        "page": 5,
+        "quote": "TXD   1 I   transmit data input"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "2",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground supply",
+      "cite": {
+        "page": 5,
+        "quote": "GND   2 G   ground supply"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "3",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 5,
+        "quote": "VCC   3 P   supply voltage"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "4",
+      "name": "RXD",
+      "role": "signal",
+      "type": "output",
+      "function": "Receive data output; reads out data from the bus lines",
+      "cite": {
+        "page": 5,
+        "quote": "RXD   4 O   receive data output; reads out data from the bus lines"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "5",
+      "name": "n.c.",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Not connected (non-VIO variants such as TJA1044T)",
+      "cite": {
+        "page": 5,
+        "quote": "n.c.   5 -   not connected; TJA1044T, TJA1044CT(K) and TJA1044GT(K) variants"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "6",
+      "name": "CANL",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "LOW-level CAN bus line",
+      "cite": {
+        "page": 5,
+        "quote": "CANL   6 AIO   LOW-level CAN bus line"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "7",
+      "name": "CANH",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "HIGH-level CAN bus line",
+      "cite": {
+        "page": 5,
+        "quote": "CANH   7 AIO   HIGH-level CAN bus line"
+      }
+    },
+    {
+      "package": "SO8",
+      "number": "8",
+      "name": "STB",
+      "role": "signal",
+      "type": "input",
+      "function": "Standby mode control input",
+      "cite": {
+        "page": 5,
+        "quote": "STB   8 I   Standby mode control input"
+      }
+    },
+    {
+      "package": "HVSON8",
+      "number": "1",
+      "name": "TXD",
+      "role": "signal",
+      "type": "input",
+      "function": "Transmit data input",
+      "cite": {
+        "page": 5,
+        "quote": "TXD   1 I   transmit data input"
+      }
+    },
+    {
+      "package": "HVSON8",
+      "number": "2",
+      "name": "GND",
+      "role": "gnd",
+      "type": "power_in",
+      "function": "Ground supply",
+      "cite": {
+        "page": 5,
+        "quote": "GND   2 G   ground supply"
+      }
+    },
+    {
+      "package": "HVSON8",
+      "number": "3",
+      "name": "VCC",
+      "role": "power",
+      "type": "power_in",
+      "function": "Supply voltage",
+      "cite": {
+        "page": 5,
+        "quote": "VCC   3 P   supply voltage"
+      }
+    },
+    {
+      "package": "HVSON8",
+      "number": "4",
+      "name": "RXD",
+      "role": "signal",
+      "type": "output",
+      "function": "Receive data output; reads out data from the bus lines",
+      "cite": {
+        "page": 5,
+        "quote": "RXD   4 O   receive data output; reads out data from the bus lines"
+      }
+    },
+    {
+      "package": "HVSON8",
+      "number": "5",
+      "name": "n.c.",
+      "role": "nc",
+      "type": "no_connect",
+      "function": "Not connected in non-VIO variants (VIO on TJA1044BTK/GTK/3)",
+      "cite": {
+        "page": 5,
+        "quote": "n.c.   5 -   not connected; TJA1044T, TJA1044CT(K) and TJA1044GT(K) variants"
+      }
+    },
+    {
+      "package": "HVSON8",
+      "number": "6",
+      "name": "CANL",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "LOW-level CAN bus line",
+      "cite": {
+        "page": 5,
+        "quote": "CANL   6 AIO   LOW-level CAN bus line"
+      }
+    },
+    {
+      "package": "HVSON8",
+      "number": "7",
+      "name": "CANH",
+      "role": "signal",
+      "type": "bidirectional",
+      "function": "HIGH-level CAN bus line",
+      "cite": {
+        "page": 5,
+        "quote": "CANH   7 AIO   HIGH-level CAN bus line"
+      }
+    },
+    {
+      "package": "HVSON8",
+      "number": "8",
+      "name": "STB",
+      "role": "signal",
+      "type": "input",
+      "function": "Standby mode control input",
+      "cite": {
+        "page": 5,
+        "quote": "STB   8 I   Standby mode control input"
+      }
+    },
+    {
+      "package": "HVSON8",
+      "number": "EP",
+      "name": "EP",
+      "role": "gnd",
+      "type": "passive",
+      "function": "Exposed center pad connected to die ground; recommended to solder to board ground",
+      "cite": {
+        "page": 5,
+        "quote": "HVSON8 package die supply ground is connected to both the GND pin and the exposed center pad."
+      }
+    }
+  ],
+  "abs_max": [
+    {
+      "parameter": "Voltage on pin",
+      "pins": "CANH, CANL",
+      "min": -42,
+      "max": 42,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 9,
+        "quote": "Vx   voltage on pin x   on pins CANH, CANL   -42 +42   V"
+      }
+    },
+    {
+      "parameter": "Voltage on pin",
+      "pins": "VCC, VIO",
+      "min": -0.3,
+      "max": 7,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 9,
+        "quote": "on pin VCC, VIO   -0.3 +7   V"
+      }
+    },
+    {
+      "parameter": "Voltage on pin",
+      "pins": "TXD, RXD, STB",
+      "min": -0.3,
+      "max": null,
+      "unit": "V",
+      "conditions": "max = VCC + 0.3 V in non-VIO variants (VIO + 0.3 V in VIO variants); never exceed 7 V",
+      "cite": {
+        "page": 9,
+        "quote": "on any other pin   -0.3 VIO + 0.3 V"
+      }
+    },
+    {
+      "parameter": "Voltage between CANH and CANL",
+      "pins": "CANH, CANL",
+      "min": -27,
+      "max": 27,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 9,
+        "quote": "V(CANH-CANL) voltage between pin CANH and   -27 +27   V"
+      }
+    },
+    {
+      "parameter": "Transient voltage",
+      "pins": "CANH, CANL",
+      "min": -100,
+      "max": null,
+      "unit": "V",
+      "conditions": "ISO 7637 pulse 1",
+      "cite": {
+        "page": 9,
+        "quote": "pulse 1   -100 -   V"
+      }
+    },
+    {
+      "parameter": "Transient voltage",
+      "pins": "CANH, CANL",
+      "min": null,
+      "max": 75,
+      "unit": "V",
+      "conditions": "ISO 7637 pulse 2a",
+      "cite": {
+        "page": 9,
+        "quote": "pulse 2a   -   75   V"
+      }
+    },
+    {
+      "parameter": "Transient voltage",
+      "pins": "CANH, CANL",
+      "min": -150,
+      "max": null,
+      "unit": "V",
+      "conditions": "ISO 7637 pulse 3a",
+      "cite": {
+        "page": 9,
+        "quote": "pulse 3a   -150 -   V"
+      }
+    },
+    {
+      "parameter": "Transient voltage",
+      "pins": "CANH, CANL",
+      "min": null,
+      "max": 100,
+      "unit": "V",
+      "conditions": "ISO 7637 pulse 3b",
+      "cite": {
+        "page": 9,
+        "quote": "pulse 3b   -   100   V"
+      }
+    },
+    {
+      "parameter": "ESD voltage (IEC 61000-4-2)",
+      "pins": "CANH, CANL",
+      "min": -8,
+      "max": 8,
+      "unit": "kV",
+      "conditions": "150 pF, 330 Ω",
+      "cite": {
+        "page": 9,
+        "quote": "on pins CANH and CANL   -8   +8   kV"
+      }
+    },
+    {
+      "parameter": "ESD voltage (HBM)",
+      "pins": "any pin",
+      "min": -4,
+      "max": 4,
+      "unit": "kV",
+      "conditions": "AEC-Q100-002",
+      "cite": {
+        "page": 9,
+        "quote": "on any pin   -4   +4   kV"
+      }
+    },
+    {
+      "parameter": "ESD voltage (HBM)",
+      "pins": "CANH, CANL",
+      "min": -8,
+      "max": 8,
+      "unit": "kV",
+      "conditions": "to reference group of all ground and supply pins",
+      "cite": {
+        "page": 9,
+        "quote": "on pins CANH and CANL   -8   +8   kV"
+      }
+    },
+    {
+      "parameter": "ESD voltage (MM)",
+      "pins": "any pin",
+      "min": -200,
+      "max": 200,
+      "unit": "V",
+      "conditions": "200 pF, 0.75 μH, 10 Ω",
+      "cite": {
+        "page": 9,
+        "quote": "on any pin   -200 +200   V"
+      }
+    },
+    {
+      "parameter": "ESD voltage (CDM)",
+      "pins": "corner pins",
+      "min": -750,
+      "max": 750,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 9,
+        "quote": "on corner pins   -750 +750   V"
+      }
+    },
+    {
+      "parameter": "ESD voltage (CDM)",
+      "pins": "any other pin",
+      "min": -500,
+      "max": 500,
+      "unit": "V",
+      "conditions": "",
+      "cite": {
+        "page": 9,
+        "quote": "on any other pin   -500 +500   V"
+      }
+    },
+    {
+      "parameter": "Virtual junction temperature",
+      "pins": "",
+      "min": -40,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 9,
+        "quote": "Tvj   virtual junction temperature   -40 +150   °C"
+      }
+    },
+    {
+      "parameter": "Storage temperature",
+      "pins": "",
+      "min": -55,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "",
+      "cite": {
+        "page": 9,
+        "quote": "Tstg   storage temperature   -55 +150   °C"
+      }
+    }
+  ],
+  "operating": [
+    {
+      "parameter": "Supply voltage",
+      "pins": "VCC",
+      "min": 4.5,
+      "max": 5.5,
+      "unit": "V",
+      "conditions": "from static characteristics (no separate recommended operating table)",
+      "cite": {
+        "page": 10,
+        "quote": "VCC   supply voltage   4.5   -   5.5   V"
+      }
+    },
+    {
+      "parameter": "Virtual junction temperature",
+      "pins": "",
+      "min": -40,
+      "max": 150,
+      "unit": "°C",
+      "conditions": "characterization range",
+      "cite": {
+        "page": 10,
+        "quote": "Tvj = -40 °C to +150 °C; VCC = 4.5 V to 5.5 V"
+      }
+    }
+  ],
+  "notes": [
+    "TJA1044T is a non-VIO variant: pin 5 is not connected (not bonded), and I/O levels follow VCC (5 V compatible). It works with 3.3 V MCUs only if the MCU I/Os are 5 V tolerant.",
+    "TJA1044T is specified for data rates up to 1 Mbit/s and does not support CAN FD timing.",
+    "TXD and STB have internal pull-ups to VCC. Hold both HIGH in Standby mode to minimize supply current.",
+    "STB LOW = Normal mode, STB HIGH = Standby mode. If VCC drops below Vuvd(stb), the device is forced into Standby.",
+    "The TXD dominant time-out disables the transmitter if TXD stays LOW longer than tto(dom)TXD.",
+    "HVSON8 (not available for TJA1044T): the GND pin must be soldered to board ground, and soldering the exposed pad to ground is recommended."
+  ],
+  "source": {
+    "sha256": "7b46c806db7f44198f14aec2de8923155873b083780c643794e41232d565018b",
+    "pages": 29,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/bda031034c4cd77469bdb9c780fe6a9f.pdf?productCode=C520388",
+    "lcsc": "C520388",
+    "supplierPackage": "SOIC-8",
+    "supplierManufacturer": "NXP"
+  },
+  "verification": {
+    "confidence": 1,
+    "citations": {
+      "total": 37,
+      "verified": 37,
+      "checks": [
+        {
+          "at": "packages[0]",
+          "page": 3,
+          "status": "exact"
+        },
+        {
+          "at": "packages[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[0]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[1]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[2]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[3]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[4]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[5]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[6]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[7]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[8]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[9]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[10]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[11]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[12]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[13]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[14]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[15]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "pins[16]",
+          "page": 5,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[0]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[1]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[2]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[3]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[4]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[5]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[6]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[7]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[8]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[9]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[10]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[11]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[12]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[13]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[14]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "abs_max[15]",
+          "page": 9,
+          "status": "exact"
+        },
+        {
+          "at": "operating[0]",
+          "page": 10,
+          "status": "exact"
+        },
+        {
+          "at": "operating[1]",
+          "page": 10,
+          "status": "exact"
+        }
+      ]
+    },
+    "findings": []
+  },
+  "extractedBy": {
+    "provider": "claude-code",
+    "model": "opus"
+  },
+  "extractedAt": "2026-12-17T22:36:48.224Z"
+}
